@@ -1,0 +1,295 @@
+{
+  "cli_sha256": "3b92c7a7afa956042267b850cd325de5c005b2ddcbedfa6e470a6438c9125a60",
+  "panels": {
+    "cross": {
+      "128": {
+        "guidance_gain_pp": 26.530409410974208,
+        "guided": {
+          "Q_active": 0.5166171705711678,
+          "classes": 51,
+          "empty_fp": 58,
+          "micro": {
+            "f1": 0.5373134328358209,
+            "gold": 1020,
+            "matched": 630,
+            "mean_matched_iou": 0.9533866347425529,
+            "precision": 0.47547169811320755,
+            "predicted": 1325,
+            "q": 0.512267445533312,
+            "recall": 0.6176470588235294
+          },
+          "negative_pages": 150
+        },
+        "zeroed": {
+          "Q_active": 0.25131307646142576,
+          "classes": 51,
+          "empty_fp": 53,
+          "micro": {
+            "f1": 0.2570556826849733,
+            "gold": 1020,
+            "matched": 337,
+            "mean_matched_iou": 0.8806530557575402,
+            "precision": 0.2103620474406991,
+            "predicted": 1602,
+            "q": 0.22637687245636234,
+            "recall": 0.3303921568627451
+          },
+          "negative_pages": 150
+        }
+      },
+      "256": {
+        "guidance_gain_pp": 23.781841525155478,
+        "guided": {
+          "Q_active": 0.5288383274117596,
+          "classes": 51,
+          "empty_fp": 80,
+          "micro": {
+            "f1": 0.5623342175066313,
+            "gold": 1020,
+            "matched": 636,
+            "mean_matched_iou": 0.9548667384346119,
+            "precision": 0.5120772946859904,
+            "predicted": 1242,
+            "q": 0.5369542401807367,
+            "recall": 0.6235294117647059
+          },
+          "negative_pages": 150
+        },
+        "zeroed": {
+          "Q_active": 0.29101991216020484,
+          "classes": 51,
+          "empty_fp": 80,
+          "micro": {
+            "f1": 0.2924600152322925,
+            "gold": 1020,
+            "matched": 384,
+            "mean_matched_iou": 0.9063650336118307,
+            "precision": 0.23910336239103364,
+            "predicted": 1606,
+            "q": 0.2650755315361333,
+            "recall": 0.3764705882352941
+          },
+          "negative_pages": 150
+        }
+      }
+    },
+    "reviewed": {
+      "128": {
+        "guidance_gain_pp": 13.665789196111175,
+        "guided": {
+          "Q_active": 0.3203921558129079,
+          "classes": 41,
+          "empty_fp": 38,
+          "micro": {
+            "f1": 0.4473684210526316,
+            "gold": 231,
+            "matched": 119,
+            "mean_matched_iou": 0.9663754251696635,
+            "precision": 0.3953488372093023,
+            "predicted": 301,
+            "q": 0.43232584810221786,
+            "recall": 0.5151515151515151
+          },
+          "negative_pages": 90
+        },
+        "zeroed": {
+          "Q_active": 0.18373426385179617,
+          "classes": 41,
+          "empty_fp": 32,
+          "micro": {
+            "f1": 0.2983425414364641,
+            "gold": 231,
+            "matched": 81,
+            "mean_matched_iou": 0.9145121713429879,
+            "precision": 0.25961538461538464,
+            "predicted": 312,
+            "q": 0.27283788537304615,
+            "recall": 0.35064935064935066
+          },
+          "negative_pages": 90
+        }
+      },
+      "256": {
+        "guidance_gain_pp": 14.147709426377439,
+        "guided": {
+          "Q_active": 0.3266448797920663,
+          "classes": 41,
+          "empty_fp": 51,
+          "micro": {
+            "f1": 0.45569620253164556,
+            "gold": 231,
+            "matched": 126,
+            "mean_matched_iou": 0.9660075821557423,
+            "precision": 0.391304347826087,
+            "predicted": 322,
+            "q": 0.4402059868051484,
+            "recall": 0.5454545454545454
+          },
+          "negative_pages": 90
+        },
+        "zeroed": {
+          "Q_active": 0.1851677855282919,
+          "classes": 44,
+          "empty_fp": 49,
+          "micro": {
+            "f1": 0.2842465753424658,
+            "gold": 231,
+            "matched": 83,
+            "mean_matched_iou": 0.9227402726987274,
+            "precision": 0.23512747875354106,
+            "predicted": 353,
+            "q": 0.26228576244518625,
+            "recall": 0.3593073593073593
+          },
+          "negative_pages": 90
+        }
+      }
+    },
+    "rewrite": {
+      "128": {
+        "guidance_gain_pp": 21.548767450689425,
+        "guided": {
+          "Q_active": 0.47691926674473595,
+          "classes": 51,
+          "empty_fp": 80,
+          "micro": {
+            "f1": 0.5377358490566038,
+            "gold": 1068,
+            "matched": 627,
+            "mean_matched_iou": 0.9499445812295936,
+            "precision": 0.49604430379746833,
+            "predicted": 1264,
+            "q": 0.5108192559442154,
+            "recall": 0.5870786516853933
+          },
+          "negative_pages": 120
+        },
+        "zeroed": {
+          "Q_active": 0.2614315922378417,
+          "classes": 51,
+          "empty_fp": 72,
+          "micro": {
+            "f1": 0.30039525691699603,
+            "gold": 1068,
+            "matched": 380,
+            "mean_matched_iou": 0.9146130621061119,
+            "precision": 0.25991792065663477,
+            "predicted": 1462,
+            "q": 0.27474542577100597,
+            "recall": 0.35580524344569286
+          },
+          "negative_pages": 120
+        }
+      },
+      "256": {
+        "guidance_gain_pp": 20.43328876772242,
+        "guided": {
+          "Q_active": 0.5077054288158198,
+          "classes": 51,
+          "empty_fp": 96,
+          "micro": {
+            "f1": 0.5564581640942323,
+            "gold": 1068,
+            "matched": 685,
+            "mean_matched_iou": 0.9444999526624254,
+            "precision": 0.4913916786226686,
+            "predicted": 1394,
+            "q": 0.5255747096456226,
+            "recall": 0.6413857677902621
+          },
+          "negative_pages": 120
+        },
+        "zeroed": {
+          "Q_active": 0.30337254113859563,
+          "classes": 51,
+          "empty_fp": 87,
+          "micro": {
+            "f1": 0.34811529933481156,
+            "gold": 1068,
+            "matched": 471,
+            "mean_matched_iou": 0.8993004405371567,
+            "precision": 0.2875457875457875,
+            "predicted": 1638,
+            "q": 0.3130602420495202,
+            "recall": 0.4410112359550562
+          },
+          "negative_pages": 120
+        }
+      }
+    },
+    "unseen": {
+      "128": {
+        "guidance_gain_pp": 31.237731491735165,
+        "guided": {
+          "Q_active": 0.5887816740245667,
+          "classes": 51,
+          "empty_fp": 80,
+          "micro": {
+            "f1": 0.6299668874172185,
+            "gold": 1068,
+            "matched": 761,
+            "mean_matched_iou": 0.955708040255015,
+            "precision": 0.564540059347181,
+            "predicted": 1348,
+            "q": 0.6020644193990615,
+            "recall": 0.7125468164794008
+          },
+          "negative_pages": 120
+        },
+        "zeroed": {
+          "Q_active": 0.27640435910721506,
+          "classes": 51,
+          "empty_fp": 72,
+          "micro": {
+            "f1": 0.3036649214659686,
+            "gold": 1068,
+            "matched": 406,
+            "mean_matched_iou": 0.9000175310469887,
+            "precision": 0.25280199252801994,
+            "predicted": 1606,
+            "q": 0.27330375288337877,
+            "recall": 0.3801498127340824
+          },
+          "negative_pages": 120
+        }
+      },
+      "256": {
+        "guidance_gain_pp": 25.805528720423915,
+        "guided": {
+          "Q_active": 0.5805360678432117,
+          "classes": 51,
+          "empty_fp": 96,
+          "micro": {
+            "f1": 0.6038492381716118,
+            "gold": 1068,
+            "matched": 753,
+            "mean_matched_iou": 0.9600097902967445,
+            "precision": 0.5280504908835905,
+            "predicted": 1426,
+            "q": 0.579701180507978,
+            "recall": 0.7050561797752809
+          },
+          "negative_pages": 120
+        },
+        "zeroed": {
+          "Q_active": 0.3224807806389725,
+          "classes": 51,
+          "empty_fp": 87,
+          "micro": {
+            "f1": 0.33321666083304163,
+            "gold": 1068,
+            "matched": 476,
+            "mean_matched_iou": 0.9076206566400834,
+            "precision": 0.2660704304080492,
+            "predicted": 1789,
+            "q": 0.3024343245087012,
+            "recall": 0.44569288389513106
+          },
+          "negative_pages": 120
+        }
+      }
+    }
+  },
+  "results_sha256": "e1fdf441a17d38c4f6818fb5df655e3a589112dbf26df0ef72b71d2a9f21b544",
+  "script": "227cf040339c1c01b14c6b09ce228910871010ee276e69962d7f9dcc75b23d09"
+}

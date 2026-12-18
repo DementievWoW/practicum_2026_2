@@ -1,0 +1,115 @@
+{
+  "batch_size": 1,
+  "characters_median": 136.0,
+  "counters": {
+    "documents": 120,
+    "llm_calls": 24,
+    "rule_candidates": 34
+  },
+  "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+  "first_n": true,
+  "llama_cpp": {
+    "cache_prompt": true,
+    "context": 2048,
+    "load_seconds": 8.673239555995679,
+    "max_tokens": 96,
+    "server_sha256": "88f69b22b3b109328e12109ee05ed4e32bf870c92c56c34479be7e1e9e0bce62",
+    "version": "version: 0.6.0-dev (build 11617, commit 14310190c)\nbuilt with GNU 13.3.0 for Linux x86_64",
+    "weight_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+  },
+  "micro": {
+    "128": {
+      "checkpoint_sha256": "734f4c25b8fd83d60ef85fc29d7b77f54eed324e85522d17710e10a53af6939f",
+      "lr": 0.0005,
+      "steps": 13140,
+      "train_rows": 210200
+    },
+    "256": {
+      "checkpoint_sha256": "7773ab6f815d79faf409ec854f8ac769354e78b730a395f6aa54a7695b3e9010",
+      "lr": 0.0005,
+      "steps": 13140,
+      "train_rows": 210200
+    }
+  },
+  "ner_threads": 1,
+  "paths": {
+    "11b": {
+      "all": {
+        "median_ms": 9.674591492512263,
+        "n": 120,
+        "p95_ms": 12.539581977762282,
+        "sum_s": 1.1861291690729558
+      },
+      "skipped_by_reference": {
+        "median_ms": 9.489789488725364,
+        "n": 96,
+        "p95_ms": 12.361764995148405,
+        "sum_s": 0.9263084069534671
+      },
+      "with_reference_call": {
+        "median_ms": 11.16083050146699,
+        "n": 24,
+        "p95_ms": 14.345558010973036,
+        "sum_s": 0.2598207621194888
+      }
+    },
+    "11b_plus_micro_union": {
+      "all": {
+        "median_ms": 27.98846950463485,
+        "n": 120,
+        "p95_ms": 34.37730699079111,
+        "sum_s": 3.3292881792003755
+      },
+      "skipped_by_reference": {
+        "median_ms": 26.709765501436777,
+        "n": 96,
+        "p95_ms": 32.93848902103491,
+        "sum_s": 2.5757086292433087
+      },
+      "with_reference_call": {
+        "median_ms": 31.07887550140731,
+        "n": 24,
+        "p95_ms": 39.22148299170658,
+        "sum_s": 0.7535795499570668
+      }
+    },
+    "rule_hints_plus_qwen_3b_q4_k_m": {
+      "all": {
+        "median_ms": 0.07804851338732988,
+        "n": 120,
+        "p95_ms": 3970.474287023535,
+        "sum_s": 84.39838283415884
+      },
+      "skipped_by_reference": {
+        "median_ms": 0.07350901432801038,
+        "n": 96,
+        "p95_ms": 0.10511200525797904,
+        "sum_s": 0.007702166127273813
+      },
+      "with_reference_call": {
+        "median_ms": 3126.2967474904144,
+        "n": 24,
+        "p95_ms": 5597.5465350202285,
+        "sum_s": 84.39068066803156
+      }
+    }
+  },
+  "reference_calls": 24,
+  "reference_threads": 8,
+  "release": {
+    "python_files": 51,
+    "zip_sha256": "1a12d63caf544658b7fb4ed29f6e6d5d1e82a778d918a77355a0356acd435232"
+  },
+  "rows": 120,
+  "scripts": {
+    "cpu90_fusion.py": "0e42e9fbc52f9632e4c8180ee9b8433b2857cb68f531a99eb11da3846f5432e5",
+    "cpu90_qwen_timing.py": "381652e93b5f00d48ffe3b3bd2a2a15d820a689269c8190fd091cc663d95d8c1",
+    "reference_pipeline.py": "d12e840d449f4380660db3d7fee4c626088ef7a48a63a1aa1631910f6789679b"
+  },
+  "sha256": "5a4c0356f9905d0194f066ebf15503ec3f1d4b1ae832c6a49a2558b7ae736660",
+  "usage": {
+    "completion_tokens": 160,
+    "prompt_tokens": 7991,
+    "total_tokens": 8151
+  }
+}
