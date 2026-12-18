@@ -1,0 +1,42 @@
+{
+  "image": "sha256:25869d4cbfe8a819f6967d2c088344ff477f801c46d89db06dc98b9db239fb27",
+  "modes": {
+    "add128": {
+      "outputs": {
+        "img_pred.jsonl": "1d801660139a7c9742732740da5849c7bc23d269f3bd205f1dfb4d914d1cd8f1",
+        "text_pred.jsonl": "523460d7384927f5b3b0a27ace11937928f0076ecad471753e31da1bf58254ca"
+      },
+      "pairs": 16
+    },
+    "add256": {
+      "outputs": {
+        "img_pred.jsonl": "91fe64d6153cdb110b6c4df207f6b1c328548572e4febad7deb996ee4202852f",
+        "text_pred.jsonl": "9b55d400ce094cee8ff12ff86d444b794599c91dfd52140372e146312d5f4c95"
+      },
+      "pairs": 16
+    },
+    "micro_agree": {
+      "outputs": {
+        "img_pred.jsonl": "9370c8c8e3cdfa01030b261a5d6b517ec58c3572b4d41552b526acfeead59cef",
+        "text_pred.jsonl": "e92fb7f734e09522b6e00eaf6b34080a2ff25331bc4acec8d69f1da294c0f09c"
+      },
+      "pairs": 16
+    },
+    "micro_union": {
+      "outputs": {
+        "img_pred.jsonl": "f6991fc56fb7e7b4e0410ad77b64595935ce15ba91572ab06a32345dd9427526",
+        "text_pred.jsonl": "e12cdf7b77075a8a6994397d09c49b71a5b32b3fb6f54fcbad090a8b720612ad"
+      },
+      "pairs": 440
+    },
+    "release": {
+      "outputs": {
+        "img_pred.jsonl": "8e1067a6ebef93d41ce363b28b96c7a1b27bc23a15f52c7a64d5b36255e67f4d",
+        "text_pred.jsonl": "0de728d6ab0f58475c68ffd04abd44d9cbfc8b50f2d1703c78fa0baabb85efc9"
+      },
+      "pairs": 440
+    }
+  },
+  "report": "e1fdf441a17d38c4f6818fb5df655e3a589112dbf26df0ef72b71d2a9f21b544",
+  "script": "1798eb99f9d71237f482fb5c6a76acfbdc58ecadfca01b4a51c3b67a5ec92239"
+}
