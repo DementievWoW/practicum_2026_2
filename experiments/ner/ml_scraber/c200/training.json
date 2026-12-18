@@ -1,0 +1,11 @@
+{
+  "natural_positives": 239732,
+  "total_candidates": 437034,
+  "docs_with_candidates": 172984,
+  "docs_visited": 210200,
+  "sha": "4142836cb3db509e06a98f04153fed2b0df15611205652a63aedfdbd67b3e43c",
+  "seconds": 874.9468125519925,
+  "device": "NVIDIA GeForce RTX 2060 with Max-Q Design",
+  "verifier_sha": "6c88edf560879961094635ee70a33753ec99abccf4b318d02d60b9a51f6cb762",
+  "sparse_sha": "6a97239c0b1e4878aea2ed2ebd84e5433b4da5b3c1df31b36a352931b901a473"
+}

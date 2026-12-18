@@ -1,0 +1,50 @@
+{
+  "extra": 2592,
+  "pilot": 1152,
+  "empty": 1728,
+  "overlap": {
+    "experiments/ner/ml_scraber/c200/train.jsonl": 0,
+    "experiments/ner/ml_scraber/c200/cal.jsonl": 0,
+    "experiments/ner/ml_scraber/c200/dev.jsonl": 0,
+    "experiments/ner/ml_scraber/c200/blind.jsonl": 0,
+    "experiments/ner/lex-data/train.jsonl": 0,
+    "experiments/ner/cycle/data/dev.jsonl": 0,
+    "experiments/ner/cycle/data/holdout.jsonl": 0,
+    "experiments/ner/hard-c4/experiment/held.jsonl": 0,
+    "experiments/ner/ml_scraber/roadmap/controls/calibration.jsonl": 0,
+    "experiments/ner/ml_scraber/roadmap/controls/dev.jsonl": 0,
+    "experiments/ner/ml_scraber/roadmap/controls/final.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-16/sol-unseen-blind.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-15/sol-cross-blind.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-15/sol-cross-extra-blind.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-12/balanced.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-12/contrast.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-12/diverse.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-15/cross.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-16/unseen.jsonl": 0,
+    "extracted/example_dataset/public/input/text_input.jsonl": 0
+  },
+  "families": 204,
+  "extra_sha": "7ca974b3f685d3858fccbff1c7291c95e1ce7ce90607f0aab8444da9b7392c93",
+  "pilot_sha": "8b700a0b9c4bb7c6c01dd7c7d6294792e7cbed976b3c44049467be42f3454a4d",
+  "train_sha": "4142836cb3db509e06a98f04153fed2b0df15611205652a63aedfdbd67b3e43c",
+  "base_sha": "6a97239c0b1e4878aea2ed2ebd84e5433b4da5b3c1df31b36a352931b901a473",
+  "fixed": 125,
+  "steps": 256,
+  "seeds": [
+    42,
+    127,
+    391
+  ],
+  "modes": [
+    "original",
+    "corrected",
+    "expanded"
+  ],
+  "epochs": 2,
+  "batch": 128,
+  "learning_rate": 0.0005,
+  "n_per_epoch": 16384,
+  "device": "cpu",
+  "replay_sha": "89a495bdda0dbb2f745b4491301f7dc75bf4b89bf9a3db3658590753aa49e9ab"
+}

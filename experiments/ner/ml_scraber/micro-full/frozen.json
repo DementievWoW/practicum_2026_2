@@ -1,0 +1,332 @@
+{
+  "files": {
+    "cal": "f78ff13dc06abdc577a8f4b972d3fd4c08a56d7fa287442b5dc113491a60a673",
+    "dev": "d7d2f5ce5ab09d5572ce7fa72006535e9eb659480ea95f086f2804c4217acd59",
+    "c200": "dc5460e4492d3fbf58689a615ca7c483bfbd77bad6a78d8d1261996f56227e9c",
+    "roadmap": "4b0c2476b0cf93013d7add18d73314fac5b7baf9d9a061a1f242c9b954ec595f"
+  },
+  "models": {
+    "128": {
+      "train": "45855fe1c8cc11262c62648db82a1982560dfaae5d84e75df3b747982c90202c",
+      "steps": 13140,
+      "rows": 210200,
+      "device": "NVIDIA GeForce RTX 2060 with Max-Q Design",
+      "torch": "2.15.0+cu132",
+      "width": 128,
+      "scaled": true,
+      "lr": 0.0005,
+      "groups": [
+        0.0005,
+        0.0005
+      ],
+      "losses": [
+        0.10292846122288812,
+        0.011854540448936335,
+        0.00848020962928528,
+        0.005841083613704873
+      ],
+      "parameters": 939021,
+      "seconds": 405.2675953430007,
+      "sha256": "734f4c25b8fd83d60ef85fc29d7b77f54eed324e85522d17710e10a53af6939f",
+      "selection": {
+        "grid": {
+          "0.0": {
+            "Q": 0.7664803555830935,
+            "exact_f1": 0.7248520710059172,
+            "TP": 245,
+            "FP": 125,
+            "FN": 61,
+            "documents": 406,
+            "exact_documents": 299,
+            "exact_document_rate": 0.7364532019704434,
+            "empty": 100,
+            "empty_fp": 24
+          },
+          "0.5": {
+            "Q": 0.779156157084278,
+            "exact_f1": 0.7543035993740219,
+            "TP": 241,
+            "FP": 92,
+            "FN": 65,
+            "documents": 406,
+            "exact_documents": 305,
+            "exact_document_rate": 0.7512315270935961,
+            "empty": 100,
+            "empty_fp": 19
+          },
+          "0.7": {
+            "Q": 0.7948401271930684,
+            "exact_f1": 0.7959866220735786,
+            "TP": 238,
+            "FP": 54,
+            "FN": 68,
+            "documents": 406,
+            "exact_documents": 321,
+            "exact_document_rate": 0.7906403940886699,
+            "empty": 100,
+            "empty_fp": 7
+          },
+          "0.8": {
+            "Q": 0.7990321641705724,
+            "exact_f1": 0.8088737201365188,
+            "TP": 237,
+            "FP": 43,
+            "FN": 69,
+            "documents": 406,
+            "exact_documents": 326,
+            "exact_document_rate": 0.8029556650246306,
+            "empty": 100,
+            "empty_fp": 4
+          },
+          "0.9": {
+            "Q": 0.799798893916541,
+            "exact_f1": 0.8202443280977313,
+            "TP": 235,
+            "FP": 32,
+            "FN": 71,
+            "documents": 406,
+            "exact_documents": 327,
+            "exact_document_rate": 0.8054187192118226,
+            "empty": 100,
+            "empty_fp": 3
+          },
+          "0.95": {
+            "Q": 0.7872398842987078,
+            "exact_f1": 0.8120567375886525,
+            "TP": 229,
+            "FP": 29,
+            "FN": 77,
+            "documents": 406,
+            "exact_documents": 323,
+            "exact_document_rate": 0.7955665024630542,
+            "empty": 100,
+            "empty_fp": 2
+          },
+          "0.98": {
+            "Q": 0.788785397608927,
+            "exact_f1": 0.8142857142857143,
+            "TP": 228,
+            "FP": 26,
+            "FN": 78,
+            "documents": 406,
+            "exact_documents": 323,
+            "exact_document_rate": 0.7955665024630542,
+            "empty": 100,
+            "empty_fp": 1
+          },
+          "0.99": {
+            "Q": 0.7907886231415643,
+            "exact_f1": 0.8231046931407943,
+            "TP": 228,
+            "FP": 20,
+            "FN": 78,
+            "documents": 406,
+            "exact_documents": 324,
+            "exact_document_rate": 0.7980295566502463,
+            "empty": 100,
+            "empty_fp": 1
+          },
+          "0.995": {
+            "Q": 0.7920753538400597,
+            "exact_f1": 0.8284671532846716,
+            "TP": 227,
+            "FP": 15,
+            "FN": 79,
+            "documents": 406,
+            "exact_documents": 324,
+            "exact_document_rate": 0.7980295566502463,
+            "empty": 100,
+            "empty_fp": 0
+          },
+          "0.999": {
+            "Q": 0.793631531866826,
+            "exact_f1": 0.8345588235294118,
+            "TP": 227,
+            "FP": 11,
+            "FN": 79,
+            "documents": 406,
+            "exact_documents": 326,
+            "exact_document_rate": 0.8029556650246306,
+            "empty": 100,
+            "empty_fp": 0
+          },
+          "1.0": {
+            "Q": 0.793631531866826,
+            "exact_f1": 0.8345588235294118,
+            "TP": 227,
+            "FP": 11,
+            "FN": 79,
+            "documents": 406,
+            "exact_documents": 326,
+            "exact_document_rate": 0.8029556650246306,
+            "empty": 100,
+            "empty_fp": 0
+          }
+        },
+        "threshold": 1.0,
+        "fp_limit": 21
+      }
+    },
+    "256": {
+      "train": "45855fe1c8cc11262c62648db82a1982560dfaae5d84e75df3b747982c90202c",
+      "steps": 13140,
+      "rows": 210200,
+      "device": "NVIDIA GeForce RTX 2060 with Max-Q Design",
+      "torch": "2.15.0+cu132",
+      "width": 256,
+      "scaled": true,
+      "lr": 0.0005,
+      "groups": [
+        0.00025,
+        0.0005
+      ],
+      "losses": [
+        0.09214079927998954,
+        0.009819259527429961,
+        0.00648041003733828,
+        0.004368627887882598
+      ],
+      "parameters": 3155853,
+      "seconds": 806.6537771020085,
+      "sha256": "7773ab6f815d79faf409ec854f8ac769354e78b730a395f6aa54a7695b3e9010",
+      "selection": {
+        "grid": {
+          "0.0": {
+            "Q": 0.7497332201985271,
+            "exact_f1": 0.6974789915966386,
+            "TP": 249,
+            "FP": 159,
+            "FN": 57,
+            "documents": 406,
+            "exact_documents": 281,
+            "exact_document_rate": 0.6921182266009852,
+            "empty": 100,
+            "empty_fp": 55
+          },
+          "0.5": {
+            "Q": 0.772896351636068,
+            "exact_f1": 0.7329376854599406,
+            "TP": 247,
+            "FP": 121,
+            "FN": 59,
+            "documents": 406,
+            "exact_documents": 293,
+            "exact_document_rate": 0.7216748768472906,
+            "empty": 100,
+            "empty_fp": 44
+          },
+          "0.7": {
+            "Q": 0.7842589142580036,
+            "exact_f1": 0.765625,
+            "TP": 245,
+            "FP": 89,
+            "FN": 61,
+            "documents": 406,
+            "exact_documents": 305,
+            "exact_document_rate": 0.7512315270935961,
+            "empty": 100,
+            "empty_fp": 36
+          },
+          "0.8": {
+            "Q": 0.7907816040168981,
+            "exact_f1": 0.7813504823151125,
+            "TP": 243,
+            "FP": 73,
+            "FN": 63,
+            "documents": 406,
+            "exact_documents": 311,
+            "exact_document_rate": 0.7660098522167488,
+            "empty": 100,
+            "empty_fp": 30
+          },
+          "0.9": {
+            "Q": 0.8004611898473791,
+            "exact_f1": 0.8080808080808081,
+            "TP": 240,
+            "FP": 48,
+            "FN": 66,
+            "documents": 406,
+            "exact_documents": 319,
+            "exact_document_rate": 0.7857142857142857,
+            "empty": 100,
+            "empty_fp": 20
+          },
+          "0.95": {
+            "Q": 0.7963990911049734,
+            "exact_f1": 0.8089500860585198,
+            "TP": 235,
+            "FP": 40,
+            "FN": 71,
+            "documents": 406,
+            "exact_documents": 318,
+            "exact_document_rate": 0.7832512315270936,
+            "empty": 100,
+            "empty_fp": 16
+          },
+          "0.98": {
+            "Q": 0.7989342337785245,
+            "exact_f1": 0.8204225352112676,
+            "TP": 233,
+            "FP": 29,
+            "FN": 73,
+            "documents": 406,
+            "exact_documents": 325,
+            "exact_document_rate": 0.8004926108374384,
+            "empty": 100,
+            "empty_fp": 7
+          },
+          "0.99": {
+            "Q": 0.7931371460783225,
+            "exact_f1": 0.8220640569395018,
+            "TP": 231,
+            "FP": 25,
+            "FN": 75,
+            "documents": 406,
+            "exact_documents": 324,
+            "exact_document_rate": 0.7980295566502463,
+            "empty": 100,
+            "empty_fp": 6
+          },
+          "0.995": {
+            "Q": 0.7923936629818983,
+            "exact_f1": 0.8237410071942446,
+            "TP": 229,
+            "FP": 21,
+            "FN": 77,
+            "documents": 406,
+            "exact_documents": 324,
+            "exact_document_rate": 0.7980295566502463,
+            "empty": 100,
+            "empty_fp": 4
+          },
+          "0.999": {
+            "Q": 0.7886206386206386,
+            "exact_f1": 0.8269581056466302,
+            "TP": 227,
+            "FP": 16,
+            "FN": 79,
+            "documents": 406,
+            "exact_documents": 323,
+            "exact_document_rate": 0.7955665024630542,
+            "empty": 100,
+            "empty_fp": 3
+          },
+          "1.0": {
+            "Q": 0.793631531866826,
+            "exact_f1": 0.8345588235294118,
+            "TP": 227,
+            "FP": 11,
+            "FN": 79,
+            "documents": 406,
+            "exact_documents": 326,
+            "exact_document_rate": 0.8029556650246306,
+            "empty": 100,
+            "empty_fp": 0
+          }
+        },
+        "threshold": 1.0,
+        "fp_limit": 21
+      }
+    }
+  }
+}
