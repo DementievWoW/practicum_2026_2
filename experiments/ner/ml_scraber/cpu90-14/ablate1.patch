@@ -1,0 +1,31 @@
+--- scripts/ner/cpu90_scope.py
++++ scripts/ner/cpu90_scope.py
+@@ -14,7 +14,7 @@
+     "ДАТА_РОЖДЕНИЯ": re.compile(
+         r"\b(?:дат[аыу] (?:поверки|проверки|выпуска|пу[сз]ка|доставки|начала|окончания|выдачи|отгрузки|оплаты|заказа)"
+         r"|срок (?:годности|выполнения)|(?:delivery|issue|start|end|release|order|inspection) date)"
+-        r"(?: +[а-яa-z-]+){0,2}[\s:=—-]{1,6}$",re.I),
++        r"(?: +[а-яa-z-]+){0,2}[\s:=-]{1,6}$",re.I),
+     "IP": re.compile(
+         r"\b(?:верси[ияю]|сборка|релиз|firmware|build|release|version|ver\.?)(?: +(?:прошивки|по|"
+         r"приложения|ядра|драйвера|модуля|version|firmware|build|number|no\.?|software))?"
+@@ -109,9 +109,7 @@
+             yield *m.span(1),"КАРТА_СРОК"
+             yield *m.span(2),"КАРТА_CVV"
+     for m in BANK_CODE.finditer(t):
+-        prefix = t[max(0,m.start()-85):m.start()]
+-        if (any(c.isdigit() for c in m[0]) and
+-                re.search(r"\bswift\b[^.;!?\n]*(?:\?\s*\n[^.;!?\n]*)?$",prefix,re.I)):
++        if any(c.isdigit() for c in m[0]) and re.search(r"\bswift\b",t[max(0,m.start()-85):m.start()],re.I):
+             yield *m.span(),"SWIFT"
+     for m in EXP.finditer(t):
+         if ty.CARD_CUES.search(t[max(0,m.start()-130):m.end()+24]) and ty.eligible(t,m):
+@@ -162,7 +160,7 @@
+ 
+ 
+ LOGIN = r"[a-zA-Z][\w.-]{1,61}[\w-]"
+-SECRET = r"""[^\s,;"»|\[\]]{5,120}?"""
++SECRET = r"""[^\s,;"»|]{5,120}?"""
+ AUTH = (
+     ("ЛОГИН",pattern(r"логин|username|user id|login",LOGIN)),
+     ("ПАРОЛЬ",pattern(r"пароль(?: для (?:\w+ )?входа)?|password",SECRET,

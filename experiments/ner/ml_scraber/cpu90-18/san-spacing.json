@@ -1,0 +1,207 @@
+{
+  "changed_entities": {
+    "EMAIL": 119,
+    "PASSPORT": 498,
+    "URL": 442,
+    "СНИЛС": 67,
+    "ТЕЛЕФОН": 71
+  },
+  "counts": {
+    "changed_documents": 1135,
+    "documents": 2210,
+    "unique_after_reconstruction": 2210
+  },
+  "direct": {
+    "baseline": {
+      "exact_micro_f1": 0.8502564102564103,
+      "exact_tp": 829,
+      "excluded_predictions": 1206,
+      "macro_q": 0.7521478175479634,
+      "micro": {
+        "f1": 0.9271794871794872,
+        "gold": 1045,
+        "matched": 904,
+        "mean_matched_iou": 0.9717735128395179,
+        "precision": 0.9988950276243094,
+        "predicted": 905,
+        "q": 0.901008467289153,
+        "recall": 0.8650717703349282
+      },
+      "per_class": {
+        "EMAIL": {
+          "f1": 1.0,
+          "gold": 119,
+          "matched": 119,
+          "mean_matched_iou": 0.7855735765287745,
+          "precision": 1.0,
+          "predicted": 119,
+          "q": 0.7855735765287745,
+          "recall": 1.0
+        },
+        "URL": {
+          "f1": 0.9768518518518519,
+          "gold": 442,
+          "matched": 422,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 422,
+          "q": 0.9768518518518519,
+          "recall": 0.9547511312217195
+        },
+        "ОРГАНИЗАЦИЯ": {
+          "f1": 0.0,
+          "gold": 121,
+          "matched": 0,
+          "mean_matched_iou": 0.0,
+          "precision": 0.0,
+          "predicted": 0,
+          "q": 0.0,
+          "recall": 0.0
+        },
+        "СНИЛС": {
+          "f1": 1.0,
+          "gold": 67,
+          "matched": 67,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 67,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ТЕЛЕФОН": {
+          "f1": 0.9983136593591906,
+          "gold": 296,
+          "matched": 296,
+          "mean_matched_iou": 1.0,
+          "precision": 0.9966329966329966,
+          "predicted": 297,
+          "q": 0.9983136593591906,
+          "recall": 1.0
+        }
+      },
+      "predictions_on_documents_without_mapped_gold": 1,
+      "template_mean_exact_fp_plus_fn": 0.14059418714957178
+    },
+    "candidate": {
+      "exact_micro_f1": 0.8502564102564103,
+      "exact_tp": 829,
+      "excluded_predictions": 1461,
+      "macro_q": 0.7521478175479634,
+      "micro": {
+        "f1": 0.9271794871794872,
+        "gold": 1045,
+        "matched": 904,
+        "mean_matched_iou": 0.9717735128395179,
+        "precision": 0.9988950276243094,
+        "predicted": 905,
+        "q": 0.901008467289153,
+        "recall": 0.8650717703349282
+      },
+      "per_class": {
+        "EMAIL": {
+          "f1": 1.0,
+          "gold": 119,
+          "matched": 119,
+          "mean_matched_iou": 0.7855735765287745,
+          "precision": 1.0,
+          "predicted": 119,
+          "q": 0.7855735765287745,
+          "recall": 1.0
+        },
+        "URL": {
+          "f1": 0.9768518518518519,
+          "gold": 442,
+          "matched": 422,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 422,
+          "q": 0.9768518518518519,
+          "recall": 0.9547511312217195
+        },
+        "ОРГАНИЗАЦИЯ": {
+          "f1": 0.0,
+          "gold": 121,
+          "matched": 0,
+          "mean_matched_iou": 0.0,
+          "precision": 0.0,
+          "predicted": 0,
+          "q": 0.0,
+          "recall": 0.0
+        },
+        "СНИЛС": {
+          "f1": 1.0,
+          "gold": 67,
+          "matched": 67,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 67,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ТЕЛЕФОН": {
+          "f1": 0.9983136593591906,
+          "gold": 296,
+          "matched": 296,
+          "mean_matched_iou": 1.0,
+          "precision": 0.9966329966329966,
+          "predicted": 297,
+          "q": 0.9983136593591906,
+          "recall": 1.0
+        }
+      },
+      "predictions_on_documents_without_mapped_gold": 1,
+      "template_mean_exact_fp_plus_fn": 0.14059418714957178
+    },
+    "changed_document_exact_errors": {},
+    "changed_documents": 0,
+    "classes": [
+      "EMAIL",
+      "URL",
+      "ОРГАНИЗАЦИЯ",
+      "СНИЛС",
+      "ТЕЛЕФОН"
+    ],
+    "delta": 0.0,
+    "documents": 2210,
+    "exact_added_lost_extra_added_lost": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "masked_templates": 1561,
+    "template_bootstrap": {
+      "delta_95": [
+        0.0,
+        0.0
+      ],
+      "iterations": 2000,
+      "seed": 42
+    },
+    "top10_documents": 395,
+    "without_mapped_gold": 1405
+  },
+  "run": {
+    "arms": {
+      "baseline": {
+        "image": "sha256:ed8f47130f0468779ec5e2aa258b12c7160a77d9c2170ff420297ea81f2cc907",
+        "seconds": 19.064201313012745,
+        "sha256": "7b07fe789805fa95909e8de5ad7cbc1b69c9ab741d8cbdbc0a33c40aa0915542"
+      },
+      "candidate": {
+        "image": "sha256:a18badde1833fbd14e48fd9e53c612f9e84a9db9a39d315d6f6aa92641e72459",
+        "seconds": 17.39486767500057,
+        "sha256": "c18e8d80a2ffcfda479ecad8f5033217a0ff81abc532ece11e6ad3cb68a337c6"
+      }
+    },
+    "datasets": [
+      {
+        "rows": 2210,
+        "sha256": "a5590a4a311212d6987b1dab7823e04741341524269b112dc792b73f7a286cc0"
+      }
+    ],
+    "inputs_sha256": "28f9a94b7fac1ac78dde2d76a9aaf5dd2f80d625295213975db536c45de2e2ee"
+  },
+  "source_sha256": "9a77ade4c89eafea537392627a27571d2e933929d335659f3c8aadf541ddec63",
+  "transform_sha256": "4c2919258ad7a03e99d81a5c5cd8f2960057f8f22a2e0a35e3aa79e9a234a5bd"
+}

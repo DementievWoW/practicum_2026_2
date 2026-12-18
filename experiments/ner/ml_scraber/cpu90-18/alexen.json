@@ -1,0 +1,30 @@
+{
+  "source": "https://huggingface.co/datasets/alexen2/pii-ner-ru-benchmark/resolve/6d789135b9adac58d53ceba712801918630992bf/data/test-00000-of-00001.parquet",
+  "revision": "6d789135b9adac58d53ceba712801918630992bf",
+  "source_sha256": "70f041b0304626d36b4fd6b18f870934aa16a4a4456122bdf3023163cef25220",
+  "output_sha256": "4311c9718b83224bc8ddf5d658d928e8cd470b3a4f8c5922395149e8d5bfb22a",
+  "split": "test",
+  "mapping": {
+    "PHONE": "ТЕЛЕФОН",
+    "EMAIL": "EMAIL"
+  },
+  "counts": {
+    "input": 1000,
+    "output": 911,
+    "without_mapped_gold": 301,
+    "entity_ТЕЛЕФОН": 410,
+    "entity_EMAIL": 280,
+    "duplicate": 89
+  },
+  "tags": {
+    "O": 3087,
+    "B-PER": 580,
+    "I-PER": 453,
+    "B-PHONE": 410,
+    "B-EMAIL": 280,
+    "I-PHONE": 388
+  },
+  "reconstruction": "Single space between all tokens, independent of labels; original whitespace unavailable.",
+  "deduplication": "NFKC, casefold, whitespace collapse; within split only.",
+  "excluded": "PER has no name-component labels in target schema."
+}

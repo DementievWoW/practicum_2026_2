@@ -1,0 +1,11 @@
+{
+  "corpus_sha256": "af6715b284c936cfff5a53b0f387af02796288a5b668c2fbeffe219fecfd3a14",
+  "all_negatives_included": 128,
+  "positive_sample": 41,
+  "positive_class_min_records": 2,
+  "positive_class_count": 51,
+  "positive_selection_seed": 631415,
+  "extra_family_documents": 10,
+  "blind_items": 169,
+  "blind_sha256": "d15af5a0de189f695a2370523768ac6737e4f0d8ed76221d76c1dbef17291c1c"
+}

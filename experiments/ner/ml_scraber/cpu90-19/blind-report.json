@@ -1,0 +1,739 @@
+{
+  "automatic_occurrences": [
+    "05-06",
+    "09-10",
+    "11-17",
+    "12-02",
+    "15-11",
+    "17-04",
+    "18-19",
+    "20-13"
+  ],
+  "between_train_readers": {
+    "documents": 160,
+    "empty": 52,
+    "empty_fires": 0,
+    "exact_documents": 153,
+    "exact_spans": 272,
+    "gold": 279,
+    "returned": 274
+  },
+  "differences": [
+    {
+      "doc": "unseen-0262",
+      "gold_only": [
+        [
+          95,
+          114,
+          "ГОРОД"
+        ]
+      ],
+      "group": "targeted",
+      "review": "01-07",
+      "review_only": [
+        [
+          101,
+          114,
+          "ГОРОД"
+        ]
+      ]
+    },
+    {
+      "doc": "unseen-0170",
+      "gold_only": [],
+      "group": "controls",
+      "review": "02-06",
+      "review_only": [
+        [
+          105,
+          119,
+          "IP"
+        ]
+      ]
+    },
+    {
+      "doc": "unseen-0262",
+      "gold_only": [
+        [
+          95,
+          114,
+          "ГОРОД"
+        ]
+      ],
+      "group": "targeted",
+      "review": "02-09",
+      "review_only": [
+        [
+          101,
+          114,
+          "ГОРОД"
+        ]
+      ]
+    },
+    {
+      "doc": "unseen-0342",
+      "gold_only": [],
+      "group": "controls",
+      "review": "02-13",
+      "review_only": [
+        [
+          17,
+          31,
+          "IP"
+        ]
+      ]
+    },
+    {
+      "doc": "unseen-0262",
+      "gold_only": [
+        [
+          95,
+          114,
+          "ГОРОД"
+        ]
+      ],
+      "group": "targeted",
+      "review": "03-08",
+      "review_only": [
+        [
+          101,
+          114,
+          "ГОРОД"
+        ]
+      ]
+    },
+    {
+      "doc": "unseen-0262",
+      "gold_only": [
+        [
+          95,
+          114,
+          "ГОРОД"
+        ]
+      ],
+      "group": "targeted",
+      "review": "04-04",
+      "review_only": [
+        [
+          101,
+          114,
+          "ГОРОД"
+        ]
+      ]
+    },
+    {
+      "doc": "unseen-0068",
+      "gold_only": [],
+      "group": "controls",
+      "review": "04-12",
+      "review_only": [
+        [
+          20,
+          34,
+          "IP"
+        ]
+      ]
+    },
+    {
+      "doc": "c200:fin:29446",
+      "gold_only": [
+        [
+          81,
+          101,
+          "РАСЧЕТНЫЙ_СЧЕТ"
+        ]
+      ],
+      "group": "train_a",
+      "review": "05-08",
+      "review_only": [
+        [
+          81,
+          101,
+          "СЧЕТ"
+        ]
+      ]
+    },
+    {
+      "doc": "c1:29870",
+      "gold_only": [],
+      "group": "train_a",
+      "review": "05-14",
+      "review_only": [
+        [
+          44,
+          48,
+          "ОТЧЕСТВО"
+        ]
+      ]
+    },
+    {
+      "doc": "c1:18135",
+      "gold_only": [
+        [
+          75,
+          89,
+          "МЕСТОПОЛОЖЕНИЕ"
+        ]
+      ],
+      "group": "train_a",
+      "review": "06-07",
+      "review_only": []
+    },
+    {
+      "doc": "c1:26187",
+      "gold_only": [
+        [
+          48,
+          65,
+          "МЕСТОПОЛОЖЕНИЕ"
+        ]
+      ],
+      "group": "train_a",
+      "review": "06-18",
+      "review_only": []
+    },
+    {
+      "doc": "c200:extra:18040",
+      "gold_only": [],
+      "group": "train_a",
+      "review": "07-00",
+      "review_only": [
+        [
+          34,
+          39,
+          "ОТЧЕСТВО"
+        ]
+      ]
+    },
+    {
+      "doc": "c200:work:21944",
+      "gold_only": [
+        [
+          7,
+          29,
+          "ОТРАСЛЬ"
+        ]
+      ],
+      "group": "train_a",
+      "review": "07-18",
+      "review_only": []
+    },
+    {
+      "doc": "syn56:25738",
+      "gold_only": [
+        [
+          73,
+          86,
+          "ОРГАНИЗАЦИЯ"
+        ]
+      ],
+      "group": "train_a",
+      "review": "08-14",
+      "review_only": [
+        [
+          74,
+          85,
+          "ОРГАНИЗАЦИЯ"
+        ]
+      ]
+    },
+    {
+      "doc": "c200:work:28700",
+      "gold_only": [
+        [
+          35,
+          40,
+          "ДОЛЖНОСТЬ"
+        ],
+        [
+          55,
+          78,
+          "ЗАРПЛАТА"
+        ]
+      ],
+      "group": "train_a",
+      "review": "08-19",
+      "review_only": []
+    },
+    {
+      "doc": "c1:30909",
+      "gold_only": [
+        [
+          45,
+          53,
+          "ЗАРПЛАТА"
+        ]
+      ],
+      "group": "train_a",
+      "review": "09-08",
+      "review_only": []
+    },
+    {
+      "doc": "c1:13029",
+      "gold_only": [
+        [
+          84,
+          96,
+          "МЕСТОПОЛОЖЕНИЕ"
+        ]
+      ],
+      "group": "train_a",
+      "review": "09-13",
+      "review_only": []
+    },
+    {
+      "doc": "syn56:28103",
+      "gold_only": [
+        [
+          37,
+          51,
+          "ГОРОД"
+        ]
+      ],
+      "group": "train_a",
+      "review": "09-14",
+      "review_only": [
+        [
+          43,
+          51,
+          "ГОРОД"
+        ]
+      ]
+    },
+    {
+      "doc": "c200:people:12725",
+      "gold_only": [
+        [
+          41,
+          53,
+          "МЕСТОПОЛОЖЕНИЕ"
+        ]
+      ],
+      "group": "train_a",
+      "review": "11-07",
+      "review_only": [
+        [
+          41,
+          53,
+          "ГОРОД"
+        ]
+      ]
+    },
+    {
+      "doc": "dates:427:1",
+      "gold_only": [
+        [
+          49,
+          57,
+          "ДОЛЖНОСТЬ"
+        ],
+        [
+          123,
+          131,
+          "ДОЛЖНОСТЬ"
+        ]
+      ],
+      "group": "train_a",
+      "review": "11-18",
+      "review_only": []
+    },
+    {
+      "doc": "c200:extra:5126",
+      "gold_only": [],
+      "group": "train_a",
+      "review": "12-18",
+      "review_only": [
+        [
+          34,
+          40,
+          "ОТЧЕСТВО"
+        ]
+      ]
+    },
+    {
+      "doc": "c200:fin:29446",
+      "gold_only": [
+        [
+          81,
+          101,
+          "РАСЧЕТНЫЙ_СЧЕТ"
+        ]
+      ],
+      "group": "train_b",
+      "review": "13-00",
+      "review_only": [
+        [
+          81,
+          101,
+          "СЧЕТ"
+        ]
+      ]
+    },
+    {
+      "doc": "c1:29870",
+      "gold_only": [],
+      "group": "train_b",
+      "review": "13-10",
+      "review_only": [
+        [
+          44,
+          48,
+          "ОТЧЕСТВО"
+        ]
+      ]
+    },
+    {
+      "doc": "c200:people:29469",
+      "gold_only": [
+        [
+          34,
+          40,
+          "ДОЛЖНОСТЬ"
+        ]
+      ],
+      "group": "train_b",
+      "review": "13-17",
+      "review_only": []
+    },
+    {
+      "doc": "c1:18135",
+      "gold_only": [
+        [
+          75,
+          89,
+          "МЕСТОПОЛОЖЕНИЕ"
+        ]
+      ],
+      "group": "train_b",
+      "review": "14-14",
+      "review_only": []
+    },
+    {
+      "doc": "c1:26187",
+      "gold_only": [
+        [
+          48,
+          65,
+          "МЕСТОПОЛОЖЕНИЕ"
+        ]
+      ],
+      "group": "train_b",
+      "review": "14-18",
+      "review_only": []
+    },
+    {
+      "doc": "c200:work:5218",
+      "gold_only": [
+        [
+          16,
+          30,
+          "ОРГАНИЗАЦИЯ"
+        ]
+      ],
+      "group": "train_b",
+      "review": "15-06",
+      "review_only": []
+    },
+    {
+      "doc": "c200:work:21944",
+      "gold_only": [
+        [
+          7,
+          29,
+          "ОТРАСЛЬ"
+        ]
+      ],
+      "group": "train_b",
+      "review": "15-17",
+      "review_only": []
+    },
+    {
+      "doc": "c200:work:28700",
+      "gold_only": [
+        [
+          35,
+          40,
+          "ДОЛЖНОСТЬ"
+        ],
+        [
+          55,
+          78,
+          "ЗАРПЛАТА"
+        ]
+      ],
+      "group": "train_b",
+      "review": "16-04",
+      "review_only": []
+    },
+    {
+      "doc": "syn56:25738",
+      "gold_only": [
+        [
+          73,
+          86,
+          "ОРГАНИЗАЦИЯ"
+        ]
+      ],
+      "group": "train_b",
+      "review": "16-15",
+      "review_only": [
+        [
+          74,
+          85,
+          "ОРГАНИЗАЦИЯ"
+        ]
+      ]
+    },
+    {
+      "doc": "c1:13029",
+      "gold_only": [
+        [
+          84,
+          96,
+          "МЕСТОПОЛОЖЕНИЕ"
+        ]
+      ],
+      "group": "train_b",
+      "review": "17-08",
+      "review_only": []
+    },
+    {
+      "doc": "c200:work:33782",
+      "gold_only": [
+        [
+          2,
+          17,
+          "БАНК"
+        ]
+      ],
+      "group": "train_b",
+      "review": "17-10",
+      "review_only": [
+        [
+          8,
+          16,
+          "БАНК"
+        ]
+      ]
+    },
+    {
+      "doc": "c1:30909",
+      "gold_only": [
+        [
+          45,
+          53,
+          "ЗАРПЛАТА"
+        ]
+      ],
+      "group": "train_b",
+      "review": "17-14",
+      "review_only": []
+    },
+    {
+      "doc": "syn56:28103",
+      "gold_only": [
+        [
+          37,
+          51,
+          "ГОРОД"
+        ]
+      ],
+      "group": "train_b",
+      "review": "17-15",
+      "review_only": [
+        [
+          43,
+          51,
+          "ГОРОД"
+        ]
+      ]
+    },
+    {
+      "doc": "c200:work:14346",
+      "gold_only": [
+        [
+          82,
+          96,
+          "ДОЛЖНОСТЬ"
+        ]
+      ],
+      "group": "train_b",
+      "review": "19-03",
+      "review_only": []
+    },
+    {
+      "doc": "dates:427:1",
+      "gold_only": [
+        [
+          49,
+          57,
+          "ДОЛЖНОСТЬ"
+        ],
+        [
+          123,
+          131,
+          "ДОЛЖНОСТЬ"
+        ]
+      ],
+      "group": "train_b",
+      "review": "19-07",
+      "review_only": []
+    },
+    {
+      "doc": "pilot19-geo-09-10",
+      "gold_only": [
+        [
+          0,
+          10,
+          "МЕСТОПОЛОЖЕНИЕ"
+        ]
+      ],
+      "group": "pilot",
+      "review": "21-20",
+      "review_only": []
+    },
+    {
+      "doc": "pilot19-devices-09-01",
+      "gold_only": [
+        [
+          46,
+          75,
+          "COOKIE"
+        ]
+      ],
+      "group": "pilot",
+      "review": "23-12",
+      "review_only": [
+        [
+          46,
+          74,
+          "COOKIE"
+        ]
+      ]
+    },
+    {
+      "doc": "pilot19-geo-04-10",
+      "gold_only": [
+        [
+          50,
+          61,
+          "МЕСТОПОЛОЖЕНИЕ"
+        ]
+      ],
+      "group": "pilot",
+      "review": "24-13",
+      "review_only": []
+    }
+  ],
+  "groups": {
+    "controls": {
+      "documents": 40,
+      "empty": 10,
+      "empty_fires": 3,
+      "exact_documents": 37,
+      "exact_spans": 104,
+      "gold": 104,
+      "returned": 107
+    },
+    "pilot": {
+      "documents": 96,
+      "empty": 36,
+      "empty_fires": 0,
+      "exact_documents": 93,
+      "exact_spans": 83,
+      "gold": 86,
+      "returned": 84
+    },
+    "targeted": {
+      "documents": 20,
+      "empty": 0,
+      "empty_fires": 0,
+      "exact_documents": 16,
+      "exact_spans": 60,
+      "gold": 64,
+      "returned": 64
+    },
+    "train_a": {
+      "documents": 160,
+      "empty": 51,
+      "empty_fires": 2,
+      "exact_documents": 146,
+      "exact_spans": 272,
+      "gold": 285,
+      "returned": 279
+    },
+    "train_b": {
+      "documents": 160,
+      "empty": 51,
+      "empty_fires": 0,
+      "exact_documents": 145,
+      "exact_spans": 269,
+      "gold": 285,
+      "returned": 274
+    }
+  },
+  "hashes": {
+    "pilot.jsonl": "8b700a0b9c4bb7c6c01dd7c7d6294792e7cbed976b3c44049467be42f3454a4d",
+    "train.jsonl": "4142836cb3db509e06a98f04153fed2b0df15611205652a63aedfdbd67b3e43c",
+    "unseen.jsonl": "9a91b51a9ead2d6ba6e5241ea63effcc247e05711582fa371ea3444d87e717c0"
+  },
+  "paired_train": {
+    "both_match": 142,
+    "one_matches": 7,
+    "same_disagreement": 11
+  },
+  "previous_luna": {
+    "documents": 288,
+    "empty": 0,
+    "empty_fires": 0,
+    "exact_documents": 283,
+    "exact_spans": 950,
+    "gold": 955,
+    "returned": 952
+  },
+  "seed": 920261218,
+  "train_sample_classes": {
+    "EMAIL": 13,
+    "IP": 6,
+    "MAC": 6,
+    "URL": 3,
+    "VIN": 1,
+    "БАНК": 3,
+    "БИК": 1,
+    "ВУ_НОМЕР": 2,
+    "ВУ_СЕРИЯ": 2,
+    "ГЕОЛОКАЦИЯ": 5,
+    "ГОРОД": 3,
+    "ГОСНОМЕР": 2,
+    "ДАТА_РОЖДЕНИЯ": 15,
+    "ДОЛЖНОСТЬ": 33,
+    "ДОМ_КВАРТИРА": 6,
+    "ЗАРПЛАТА": 18,
+    "ИМЯ": 28,
+    "ИНДЕКС": 2,
+    "ИНН_ФЛ": 2,
+    "КАРТА_CVV": 3,
+    "КАРТА_PAN": 2,
+    "КАРТА_СРОК": 2,
+    "КОРР_СЧЕТ": 1,
+    "ЛОГИН": 7,
+    "МЕСТО_РОЖДЕНИЯ": 14,
+    "МЕСТОПОЛОЖЕНИЕ": 6,
+    "ОРГАНИЗАЦИЯ": 26,
+    "ОСАГО": 2,
+    "ОТРАСЛЬ": 13,
+    "ОТЧЕСТВО": 4,
+    "ПАСПОРТ_КЕМ_ВЫДАН": 3,
+    "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 1,
+    "ПАСПОРТ_НОМЕР": 2,
+    "ПАСПОРТ_СЕРИЯ": 2,
+    "ПТС": 1,
+    "РАСЧЕТНЫЙ_СЧЕТ": 3,
+    "СНИЛС": 1,
+    "СТРАНА": 5,
+    "СЧЕТ": 3,
+    "ТЕЛЕФОН": 4,
+    "УЛИЦА": 2,
+    "ФАМИЛИЯ": 27
+  }
+}

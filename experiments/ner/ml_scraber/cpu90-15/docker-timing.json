@@ -1,0 +1,27 @@
+{
+  "image": "sha256:ed8f47130f0468779ec5e2aa258b12c7160a77d9c2170ff420297ea81f2cc907",
+  "runs": [
+    {
+      "seconds": 27.79834678201587,
+      "sha256": {
+        "text_pred.jsonl": "79d96a5202ad28c5808f1bfd0fa7fa125fe1cda2ff4cd792ea23fc4a81165967",
+        "img_pred.jsonl": "e8924350c763200505d6d4afc7e41c4e74e17b3fdd38c8c498e51a5522b2c61b"
+      }
+    },
+    {
+      "seconds": 26.267363574006595,
+      "sha256": {
+        "text_pred.jsonl": "79d96a5202ad28c5808f1bfd0fa7fa125fe1cda2ff4cd792ea23fc4a81165967",
+        "img_pred.jsonl": "e8924350c763200505d6d4afc7e41c4e74e17b3fdd38c8c498e51a5522b2c61b"
+      }
+    },
+    {
+      "seconds": 26.383314136008266,
+      "sha256": {
+        "text_pred.jsonl": "79d96a5202ad28c5808f1bfd0fa7fa125fe1cda2ff4cd792ea23fc4a81165967",
+        "img_pred.jsonl": "e8924350c763200505d6d4afc7e41c4e74e17b3fdd38c8c498e51a5522b2c61b"
+      }
+    }
+  ],
+  "median": 26.383314136008266
+}

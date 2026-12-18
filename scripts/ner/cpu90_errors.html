@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Анализ ошибок 11b</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1280px;padding:36px 4%;font:15px/1.45 system-ui,sans-serif;background:#f4f6f7;color:#152e3b}h1{font-size:clamp(26px,4vw,40px);margin:8px 0 2px;letter-spacing:-.04em}h2{font-size:18px;margin:0 0 16px}p{margin:6px 0 16px}b{font-variant-numeric:tabular-nums}small,label{color:#526774;font-size:13px}.eyebrow{font-weight:750;color:#006c61;letter-spacing:.11em;font-size:12px}.card,article{background:white;border:1px solid #dfe6e9;border-radius:12px;padding:20px;min-width:0}section{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.card b{display:block;font-size:28px}.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end}select,button,input{font:inherit;background:white;color:inherit;padding:9px 10px;border:1px solid #b8cacf;border-radius:7px;max-width:100%}select,input{display:block;margin-top:4px}button{cursor:pointer}button:disabled{opacity:.45}button:hover:not(:disabled){background:#e5f3f1}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}article button{padding:5px 0;border:none;text-align:left;width:100%;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) 46px;align-items:center;font-size:13px;gap:5px}i{display:block;height:9px;border-radius:2px;background:#007f77}article strong{text-align:right}article span{overflow-wrap:anywhere}#list{margin:12px 0}details{border-top:1px solid #e4e9ec;padding:10px 0}summary{cursor:pointer;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 system-ui;background:#f4f6f7;padding:15px;border-radius:6px}code{color:#365966;font-size:13px}.nav{display:flex;align-items:center;gap:12px;justify-content:space-between}#count{font-size:14px}.fn{color:#aa3e22}.fp{color:#804593}.part{color:#496d84}li{margin:6px 0;overflow-wrap:anywhere}ul{padding-left:22px}
+@media(max-width:780px){section{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.filters label{width:100%}select,input{width:100%}.card,article{padding:14px}body{padding-top:20px}}
+.detail{display:grid;grid-template-columns:1fr;gap:6px;border-left:3px solid #007f77;padding:12px 16px;margin:10px 0;background:#f3f9f8}.detail strong{text-align:left}.filters select{max-width:min(360px,100%)}.nav button{display:inline-block;width:42px;text-align:center}.hint{padding:10px 0 0;color:#44616c;font-size:13px}</style>
+<div class="eyebrow">PRACTICUM 2026 · CPU90-11b</div>
+<h1>Где детектор теряет баллы</h1>
+<p id="intro"></p>
+<div class="filters">
+<label>Выборка<select id="panel"><option value="dev">Sol24 dev</option><option value="reviewed">Reviewed</option></select></label>
+<label>Ошибка<select id="kind"><option value="">Все виды</option><option value="FN">Пропуск</option><option value="FP">Лишний ответ</option><option value="PARTIAL">Неточные границы</option></select></label>
+<label>Класс<select id="type"></select></label>
+<label>Группа формулировок<select id="cluster"></select></label>
+<label>Язык<select id="lang"><option value="">Все языки</option><option value="ru">Русский</option><option value="en">Английский</option></select></label>
+<label>Причина<select id="reason"></select></label>
+<label>Диагностика типа<select id="event"><option value="">Все ошибки</option><option value="final">Подмена в итоговом ответе</option><option value="proposal">Только неверные предложения</option></select></label>
+<label>Эталон → вариант<select id="pair"></select></label>
+<label>Группа полей<select id="group"></select></label>
+<label>Судьба верного типа<select id="gap"></select></label>
+<label>При исключении ошибки<select id="outcome"></select></label>
+<label>Поиск по тексту, семейству или ID<input type="search" id="search" placeholder="Например, договор"></label>
+<button id="reset">Сбросить фильтры</button></div>
+<div class="hint">В «Диагностике типа» выберите «Подмена в итоговом ответе», чтобы увидеть каждую пару один раз в строке лишнего ответа. Раскройте документ для разбора правила, порога и повторного запуска. Варианты, не дошедшие до ответа, показаны отдельно.</div>
+<section id="totals"></section>
+<div class="grid"><article><h2>Причины ошибок</h2><div id="reasons"></div></article><article><h2>Классы с наибольшим числом ошибок</h2><div id="types"></div></article></div>
+<small>Нажмите на строку диаграммы для фильтрации. Ошибка типа может дать и пропуск, и лишний ответ. Неточные границы уже учтены как совпадения при IoU от 0,5. Многоточиями заменены значения размеченных полей. Позиции относятся к исходному тексту.</small>
+<article id="list"><div class="nav"><button id="prev">←</button><b id="count"></b><button id="next">→</button></div><div id="cases"></div></article>
+<small>Группы получены по сходству фраз. Они отражают особенности шаблонов. Набор test и тексты внешних источников в отчёт не включены.</small>
+<script>
+const data=/*DATA*/null;
+const names={no_overlap:"Нет пересечения",other_type_only:"Только другой тип",poor_boundaries:"Кандидат с плохими границами",ml_not_selected:"ML-кандидат не выбран",other_not_selected:"Другой кандидат не выбран",candidate_with_conflict:"Есть пересечение с ответом",stage_removed:"Этап убрал совпадение",negative:"Документ без сущностей",extra:"Вне разметки",bad_boundary:"Границы ниже порога",wrong_type:"В ответе другой тип",boundary_iou_ge_05:"Неточные границы совпадения"};
+const $=id=>document.getElementById(id), txt=(tag,value)=>{const n=document.createElement(tag);n.textContent=value;return n};
+const fmt=v=>v.toLocaleString("ru-RU"), title={FN:"Пропуск",FP:"Лишний ответ",PARTIAL:"Неточные границы"};
+const paths={no_correct_type:"В исходной трассе нет кандидата нужного типа на этом месте",weak_bounds:"Нужный тип предложен с IoU ниже 0,5",below_threshold:"Оценка верификатора не прошла порог",context_not_applied:"Контекстный модуль предложил вариант, но не добавил его",rule_block:"Защищённое правило заблокировало ML-кандидата",unpublished_rule:"Правило оставило вариант только как подсказку",rule_overlap:"Пересекающиеся правила выиграли при отборе",lost_selection:"Пройден порог, но выбран другой интервал",removed:"Ответ исчез на последующем этапе",passed_lex:"LexTCN и верификатор",passed_e8:"E8 и верификатор",accepted_rules3:"Базовые правила",accepted_publish:"Связь подписи со значением",accepted_relations:"Связи полей"};
+const dims={inner:"Взята часть поля",outer:"Захвачен лишний контекст",same:"Границы совпали",partial:"Частичное пересечение"};
+const outcomes={empty:"Поле осталось пустым",other_overlap:"Другая ошибка на этом месте",recovered:"Верный тип найден",repeated:"Тот же ответ повторился",not_emitted:"Вариант не дошёл до ответа"};
+const features={shape:"длина и состав символов",layout:"границы и разделители",route:"источник и базовый вес",left:"слова слева",right:"слова справа",value:"части значения"};
+const groups={cookie_pair:"Пара cookie",credential:"Данные входа",geographic_role:"География",issuer:"Орган выдачи",person_role:"Имя или роль человека",organization_role:"Организация или отрасль",account_role:"Вид счёта",numeric_fragment:"Цифровой фрагмент",numeric_role:"Числовой реквизит",mixed_identifier:"Смешанный идентификатор",text_role:"Текстовое поле"};
+Object.assign(names,paths,outcomes,groups);
+function describe(p){
+ const parts=[paths[p.status]||p.status];
+ if(p.sources.length)parts.push("Источники "+p.sources.join(", "));
+ if(p.rules?.length)parts.push("Правила "+p.rules.map(r=>r.rule).join(", "));
+ if(p.relation_groups?.length)parts.push("Группа "+p.relation_groups.join(", "));
+ if(p.removed_at)parts.push("Этап удаления "+p.removed_at);
+ if(p.blockers?.length)parts.push("Пересечение с "+p.blockers.map(s=>s[2]).join(", "));
+ const v=p.verifier;
+ if(v){parts.push("Оценка "+v.score.toFixed(5)+" при пороге "+v.threshold);
+ const keys=v.flips_if_removed.map(k=>features[k]);
+ if(keys.length)parts.push("Удаление любой из этих групп меняет прохождение порога — "+keys.join(", "))}
+ return parts.join(" · ")
+}
+function explain(e){
+ const block=document.createElement("section");block.className="detail";
+ const t=e.detail,p=t.predicted;block.append(txt("b",t.pair+" · "+groups[t.group]));
+ const status=t.event==="final"?"В итоговом ответе":"Только предложение с наибольшим IoU";
+ block.append(txt("div",status+" · "+dims[t.geometry]+" · IoU "+t.iou.toFixed(2)),txt("div",describe(p)));
+ block.append(txt("div","Эталон ["+t.gold.slice(0,2).join(", ")+") · "+paths[t.gap]));
+ for(const r of t.right_candidates)block.append(txt("small","Вариант "+r.span[2]+" ["+r.span.slice(0,2).join(", ")+") · "+describe(r)));
+ if(t.ablation)block.append(txt("strong","После исключения на этапе "+p.final_origin+" — "+outcomes[t.outcome].toLowerCase()));
+ if(t.alternatives)block.append(txt("small","Других пересекающихся вариантов с неверным типом — "+t.alternatives));
+ return block
+}
+
+let page=0, shown=[];
+function fill(id,items,defaultOpt){const el=$(id);el.replaceChildren(new Option(defaultOpt,""));items.forEach(v=>el.add(new Option(names[v]||v,v)))}
+function reset(){const docs=data[$("panel").value].docs;
+ const details=docs.flatMap(d=>d.issues.filter(e=>e.detail).map(e=>e.detail));
+ for(const [id,label] of [["pair","Все пары"],["group","Все группы"],["gap","Все причины"],["outcome","Все результаты"]])fill(id,[...new Set(details.map(d=>d[id]))].sort(),label);
+ $("event").value="";
+ const kinds=docs.flatMap(d=>d.issues.map(x=>x.type));
+ fill("type",[...new Set(kinds)].sort(),"Все классы");fill("reason",Object.keys(names),"Все причины");
+ fill("cluster",[...new Set(docs.map(d=>d.cluster).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"ru",{numeric:true})),"Все группы");
+ $("cluster").disabled=$("lang").disabled=$("panel").value==="reviewed";
+ for(const id of ["kind","lang","search"])$(id).value="";render()}
+function bars(id,arr,key){const counts=new Map();for(const e of arr)counts.set(e[key],(counts.get(e[key])||0)+1);
+const sorted=[...counts].sort((a,b)=>b[1]-a[1]);$(id).replaceChildren();
+for(const [k,v] of sorted.slice(0,12)){const row=document.createElement("button"), line=document.createElement("i");line.style.width=(100*v/sorted[0][1])+"%";row.append(txt("span",names[k]||k),line,txt("strong",fmt(v)));row.onclick=()=>{$(key).value=$(key).value===k?"":k;render()};$(id).append(row)}}
+function render(){page=0;const set=data[$("panel").value],query=$("search").value.trim().toLowerCase();
+$("intro").textContent="Q текста по всей выборке "+(set.q*100).toFixed(2).replace(".",",")+"% · "+fmt(set.total)+" документов. Счётчики ниже учитывают выбранные фильтры.";
+shown=[];for(const d of set.docs){if($("lang").value&&d.language!==$("lang").value||$("cluster").value&&d.cluster!==$("cluster").value||query&&!(d.id+" "+d.family+" "+d.context).toLowerCase().includes(query))continue;
+const issues=d.issues.filter(e=>["reason","kind","type"].every(k=>!$(k).value||$(k).value===e[k])&&["event","pair","group","gap","outcome"].every(k=>!$(k).value||$(k).value===e.detail?.[k]));if(issues.length)shown.push({...d,issues})}
+const arr=shown.flatMap(d=>d.issues);$("totals").replaceChildren();
+for(const [key,label,color] of [["","Документов с ошибками",""],["FN","Пропусков","fn"],["FP","Лишних ответов","fp"],["PARTIAL","Неточных границ","part"]]){const n=document.createElement("div");n.className="card "+color;n.append(txt("small",label),txt("b",fmt(key?arr.filter(e=>e.kind===key).length:shown.length)));$("totals").append(n)}
+bars("types",arr,"type");bars("reasons",arr,"reason");list()}
+function list(){const start=page*12;$("prev").disabled=!page;$("next").disabled=start+12>=shown.length;
+$("count").textContent=shown.length?(start+1)+"–"+Math.min(start+12,shown.length)+" из "+fmt(shown.length):"Совпадений нет";
+$("cases").replaceChildren();for(const d of shown.slice(start,start+12)){const n=document.createElement("details");n.append(txt("summary",[d.cluster,d.family,...new Set(d.issues.map(e=>e.type))].filter(Boolean).join(" · ")),txt("code",d.id),txt("pre",d.context));const ul=document.createElement("ul");
+for(const e of d.issues){const note=[title[e.kind],e.type+" ["+e.span.join(", ")+")",names[e.reason],e.other&&"Пересечение с "+e.other[2],e.lost_at&&"Убрал "+e.lost_at,e.added_at&&"Добавил "+e.added_at,e.sources?.length&&"Источники "+e.sources.join(", ")].filter(Boolean).join(" · ");const li=txt("li",note);if(e.detail)li.append(explain(e));ul.append(li)}n.append(ul);$("cases").append(n)}}
+$("panel").onchange=reset;$("reset").onclick=reset;$("prev").onclick=()=>{page--;list()};$("next").onclick=()=>{page++;list()};
+for(const k of ["kind","lang","reason","type","cluster","search","event","pair","group","gap","outcome"])$(k).oninput=render;reset();
+</script></html>

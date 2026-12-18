@@ -1,0 +1,220 @@
+{
+  "class_counts": {
+    "COOKIE": 20,
+    "EMAIL": 28,
+    "IBAN": 20,
+    "IP": 20,
+    "MAC": 20,
+    "SWIFT": 20,
+    "URL": 24,
+    "VIN": 20,
+    "БАНК": 20,
+    "БИК": 20,
+    "ВУ_НОМЕР": 20,
+    "ВУ_СЕРИЯ": 20,
+    "ГЕОЛОКАЦИЯ": 20,
+    "ГОРОД": 20,
+    "ГОСНОМЕР": 20,
+    "ДАТА_РОЖДЕНИЯ": 20,
+    "ДОЛЖНОСТЬ": 20,
+    "ДОМ_КВАРТИРА": 20,
+    "ЗАРПЛАТА": 20,
+    "ИМЯ": 32,
+    "ИНДЕКС": 20,
+    "ИНН_ФЛ": 20,
+    "ИНН_ЮЛ": 20,
+    "КАРТА_CVV": 20,
+    "КАРТА_PAN": 20,
+    "КАРТА_PIN": 20,
+    "КАРТА_СРОК": 20,
+    "КОРР_СЧЕТ": 20,
+    "ЛОГИН": 20,
+    "МЕСТО_РОЖДЕНИЯ": 20,
+    "МЕСТОПОЛОЖЕНИЕ": 20,
+    "ОГРН": 20,
+    "ОРГАНИЗАЦИЯ": 28,
+    "ОСАГО": 20,
+    "ОТРАСЛЬ": 20,
+    "ОТЧЕСТВО": 24,
+    "ПАРОЛЬ": 20,
+    "ПАСПОРТ_КЕМ_ВЫДАН": 20,
+    "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 20,
+    "ПАСПОРТ_НОМЕР": 20,
+    "ПАСПОРТ_СЕРИЯ": 20,
+    "ПТС": 20,
+    "РАСЧЕТНЫЙ_СЧЕТ": 20,
+    "СНИЛС": 20,
+    "СТРАНА": 20,
+    "СЧЕТ": 20,
+    "ТЕЛЕФОН": 20,
+    "ТОКЕН": 20,
+    "УЛИЦА": 20,
+    "ФАМИЛИЯ": 32,
+    "ЭСП": 20
+  },
+  "classes": 51,
+  "code_sha256": "2dbb87776c955fe16d41851f3716abd1c659431375810a8c6e4eaad110d652d0",
+  "documents": 440,
+  "entities": 1068,
+  "families": 80,
+  "max_lines": 4,
+  "max_width": 105,
+  "negatives": 120,
+  "notes": [
+    "Synthetic text only. Values are not validated against real registries.",
+    "20 fictional profiles reused across topics. Keep paired templates together.",
+    "Negative examples deliberately reuse strings in unrelated contexts."
+  ],
+  "original_sha256": "9a91b51a9ead2d6ba6e5241ea63effcc247e05711582fa371ea3444d87e717c0",
+  "positive_overlap": {
+    "experiments/ner/cycle/data/dev.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/cycle/data/holdout.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/hard-c4/experiment/held.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/lex-data/train.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/c200/blind.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/c200/cal.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/c200/dev.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/c200/train.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/cpu90-12/balanced.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/cpu90-12/contrast.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/cpu90-12/diverse.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/cpu90-15/cross.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/cpu90-15/sol-cross-blind.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/cpu90-15/sol-cross-extra-blind.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/cpu90-16/sol-unseen-blind.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/cpu90-16/unseen.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/cpu90-19/pilot.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/cpu90-20/additional.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/cpu90-20/reviewed.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/roadmap/controls/calibration.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/roadmap/controls/dev.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "experiments/ner/ml_scraber/roadmap/controls/final.jsonl": {
+      "full": 0,
+      "masked": 0
+    },
+    "extracted/example_dataset/public/input/text_input.jsonl": {
+      "full": 0,
+      "masked": 0
+    }
+  },
+  "positive_rewrites": 320,
+  "positive_templates": 83,
+  "seed": 49635171,
+  "sha256": "5a4c0356f9905d0194f066ebf15503ec3f1d4b1ae832c6a49a2558b7ae736660",
+  "unique_values_per_class": {
+    "COOKIE": 20,
+    "EMAIL": 20,
+    "IBAN": 20,
+    "IP": 20,
+    "MAC": 20,
+    "SWIFT": 20,
+    "URL": 20,
+    "VIN": 20,
+    "БАНК": 20,
+    "БИК": 20,
+    "ВУ_НОМЕР": 20,
+    "ВУ_СЕРИЯ": 20,
+    "ГЕОЛОКАЦИЯ": 20,
+    "ГОРОД": 20,
+    "ГОСНОМЕР": 20,
+    "ДАТА_РОЖДЕНИЯ": 20,
+    "ДОЛЖНОСТЬ": 20,
+    "ДОМ_КВАРТИРА": 20,
+    "ЗАРПЛАТА": 20,
+    "ИМЯ": 20,
+    "ИНДЕКС": 20,
+    "ИНН_ФЛ": 20,
+    "ИНН_ЮЛ": 20,
+    "КАРТА_CVV": 20,
+    "КАРТА_PAN": 20,
+    "КАРТА_PIN": 20,
+    "КАРТА_СРОК": 20,
+    "КОРР_СЧЕТ": 20,
+    "ЛОГИН": 20,
+    "МЕСТО_РОЖДЕНИЯ": 20,
+    "МЕСТОПОЛОЖЕНИЕ": 20,
+    "ОГРН": 20,
+    "ОРГАНИЗАЦИЯ": 20,
+    "ОСАГО": 20,
+    "ОТРАСЛЬ": 20,
+    "ОТЧЕСТВО": 20,
+    "ПАРОЛЬ": 20,
+    "ПАСПОРТ_КЕМ_ВЫДАН": 20,
+    "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 20,
+    "ПАСПОРТ_НОМЕР": 20,
+    "ПАСПОРТ_СЕРИЯ": 20,
+    "ПТС": 20,
+    "РАСЧЕТНЫЙ_СЧЕТ": 20,
+    "СНИЛС": 20,
+    "СТРАНА": 20,
+    "СЧЕТ": 20,
+    "ТЕЛЕФОН": 20,
+    "ТОКЕН": 20,
+    "УЛИЦА": 20,
+    "ФАМИЛИЯ": 20,
+    "ЭСП": 20
+  }
+}

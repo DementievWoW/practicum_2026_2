@@ -1,0 +1,30 @@
+{
+  "source": "https://raw.githubusercontent.com/daniil4545/pii-scrub/e371ec75cccc8a167e3b57c63644b69c2eafa631/tests/data/synthetic.jsonl",
+  "revision": "e371ec75cccc8a167e3b57c63644b69c2eafa631",
+  "sha256_source": "010a7d7e24f39088dee6aecaf2e0ea1feab5a2854be68eef06b353e7da7894c9",
+  "sha256_eval": "0d7be81c229e6e5b85346c9499371db676d77f00faf81efe476f2afc8202a093",
+  "counts": {
+    "source_documents": 321,
+    "excluded_incomplete_gold": 239,
+    "retained_documents": 81,
+    "retained_empty": 80
+  },
+  "labels": {
+    "ОРГАНИЗАЦИЯ": 2
+  },
+  "exclusion_reasons_document_level": {
+    "ambiguous_or_missing_parts": 124,
+    "unsupported:name:text": 109,
+    "unsupported:place:text": 54,
+    "unsupported:phone:mixed": 30,
+    "unsupported:address:text": 39,
+    "unsupported:inn:digit_words": 9,
+    "unsupported:birthdate:text": 16,
+    "nonliteral_fragments": 126,
+    "unsupported:account:digits": 9,
+    "unsupported:inn:pair_words": 6,
+    "unsupported:phone:grouped_words": 3,
+    "text_contract": 1
+  },
+  "policy": "Unique ordered literal spans; no text edits. Exclude whole documents with unsupported, ambiguous or nonliteral annotations. Names, places, addresses, passports and accounts lack unambiguous schema subtypes. Deduplicate NFKC + casefold + whitespace."
+}

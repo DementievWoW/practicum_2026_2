@@ -1,0 +1,198 @@
+{
+  "annotation_sha256": "ff697e2e26fb23249197e8f191990fe80af8ba725a9f8db14d5f7064919fe777",
+  "changed_negatives": 0,
+  "counts": {
+    "documents": 440,
+    "exact_matches": 1063,
+    "gold": 1068,
+    "independent": 1065,
+    "matching_documents": 435
+  },
+  "disagreements": [
+    {
+      "document": "unseen-0109",
+      "gold_only": [
+        [
+          40,
+          52,
+          "МЕСТОПОЛОЖЕНИЕ"
+        ]
+      ],
+      "review_id": "15-09",
+      "second_only": []
+    },
+    {
+      "document": "unseen-0262",
+      "gold_only": [
+        [
+          95,
+          114,
+          "ГОРОД"
+        ]
+      ],
+      "review_id": "02-05",
+      "second_only": [
+        [
+          101,
+          114,
+          "ГОРОД"
+        ]
+      ]
+    },
+    {
+      "document": "unseen-0310",
+      "gold_only": [
+        [
+          40,
+          54,
+          "МЕСТОПОЛОЖЕНИЕ"
+        ]
+      ],
+      "review_id": "08-14",
+      "second_only": []
+    },
+    {
+      "document": "unseen-0312",
+      "gold_only": [
+        [
+          38,
+          57,
+          "КАРТА_PAN"
+        ]
+      ],
+      "review_id": "10-01",
+      "second_only": [
+        [
+          38,
+          57,
+          "КАРТА_ПAN"
+        ]
+      ]
+    },
+    {
+      "document": "unseen-0344",
+      "gold_only": [
+        [
+          117,
+          138,
+          "ГЕОЛОКАЦИЯ"
+        ]
+      ],
+      "review_id": "13-03",
+      "second_only": []
+    }
+  ],
+  "docs_with_exact_gains": 14,
+  "exact_gains_by_family": {
+    "field-1": 2,
+    "field-2": 2,
+    "field-4": 1,
+    "insurance-4": 8,
+    "roster-2": 1,
+    "roster-3": 4
+  },
+  "negative_predictions_by_class": {
+    "baseline": {
+      "IP": 5,
+      "MAC": 7,
+      "VIN": 9,
+      "БИК": 5,
+      "ГОСНОМЕР": 4,
+      "ДАТА_РОЖДЕНИЯ": 3,
+      "ДОМ_КВАРТИРА": 2,
+      "ЗАРПЛАТА": 1,
+      "ИНН_ФЛ": 2,
+      "ИНН_ЮЛ": 7,
+      "КАРТА_CVV": 2,
+      "КАРТА_PAN": 1,
+      "КОРР_СЧЕТ": 7,
+      "ОГРН": 4,
+      "ОСАГО": 2,
+      "РАСЧЕТНЫЙ_СЧЕТ": 6,
+      "СЧЕТ": 7,
+      "ФАМИЛИЯ": 1
+    },
+    "candidate": {
+      "IP": 5,
+      "MAC": 7,
+      "VIN": 9,
+      "БИК": 5,
+      "ГОСНОМЕР": 4,
+      "ДАТА_РОЖДЕНИЯ": 3,
+      "ДОМ_КВАРТИРА": 2,
+      "ЗАРПЛАТА": 1,
+      "ИНН_ФЛ": 2,
+      "ИНН_ЮЛ": 7,
+      "КАРТА_CVV": 2,
+      "КАРТА_PAN": 1,
+      "КОРР_СЧЕТ": 7,
+      "ОГРН": 4,
+      "ОСАГО": 2,
+      "РАСЧЕТНЫЙ_СЧЕТ": 6,
+      "СЧЕТ": 7,
+      "ФАМИЛИЯ": 1
+    }
+  },
+  "normalized_typed_values": {
+    "novel": {
+      "baseline": 868,
+      "candidate": 886,
+      "gained": 18,
+      "lost": 0,
+      "mentions": 1038
+    },
+    "seen": {
+      "baseline": 27,
+      "candidate": 27,
+      "gained": 0,
+      "lost": 0,
+      "mentions": 30
+    }
+  },
+  "primary": {
+    "baseline": {
+      "exact_micro_f1": 0.8676684440135725,
+      "exact_tp": 895,
+      "macro_q": 0.8462432182552027
+    },
+    "candidate": {
+      "exact_micro_f1": 0.8761996161228407,
+      "exact_tp": 913,
+      "macro_q": 0.8628600015501928
+    }
+  },
+  "run": {
+    "arms": {
+      "baseline": {
+        "image": "sha256:ed8f47130f0468779ec5e2aa258b12c7160a77d9c2170ff420297ea81f2cc907",
+        "seconds": 10.163808621990029,
+        "sha256": "e9a33fb89797d886e2fabd13be4f05e15684752623fc273ca49ec788e3068489"
+      },
+      "candidate": {
+        "image": "sha256:a18badde1833fbd14e48fd9e53c612f9e84a9db9a39d315d6f6aa92641e72459",
+        "seconds": 9.584637596009998,
+        "sha256": "07308e43dd43be8cd28ea6ed7726e4ba71efc6263a8ba975fb4220e52e535962"
+      }
+    },
+    "datasets": [
+      {
+        "rows": 440,
+        "sha256": "9a91b51a9ead2d6ba6e5241ea63effcc247e05711582fa371ea3444d87e717c0"
+      }
+    ],
+    "inputs_sha256": "ef806a587c23b23d18c62db816b88fd3a69d803e40b3147d65f34c56b4d34dd2"
+  },
+  "secondary_label_typo_fixed": {
+    "baseline": {
+      "exact_micro_f1": 0.8679611650485437,
+      "exact_tp": 894,
+      "macro_q": 0.8463323069326355
+    },
+    "candidate": {
+      "exact_micro_f1": 0.8765016818837098,
+      "exact_tp": 912,
+      "macro_q": 0.8636018400153233
+    }
+  },
+  "training_sha256": "4142836cb3db509e06a98f04153fed2b0df15611205652a63aedfdbd67b3e43c"
+}

@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "img": 6,
+    "text": 10
+  },
+  "seconds": {
+    "imports": 5.123745249002241,
+    "models": 0.16941278098965995,
+    "tesseract": 2.1572747489553876,
+    "spans": 2.151661937008612,
+    "encode_write": 0.0005458830564748496,
+    "pdfinfo": 0.0074511799903120846,
+    "pdftoppm": 0.12014798598829657,
+    "pdftotext": 0.03822529999888502,
+    "read_geometry_and_other": 0.04287094800383784
+  },
+  "total": 9.811336012993706,
+  "workers": 1,
+  "peak_process_rss_kib": 526280
+}

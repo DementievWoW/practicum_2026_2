@@ -1,0 +1,180 @@
+{"entities":[],"family":"order/negative","id":"contrast-negative-order-00","text":"Заказ 241083 поступил на склад. Комплектов «рамки» — 3."}
+{"entities":[],"family":"order/negative","id":"contrast-negative-order-01","text":"Order #241864; rack section 4. Shipment contains lantern."}
+{"entities":[],"family":"order/negative","id":"contrast-negative-order-02","text":"Партия 242645 готова к отгрузке. В накладной строка 5."}
+{"entities":[],"family":"order/negative","id":"contrast-negative-order-03","text":"Заказ 243426 поступил на склад. Комплектов «валы» — 6."}
+{"entities":[],"family":"order/negative","id":"contrast-negative-order-04","text":"Order #244207; rack section 7. Shipment contains jig."}
+{"entities":[],"family":"order/negative","id":"contrast-negative-order-05","text":"Партия 244988 готова к отгрузке. В накладной строка 8."}
+{"entities":[],"family":"order/negative","id":"contrast-negative-order-06","text":"Заказ 245769 поступил на склад. Комплектов «чехлы» — 9."}
+{"entities":[],"family":"order/negative","id":"contrast-negative-order-07","text":"Order #246550; rack section 10. Shipment contains ferrule."}
+{"entities":[],"family":"order/negative","id":"contrast-negative-order-08","text":"Партия 247331 готова к отгрузке. В накладной строка 11."}
+{"entities":[],"family":"serial/negative","id":"contrast-negative-serial-00","text":"Asset serial QX-8002-31. Spare part louver; shelf 12."}
+{"entities":[],"family":"serial/negative","id":"contrast-negative-serial-01","text":"Заводской номер учебного насоса QX-8021-32; цикл проверки 13."}
+{"entities":[],"family":"serial/negative","id":"contrast-negative-serial-02","text":"Серийный номер ткацкого станка: QX-8040-33. Проверить ремень."}
+{"entities":[],"family":"serial/negative","id":"contrast-negative-serial-03","text":"Asset serial QX-8059-34. Spare part hinge; shelf 15."}
+{"entities":[],"family":"serial/negative","id":"contrast-negative-serial-04","text":"Заводской номер учебного насоса QX-8078-35; цикл проверки 16."}
+{"entities":[],"family":"serial/negative","id":"contrast-negative-serial-05","text":"Серийный номер ткацкого станка: QX-8097-36. Проверить ремень."}
+{"entities":[],"family":"serial/negative","id":"contrast-negative-serial-06","text":"Asset serial QX-8116-37. Spare part bridge; shelf 18."}
+{"entities":[],"family":"serial/negative","id":"contrast-negative-serial-07","text":"Заводской номер учебного насоса QX-8135-38; цикл проверки 19."}
+{"entities":[],"family":"serial/negative","id":"contrast-negative-serial-08","text":"Серийный номер ткацкого станка: QX-8154-39. Проверить ремень."}
+{"entities":[],"family":"money/negative","id":"contrast-negative-money-00","text":"За аренду витрины начислено 3 357 руб. за месяц."}
+{"entities":[],"family":"money/negative","id":"contrast-negative-money-01","text":"Цена изделия в каталоге: 3 494 руб. Заказано 22 шт."}
+{"entities":[],"family":"money/negative","id":"contrast-negative-money-02","text":"Unit price GBP 3 631, quantity 23. Item: piston."}
+{"entities":[],"family":"money/negative","id":"contrast-negative-money-03","text":"За аренду витрины начислено 3 768 руб. за месяц."}
+{"entities":[],"family":"money/negative","id":"contrast-negative-money-04","text":"Цена изделия в каталоге: 3 905 руб. Заказано 25 шт."}
+{"entities":[],"family":"money/negative","id":"contrast-negative-money-05","text":"Unit price GBP 4 042, quantity 26. Item: spindle."}
+{"entities":[],"family":"money/negative","id":"contrast-negative-money-06","text":"За аренду витрины начислено 4 179 руб. за месяц."}
+{"entities":[],"family":"money/negative","id":"contrast-negative-money-07","text":"Цена изделия в каталоге: 4 316 руб. Заказано 28 шт."}
+{"entities":[],"family":"money/negative","id":"contrast-negative-money-08","text":"Unit price GBP 4 453, quantity 29. Item: collet."}
+{"entities":[],"family":"calendar/negative","id":"contrast-negative-calendar-00","text":"Дата доставки: 02.04.2036. Курьер забирает 30 коробок."}
+{"entities":[],"family":"calendar/negative","id":"contrast-negative-calendar-01","text":"Deadline for parts: 2037-05-03. Total pages: 31."}
+{"entities":[],"family":"calendar/negative","id":"contrast-negative-calendar-02","text":"Дата поверки измерителя — 6 июня 2036 года."}
+{"entities":[],"family":"calendar/negative","id":"contrast-negative-calendar-03","text":"Дата доставки: 05.07.2036. Курьер забирает 33 коробок."}
+{"entities":[],"family":"calendar/negative","id":"contrast-negative-calendar-04","text":"Deadline for parts: 2037-08-06. Total pages: 34."}
+{"entities":[],"family":"calendar/negative","id":"contrast-negative-calendar-05","text":"Дата поверки измерителя — 9 сентября 2036 года."}
+{"entities":[],"family":"calendar/negative","id":"contrast-negative-calendar-06","text":"Дата доставки: 08.10.2036. Курьер забирает 36 коробок."}
+{"entities":[],"family":"calendar/negative","id":"contrast-negative-calendar-07","text":"Deadline for parts: 2037-11-09. Total pages: 37."}
+{"entities":[],"family":"calendar/negative","id":"contrast-negative-calendar-08","text":"Дата поверки измерителя — 12 декабря 2036 года."}
+{"entities":[],"family":"ticket/negative","id":"contrast-negative-ticket-00","text":"Session slot 14:12, ticket reference 269199, row 39."}
+{"entities":[],"family":"ticket/negative","id":"contrast-negative-ticket-01","text":"Номер ремонтной заявки 269980, подъёмная платформа 40."}
+{"entities":[],"family":"ticket/negative","id":"contrast-negative-ticket-02","text":"Входной билет № 270761. Сеанс 16:26; сектор 41."}
+{"entities":[],"family":"ticket/negative","id":"contrast-negative-ticket-03","text":"Session slot 17:33, ticket reference 271542, row 42."}
+{"entities":[],"family":"ticket/negative","id":"contrast-negative-ticket-04","text":"Номер ремонтной заявки 272323, подъёмная платформа 43."}
+{"entities":[],"family":"ticket/negative","id":"contrast-negative-ticket-05","text":"Входной билет № 273104. Сеанс 09:47; сектор 44."}
+{"entities":[],"family":"ticket/negative","id":"contrast-negative-ticket-06","text":"Session slot 10:54, ticket reference 273885, row 45."}
+{"entities":[],"family":"ticket/negative","id":"contrast-negative-ticket-07","text":"Номер ремонтной заявки 274666, подъёмная платформа 46."}
+{"entities":[],"family":"ticket/negative","id":"contrast-negative-ticket-08","text":"Входной билет № 275447. Сеанс 12:08; сектор 47."}
+{"entities":[],"family":"version/negative","id":"contrast-negative-version-00","text":"Пакет сборки QX-8686-31; версия алгоритма 3.48.56."}
+{"entities":[],"family":"version/negative","id":"contrast-negative-version-01","text":"Версия прошивки 4.49.1.57. Запуск стенда через минуту."}
+{"entities":[],"family":"version/negative","id":"contrast-negative-version-02","text":"Firmware build 7.3.20.58; release channel stable."}
+{"entities":[],"family":"version/negative","id":"contrast-negative-version-03","text":"Пакет сборки QX-8743-34; версия алгоритма 3.4.59."}
+{"entities":[],"family":"version/negative","id":"contrast-negative-version-04","text":"Версия прошивки 4.5.1.60. Запуск стенда через минуту."}
+{"entities":[],"family":"version/negative","id":"contrast-negative-version-05","text":"Firmware build 7.6.23.61; release channel stable."}
+{"entities":[],"family":"version/negative","id":"contrast-negative-version-06","text":"Пакет сборки QX-8800-37; версия алгоритма 3.7.62."}
+{"entities":[],"family":"version/negative","id":"contrast-negative-version-07","text":"Версия прошивки 4.8.1.63. Запуск стенда через минуту."}
+{"entities":[],"family":"version/negative","id":"contrast-negative-version-08","text":"Firmware build 7.9.26.64; release channel stable."}
+{"entities":[],"family":"inventory/negative","id":"contrast-negative-inventory-00","text":"Каталог оборудования: позиция 283257, полка 10, секция 65."}
+{"entities":[],"family":"inventory/negative","id":"contrast-negative-inventory-01","text":"Item ferrule: stock code QX-8876-32, bin 11, count 28."}
+{"entities":[],"family":"inventory/negative","id":"contrast-negative-inventory-02","text":"На складе хранятся пружины. Инвентарный код — 284819."}
+{"entities":[],"family":"inventory/negative","id":"contrast-negative-inventory-03","text":"Каталог оборудования: позиция 285600, полка 13, секция 68."}
+{"entities":[],"family":"inventory/negative","id":"contrast-negative-inventory-04","text":"Item crank: stock code QX-8933-35, bin 14, count 2."}
+{"entities":[],"family":"inventory/negative","id":"contrast-negative-inventory-05","text":"На складе хранятся гильзы. Инвентарный код — 287162."}
+{"entities":[],"family":"inventory/negative","id":"contrast-negative-inventory-06","text":"Каталог оборудования: позиция 287943, полка 16, секция 71."}
+{"entities":[],"family":"inventory/negative","id":"contrast-negative-inventory-07","text":"Item lantern: stock code QX-8990-38, bin 17, count 5."}
+{"entities":[],"family":"inventory/negative","id":"contrast-negative-inventory-08","text":"На складе хранятся ролики. Инвентарный код — 289505."}
+{"entities":[],"family":"dimensions/negative","id":"contrast-negative-dimensions-00","text":"Width 9 522 mm; height 74 mm; depth 19 mm."}
+{"entities":[],"family":"dimensions/negative","id":"contrast-negative-dimensions-01","text":"Деталь имеет диаметр 75 мм и толщину 20 мм."}
+{"entities":[],"family":"dimensions/negative","id":"contrast-negative-dimensions-02","text":"Размер рамы 21×76 см. Масса груза 9 796 г."}
+{"entities":[],"family":"dimensions/negative","id":"contrast-negative-dimensions-03","text":"Width 9 933 mm; height 77 mm; depth 22 mm."}
+{"entities":[],"family":"dimensions/negative","id":"contrast-negative-dimensions-04","text":"Деталь имеет диаметр 78 мм и толщину 23 мм."}
+{"entities":[],"family":"dimensions/negative","id":"contrast-negative-dimensions-05","text":"Размер рамы 24×79 см. Масса груза 10 207 г."}
+{"entities":[],"family":"dimensions/negative","id":"contrast-negative-dimensions-06","text":"Width 10 344 mm; height 80 mm; depth 25 mm."}
+{"entities":[],"family":"dimensions/negative","id":"contrast-negative-dimensions-07","text":"Деталь имеет диаметр 81 мм и толщину 26 мм."}
+{"entities":[],"family":"dimensions/negative","id":"contrast-negative-dimensions-08","text":"Размер рамы 27×82 см. Масса груза 10 618 г."}
+{"entities":[],"family":"coordinates/negative","id":"contrast-negative-coordinates-00","text":"Точечный рисунок: x=38.75, y=60.27 мм от края листа."}
+{"entities":[],"family":"coordinates/negative","id":"contrast-negative-coordinates-01","text":"Позиция плитки на экране: x=39.12, y=60.80. Масштаб 29%."}
+{"entities":[],"family":"coordinates/negative","id":"contrast-negative-coordinates-02","text":"Screen position (39.49, 61.33), unit pixels; tile 18."}
+{"entities":[],"family":"coordinates/negative","id":"contrast-negative-coordinates-03","text":"Точечный рисунок: x=39.86, y=61.87 мм от края листа."}
+{"entities":[],"family":"coordinates/negative","id":"contrast-negative-coordinates-04","text":"Позиция плитки на экране: x=40.24, y=62.40. Масштаб 32%."}
+{"entities":[],"family":"coordinates/negative","id":"contrast-negative-coordinates-05","text":"Screen position (40.61, 62.93), unit pixels; tile 21."}
+{"entities":[],"family":"coordinates/negative","id":"contrast-negative-coordinates-06","text":"Точечный рисунок: x=40.98, y=63.46 мм от края листа."}
+{"entities":[],"family":"coordinates/negative","id":"contrast-negative-coordinates-07","text":"Позиция плитки на экране: x=41.35, y=63.99. Масштаб 35%."}
+{"entities":[],"family":"coordinates/negative","id":"contrast-negative-coordinates-08","text":"Screen position (41.72, 64.52), unit pixels; tile 24."}
+{"entities":[],"family":"roles/negative","id":"contrast-negative-roles-00","text":"В сценарии игры роль «следопыт», уровень 37, фаза 92."}
+{"entities":[],"family":"roles/negative","id":"contrast-negative-roles-01","text":"Permission role: review queue; priority 38, revision 93."}
+{"entities":[],"family":"roles/negative","id":"contrast-negative-roles-02","text":"Роль модуля в схеме: развилка; номер канала 39."}
+{"entities":[],"family":"roles/negative","id":"contrast-negative-roles-03","text":"В сценарии игры роль «летописец», уровень 40, фаза 95."}
+{"entities":[],"family":"roles/negative","id":"contrast-negative-roles-04","text":"Permission role: guest view; priority 41, revision 96."}
+{"entities":[],"family":"roles/negative","id":"contrast-negative-roles-05","text":"Роль модуля в схеме: коммутатор; номер канала 42."}
+{"entities":[],"family":"roles/negative","id":"contrast-negative-roles-06","text":"В сценарии игры роль «страж башни», уровень 43, фаза 98."}
+{"entities":[],"family":"roles/negative","id":"contrast-negative-roles-07","text":"Permission role: editor access; priority 44, revision 99."}
+{"entities":[],"family":"roles/negative","id":"contrast-negative-roles-08","text":"Роль модуля в схеме: ретранслятор; номер канала 45."}
+{"entities":[],"family":"codes/negative","id":"contrast-negative-codes-00","text":"Part assembly code QX-9541-31; cycle 46, phase 12."}
+{"entities":[],"family":"codes/negative","id":"contrast-negative-codes-01","text":"Код подтверждения операции из SMS: 6928."}
+{"entities":[],"family":"codes/negative","id":"contrast-negative-codes-02","text":"Код ошибки 312935; узел испытательной схемы 48."}
+{"entities":[],"family":"codes/negative","id":"contrast-negative-codes-03","text":"Part assembly code QX-9598-34; cycle 49, phase 15."}
+{"entities":[],"family":"codes/negative","id":"contrast-negative-codes-04","text":"Код подтверждения операции из SMS: 7021."}
+{"entities":[],"family":"codes/negative","id":"contrast-negative-codes-05","text":"Код ошибки 315278; узел испытательной схемы 4."}
+{"entities":[],"family":"codes/negative","id":"contrast-negative-codes-06","text":"Part assembly code QX-9655-37; cycle 5, phase 18."}
+{"entities":[],"family":"codes/negative","id":"contrast-negative-codes-07","text":"Код подтверждения операции из SMS: 7114."}
+{"entities":[],"family":"codes/negative","id":"contrast-negative-codes-08","text":"Код ошибки 317621; узел испытательной схемы 7."}
+{"entities":[],"family":"formal-reference/negative","id":"contrast-negative-formal-reference-00","text":"Купон на пробную печать 318402. Номер образца 8."}
+{"entities":[],"family":"formal-reference/negative","id":"contrast-negative-formal-reference-01","text":"Образец методички: раздел 9, параграф 22, лист 15."}
+{"entities":[],"family":"formal-reference/negative","id":"contrast-negative-formal-reference-02","text":"Reference document revision QX-9750-33, appendix 10."}
+{"entities":[],"family":"formal-reference/negative","id":"contrast-negative-formal-reference-03","text":"Купон на пробную печать 320745. Номер образца 11."}
+{"entities":[],"family":"formal-reference/negative","id":"contrast-negative-formal-reference-04","text":"Образец методички: раздел 12, параграф 25, лист 18."}
+{"entities":[],"family":"formal-reference/negative","id":"contrast-negative-formal-reference-05","text":"Reference document revision QX-9807-36, appendix 13."}
+{"entities":[],"family":"formal-reference/negative","id":"contrast-negative-formal-reference-06","text":"Купон на пробную печать 323088. Номер образца 14."}
+{"entities":[],"family":"formal-reference/negative","id":"contrast-negative-formal-reference-07","text":"Образец методички: раздел 15, параграф 28, лист 21."}
+{"entities":[],"family":"formal-reference/negative","id":"contrast-negative-formal-reference-08","text":"Reference document revision QX-9864-39, appendix 16."}
+{"entities":[{"end":70,"start":41,"type":"EMAIL"}],"family":"order/positive","id":"contrast-positive-order-00","text":"Комплект не собран. Связь с получателем: piston0@draft.example.invalid."}
+{"entities":[{"end":57,"start":40,"type":"ТЕЛЕФОН"}],"family":"order/positive","id":"contrast-positive-order-01","text":"Order is not ready. Phone for dispatch: +1 (512) 555-0101."}
+{"entities":[{"end":64,"start":44,"type":"РАСЧЕТНЫЙ_СЧЕТ"}],"family":"order/positive","id":"contrast-positive-order-02","text":"Заказ 242645 ещё не оплачен. Расчётный счёт 40702810000061421243."}
+{"entities":[{"end":71,"start":41,"type":"EMAIL"}],"family":"order/positive","id":"contrast-positive-order-03","text":"Комплект не собран. Связь с получателем: spindle3@draft.example.invalid."}
+{"entities":[{"end":57,"start":40,"type":"ТЕЛЕФОН"}],"family":"order/positive","id":"contrast-positive-order-04","text":"Order is not ready. Phone for dispatch: +1 (512) 555-0104."}
+{"entities":[{"end":64,"start":44,"type":"РАСЧЕТНЫЙ_СЧЕТ"}],"family":"order/positive","id":"contrast-positive-order-05","text":"Заказ 244988 ещё не оплачен. Расчётный счёт 40702810000061696136."}
+{"entities":[{"end":61,"start":52,"type":"ГОСНОМЕР"}],"family":"serial/positive","id":"contrast-positive-serial-00","text":"Запасная деталь ещё не прибыла. Госномер автомобиля О303МР 57."}
+{"entities":[{"end":61,"start":49,"type":"ПТС"}],"family":"serial/positive","id":"contrast-positive-serial-01","text":"Inspection is not complete. Vehicle title (ПТС): 48 УТ 463948."}
+{"entities":[{"end":64,"start":47,"type":"VIN"}],"family":"serial/positive","id":"contrast-positive-serial-02","text":"Станок не запущен. В журнале машины указан VIN ZXZM0CK7B1T678847."}
+{"entities":[{"end":61,"start":52,"type":"ГОСНОМЕР"}],"family":"serial/positive","id":"contrast-positive-serial-03","text":"Запасная деталь ещё не прибыла. Госномер автомобиля Т318МР 60."}
+{"entities":[{"end":61,"start":49,"type":"ПТС"}],"family":"serial/positive","id":"contrast-positive-serial-04","text":"Inspection is not complete. Vehicle title (ПТС): 51 УТ 464899."}
+{"entities":[{"end":64,"start":47,"type":"VIN"}],"family":"serial/positive","id":"contrast-positive-serial-05","text":"Станок не запущен. В журнале машины указан VIN ZXZM0CK7B1T680995."}
+{"entities":[{"end":69,"start":47,"type":"IBAN"}],"family":"money/positive","id":"contrast-positive-money-00","text":"Сумма заказа не подтверждена. IBAN получателя: DE74000000004173270959."}
+{"entities":[{"end":67,"start":45,"type":"ЗАРПЛАТА"}],"family":"money/positive","id":"contrast-positive-money-01","text":"Тариф аренды не менялся. Зарплата сотрудника 104 900 рублей в месяц."}
+{"entities":[{"end":71,"start":51,"type":"СЧЕТ"}],"family":"money/positive","id":"contrast-positive-money-02","text":"The invoice is not settled. Personal bank account: 40817810000062520815."}
+{"entities":[{"end":69,"start":47,"type":"IBAN"}],"family":"money/positive","id":"contrast-positive-money-03","text":"Сумма заказа не подтверждена. IBAN получателя: DE50000000004173293216."}
+{"entities":[{"end":67,"start":45,"type":"ЗАРПЛАТА"}],"family":"money/positive","id":"contrast-positive-money-04","text":"Тариф аренды не менялся. Зарплата сотрудника 110 900 рублей в месяц."}
+{"entities":[{"end":71,"start":51,"type":"СЧЕТ"}],"family":"money/positive","id":"contrast-positive-money-05","text":"The invoice is not settled. Personal bank account: 40817810000062795708."}
+{"entities":[{"end":61,"start":51,"type":"ДАТА_РОЖДЕНИЯ"}],"family":"calendar/positive","id":"contrast-positive-calendar-00","text":"Срок печати не переносили. Дата рождения заявителя 19.07.1988."}
+{"entities":[{"end":50,"start":45,"type":"КАРТА_СРОК"}],"family":"calendar/positive","id":"contrast-positive-calendar-01","text":"The delivery date is not fixed. Card expires 08/32."}
+{"entities":[{"end":63,"start":44,"type":"МЕСТО_РОЖДЕНИЯ"}],"family":"calendar/positive","id":"contrast-positive-calendar-02","text":"Дата поверки не согласована. Место рождения пос. Пружиныный Лог."}
+{"entities":[{"end":61,"start":51,"type":"ДАТА_РОЖДЕНИЯ"}],"family":"calendar/positive","id":"contrast-positive-calendar-03","text":"Срок печати не переносили. Дата рождения заявителя 22.10.1991."}
+{"entities":[{"end":50,"start":45,"type":"КАРТА_СРОК"}],"family":"calendar/positive","id":"contrast-positive-calendar-04","text":"The delivery date is not fixed. Card expires 11/32."}
+{"entities":[{"end":61,"start":44,"type":"МЕСТО_РОЖДЕНИЯ"}],"family":"calendar/positive","id":"contrast-positive-calendar-05","text":"Дата поверки не согласована. Место рождения пос. Шпулиный Лог."}
+{"entities":[{"end":53,"start":47,"type":"ПАСПОРТ_НОМЕР"}],"family":"ticket/positive","id":"contrast-positive-ticket-00","text":"The seat is not reserved. Passport number (RF) 151327."}
+{"entities":[{"end":75,"start":44,"type":"EMAIL"}],"family":"ticket/positive","id":"contrast-positive-ticket-01","text":"Место в зале не выбрано. Для связи оставили fulcrum25@draft.example.invalid."}
+{"entities":[{"end":43,"start":38,"type":"ПАСПОРТ_СЕРИЯ"}],"family":"ticket/positive","id":"contrast-positive-ticket-02","text":"Билет не напечатан. Серия паспорта РФ 77 38."}
+{"entities":[{"end":53,"start":47,"type":"ПАСПОРТ_НОМЕР"}],"family":"ticket/positive","id":"contrast-positive-ticket-03","text":"The seat is not reserved. Passport number (RF) 153184."}
+{"entities":[{"end":74,"start":44,"type":"EMAIL"}],"family":"ticket/positive","id":"contrast-positive-ticket-04","text":"Место в зале не выбрано. Для связи оставили piston28@draft.example.invalid."}
+{"entities":[{"end":43,"start":38,"type":"ПАСПОРТ_СЕРИЯ"}],"family":"ticket/positive","id":"contrast-positive-ticket-05","text":"Билет не напечатан. Серия паспорта РФ 80 41."}
+{"entities":[{"end":81,"start":44,"type":"URL"}],"family":"version/positive","id":"contrast-positive-version-00","text":"Сборка не завершена. URL тестового кабинета https://ferrule.example.invalid/t/361."}
+{"entities":[{"end":56,"start":46,"type":"IP"}],"family":"version/positive","id":"contrast-positive-version-01","text":"Версию модуля ещё не меняли. IP-адрес клиента 192.0.2.70."}
+{"entities":[{"end":64,"start":47,"type":"MAC"}],"family":"version/positive","id":"contrast-positive-version-02","text":"Firmware update is not started. MAC of device: 0A:53:B1:87:AD:E3."}
+{"entities":[{"end":79,"start":44,"type":"URL"}],"family":"version/positive","id":"contrast-positive-version-03","text":"Сборка не завершена. URL тестового кабинета https://crank.example.invalid/t/364."}
+{"entities":[{"end":56,"start":46,"type":"IP"}],"family":"version/positive","id":"contrast-positive-version-04","text":"Версию модуля ещё не меняли. IP-адрес клиента 192.0.2.73."}
+{"entities":[{"end":64,"start":47,"type":"MAC"}],"family":"version/positive","id":"contrast-positive-version-05","text":"Firmware update is not started. MAC of device: 0A:56:B1:87:AD:E3."}
+{"entities":[{"end":46,"start":36,"type":"ИНН_ЮЛ"}],"family":"inventory/positive","id":"contrast-positive-inventory-00","text":"Поставка ещё не принята. ИНН юрлица 9942071651."}
+{"entities":[{"end":84,"start":47,"type":"URL"}],"family":"inventory/positive","id":"contrast-positive-inventory-01","text":"The rack is not assembled. URL of the request: https://ferrule.example.invalid/t/368."}
+{"entities":[{"end":63,"start":49,"type":"СНИЛС"}],"family":"inventory/positive","id":"contrast-positive-inventory-02","text":"Инвентаризацию не закончили. СНИЛС представителя 718-977-943 80."}
+{"entities":[{"end":46,"start":36,"type":"ИНН_ЮЛ"}],"family":"inventory/positive","id":"contrast-positive-inventory-03","text":"Поставка ещё не принята. ИНН юрлица 9942091182."}
+{"entities":[{"end":82,"start":47,"type":"URL"}],"family":"inventory/positive","id":"contrast-positive-inventory-04","text":"The rack is not assembled. URL of the request: https://crank.example.invalid/t/371."}
+{"entities":[{"end":63,"start":49,"type":"СНИЛС"}],"family":"inventory/positive","id":"contrast-positive-inventory-05","text":"Инвентаризацию не закончили. СНИЛС представителя 717-174-124 87."}
+{"entities":[{"end":48,"start":32,"type":"ГОРОД"},{"end":65,"start":59,"type":"ИНДЕКС"}],"family":"dimensions/positive","id":"contrast-positive-dimensions-00","text":"The carton is not sealed. Town: г. Берёзосклонск; postcode 009853."}
+{"entities":[{"end":63,"start":46,"type":"ТЕЛЕФОН"}],"family":"dimensions/positive","id":"contrast-positive-dimensions-01","text":"Размер коробки не утверждён. Телефон адресата +1 (512) 555-0143."}
+{"entities":[{"end":54,"start":36,"type":"УЛИЦА"},{"end":70,"start":56,"type":"ДОМ_КВАРТИРА"}],"family":"dimensions/positive","id":"contrast-positive-dimensions-02","text":"Раму не окрасили. Адрес получателя: пер. Тихих Пружины, д. 51, кв. 139."}
+{"entities":[{"end":48,"start":32,"type":"ГОРОД"},{"end":65,"start":59,"type":"ИНДЕКС"}],"family":"dimensions/positive","id":"contrast-positive-dimensions-03","text":"The carton is not sealed. Town: г. Берёзосклонск; postcode 010342."}
+{"entities":[{"end":63,"start":46,"type":"ТЕЛЕФОН"}],"family":"dimensions/positive","id":"contrast-positive-dimensions-04","text":"Размер коробки не утверждён. Телефон адресата +1 (512) 555-0146."}
+{"entities":[{"end":52,"start":36,"type":"УЛИЦА"},{"end":68,"start":54,"type":"ДОМ_КВАРТИРА"}],"family":"dimensions/positive","id":"contrast-positive-dimensions-05","text":"Раму не окрасили. Адрес получателя: пер. Тихих Шпули, д. 54, кв. 145."}
+{"entities":[{"end":49,"start":39,"type":"IP"}],"family":"coordinates/positive","id":"contrast-positive-coordinates-00","text":"Калибровка ещё не прошла. IP терминала 192.0.2.87."}
+{"entities":[{"end":72,"start":49,"type":"ГЕОЛОКАЦИЯ"}],"family":"coordinates/positive","id":"contrast-positive-coordinates-01","text":"Масштаб рисунка не сохранился. GPS-точка курьера -34.109831, -122.284941."}
+{"entities":[{"end":76,"start":40,"type":"URL"}],"family":"coordinates/positive","id":"contrast-positive-coordinates-02","text":"The preview is not rendered. Exact URL: https://collet.example.invalid/t/381."}
+{"entities":[{"end":49,"start":39,"type":"IP"}],"family":"coordinates/positive","id":"contrast-positive-coordinates-03","text":"Калибровка ещё не прошла. IP терминала 192.0.2.90."}
+{"entities":[{"end":72,"start":49,"type":"ГЕОЛОКАЦИЯ"}],"family":"coordinates/positive","id":"contrast-positive-coordinates-04","text":"Масштаб рисунка не сохранился. GPS-точка курьера -33.560531, -121.345941."}
+{"entities":[{"end":77,"start":40,"type":"URL"}],"family":"coordinates/positive","id":"contrast-positive-coordinates-05","text":"The preview is not rendered. Exact URL: https://fulcrum.example.invalid/t/384."}
+{"entities":[{"end":70,"start":51,"type":"ДОЛЖНОСТЬ"}],"family":"roles/positive","id":"contrast-positive-roles-00","text":"Новый уровень игры не открыт. Должность сотрудника реставратор станков."}
+{"entities":[{"end":59,"start":46,"type":"ЛОГИН"}],"family":"roles/positive","id":"contrast-positive-roles-01","text":"The permission change is not approved. Login: jig_fixture55."}
+{"entities":[{"end":70,"start":43,"type":"COOKIE"}],"family":"roles/positive","id":"contrast-positive-roles-02","text":"Канал модуля не переключили. Cookie сеанса test_cookie=fe0615c43e1ff9f."}
+{"entities":[{"end":71,"start":51,"type":"ДОЛЖНОСТЬ"}],"family":"roles/positive","id":"contrast-positive-roles-03","text":"Новый уровень игры не открыт. Должность сотрудника технический редактор."}
+{"entities":[{"end":63,"start":46,"type":"ЛОГИН"}],"family":"roles/positive","id":"contrast-positive-roles-04","text":"The permission change is not approved. Login: ferrule_fixture58."}
+{"entities":[{"end":70,"start":43,"type":"COOKIE"}],"family":"roles/positive","id":"contrast-positive-roles-05","text":"Канал модуля не переключили. Cookie сеанса test_cookie=d7e1bb6f962afd3."}
+{"entities":[{"end":58,"start":46,"type":"ПАРОЛЬ"}],"family":"codes/positive","id":"contrast-positive-codes-00","text":"The repair is not logged. Temporary password: !hinge791#Sq."}
+{"entities":[{"end":44,"start":40,"type":"КАРТА_PIN"}],"family":"codes/positive","id":"contrast-positive-codes-01","text":"Заявка не закрыта. PIN банковской карты 6404."}
+{"entities":[{"end":73,"start":41,"type":"ТОКЕН"}],"family":"codes/positive","id":"contrast-positive-codes-02","text":"Ошибка не устранена. Токен тестового API mock_7cc88777c188b0dde3d8161ce71."}
+{"entities":[{"end":59,"start":46,"type":"ПАРОЛЬ"}],"family":"codes/positive","id":"contrast-positive-codes-03","text":"The repair is not logged. Temporary password: !bridge794#Sq."}
+{"entities":[{"end":44,"start":40,"type":"КАРТА_PIN"}],"family":"codes/positive","id":"contrast-positive-codes-04","text":"Заявка не закрыта. PIN банковской карты 6563."}
+{"entities":[{"end":73,"start":41,"type":"ТОКЕН"}],"family":"codes/positive","id":"contrast-positive-codes-05","text":"Ошибка не устранена. Токен тестового API mock_3aa7dd2d45d90fa7de29edb13f0."}
+{"entities":[{"end":61,"start":48,"type":"ОГРН"}],"family":"formal-reference/positive","id":"contrast-positive-formal-reference-00","text":"Лист согласования не подписан. ОГРН организации 1269905163220."}
+{"entities":[{"end":58,"start":52,"type":"ВУ_НОМЕР"}],"family":"formal-reference/positive","id":"contrast-positive-formal-reference-01","text":"Правку не согласовали. Водительское удостоверение № 820652."}
+{"entities":[{"end":78,"start":47,"type":"EMAIL"}],"family":"formal-reference/positive","id":"contrast-positive-formal-reference-02","text":"The appendix is not printed. E-mail for review spindle68@draft.example.invalid."}
+{"entities":[{"end":61,"start":48,"type":"ОГРН"}],"family":"formal-reference/positive","id":"contrast-positive-formal-reference-03","text":"Лист согласования не подписан. ОГРН организации 1269905177959."}
+{"entities":[{"end":58,"start":52,"type":"ВУ_НОМЕР"}],"family":"formal-reference/positive","id":"contrast-positive-formal-reference-04","text":"Правку не согласовали. Водительское удостоверение № 818369."}
+{"entities":[{"end":77,"start":47,"type":"EMAIL"}],"family":"formal-reference/positive","id":"contrast-positive-formal-reference-05","text":"The appendix is not printed. E-mail for review collet71@draft.example.invalid."}

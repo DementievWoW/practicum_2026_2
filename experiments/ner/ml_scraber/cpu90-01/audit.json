@@ -1,0 +1,362 @@
+{
+  "hashes": {
+    "blind.jsonl": "dc5460e4492d3fbf58689a615ca7c483bfbd77bad6a78d8d1261996f56227e9c",
+    "cal.jsonl": "f78ff13dc06abdc577a8f4b972d3fd4c08a56d7fa287442b5dc113491a60a673",
+    "dev.jsonl": "d7d2f5ce5ab09d5572ce7fa72006535e9eb659480ea95f086f2804c4217acd59",
+    "labels": "1eb51ed9247fa2e30ee820aab8dc0c8ade8a86475b189bb67f05ad2a80606544",
+    "manifest.json": "61df0a781e52bc44b769d6fe88a7910287ca2abe48f8a73f87c40c24c31f8e04",
+    "pilot_E8": "5bf9cc3e19778e22ea447872b84b1b046a017c205a69ff8ebe1397c5d1ffa11a",
+    "source:c200_eval": "ec164303b11b632535335ae3e4544285b95f9eeec2fbaedf722f299b25fe493d",
+    "source:c200_model": "7a5332acc394afac6b41762a0ca985e091749336a4015818cd830378d69972c5",
+    "source:c200_train": "6f9391f979161ffd1729df8a02970897fa60eaa4eae649ca12705c77c1705f85",
+    "source:pii_rules": "8fc338e35a844c6f62f20171eb92356fe5001862881f699cb0417bb7c6e10d38",
+    "source:rush_engine": "9fee5b6eaf01011f63e5676cbfb07db2602925387685435c9a5bb929a54c71f4",
+    "source:scraber": "6d4755f1bacc19c53e99734ca7202eb3ced26caf90c876fea369af9854bc81cb",
+    "source:scraber80": "8bc0fb3befc85940244e3373a2e9ed62134aab9a80ce68179416015373072082",
+    "sparse.pt": "6a97239c0b1e4878aea2ed2ebd84e5433b4da5b3c1df31b36a352931b901a473",
+    "verifier.joblib": "6c88edf560879961094635ee70a33753ec99abccf4b318d02d60b9a51f6cb762"
+  },
+  "seen_controls_only": true,
+  "splits": {
+    "blind": {
+      "by_class": {
+        "COOKIE": {
+          "other_type_partial": 3
+        },
+        "SWIFT": {
+          "exact_unselected": 3
+        },
+        "БАНК": {
+          "same_type_partial": 3
+        },
+        "ВУ_НОМЕР": {
+          "exact_unselected": 2,
+          "no_overlap": 1
+        },
+        "ВУ_СЕРИЯ": {
+          "exact_unselected": 1,
+          "other_type_partial": 1,
+          "same_type_partial": 1
+        },
+        "ГЕОЛОКАЦИЯ": {
+          "same_bounds_other_type": 3,
+          "same_type_partial": 2
+        },
+        "ГОРОД": {
+          "same_bounds_other_type": 3
+        },
+        "ДОЛЖНОСТЬ": {
+          "exact_blocked_by_rules": 1
+        },
+        "ДОМ_КВАРТИРА": {
+          "exact_unselected": 1,
+          "no_overlap": 1,
+          "same_type_partial": 1
+        },
+        "ЗАРПЛАТА": {
+          "same_bounds_other_type": 2
+        },
+        "ИНДЕКС": {
+          "no_overlap": 1,
+          "same_bounds_other_type": 1
+        },
+        "КАРТА_CVV": {
+          "same_bounds_other_type": 3
+        },
+        "КАРТА_СРОК": {
+          "other_type_partial": 1,
+          "same_bounds_other_type": 1,
+          "same_type_partial": 1
+        },
+        "МЕСТО_РОЖДЕНИЯ": {
+          "other_type_partial": 3
+        },
+        "МЕСТОПОЛОЖЕНИЕ": {
+          "exact_unselected": 3,
+          "other_type_partial": 3
+        },
+        "ОСАГО": {
+          "other_type_partial": 2,
+          "same_type_partial": 1
+        },
+        "ОТРАСЛЬ": {
+          "no_overlap": 2,
+          "same_type_partial": 1
+        },
+        "ПАСПОРТ_КЕМ_ВЫДАН": {
+          "same_type_partial": 6
+        },
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": {
+          "other_type_partial": 2,
+          "same_type_partial": 1
+        },
+        "ПАСПОРТ_НОМЕР": {
+          "no_overlap": 1,
+          "same_bounds_other_type": 2
+        },
+        "ПАСПОРТ_СЕРИЯ": {
+          "other_type_partial": 1,
+          "same_type_partial": 2
+        },
+        "ПТС": {
+          "no_overlap": 2,
+          "same_type_partial": 1
+        },
+        "СТРАНА": {
+          "no_overlap": 1,
+          "same_bounds_other_type": 1
+        },
+        "ТОКЕН": {
+          "same_bounds_other_type": 3
+        },
+        "УЛИЦА": {
+          "other_type_partial": 1
+        },
+        "ЭСП": {
+          "same_bounds_other_type": 3
+        }
+      },
+      "exact_by_source_nonexclusive": {
+        "E8": 1,
+        "Sparse": 4,
+        "all_rules_including_hints": 6
+      },
+      "misses": {
+        "exact_blocked_by_rules": 1,
+        "exact_unselected": 10,
+        "no_overlap": 9,
+        "other_type_partial": 17,
+        "same_bounds_other_type": 22,
+        "same_type_partial": 20
+      },
+      "reference": {
+        "FN": 79,
+        "FP": 15,
+        "Q": 0.7984721161191749,
+        "TP": 227,
+        "empty_fp": 0,
+        "exact_f1": 0.8284671532846716
+      }
+    },
+    "cal": {
+      "by_class": {
+        "COOKIE": {
+          "other_type_partial": 3
+        },
+        "SWIFT": {
+          "exact_blocked_by_other_output": 1,
+          "exact_unselected": 2
+        },
+        "БАНК": {
+          "exact_blocked_by_rules": 1,
+          "same_type_partial": 3
+        },
+        "ВУ_НОМЕР": {
+          "exact_unselected": 3
+        },
+        "ВУ_СЕРИЯ": {
+          "other_type_partial": 1,
+          "same_type_partial": 2
+        },
+        "ГЕОЛОКАЦИЯ": {
+          "same_bounds_other_type": 5,
+          "same_type_partial": 1
+        },
+        "ГОРОД": {
+          "same_bounds_other_type": 2,
+          "same_type_partial": 2
+        },
+        "ДОМ_КВАРТИРА": {
+          "exact_unselected": 1,
+          "same_type_partial": 2
+        },
+        "ИМЯ": {
+          "exact_unselected": 1
+        },
+        "ИНДЕКС": {
+          "no_overlap": 2
+        },
+        "КАРТА_CVV": {
+          "same_bounds_other_type": 3
+        },
+        "КАРТА_СРОК": {
+          "other_type_partial": 2,
+          "same_bounds_other_type": 1
+        },
+        "МЕСТО_РОЖДЕНИЯ": {
+          "no_overlap": 1,
+          "other_type_partial": 1,
+          "same_type_partial": 1
+        },
+        "МЕСТОПОЛОЖЕНИЕ": {
+          "exact_unselected": 3,
+          "other_type_partial": 3
+        },
+        "ОСАГО": {
+          "other_type_partial": 3
+        },
+        "ОТРАСЛЬ": {
+          "exact_unselected": 1,
+          "no_overlap": 1
+        },
+        "ПАСПОРТ_КЕМ_ВЫДАН": {
+          "no_overlap": 1,
+          "same_type_partial": 5
+        },
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": {
+          "same_type_partial": 3
+        },
+        "ПАСПОРТ_НОМЕР": {
+          "same_bounds_other_type": 3
+        },
+        "ПАСПОРТ_СЕРИЯ": {
+          "other_type_partial": 2,
+          "same_type_partial": 1
+        },
+        "ПТС": {
+          "no_overlap": 3
+        },
+        "СТРАНА": {
+          "no_overlap": 1,
+          "same_bounds_other_type": 1
+        },
+        "ТОКЕН": {
+          "same_bounds_other_type": 3
+        },
+        "УЛИЦА": {
+          "same_type_partial": 1
+        },
+        "ЭСП": {
+          "same_bounds_other_type": 3
+        }
+      },
+      "exact_by_source_nonexclusive": {
+        "E8": 2,
+        "Sparse": 4,
+        "all_rules_including_hints": 8
+      },
+      "misses": {
+        "exact_blocked_by_other_output": 1,
+        "exact_blocked_by_rules": 1,
+        "exact_unselected": 11,
+        "no_overlap": 9,
+        "other_type_partial": 15,
+        "same_bounds_other_type": 21,
+        "same_type_partial": 21
+      },
+      "reference": {
+        "FN": 79,
+        "FP": 11,
+        "Q": 0.793631531866826,
+        "TP": 227,
+        "empty_fp": 0,
+        "exact_f1": 0.8345588235294118
+      }
+    },
+    "dev": {
+      "by_class": {
+        "COOKIE": {
+          "other_type_partial": 3
+        },
+        "SWIFT": {
+          "exact_unselected": 3
+        },
+        "БАНК": {
+          "same_type_partial": 3
+        },
+        "ВУ_НОМЕР": {
+          "exact_unselected": 3
+        },
+        "ВУ_СЕРИЯ": {
+          "other_type_partial": 1,
+          "same_type_partial": 2
+        },
+        "ГЕОЛОКАЦИЯ": {
+          "same_bounds_other_type": 6
+        },
+        "ГОРОД": {
+          "same_bounds_other_type": 3
+        },
+        "ДОМ_КВАРТИРА": {
+          "exact_unselected": 3
+        },
+        "ЗАРПЛАТА": {
+          "same_bounds_other_type": 1
+        },
+        "ИНДЕКС": {
+          "no_overlap": 1
+        },
+        "КАРТА_CVV": {
+          "same_bounds_other_type": 3
+        },
+        "КАРТА_СРОК": {
+          "same_bounds_other_type": 1,
+          "same_type_partial": 2
+        },
+        "МЕСТО_РОЖДЕНИЯ": {
+          "other_type_partial": 3
+        },
+        "МЕСТОПОЛОЖЕНИЕ": {
+          "exact_unselected": 3,
+          "other_type_partial": 2,
+          "same_bounds_other_type": 1
+        },
+        "ОСАГО": {
+          "other_type_partial": 3
+        },
+        "ОТРАСЛЬ": {
+          "exact_unselected": 1,
+          "same_type_partial": 1
+        },
+        "ПАСПОРТ_КЕМ_ВЫДАН": {
+          "no_overlap": 1,
+          "same_type_partial": 5
+        },
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": {
+          "same_type_partial": 3
+        },
+        "ПАСПОРТ_НОМЕР": {
+          "no_overlap": 1,
+          "same_bounds_other_type": 2
+        },
+        "ПАСПОРТ_СЕРИЯ": {
+          "exact_unselected": 1,
+          "same_bounds_other_type": 2
+        },
+        "ПТС": {
+          "no_overlap": 2,
+          "same_type_partial": 1
+        },
+        "ТОКЕН": {
+          "same_bounds_other_type": 3
+        },
+        "УЛИЦА": {
+          "same_type_partial": 3
+        },
+        "ЭСП": {
+          "same_bounds_other_type": 3
+        }
+      },
+      "exact_by_source_nonexclusive": {
+        "E8": 3,
+        "Sparse": 5,
+        "all_rules_including_hints": 6
+      },
+      "misses": {
+        "exact_unselected": 14,
+        "no_overlap": 5,
+        "other_type_partial": 12,
+        "same_bounds_other_type": 25,
+        "same_type_partial": 20
+      },
+      "reference": {
+        "FN": 76,
+        "FP": 8,
+        "Q": 0.8066913478678185,
+        "TP": 230,
+        "empty_fp": 0,
+        "exact_f1": 0.8455882352941176
+      }
+    }
+  }
+}

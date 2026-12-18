@@ -1,0 +1,472 @@
+{
+  "canonical_sha256": "b6c5758bb52e2e60a24018e0b823069ed30c624be25d4c29ed2f70b1b9a140e2",
+  "documents": 180,
+  "distinct_normalized_texts": 180,
+  "groups": 24,
+  "positives": 72,
+  "negatives": 108,
+  "distinct_positive_value_bags": 72,
+  "positive_templates": 36,
+  "negative_templates": 56,
+  "total_entities": 76,
+  "classes": 32,
+  "entity_counts": {
+    "COOKIE": 2,
+    "EMAIL": 6,
+    "IBAN": 2,
+    "IP": 4,
+    "MAC": 2,
+    "URL": 6,
+    "VIN": 2,
+    "ВУ_НОМЕР": 2,
+    "ГЕОЛОКАЦИЯ": 2,
+    "ГОРОД": 2,
+    "ГОСНОМЕР": 2,
+    "ДАТА_РОЖДЕНИЯ": 2,
+    "ДОЛЖНОСТЬ": 2,
+    "ДОМ_КВАРТИРА": 2,
+    "ЗАРПЛАТА": 2,
+    "ИНДЕКС": 2,
+    "ИНН_ЮЛ": 2,
+    "КАРТА_PIN": 2,
+    "КАРТА_СРОК": 2,
+    "ЛОГИН": 2,
+    "МЕСТО_РОЖДЕНИЯ": 2,
+    "ОГРН": 2,
+    "ПАРОЛЬ": 2,
+    "ПАСПОРТ_НОМЕР": 2,
+    "ПАСПОРТ_СЕРИЯ": 2,
+    "ПТС": 2,
+    "РАСЧЕТНЫЙ_СЧЕТ": 2,
+    "СНИЛС": 2,
+    "СЧЕТ": 2,
+    "ТЕЛЕФОН": 4,
+    "ТОКЕН": 2,
+    "УЛИЦА": 2
+  },
+  "distinct_typed_values": 75,
+  "distinct_values_per_class": {
+    "COOKIE": 2,
+    "EMAIL": 6,
+    "IBAN": 2,
+    "IP": 4,
+    "MAC": 2,
+    "URL": 6,
+    "VIN": 2,
+    "ВУ_НОМЕР": 2,
+    "ГЕОЛОКАЦИЯ": 2,
+    "ГОРОД": 1,
+    "ГОСНОМЕР": 2,
+    "ДАТА_РОЖДЕНИЯ": 2,
+    "ДОЛЖНОСТЬ": 2,
+    "ДОМ_КВАРТИРА": 2,
+    "ЗАРПЛАТА": 2,
+    "ИНДЕКС": 2,
+    "ИНН_ЮЛ": 2,
+    "КАРТА_PIN": 2,
+    "КАРТА_СРОК": 2,
+    "ЛОГИН": 2,
+    "МЕСТО_РОЖДЕНИЯ": 2,
+    "ОГРН": 2,
+    "ПАРОЛЬ": 2,
+    "ПАСПОРТ_НОМЕР": 2,
+    "ПАСПОРТ_СЕРИЯ": 2,
+    "ПТС": 2,
+    "РАСЧЕТНЫЙ_СЧЕТ": 2,
+    "СНИЛС": 2,
+    "СЧЕТ": 2,
+    "ТЕЛЕФОН": 4,
+    "ТОКЕН": 2,
+    "УЛИЦА": 2
+  },
+  "coarse_forms_per_class": {
+    "COOKIE": 2,
+    "EMAIL": 1,
+    "IBAN": 1,
+    "IP": 1,
+    "MAC": 1,
+    "URL": 1,
+    "VIN": 1,
+    "ВУ_НОМЕР": 1,
+    "ГЕОЛОКАЦИЯ": 1,
+    "ГОРОД": 1,
+    "ГОСНОМЕР": 1,
+    "ДАТА_РОЖДЕНИЯ": 1,
+    "ДОЛЖНОСТЬ": 1,
+    "ДОМ_КВАРТИРА": 1,
+    "ЗАРПЛАТА": 1,
+    "ИНДЕКС": 1,
+    "ИНН_ЮЛ": 1,
+    "КАРТА_PIN": 1,
+    "КАРТА_СРОК": 1,
+    "ЛОГИН": 1,
+    "МЕСТО_РОЖДЕНИЯ": 1,
+    "ОГРН": 1,
+    "ПАРОЛЬ": 1,
+    "ПАСПОРТ_НОМЕР": 1,
+    "ПАСПОРТ_СЕРИЯ": 1,
+    "ПТС": 1,
+    "РАСЧЕТНЫЙ_СЧЕТ": 1,
+    "СНИЛС": 1,
+    "СЧЕТ": 1,
+    "ТЕЛЕФОН": 1,
+    "ТОКЕН": 2,
+    "УЛИЦА": 1
+  },
+  "templates_per_class": {
+    "COOKIE": 1,
+    "EMAIL": 3,
+    "IBAN": 1,
+    "IP": 2,
+    "MAC": 1,
+    "URL": 3,
+    "VIN": 1,
+    "ВУ_НОМЕР": 1,
+    "ГЕОЛОКАЦИЯ": 1,
+    "ГОРОД": 1,
+    "ГОСНОМЕР": 1,
+    "ДАТА_РОЖДЕНИЯ": 1,
+    "ДОЛЖНОСТЬ": 1,
+    "ДОМ_КВАРТИРА": 1,
+    "ЗАРПЛАТА": 1,
+    "ИНДЕКС": 1,
+    "ИНН_ЮЛ": 1,
+    "КАРТА_PIN": 1,
+    "КАРТА_СРОК": 1,
+    "ЛОГИН": 1,
+    "МЕСТО_РОЖДЕНИЯ": 1,
+    "ОГРН": 1,
+    "ПАРОЛЬ": 1,
+    "ПАСПОРТ_НОМЕР": 1,
+    "ПАСПОРТ_СЕРИЯ": 1,
+    "ПТС": 1,
+    "РАСЧЕТНЫЙ_СЧЕТ": 1,
+    "СНИЛС": 1,
+    "СЧЕТ": 1,
+    "ТЕЛЕФОН": 2,
+    "ТОКЕН": 1,
+    "УЛИЦА": 1
+  },
+  "review_counts": {
+    "review_unlabelled_signal": 38,
+    "context_role": 5,
+    "context_country": 2
+  },
+  "review_flags": [
+    [
+      "contrast-negative-order-00",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-order-01",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-order-02",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-order-03",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-order-04",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-order-05",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-order-06",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-order-07",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-order-08",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-calendar-00",
+      null,
+      null,
+      "context_role"
+    ],
+    [
+      "contrast-negative-calendar-03",
+      null,
+      null,
+      "context_role"
+    ],
+    [
+      "contrast-negative-calendar-06",
+      null,
+      null,
+      "context_role"
+    ],
+    [
+      "contrast-negative-ticket-00",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-ticket-01",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-ticket-02",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-ticket-03",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-ticket-04",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-ticket-05",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-ticket-06",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-ticket-07",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-ticket-08",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-version-01",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-version-02",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-version-04",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-version-05",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-version-07",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-version-08",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-inventory-00",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-inventory-02",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-inventory-03",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-inventory-05",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-inventory-06",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-inventory-08",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-codes-02",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-codes-05",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-codes-08",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-formal-reference-00",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-formal-reference-03",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-negative-formal-reference-06",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-positive-order-02",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-positive-order-05",
+      null,
+      null,
+      "review_unlabelled_signal"
+    ],
+    [
+      "contrast-positive-ticket-02",
+      null,
+      null,
+      "context_country"
+    ],
+    [
+      "contrast-positive-ticket-05",
+      null,
+      null,
+      "context_country"
+    ],
+    [
+      "contrast-positive-coordinates-01",
+      null,
+      null,
+      "context_role"
+    ],
+    [
+      "contrast-positive-coordinates-04",
+      null,
+      null,
+      "context_role"
+    ]
+  ],
+  "second_pass": {
+    "documents": 180,
+    "identical_documents": 180,
+    "original_blanks": 108,
+    "confirmed_blanks": 108,
+    "original_entities": 76,
+    "matched_entities": 76,
+    "original_classes": 32,
+    "matches_by_class": {
+      "COOKIE": 2,
+      "EMAIL": 6,
+      "IBAN": 2,
+      "IP": 4,
+      "MAC": 2,
+      "URL": 6,
+      "VIN": 2,
+      "ВУ_НОМЕР": 2,
+      "ГЕОЛОКАЦИЯ": 2,
+      "ГОРОД": 2,
+      "ГОСНОМЕР": 2,
+      "ДАТА_РОЖДЕНИЯ": 2,
+      "ДОЛЖНОСТЬ": 2,
+      "ДОМ_КВАРТИРА": 2,
+      "ЗАРПЛАТА": 2,
+      "ИНДЕКС": 2,
+      "ИНН_ЮЛ": 2,
+      "КАРТА_PIN": 2,
+      "КАРТА_СРОК": 2,
+      "ЛОГИН": 2,
+      "МЕСТО_РОЖДЕНИЯ": 2,
+      "ОГРН": 2,
+      "ПАРОЛЬ": 2,
+      "ПАСПОРТ_НОМЕР": 2,
+      "ПАСПОРТ_СЕРИЯ": 2,
+      "ПТС": 2,
+      "РАСЧЕТНЫЙ_СЧЕТ": 2,
+      "СНИЛС": 2,
+      "СЧЕТ": 2,
+      "ТЕЛЕФОН": 4,
+      "ТОКЕН": 2,
+      "УЛИЦА": 2
+    },
+    "differences": [],
+    "canonical_sha256": "3c7269441d97fb1669b6de87afd335c26e2765133c3c837d2712777facdbd118"
+  }
+}

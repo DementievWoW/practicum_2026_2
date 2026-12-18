@@ -1,0 +1,705 @@
+{
+  "panel": "reviewed",
+  "gold_sha256": "c452ab05437942334f86aa454b210faacbf20f7eb79e840dd918ae7f74c2b21c",
+  "trace_sha256": "21d6b3c4d6610d4b46c4a1e24c5510af2d177d813bcdee0e4d69bdfcfad09dbc",
+  "documents": 240,
+  "affected": 84,
+  "summary": {
+    "compatible_sources": {
+      "lex": 9,
+      "eligible_lex": 9,
+      "e8": 2,
+      "eligible_e8": 2,
+      "rules": 3
+    },
+    "fn_reasons": {
+      "no_overlap": 33,
+      "ml_not_selected": 11,
+      "other_type_only": 29,
+      "poor_boundaries": 14,
+      "other_not_selected": 2
+    },
+    "counts": {
+      "FN": 89,
+      "FP": 14
+    },
+    "fp_reasons": {
+      "negative": 11,
+      "wrong_type": 2,
+      "extra": 1
+    },
+    "fp_stages": {
+      "rules3": 11,
+      "v6": 3
+    },
+    "fn_overlap": {
+      "МЕСТОПОЛОЖЕНИЕ → ФАМИЛИЯ": 1,
+      "МЕСТО_РОЖДЕНИЯ → ФАМИЛИЯ": 1
+    }
+  },
+  "by_class": {
+    "MAC": {
+      "gold": 5,
+      "matched": 5,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "IP": {
+      "gold": 5,
+      "matched": 5,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "КАРТА_PIN": {
+      "gold": 20,
+      "matched": 7,
+      "no_overlap": 11,
+      "FN": 13,
+      "FP": 1,
+      "other_type_only": 1,
+      "ml_not_selected": 1,
+      "q": 0.5,
+      "pool_upper": 0.5714285714285714
+    },
+    "КАРТА_CVV": {
+      "gold": 30,
+      "matched": 13,
+      "no_overlap": 10,
+      "FN": 17,
+      "other_type_only": 7,
+      "q": 0.6046511627906976,
+      "pool_upper": 0.6046511627906976
+    },
+    "КАРТА_СРОК": {
+      "gold": 20,
+      "matched": 12,
+      "other_type_only": 3,
+      "FN": 8,
+      "poor_boundaries": 2,
+      "FP": 1,
+      "ml_not_selected": 1,
+      "no_overlap": 2,
+      "q": 0.7272727272727273,
+      "pool_upper": 0.7636363636363637
+    },
+    "ИНДЕКС": {
+      "gold": 5,
+      "matched": 4,
+      "ml_not_selected": 1,
+      "FN": 1,
+      "q": 0.8888888888888888,
+      "pool_upper": 1.0
+    },
+    "МЕСТОПОЛОЖЕНИЕ": {
+      "gold": 15,
+      "matched": 3,
+      "other_type_only": 6,
+      "FN": 12,
+      "ml_not_selected": 1,
+      "no_overlap": 4,
+      "other_not_selected": 1,
+      "q": 0.3333333333333333,
+      "pool_upper": 0.4625
+    },
+    "ГОРОД": {
+      "gold": 15,
+      "matched": 4,
+      "other_type_only": 5,
+      "FN": 11,
+      "no_overlap": 4,
+      "ml_not_selected": 2,
+      "q": 0.42105263157894735,
+      "pool_upper": 0.5714285714285714
+    },
+    "УЛИЦА": {
+      "gold": 15,
+      "matched": 13,
+      "poor_boundaries": 2,
+      "FN": 2,
+      "q": 0.9285714285714286,
+      "pool_upper": 0.9285714285714286
+    },
+    "ДОМ_КВАРТИРА": {
+      "gold": 15,
+      "matched": 11,
+      "poor_boundaries": 3,
+      "FN": 4,
+      "ml_not_selected": 1,
+      "q": 0.8461538461538461,
+      "pool_upper": 0.8580246913580247
+    },
+    "ЛОГИН": {
+      "gold": 5,
+      "matched": 5,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "ПАРОЛЬ": {
+      "gold": 5,
+      "matched": 5,
+      "FP": 1,
+      "q": 0.9090909090909091,
+      "pool_upper": 1.0
+    },
+    "VIN": {
+      "FP": 5,
+      "gold": 5,
+      "matched": 5,
+      "q": 0.6666666666666666,
+      "pool_upper": 1.0
+    },
+    "ГЕОЛОКАЦИЯ": {
+      "gold": 10,
+      "matched": 5,
+      "poor_boundaries": 4,
+      "FN": 5,
+      "other_type_only": 1,
+      "q": 0.6666666666666666,
+      "pool_upper": 0.6666666666666666
+    },
+    "СЧЕТ": {
+      "gold": 10,
+      "matched": 10,
+      "FP": 3,
+      "q": 0.8695652173913043,
+      "pool_upper": 1.0
+    },
+    "IBAN": {
+      "gold": 5,
+      "matched": 2,
+      "other_type_only": 1,
+      "FN": 3,
+      "ml_not_selected": 1,
+      "poor_boundaries": 1,
+      "q": 0.5714285714285714,
+      "pool_upper": 0.6759259259259259
+    },
+    "URL": {
+      "gold": 5,
+      "matched": 5,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "МЕСТО_РОЖДЕНИЯ": {
+      "gold": 15,
+      "matched": 7,
+      "ml_not_selected": 1,
+      "FN": 8,
+      "other_type_only": 5,
+      "poor_boundaries": 2,
+      "q": 0.6363636363636364,
+      "pool_upper": 0.6555183946488294
+    },
+    "EMAIL": {
+      "gold": 5,
+      "matched": 5,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "КАРТА_PAN": {
+      "gold": 5,
+      "matched": 3,
+      "other_not_selected": 1,
+      "FN": 2,
+      "ml_not_selected": 1,
+      "q": 0.75,
+      "pool_upper": 1.0
+    },
+    "ФАМИЛИЯ": {
+      "FP": 3,
+      "q": 0.0,
+      "pool_upper": 0.0
+    },
+    "РАСЧЕТНЫЙ_СЧЕТ": {
+      "gold": 5,
+      "matched": 5,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "КОРР_СЧЕТ": {
+      "gold": 5,
+      "matched": 5,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "ДАТА_РОЖДЕНИЯ": {
+      "gold": 5,
+      "matched": 3,
+      "ml_not_selected": 1,
+      "FN": 2,
+      "no_overlap": 1,
+      "q": 0.75,
+      "pool_upper": 0.8888888888888888
+    },
+    "ИМЯ": {
+      "gold": 1,
+      "matched": 0,
+      "no_overlap": 1,
+      "FN": 1,
+      "q": 0.0,
+      "pool_upper": 0.0
+    }
+  },
+  "by_family": {
+    "network-26": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 10,
+      "matched": 10
+    },
+    "form-10": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 15,
+      "matched": 10,
+      "FN": 5
+    },
+    "geo-46": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "atm-06": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 1,
+      "FN": 4
+    },
+    "log-32": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "address-13": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 25,
+      "matched": 18,
+      "FN": 7
+    },
+    "math-38": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "credential-29": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 10,
+      "matched": 10
+    },
+    "inventory-34": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 5,
+      "FP": 5
+    },
+    "coords-18": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 0,
+      "FN": 5
+    },
+    "bank-24": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 5
+    },
+    "bank-25": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 2,
+      "FN": 3
+    },
+    "misc-41": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "registration-28": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 5
+    },
+    "network-27": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 5
+    },
+    "envelope-07": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 2,
+      "FN": 3
+    },
+    "geography-15": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 1,
+      "FN": 4
+    },
+    "atm-05": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 1,
+      "FN": 4
+    },
+    "address-14": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 15,
+      "matched": 4,
+      "FN": 11
+    },
+    "dialog-02": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 6,
+      "matched": 1,
+      "FN": 5
+    },
+    "expiry-36": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 2,
+      "FP": 2
+    },
+    "birth-20": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 2,
+      "FN": 3,
+      "FP": 1
+    },
+    "note-03": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 4,
+      "FN": 1
+    },
+    "bank-22": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 5
+    },
+    "meter-40": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "birth-19": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 2,
+      "FN": 3
+    },
+    "chat-01": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 2,
+      "FN": 3,
+      "FP": 1
+    },
+    "nearcard-44": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "mail-30": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 5
+    },
+    "form-11": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 15,
+      "matched": 10,
+      "FN": 5
+    },
+    "serial-47": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "geography-16": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 0,
+      "FN": 5,
+      "FP": 1
+    },
+    "dates-45": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "date-37": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "software-35": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "address-12": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 15,
+      "matched": 12,
+      "FN": 3
+    },
+    "expiry-08": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 1,
+      "FN": 4
+    },
+    "coords-17": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 5
+    },
+    "payment-04": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 1,
+      "FN": 4
+    },
+    "bank-23": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 10,
+      "matched": 10
+    },
+    "banking-43": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "expiry-09": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 5,
+      "matched": 2,
+      "FN": 3
+    },
+    "access-33": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 1,
+      "FP": 1
+    },
+    "invoice-39": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 3,
+      "FP": 3
+    },
+    "password-48": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "form-42": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "otp-31": {
+      "documents": 5,
+      "negative": 5,
+      "negative_fp": 0
+    },
+    "identity-21": {
+      "documents": 5,
+      "negative": 0,
+      "negative_fp": 0,
+      "gold": 10,
+      "matched": 6,
+      "FN": 4
+    }
+  },
+  "by_language": {
+    "unspecified": {
+      "documents": 240,
+      "negative": 90,
+      "negative_fp": 11,
+      "gold": 231,
+      "matched": 142,
+      "FN": 89,
+      "FP": 14
+    }
+  },
+  "stages": {
+    "rules3": {
+      "matched": 99,
+      "fp": 13,
+      "gained": 99,
+      "lost": 0
+    },
+    "v6": {
+      "matched": 109,
+      "fp": 17,
+      "gained": 10,
+      "lost": 0
+    },
+    "precision": {
+      "matched": 109,
+      "fp": 17,
+      "gained": 0,
+      "lost": 0
+    },
+    "context": {
+      "matched": 113,
+      "fp": 16,
+      "gained": 4,
+      "lost": 0
+    },
+    "publish": {
+      "matched": 113,
+      "fp": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "prose": {
+      "matched": 118,
+      "fp": 16,
+      "gained": 5,
+      "lost": 0
+    },
+    "relations": {
+      "matched": 118,
+      "fp": 16,
+      "gained": 0,
+      "lost": 0
+    },
+    "answers": {
+      "matched": 120,
+      "fp": 16,
+      "gained": 2,
+      "lost": 0
+    },
+    "records": {
+      "matched": 123,
+      "fp": 16,
+      "gained": 3,
+      "lost": 0
+    },
+    "typography": {
+      "matched": 129,
+      "fp": 16,
+      "gained": 6,
+      "lost": 0
+    },
+    "scope": {
+      "matched": 132,
+      "fp": 16,
+      "gained": 3,
+      "lost": 0
+    },
+    "evidence": {
+      "matched": 133,
+      "fp": 15,
+      "gained": 1,
+      "lost": 0
+    },
+    "places": {
+      "matched": 135,
+      "fp": 15,
+      "gained": 2,
+      "lost": 0
+    },
+    "pairs": {
+      "matched": 136,
+      "fp": 14,
+      "gained": 1,
+      "lost": 0
+    },
+    "semantics": {
+      "matched": 142,
+      "fp": 14,
+      "gained": 6,
+      "lost": 0
+    },
+    "geography": {
+      "matched": 142,
+      "fp": 14,
+      "gained": 0,
+      "lost": 0
+    },
+    "issuance": {
+      "matched": 142,
+      "fp": 14,
+      "gained": 0,
+      "lost": 0
+    },
+    "employment": {
+      "matched": 142,
+      "fp": 14,
+      "gained": 0,
+      "lost": 0
+    },
+    "references": {
+      "matched": 142,
+      "fp": 14,
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "q": 0.7227882274479049,
+  "upper_fixed_classes": {
+    "perfect_selection": 0.7858896266137587,
+    "filter_only": 0.7466251473717814
+  }
+}

@@ -1,0 +1,2717 @@
+{
+  "birth_days": {
+    "1": 30,
+    "14": 30
+  },
+  "city_issuer_reuse": 60,
+  "contexts": {
+    "address/address-label/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "bda8b89b2c1ba3ea3a3faecaf2e7a7011ecc657338e54d05ffdd2ce38852b91c",
+      "raw_layouts": 1,
+      "slots": [
+        "ГОРОД",
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА",
+        "ИНДЕКС"
+      ]
+    },
+    "address/address-label/letter": {
+      "documents": 3,
+      "masked_context_sha256": "d0188c0ffefc377e1627870fb8ed0f8eeb862ccfa574330cf8c1af9fea5afa59",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНДЕКС",
+        "ГОРОД",
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА"
+      ]
+    },
+    "address/address-label/log": {
+      "documents": 4,
+      "masked_context_sha256": "3305254937b07e03af701fbbe36f139772ad2b12a15bbeb7269e7019c9cdc2a2",
+      "raw_layouts": 1,
+      "slots": [
+        "ДОМ_КВАРТИРА",
+        "УЛИЦА",
+        "ГОРОД",
+        "ИНДЕКС"
+      ]
+    },
+    "address/address-label/prose": {
+      "documents": 4,
+      "masked_context_sha256": "1387214c327471ba5b77bd0c8245f6f4101213c18f91b4b13c682b650cb032d7",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНДЕКС",
+        "ГОРОД",
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА"
+      ]
+    },
+    "address/address-label/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "5ecb93b827feec06af27a348975c01b40f30f0490f196a9ef1ee9d7fab394b2e",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНДЕКС",
+        "ГОРОД",
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА"
+      ]
+    },
+    "address/address-label/table": {
+      "documents": 3,
+      "masked_context_sha256": "26c7b450d832a1b09fd47de0498f9bc53bbc1319a732dcacd8c9848f3360a177",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНДЕКС",
+        "ГОРОД",
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА"
+      ]
+    },
+    "address/correspondence/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "5758358acd3ab238e1a1f73240901e4bff0fd38af421e89ad6b6b8baee071906",
+      "raw_layouts": 1,
+      "slots": [
+        "МЕСТОПОЛОЖЕНИЕ",
+        "ГОРОД",
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА",
+        "ИНДЕКС"
+      ]
+    },
+    "address/correspondence/letter": {
+      "documents": 3,
+      "masked_context_sha256": "2d0645ff88de3be50d51d2ca34767b06e0c3e0b8070a7c44a25a4f553766447c",
+      "raw_layouts": 1,
+      "slots": [
+        "МЕСТОПОЛОЖЕНИЕ",
+        "ГОРОД",
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА",
+        "ИНДЕКС"
+      ]
+    },
+    "address/correspondence/log": {
+      "documents": 4,
+      "masked_context_sha256": "dde8f2ad278aa661678f41b820c3baf554bb6120e85dfd14195a0bb488056312",
+      "raw_layouts": 1,
+      "slots": [
+        "МЕСТОПОЛОЖЕНИЕ",
+        "ГОРОД",
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА",
+        "ИНДЕКС"
+      ]
+    },
+    "address/correspondence/prose": {
+      "documents": 3,
+      "masked_context_sha256": "efe37008e84e407564b17d0246a18d41731f119d7d309357254f7bae7b10600e",
+      "raw_layouts": 1,
+      "slots": [
+        "ГОРОД",
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА",
+        "ИНДЕКС",
+        "МЕСТОПОЛОЖЕНИЕ"
+      ]
+    },
+    "address/correspondence/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "280068a5ce130ddfcf78bc7284ac680a32ad5662ac6bba4a00b1ed8cfb9818dc",
+      "raw_layouts": 1,
+      "slots": [
+        "ГОРОД",
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА",
+        "ИНДЕКС",
+        "МЕСТОПОЛОЖЕНИЕ"
+      ]
+    },
+    "address/correspondence/table": {
+      "documents": 4,
+      "masked_context_sha256": "bc29b8a411f7edd4c25b80b0d22676e0683e2519dbb2bbd07601e6925c4822f4",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНДЕКС",
+        "ДОМ_КВАРТИРА",
+        "УЛИЦА",
+        "ГОРОД",
+        "МЕСТОПОЛОЖЕНИЕ"
+      ]
+    },
+    "address/location-finder/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "7b590dda4a3dbbf4bfe99898fcd677eb6121f4a5994780cf88dce5184d3ba399",
+      "raw_layouts": 1,
+      "slots": [
+        "СТРАНА",
+        "МЕСТОПОЛОЖЕНИЕ",
+        "ГЕОЛОКАЦИЯ"
+      ]
+    },
+    "address/location-finder/letter": {
+      "documents": 3,
+      "masked_context_sha256": "4086352b6494d1cccbf84597147ac6d99e422c113b433e8ac92427ea5c492b49",
+      "raw_layouts": 1,
+      "slots": [
+        "СТРАНА",
+        "МЕСТОПОЛОЖЕНИЕ",
+        "ГЕОЛОКАЦИЯ"
+      ]
+    },
+    "address/location-finder/log": {
+      "documents": 4,
+      "masked_context_sha256": "1b71e92d5a4cd04ad7b764b95c7931334c9babf1b3464432357d6d4f54a70262",
+      "raw_layouts": 1,
+      "slots": [
+        "ГЕОЛОКАЦИЯ",
+        "МЕСТОПОЛОЖЕНИЕ",
+        "СТРАНА"
+      ]
+    },
+    "address/location-finder/prose": {
+      "documents": 3,
+      "masked_context_sha256": "788e88f813b7429413f8af471d1c2de593d221804c43a334fbaf11e03d0d92a0",
+      "raw_layouts": 1,
+      "slots": [
+        "ГЕОЛОКАЦИЯ",
+        "МЕСТОПОЛОЖЕНИЕ",
+        "СТРАНА"
+      ]
+    },
+    "address/location-finder/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "1107c63a9e1adc85a745d97d146b460b89adcef40f95fc55f46b20e9cf4a1bf5",
+      "raw_layouts": 1,
+      "slots": [
+        "СТРАНА",
+        "МЕСТОПОЛОЖЕНИЕ",
+        "ГЕОЛОКАЦИЯ"
+      ]
+    },
+    "address/location-finder/table": {
+      "documents": 4,
+      "masked_context_sha256": "56170624465604224f5111526ea89f72867dcdf766a604e681ac13092c1770c3",
+      "raw_layouts": 1,
+      "slots": [
+        "ГЕОЛОКАЦИЯ",
+        "МЕСТОПОЛОЖЕНИЕ",
+        "СТРАНА"
+      ]
+    },
+    "address/package/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "205fac97e4dba4809c4614f13388809e7511952cbc8475ee79f103e168d8b950",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНДЕКС",
+        "МЕСТОПОЛОЖЕНИЕ",
+        "ГОРОД",
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА"
+      ]
+    },
+    "address/package/letter": {
+      "documents": 4,
+      "masked_context_sha256": "fed61165c9498aa8740ab071c5581bc518d0e93ffe9e22ebad192dd735503817",
+      "raw_layouts": 1,
+      "slots": [
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА",
+        "ГОРОД",
+        "МЕСТОПОЛОЖЕНИЕ",
+        "ИНДЕКС"
+      ]
+    },
+    "address/package/log": {
+      "documents": 3,
+      "masked_context_sha256": "17a3ee57aea5f87272b368412535525e3588e5b069df9fd90eca926d3eb04a79",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНДЕКС",
+        "МЕСТОПОЛОЖЕНИЕ",
+        "ГОРОД",
+        "ДОМ_КВАРТИРА",
+        "УЛИЦА"
+      ]
+    },
+    "address/package/prose": {
+      "documents": 3,
+      "masked_context_sha256": "42a6261454c0fc9890056c239a67ddb61a97c8ff654aaefe44b4ec1e40807e8b",
+      "raw_layouts": 1,
+      "slots": [
+        "ГОРОД",
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА",
+        "МЕСТОПОЛОЖЕНИЕ",
+        "ИНДЕКС"
+      ]
+    },
+    "address/package/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "f40121cd949931f5e237e8a96ae5fc307e5edf36d64f6b79343a7893507550bf",
+      "raw_layouts": 1,
+      "slots": [
+        "ДОМ_КВАРТИРА",
+        "ИНДЕКС",
+        "МЕСТОПОЛОЖЕНИЕ",
+        "ГОРОД",
+        "УЛИЦА"
+      ]
+    },
+    "address/package/table": {
+      "documents": 3,
+      "masked_context_sha256": "26bee124afae00834b3cc48ae3b6f80148fada1e2fdb15ef0df81844278068ed",
+      "raw_layouts": 1,
+      "slots": [
+        "ГОРОД",
+        "УЛИЦА",
+        "ДОМ_КВАРТИРА",
+        "МЕСТОПОЛОЖЕНИЕ",
+        "ИНДЕКС"
+      ]
+    },
+    "auth/access-mail/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "63ea8fe935ef263a8696b5dcbc3a2b62cc1e5b083d9c4873b6ab071f3b627ee4",
+      "raw_layouts": 1,
+      "slots": [
+        "URL",
+        "ЛОГИН",
+        "ПАРОЛЬ",
+        "ТОКЕН"
+      ]
+    },
+    "auth/access-mail/letter": {
+      "documents": 3,
+      "masked_context_sha256": "70e7b04f07f58ac77cfa019341f2d6c18ed9de1f9c10d55f32859935398854ca",
+      "raw_layouts": 1,
+      "slots": [
+        "URL",
+        "ЛОГИН",
+        "ПАРОЛЬ",
+        "ТОКЕН"
+      ]
+    },
+    "auth/access-mail/log": {
+      "documents": 3,
+      "masked_context_sha256": "4324ffb2c139218f82c16dfbb990877f79ccbff9872a79c999e0281aa17bba68",
+      "raw_layouts": 1,
+      "slots": [
+        "URL",
+        "ЛОГИН",
+        "ПАРОЛЬ",
+        "ТОКЕН"
+      ]
+    },
+    "auth/access-mail/prose": {
+      "documents": 4,
+      "masked_context_sha256": "4804835a83272e427cb6fec56f72496ddb812f5015d4c1eab25f0a8c9dddbf23",
+      "raw_layouts": 1,
+      "slots": [
+        "URL",
+        "ЛОГИН",
+        "ПАРОЛЬ",
+        "ТОКЕН"
+      ]
+    },
+    "auth/access-mail/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "ba183939f51498b932d9662f6d67251930142db7e22f856b9ce579e51587d551",
+      "raw_layouts": 1,
+      "slots": [
+        "URL",
+        "ЛОГИН",
+        "ПАРОЛЬ",
+        "ТОКЕН"
+      ]
+    },
+    "auth/access-mail/table": {
+      "documents": 3,
+      "masked_context_sha256": "1af57b9ed605dad35ec005129899ad41c8429cb524af39146242c4d8b55d49bb",
+      "raw_layouts": 1,
+      "slots": [
+        "ТОКЕН",
+        "ПАРОЛЬ",
+        "ЛОГИН",
+        "URL"
+      ]
+    },
+    "auth/login-help/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "de4ae6d953dbe3a60ee1169ed179da5fe514749808f28cc6c1387945a010446d",
+      "raw_layouts": 1,
+      "slots": [
+        "ЛОГИН",
+        "ПАРОЛЬ"
+      ]
+    },
+    "auth/login-help/letter": {
+      "documents": 4,
+      "masked_context_sha256": "0375894024aef23adce922c5a5b29dc64be4d7bb05e611c1d008734efacc9cf1",
+      "raw_layouts": 1,
+      "slots": [
+        "ЛОГИН",
+        "ПАРОЛЬ"
+      ]
+    },
+    "auth/login-help/log": {
+      "documents": 3,
+      "masked_context_sha256": "80f2f6f44825ddf7d9e4543ad09ffd77aaa7ebd5f20f4eef21238752604e6ab7",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАРОЛЬ",
+        "ЛОГИН"
+      ]
+    },
+    "auth/login-help/prose": {
+      "documents": 3,
+      "masked_context_sha256": "853c543a522dc704e829a21ad591be1e127249c432d85a526256c5af9352ee63",
+      "raw_layouts": 1,
+      "slots": [
+        "ЛОГИН",
+        "ПАРОЛЬ"
+      ]
+    },
+    "auth/login-help/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "45c432889a912638c5b8ddb34748d3614a0efee77f679cdea720ec3825a78530",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАРОЛЬ",
+        "ЛОГИН"
+      ]
+    },
+    "auth/login-help/table": {
+      "documents": 3,
+      "masked_context_sha256": "e421aaf3988dc7bf939265a37749674455a699b4cc03d4c1aa28f38a3186d299",
+      "raw_layouts": 1,
+      "slots": [
+        "ЛОГИН",
+        "ПАРОЛЬ"
+      ]
+    },
+    "auth/training-session/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "c101c9ea657820bcaa8fe452aafffdce310c429be4b22d685e6459ad25769f4d",
+      "raw_layouts": 1,
+      "slots": [
+        "ЛОГИН",
+        "ПАРОЛЬ",
+        "ТОКЕН",
+        "COOKIE"
+      ]
+    },
+    "auth/training-session/letter": {
+      "documents": 3,
+      "masked_context_sha256": "d3c37711fa30939a5eb110f62e3583b01b2b4d32c122cad8970dd1b8eb095621",
+      "raw_layouts": 1,
+      "slots": [
+        "ЛОГИН",
+        "ПАРОЛЬ",
+        "ТОКЕН",
+        "COOKIE"
+      ]
+    },
+    "auth/training-session/log": {
+      "documents": 3,
+      "masked_context_sha256": "feae880ac653e088915a19a7f3ebd7d1f6d6c0d0324f359c3fb6bab768457371",
+      "raw_layouts": 1,
+      "slots": [
+        "COOKIE",
+        "ТОКЕН",
+        "ПАРОЛЬ",
+        "ЛОГИН"
+      ]
+    },
+    "auth/training-session/prose": {
+      "documents": 3,
+      "masked_context_sha256": "45ac8e62e9151e3c94e73eb157180e78522085e02c0e6b3ea0c1c24aee18eab3",
+      "raw_layouts": 2,
+      "slots": [
+        "ЛОГИН",
+        "ПАРОЛЬ",
+        "ТОКЕН",
+        "COOKIE"
+      ]
+    },
+    "auth/training-session/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "518631f797ab8e65e5e91a54e34f937675031c8c4ef4fdf021a2489d1b1f4b96",
+      "raw_layouts": 1,
+      "slots": [
+        "COOKIE",
+        "ЛОГИН",
+        "ПАРОЛЬ",
+        "ТОКЕН"
+      ]
+    },
+    "auth/training-session/table": {
+      "documents": 4,
+      "masked_context_sha256": "741e3479a85708ebaca5046c0051c2569bb0882903a0699b1c98b931456e7e5f",
+      "raw_layouts": 1,
+      "slots": [
+        "ЛОГИН",
+        "ПАРОЛЬ",
+        "ТОКЕН",
+        "COOKIE"
+      ]
+    },
+    "bank/clearing/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "148d2c98f243add0c2182fc895738613dbfd5883c35a6dad9b9fda515bfa91c9",
+      "raw_layouts": 1,
+      "slots": [
+        "БИК",
+        "БАНК",
+        "SWIFT"
+      ]
+    },
+    "bank/clearing/letter": {
+      "documents": 3,
+      "masked_context_sha256": "9c36f85f5e8dfb94f5cfd19255659425fd7d999730dffeec2e1a32a31b98daab",
+      "raw_layouts": 1,
+      "slots": [
+        "БАНК",
+        "БИК",
+        "SWIFT"
+      ]
+    },
+    "bank/clearing/log": {
+      "documents": 4,
+      "masked_context_sha256": "320876b2f3593eedd12075d469e76e6095e952eb4ad5f4e90375eb4cd1663aca",
+      "raw_layouts": 1,
+      "slots": [
+        "БАНК",
+        "БИК",
+        "SWIFT"
+      ]
+    },
+    "bank/clearing/prose": {
+      "documents": 3,
+      "masked_context_sha256": "f114c8c19a5b8659cdab0e80e95789078f35aa3c8fb98306f14b4ed92bef5362",
+      "raw_layouts": 1,
+      "slots": [
+        "БАНК",
+        "БИК",
+        "SWIFT"
+      ]
+    },
+    "bank/clearing/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "ffb0fab774cd981f15eeaf4061744d21a3213c0002efaa0fb29fe360d6e29050",
+      "raw_layouts": 1,
+      "slots": [
+        "БАНК",
+        "БИК",
+        "SWIFT"
+      ]
+    },
+    "bank/clearing/table": {
+      "documents": 4,
+      "masked_context_sha256": "05f0cb1c7653734e8f2f5928fc7a40deb3e9b0ef8973112963ffed596d6e33e2",
+      "raw_layouts": 1,
+      "slots": [
+        "SWIFT",
+        "БАНК",
+        "БИК"
+      ]
+    },
+    "bank/intermediary/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "14ce19b8156048ad899087614ffc9a4f15b46fa084168d26cedc686f4fcd78c6",
+      "raw_layouts": 1,
+      "slots": [
+        "БАНК",
+        "SWIFT",
+        "БИК",
+        "КОРР_СЧЕТ"
+      ]
+    },
+    "bank/intermediary/letter": {
+      "documents": 3,
+      "masked_context_sha256": "bf3226b8fc21c626136f08ba5253fe6ba6140104025c60e98289f1ba925947ff",
+      "raw_layouts": 1,
+      "slots": [
+        "БАНК",
+        "SWIFT",
+        "БИК",
+        "КОРР_СЧЕТ"
+      ]
+    },
+    "bank/intermediary/log": {
+      "documents": 3,
+      "masked_context_sha256": "3d971975c6f1bafdde05ab244318f87f6b37f1ad63f94c3951c953e578beec57",
+      "raw_layouts": 1,
+      "slots": [
+        "БАНК",
+        "БИК",
+        "SWIFT",
+        "КОРР_СЧЕТ"
+      ]
+    },
+    "bank/intermediary/prose": {
+      "documents": 4,
+      "masked_context_sha256": "4567edef99b3158c289a86bb38d267b16ab7f24b088d8a5738ce2d3ec4f347cc",
+      "raw_layouts": 1,
+      "slots": [
+        "БАНК",
+        "БИК",
+        "SWIFT",
+        "КОРР_СЧЕТ"
+      ]
+    },
+    "bank/intermediary/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "90a3563db3992cfd7b875edda560e5a3fdae3edc253c6ce8880493d01b27cbd0",
+      "raw_layouts": 1,
+      "slots": [
+        "БАНК",
+        "SWIFT",
+        "БИК",
+        "КОРР_СЧЕТ"
+      ]
+    },
+    "bank/intermediary/table": {
+      "documents": 3,
+      "masked_context_sha256": "f2914f34c38be5a72bf4f3839cda5dd19246da4682f57b22ffb3b1241c07d3d4",
+      "raw_layouts": 1,
+      "slots": [
+        "КОРР_СЧЕТ",
+        "БИК",
+        "SWIFT",
+        "БАНК"
+      ]
+    },
+    "bank/personal-bank-route/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "9e181dbde6755b2b80ccd02258325f4dd8f80d8e5006bf8c284d37c6be75cf4b",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "БАНК",
+        "БИК",
+        "КОРР_СЧЕТ"
+      ]
+    },
+    "bank/personal-bank-route/letter": {
+      "documents": 4,
+      "masked_context_sha256": "62bbc12c2c22e1089d6974f01a9e4ff7546f5bcd4f6c9abb344f8a0e9196b820",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "БАНК",
+        "БИК",
+        "КОРР_СЧЕТ"
+      ]
+    },
+    "bank/personal-bank-route/log": {
+      "documents": 3,
+      "masked_context_sha256": "6a63355cc3bf0d892bc9e1c076192228b00852b632d0d80a77ea2bad02cb3940",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "БАНК",
+        "БИК",
+        "КОРР_СЧЕТ"
+      ]
+    },
+    "bank/personal-bank-route/prose": {
+      "documents": 3,
+      "masked_context_sha256": "3618c1886f56a26805da75a3ff31215db2c3db8c67298db95d91286befc0d4f1",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "БАНК",
+        "БИК",
+        "КОРР_СЧЕТ"
+      ]
+    },
+    "bank/personal-bank-route/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "53947c86a38c2e196fcb3cf09d1eaf51b416472dbad9d1885f442e62425a2e78",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "БАНК",
+        "БИК",
+        "КОРР_СЧЕТ"
+      ]
+    },
+    "bank/personal-bank-route/table": {
+      "documents": 3,
+      "masked_context_sha256": "f17f9cfb3e7b1bca9c30fbb49b345380f75f1935a5d1413af03b555d984370c8",
+      "raw_layouts": 1,
+      "slots": [
+        "КОРР_СЧЕТ",
+        "БИК",
+        "БАНК",
+        "СЧЕТ"
+      ]
+    },
+    "cards/card-receipt/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "e9fee75f0e3afd5216fe3da74caacf4278f053d8788ace99366f98b1e0b63fb7",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_PIN",
+        "КАРТА_PAN",
+        "КАРТА_СРОК",
+        "КАРТА_CVV"
+      ]
+    },
+    "cards/card-receipt/letter": {
+      "documents": 3,
+      "masked_context_sha256": "2bde50677ee5c840dd59567372b4abd08a99112e9f3920f3fb2e0b0e844a964e",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_PAN",
+        "КАРТА_СРОК",
+        "КАРТА_CVV",
+        "КАРТА_PIN"
+      ]
+    },
+    "cards/card-receipt/log": {
+      "documents": 4,
+      "masked_context_sha256": "3e9eb04f22252a80bb4855176fdc5c982778de1b319e38e43cae33f65ba87d43",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_PIN",
+        "КАРТА_CVV",
+        "КАРТА_СРОК",
+        "КАРТА_PAN"
+      ]
+    },
+    "cards/card-receipt/prose": {
+      "documents": 4,
+      "masked_context_sha256": "4c06effdb007f77f57125cc4c33a5a82a4a8ee2876e74d770f6a0bb4719fef69",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_PAN",
+        "КАРТА_СРОК",
+        "КАРТА_CVV",
+        "КАРТА_PIN"
+      ]
+    },
+    "cards/card-receipt/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "2fc7fe7abb147b1c36f23208b034f81c62b083a567c147cbcbb151ef1dbfd864",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_PIN",
+        "КАРТА_PAN",
+        "КАРТА_СРОК",
+        "КАРТА_CVV"
+      ]
+    },
+    "cards/card-receipt/table": {
+      "documents": 3,
+      "masked_context_sha256": "e3d27eb70afa9f4c4a89dfd52a401144fc894af79e1fb782c11115dfddd11587",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_PIN",
+        "КАРТА_PAN",
+        "КАРТА_СРОК",
+        "КАРТА_CVV"
+      ]
+    },
+    "cards/card-simulation/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "1de7d4ac94ad64848d9bf0e362739685952b33631b85c6a4e64512ac61007702",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_PAN",
+        "КАРТА_СРОК",
+        "КАРТА_CVV",
+        "КАРТА_PIN"
+      ]
+    },
+    "cards/card-simulation/letter": {
+      "documents": 3,
+      "masked_context_sha256": "55b01f3992354cd079e4708e39e0e5dc38150f122eb67a4da347bc373b2ca85d",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_СРОК",
+        "КАРТА_PAN",
+        "КАРТА_PIN",
+        "КАРТА_CVV"
+      ]
+    },
+    "cards/card-simulation/log": {
+      "documents": 4,
+      "masked_context_sha256": "194ce32a9967fb44de393a337ad3c81484b0437368e997a43478971efd2e2668",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_PIN",
+        "КАРТА_CVV",
+        "КАРТА_СРОК",
+        "КАРТА_PAN"
+      ]
+    },
+    "cards/card-simulation/prose": {
+      "documents": 4,
+      "masked_context_sha256": "44317a70c7c4b82d92eec61bded82984221466690c2ff62453b53c81bffdacad",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_PAN",
+        "КАРТА_СРОК",
+        "КАРТА_CVV",
+        "КАРТА_PIN"
+      ]
+    },
+    "cards/card-simulation/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "02d3933e26a1e24287281f8e8fdff1c722623ca0f5f01293fd9a85f76ed969c6",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_PIN",
+        "КАРТА_PAN",
+        "КАРТА_СРОК",
+        "КАРТА_CVV"
+      ]
+    },
+    "cards/card-simulation/table": {
+      "documents": 3,
+      "masked_context_sha256": "4d05e306334b11c696ad968eb631d72fd7567625289c6f0292f93691e342e942",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_СРОК",
+        "КАРТА_PAN",
+        "КАРТА_PIN",
+        "КАРТА_CVV"
+      ]
+    },
+    "cards/terminal-note/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "b78d52244b2defb9f4a0f25bdfd9ebd9bd86d24bd493996eb9bce9d62c70a2cf",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_СРОК",
+        "КАРТА_CVV",
+        "КАРТА_PAN",
+        "КАРТА_PIN"
+      ]
+    },
+    "cards/terminal-note/letter": {
+      "documents": 3,
+      "masked_context_sha256": "f83341010656fca88afc83deb79496871f10875ce3ad7274571383b095f88164",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_СРОК",
+        "КАРТА_CVV",
+        "КАРТА_PAN",
+        "КАРТА_PIN"
+      ]
+    },
+    "cards/terminal-note/log": {
+      "documents": 3,
+      "masked_context_sha256": "8b0e2c5351c41825a405371e22a4b8312028529fe016f2f5d7ec4b4b9b6d263b",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_PIN",
+        "КАРТА_PAN",
+        "КАРТА_CVV",
+        "КАРТА_СРОК"
+      ]
+    },
+    "cards/terminal-note/prose": {
+      "documents": 3,
+      "masked_context_sha256": "5fd45653ea9a7b16b27b118541f27af8c89e9cbcc5a906923da5b171ba83ab44",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_CVV",
+        "КАРТА_PIN",
+        "КАРТА_PAN",
+        "КАРТА_СРОК"
+      ]
+    },
+    "cards/terminal-note/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "e9759025f38c370a782e6c54df3b4de2cf30fde16e5bfd80f406786e63b4d326",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_СРОК",
+        "КАРТА_CVV",
+        "КАРТА_PIN",
+        "КАРТА_PAN"
+      ]
+    },
+    "cards/terminal-note/table": {
+      "documents": 4,
+      "masked_context_sha256": "7737624df5e6c8977d9e92ead0aada9ace145ec853b7696a86b68ebdae3c3cdd",
+      "raw_layouts": 1,
+      "slots": [
+        "КАРТА_СРОК",
+        "КАРТА_CVV",
+        "КАРТА_PAN",
+        "КАРТА_PIN"
+      ]
+    },
+    "contacts/contact-channel/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "0ee1398c12d726f9d3d37ce0b2df2d6624c56f6bb85611480f662a586f482c30",
+      "raw_layouts": 1,
+      "slots": [
+        "ТЕЛЕФОН",
+        "EMAIL",
+        "URL"
+      ]
+    },
+    "contacts/contact-channel/letter": {
+      "documents": 3,
+      "masked_context_sha256": "b92402d1391fd698728686d9538b90a739b3f8d64cb1ebfb4344ca228ecafb7d",
+      "raw_layouts": 1,
+      "slots": [
+        "EMAIL",
+        "ТЕЛЕФОН",
+        "URL"
+      ]
+    },
+    "contacts/contact-channel/log": {
+      "documents": 3,
+      "masked_context_sha256": "a82addfba5147203afaf8f56bc4d01a49b2295c9c04ecad431254fd46b5c2af5",
+      "raw_layouts": 1,
+      "slots": [
+        "ТЕЛЕФОН",
+        "EMAIL",
+        "URL"
+      ]
+    },
+    "contacts/contact-channel/prose": {
+      "documents": 4,
+      "masked_context_sha256": "14c0ed51f5cc19a3da63c693410d84a43dc2f347bd9958104e4c970a897813af",
+      "raw_layouts": 1,
+      "slots": [
+        "ТЕЛЕФОН",
+        "EMAIL",
+        "URL"
+      ]
+    },
+    "contacts/contact-channel/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "a332daede04133557f018721f51c3d1bdef376b7669c5628aaaa764896e22b62",
+      "raw_layouts": 1,
+      "slots": [
+        "ТЕЛЕФОН",
+        "EMAIL",
+        "URL"
+      ]
+    },
+    "contacts/contact-channel/table": {
+      "documents": 3,
+      "masked_context_sha256": "ae7cfef33f5f45684bda0d2409db89e6f8a8309bab0bebf592e1753ceb0d3cf3",
+      "raw_layouts": 1,
+      "slots": [
+        "URL",
+        "ТЕЛЕФОН",
+        "EMAIL"
+      ]
+    },
+    "contacts/reply/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "29935e9eb94a16e18cabcd89fa0d6883afb2e487b40f21d64a0f204a3ae990ae",
+      "raw_layouts": 1,
+      "slots": [
+        "ИМЯ",
+        "ОТЧЕСТВО",
+        "ФАМИЛИЯ",
+        "ТЕЛЕФОН",
+        "EMAIL"
+      ]
+    },
+    "contacts/reply/letter": {
+      "documents": 3,
+      "masked_context_sha256": "e214b3f43f4c1e1d7e7878139a2a6539691b21398fdb628b7cb94371930a3d3e",
+      "raw_layouts": 1,
+      "slots": [
+        "EMAIL",
+        "ТЕЛЕФОН",
+        "ФАМИЛИЯ",
+        "ИМЯ",
+        "ОТЧЕСТВО"
+      ]
+    },
+    "contacts/reply/log": {
+      "documents": 4,
+      "masked_context_sha256": "1388b3076262357f9d4e3468bd75a56c145a656ef32f62083598c7436887e78c",
+      "raw_layouts": 1,
+      "slots": [
+        "EMAIL",
+        "ТЕЛЕФОН",
+        "ФАМИЛИЯ",
+        "ОТЧЕСТВО",
+        "ИМЯ"
+      ]
+    },
+    "contacts/reply/prose": {
+      "documents": 4,
+      "masked_context_sha256": "2f5c84c1cc430020005fa834e56880f8e219fa42da0334776f7d6c88f5f6b9d7",
+      "raw_layouts": 1,
+      "slots": [
+        "EMAIL",
+        "ИМЯ",
+        "ОТЧЕСТВО",
+        "ФАМИЛИЯ",
+        "ТЕЛЕФОН"
+      ]
+    },
+    "contacts/reply/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "d10c798fb98f6b3dbf2ec33965a1ac6f528032c52f24d1cb8c896b8de4eef796",
+      "raw_layouts": 1,
+      "slots": [
+        "ТЕЛЕФОН",
+        "EMAIL",
+        "ИМЯ",
+        "ОТЧЕСТВО",
+        "ФАМИЛИЯ"
+      ]
+    },
+    "contacts/reply/table": {
+      "documents": 3,
+      "masked_context_sha256": "707c40192aef6ce4294c7520bb3c9bf3237aa7d6bff926621f675a4d1cd3fbe4",
+      "raw_layouts": 1,
+      "slots": [
+        "EMAIL",
+        "ТЕЛЕФОН",
+        "ФАМИЛИЯ",
+        "ИМЯ",
+        "ОТЧЕСТВО"
+      ]
+    },
+    "corporate/company-register/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "31dd66b32e4e16e4832dc4587c60081ebf51f12ac99afd80a5091ac3f495d3a0",
+      "raw_layouts": 1,
+      "slots": [
+        "ОРГАНИЗАЦИЯ",
+        "ОТРАСЛЬ",
+        "ИНН_ЮЛ",
+        "ОГРН"
+      ]
+    },
+    "corporate/company-register/letter": {
+      "documents": 4,
+      "masked_context_sha256": "dafe8a69e777b16f05661184252cb08a981c7a76026087d23d99c1c920773fb0",
+      "raw_layouts": 1,
+      "slots": [
+        "ОРГАНИЗАЦИЯ",
+        "ОТРАСЛЬ",
+        "ИНН_ЮЛ",
+        "ОГРН"
+      ]
+    },
+    "corporate/company-register/log": {
+      "documents": 3,
+      "masked_context_sha256": "b4538d5943ef1b956abc420677c3955e433bffc8f66eb974a9d02c4292d82089",
+      "raw_layouts": 1,
+      "slots": [
+        "ОГРН",
+        "ИНН_ЮЛ",
+        "ОТРАСЛЬ",
+        "ОРГАНИЗАЦИЯ"
+      ]
+    },
+    "corporate/company-register/prose": {
+      "documents": 3,
+      "masked_context_sha256": "27786187d450b53d5bb7890b0e38a4ea5b0c19a8c0c3a7c70413377c86c7ea29",
+      "raw_layouts": 1,
+      "slots": [
+        "ОРГАНИЗАЦИЯ",
+        "ОТРАСЛЬ",
+        "ИНН_ЮЛ",
+        "ОГРН"
+      ]
+    },
+    "corporate/company-register/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "a11ccab19356204083883be0fca69d4a056509811567a7cbddf6485fda7e2130",
+      "raw_layouts": 1,
+      "slots": [
+        "ОГРН",
+        "ОРГАНИЗАЦИЯ",
+        "ОТРАСЛЬ",
+        "ИНН_ЮЛ"
+      ]
+    },
+    "corporate/company-register/table": {
+      "documents": 3,
+      "masked_context_sha256": "ffc21cf286c0d52efe8428e5019647fc7c4937d3abc6b36f5c824c2b6e47443a",
+      "raw_layouts": 1,
+      "slots": [
+        "ОРГАНИЗАЦИЯ",
+        "ОТРАСЛЬ",
+        "ИНН_ЮЛ",
+        "ОГРН"
+      ]
+    },
+    "corporate/invoice/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "0005caec3b744a51b4ba3fe30e3c2e50fed99c27788c7a513215f4eaf7a7f8a3",
+      "raw_layouts": 1,
+      "slots": [
+        "ОРГАНИЗАЦИЯ",
+        "ИНН_ЮЛ",
+        "ОГРН",
+        "РАСЧЕТНЫЙ_СЧЕТ"
+      ]
+    },
+    "corporate/invoice/letter": {
+      "documents": 4,
+      "masked_context_sha256": "475ebfe924f4d8c742980913d87f008fee5cd835b601760a667507e5ea364973",
+      "raw_layouts": 1,
+      "slots": [
+        "ОРГАНИЗАЦИЯ",
+        "ИНН_ЮЛ",
+        "ОГРН",
+        "РАСЧЕТНЫЙ_СЧЕТ"
+      ]
+    },
+    "corporate/invoice/log": {
+      "documents": 3,
+      "masked_context_sha256": "adfe87b5e2bf99df56cea50facd4c979018ce5518db73ba015a9b44e37980b4d",
+      "raw_layouts": 1,
+      "slots": [
+        "РАСЧЕТНЫЙ_СЧЕТ",
+        "ОГРН",
+        "ИНН_ЮЛ",
+        "ОРГАНИЗАЦИЯ"
+      ]
+    },
+    "corporate/invoice/prose": {
+      "documents": 3,
+      "masked_context_sha256": "88c56b65de4df07db37191387b0eefdd7dc6699de1aecb0ecda30d6f856b8f23",
+      "raw_layouts": 1,
+      "slots": [
+        "ОРГАНИЗАЦИЯ",
+        "ИНН_ЮЛ",
+        "ОГРН",
+        "РАСЧЕТНЫЙ_СЧЕТ"
+      ]
+    },
+    "corporate/invoice/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "ef3b7dc3e8690b03c0b4ee4010a3df9e10c248b54ad441455f5fb6c7de241e6a",
+      "raw_layouts": 1,
+      "slots": [
+        "РАСЧЕТНЫЙ_СЧЕТ",
+        "ОРГАНИЗАЦИЯ",
+        "ИНН_ЮЛ",
+        "ОГРН"
+      ]
+    },
+    "corporate/invoice/table": {
+      "documents": 3,
+      "masked_context_sha256": "16a8f52a4e5b416f9e6f83a03662f31d1e9a12fe692dade8b8086ecfe98617b8",
+      "raw_layouts": 1,
+      "slots": [
+        "ОРГАНИЗАЦИЯ",
+        "ИНН_ЮЛ",
+        "ОГРН",
+        "РАСЧЕТНЫЙ_СЧЕТ"
+      ]
+    },
+    "corporate/supplier-dossier/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "3f68207d2ee39a6f23153af2bdf6d5d40ff027f5bea76ffefe9dc19d350f811a",
+      "raw_layouts": 1,
+      "slots": [
+        "ОРГАНИЗАЦИЯ",
+        "ОТРАСЛЬ",
+        "ИНН_ЮЛ",
+        "ОГРН",
+        "РАСЧЕТНЫЙ_СЧЕТ"
+      ]
+    },
+    "corporate/supplier-dossier/letter": {
+      "documents": 3,
+      "masked_context_sha256": "9fd92806ea48084e18fc6a333130427c77295c2eb04e55f440e0d94504f2ebcc",
+      "raw_layouts": 1,
+      "slots": [
+        "ОРГАНИЗАЦИЯ",
+        "ОТРАСЛЬ",
+        "ИНН_ЮЛ",
+        "ОГРН",
+        "РАСЧЕТНЫЙ_СЧЕТ"
+      ]
+    },
+    "corporate/supplier-dossier/log": {
+      "documents": 3,
+      "masked_context_sha256": "0781141b4169560fd3fa23fa58d9f00bfd1da4253d7c72ce732bcb4b152f115e",
+      "raw_layouts": 1,
+      "slots": [
+        "РАСЧЕТНЫЙ_СЧЕТ",
+        "ОГРН",
+        "ИНН_ЮЛ",
+        "ОТРАСЛЬ",
+        "ОРГАНИЗАЦИЯ"
+      ]
+    },
+    "corporate/supplier-dossier/prose": {
+      "documents": 3,
+      "masked_context_sha256": "c0507671b97dda4909caf397b6f3861dab05eb6a2ed61cd08f91412c069636db",
+      "raw_layouts": 1,
+      "slots": [
+        "ОРГАНИЗАЦИЯ",
+        "ОТРАСЛЬ",
+        "ИНН_ЮЛ",
+        "ОГРН",
+        "РАСЧЕТНЫЙ_СЧЕТ"
+      ]
+    },
+    "corporate/supplier-dossier/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "95dffbf2ecd4aace72180e333ac111fb58aee5ad16c156747cb9c4989d86a7a5",
+      "raw_layouts": 1,
+      "slots": [
+        "РАСЧЕТНЫЙ_СЧЕТ",
+        "ОРГАНИЗАЦИЯ",
+        "ОТРАСЛЬ",
+        "ИНН_ЮЛ",
+        "ОГРН"
+      ]
+    },
+    "corporate/supplier-dossier/table": {
+      "documents": 4,
+      "masked_context_sha256": "374cbdac6668f2451e2a40171575bbb227b1abdac807eb63265f994ac944810e",
+      "raw_layouts": 1,
+      "slots": [
+        "ОРГАНИЗАЦИЯ",
+        "ОТРАСЛЬ",
+        "ИНН_ЮЛ",
+        "ОГРН",
+        "РАСЧЕТНЫЙ_СЧЕТ"
+      ]
+    },
+    "employment/staff-contact/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "8611e9dc34629a5937c2f05592ebe61dd1a5e50a744bbb255ed496598f415f3d",
+      "raw_layouts": 1,
+      "slots": [
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА",
+        "EMAIL",
+        "ТЕЛЕФОН"
+      ]
+    },
+    "employment/staff-contact/letter": {
+      "documents": 3,
+      "masked_context_sha256": "a6c18fd926f09499047ce5ca906807e38986a9a468001ef49c2bc06b61d4aa36",
+      "raw_layouts": 1,
+      "slots": [
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА",
+        "ТЕЛЕФОН",
+        "EMAIL"
+      ]
+    },
+    "employment/staff-contact/log": {
+      "documents": 4,
+      "masked_context_sha256": "2f3c3fe9e1aa029a36760433d5cf791230173c732dc2b70b81aaccbf6cdf2cc8",
+      "raw_layouts": 1,
+      "slots": [
+        "ТЕЛЕФОН",
+        "EMAIL",
+        "ЗАРПЛАТА",
+        "ДОЛЖНОСТЬ"
+      ]
+    },
+    "employment/staff-contact/prose": {
+      "documents": 4,
+      "masked_context_sha256": "3d0e19df16ef4599dd18ed891ea3a2e1a651b67ff830a0d130730d9eea8b84bb",
+      "raw_layouts": 2,
+      "slots": [
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА",
+        "EMAIL",
+        "ТЕЛЕФОН"
+      ]
+    },
+    "employment/staff-contact/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "5e273278b7cc2233b9fb42e9ccfc03c64973b62875a0b3ba6c1fc3a6a5142490",
+      "raw_layouts": 1,
+      "slots": [
+        "EMAIL",
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА",
+        "ТЕЛЕФОН"
+      ]
+    },
+    "employment/staff-contact/table": {
+      "documents": 3,
+      "masked_context_sha256": "c094ae4b0319dd4f3c62e17eca24a6983569ab8c93887e006cf0fd2fcad7859d",
+      "raw_layouts": 1,
+      "slots": [
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА",
+        "EMAIL",
+        "ТЕЛЕФОН"
+      ]
+    },
+    "employment/vacancy/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "50ed5b87493fc5bfd95fa816de39a99e8e5f7af01a2b40dc2902a126283fa3e7",
+      "raw_layouts": 1,
+      "slots": [
+        "ОТРАСЛЬ",
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА"
+      ]
+    },
+    "employment/vacancy/letter": {
+      "documents": 4,
+      "masked_context_sha256": "894c406fc1afdee272246cf9dd9ae5f7f28e0cfd5c0ac59709ce9d0380fa7a67",
+      "raw_layouts": 1,
+      "slots": [
+        "ДОЛЖНОСТЬ",
+        "ОТРАСЛЬ",
+        "ЗАРПЛАТА"
+      ]
+    },
+    "employment/vacancy/log": {
+      "documents": 3,
+      "masked_context_sha256": "5202576d6515161c2ab5c3da911ebbc38e5903e145913aeb2898e4bc2b1a965a",
+      "raw_layouts": 1,
+      "slots": [
+        "ОТРАСЛЬ",
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА"
+      ]
+    },
+    "employment/vacancy/prose": {
+      "documents": 3,
+      "masked_context_sha256": "d76b0e5643b6b63d338b2d253c1ba98cb946accd585acb71aafcad9ab66bc32b",
+      "raw_layouts": 1,
+      "slots": [
+        "ОТРАСЛЬ",
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА"
+      ]
+    },
+    "employment/vacancy/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "773a7298a51752ace245af667545c2dfdf8b9242a801015b9fad0768c249e83e",
+      "raw_layouts": 1,
+      "slots": [
+        "ОТРАСЛЬ",
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА"
+      ]
+    },
+    "employment/vacancy/table": {
+      "documents": 3,
+      "masked_context_sha256": "f0632ce1b7457f4f22084b71697359be235f558a830339a620994fa2d577bb33",
+      "raw_layouts": 1,
+      "slots": [
+        "ЗАРПЛАТА",
+        "ОТРАСЛЬ",
+        "ДОЛЖНОСТЬ"
+      ]
+    },
+    "employment/wage-slip/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "2441d02c22832c74fcbb9447316d193b8db3fe8b1c48c65b3f3a67b743065be3",
+      "raw_layouts": 1,
+      "slots": [
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА",
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "employment/wage-slip/letter": {
+      "documents": 4,
+      "masked_context_sha256": "b8f00e5a5f3fd0b60df837ec59c1ed7cdc7f02292c3d331842efe73fbd22a26b",
+      "raw_layouts": 1,
+      "slots": [
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА",
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "employment/wage-slip/log": {
+      "documents": 3,
+      "masked_context_sha256": "67af3f2e0f4cbf6c7ea9c6ee0e55770601812d1de793f9374d528acc13adf0e3",
+      "raw_layouts": 1,
+      "slots": [
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА",
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "employment/wage-slip/prose": {
+      "documents": 3,
+      "masked_context_sha256": "cc3227ace43c55ebcffaba8e58b9bb9f29535d20ab77df132ba71d81e4046e6d",
+      "raw_layouts": 1,
+      "slots": [
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА",
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "employment/wage-slip/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "a5edd45713fccebcc5c8aa7e9746f19abd66d27095915322072a4677b88b0786",
+      "raw_layouts": 1,
+      "slots": [
+        "ДОЛЖНОСТЬ",
+        "ЗАРПЛАТА",
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "employment/wage-slip/table": {
+      "documents": 3,
+      "masked_context_sha256": "ced070d110944cb0e50e86912e52a269e0f9d86af1b499fb0294f4acfe59c1ef",
+      "raw_layouts": 1,
+      "slots": [
+        "СНИЛС",
+        "ИНН_ФЛ",
+        "ЗАРПЛАТА",
+        "ДОЛЖНОСТЬ"
+      ]
+    },
+    "identity/authority-check/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "e79cb530f07852ba604f333f86dab9382a73fdfcb23d14fd903fea106350256c",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"
+      ]
+    },
+    "identity/authority-check/letter": {
+      "documents": 3,
+      "masked_context_sha256": "2664013cbb7be409d0fc6acda4fa528cdb1236cb1a659ee275678749d735dad7",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"
+      ]
+    },
+    "identity/authority-check/log": {
+      "documents": 3,
+      "masked_context_sha256": "69f96be6cba772a16287e5796f7ab9fe491cc88fe164d14f4d7a768d447c5894",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ",
+        "ПАСПОРТ_КЕМ_ВЫДАН"
+      ]
+    },
+    "identity/authority-check/prose": {
+      "documents": 3,
+      "masked_context_sha256": "604c5eed61bf373dd5277c413db96fb19abc341988ba304cf8dd2495d74be9d0",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"
+      ]
+    },
+    "identity/authority-check/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "20be41bcf7ec74d9daa3d8ae879cbec4ef9912c51a31f4be4018ead540921b64",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ",
+        "ПАСПОРТ_КЕМ_ВЫДАН"
+      ]
+    },
+    "identity/authority-check/table": {
+      "documents": 4,
+      "masked_context_sha256": "3b15de1b64338f217ec6d9b6dc90a09a3a35d7302cb36f08754bb6d78a79cf73",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"
+      ]
+    },
+    "identity/driver-ticket/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "5b0cb87f2593bf210c9e26a953d476f8ed9c8c738ed3fb42725e05fd42f91421",
+      "raw_layouts": 1,
+      "slots": [
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР"
+      ]
+    },
+    "identity/driver-ticket/letter": {
+      "documents": 4,
+      "masked_context_sha256": "bc2be6ba97bd0e05d1cf1504f642837a318d677b2d463893e610255a07cb99f3",
+      "raw_layouts": 1,
+      "slots": [
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР"
+      ]
+    },
+    "identity/driver-ticket/log": {
+      "documents": 3,
+      "masked_context_sha256": "754053d7a12257fe599e1ede27a4a481fd58ad3eeaf1b5361f9b329003e3f823",
+      "raw_layouts": 1,
+      "slots": [
+        "ВУ_НОМЕР",
+        "ВУ_СЕРИЯ"
+      ]
+    },
+    "identity/driver-ticket/prose": {
+      "documents": 3,
+      "masked_context_sha256": "c8efa4a9e47e5db7026db2d817eb14d8bfbb482c7cf3a20a0cc291d00c207c4a",
+      "raw_layouts": 1,
+      "slots": [
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР"
+      ]
+    },
+    "identity/driver-ticket/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "7711ff2c15d5a4906adb5b6c4b9ef7be322ac7b68b7716c09d610ebfc1061409",
+      "raw_layouts": 1,
+      "slots": [
+        "ВУ_НОМЕР",
+        "ВУ_СЕРИЯ"
+      ]
+    },
+    "identity/driver-ticket/table": {
+      "documents": 3,
+      "masked_context_sha256": "9013674553c84338875055d0bb2fc1028967bee20958a9ed3daf46526e44594a",
+      "raw_layouts": 1,
+      "slots": [
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР"
+      ]
+    },
+    "identity/identity-cover/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "855c94c96d7c260edcf845385009abae51c93781d3b5a596daf6ababca2461c5",
+      "raw_layouts": 1,
+      "slots": [
+        "ФАМИЛИЯ",
+        "ИМЯ",
+        "ОТЧЕСТВО",
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР"
+      ]
+    },
+    "identity/identity-cover/letter": {
+      "documents": 4,
+      "masked_context_sha256": "f1600daa56541fd4cd503cd000d199bca222fe4a47f729a9e9d9075a28afa3df",
+      "raw_layouts": 1,
+      "slots": [
+        "ИМЯ",
+        "ОТЧЕСТВО",
+        "ФАМИЛИЯ",
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР"
+      ]
+    },
+    "identity/identity-cover/log": {
+      "documents": 3,
+      "masked_context_sha256": "4509d2a56e34ba6f1b090079763c9da07e84fcc8b3d8ce707ffd60bde2510f83",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_НОМЕР",
+        "ПАСПОРТ_СЕРИЯ",
+        "ОТЧЕСТВО",
+        "ИМЯ",
+        "ФАМИЛИЯ"
+      ]
+    },
+    "identity/identity-cover/prose": {
+      "documents": 3,
+      "masked_context_sha256": "4659829ed7d0a485693f6970993841f6b53b00a433af538156bbdeda66710dc5",
+      "raw_layouts": 1,
+      "slots": [
+        "ФАМИЛИЯ",
+        "ИМЯ",
+        "ОТЧЕСТВО",
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР"
+      ]
+    },
+    "identity/identity-cover/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "d927de849ffe72240618c6fd6a6de0b584b0ee80687212b356f22f1c3d177069",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_НОМЕР",
+        "ФАМИЛИЯ",
+        "ИМЯ",
+        "ОТЧЕСТВО",
+        "ПАСПОРТ_СЕРИЯ"
+      ]
+    },
+    "identity/identity-cover/table": {
+      "documents": 3,
+      "masked_context_sha256": "1be8749fd33a5c49b8309301a514aaee28f5760fb0d153ae0f4b735f125dd40d",
+      "raw_layouts": 1,
+      "slots": [
+        "ИМЯ",
+        "ОТЧЕСТВО",
+        "ФАМИЛИЯ",
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР"
+      ]
+    },
+    "identity/identity-dossier/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "7f1793ee8484f521df9fb638b6109fe3205d96e6c12c17ecde0d5c3e9d7619d4",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР",
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ",
+        "ВУ_НОМЕР",
+        "ВУ_СЕРИЯ"
+      ]
+    },
+    "identity/identity-dossier/letter": {
+      "documents": 3,
+      "masked_context_sha256": "46b138eb570a3841464454c354dd5e91b11d18cf85cb0c81c4a70b2762eb0fed",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР",
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ",
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР"
+      ]
+    },
+    "identity/identity-dossier/log": {
+      "documents": 4,
+      "masked_context_sha256": "15c9aba6b58eeb77b8bf216dbf22b95cb8277f7fe99f1cc4a18e4d6659800310",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР",
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ",
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР"
+      ]
+    },
+    "identity/identity-dossier/prose": {
+      "documents": 3,
+      "masked_context_sha256": "104d9c8c07be98fc95fe11ab83d49fb3812670141c11e748fa8bb8748483339a",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР",
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ",
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР"
+      ]
+    },
+    "identity/identity-dossier/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "e8bb6fa345d660210608dc162863880a526b3d08097373a5498988b19ce4a689",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР",
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ",
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР"
+      ]
+    },
+    "identity/identity-dossier/table": {
+      "documents": 4,
+      "masked_context_sha256": "668e3e01cc2860bbb9ab2d65c0c0b3cdab9c00d9f4474f856580d459d0ad919e",
+      "raw_layouts": 1,
+      "slots": [
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ",
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_НОМЕР",
+        "ПАСПОРТ_СЕРИЯ"
+      ]
+    },
+    "identity/identity-numbers/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "8ec950ff90542510a1e88c8fb8cb41b005c8547f31b25ea48655be84343c0615",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР",
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР"
+      ]
+    },
+    "identity/identity-numbers/letter": {
+      "documents": 3,
+      "masked_context_sha256": "7f04f8510dcf4c497c6d69cefaeb9582d4fc3bd274656cab450428a0e6c5d7a5",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР",
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР"
+      ]
+    },
+    "identity/identity-numbers/log": {
+      "documents": 4,
+      "masked_context_sha256": "83ef4b22cc9f841b871e7739ed40b8d5af842ed54b47fd6b5628f644548b20c7",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР",
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР"
+      ]
+    },
+    "identity/identity-numbers/prose": {
+      "documents": 3,
+      "masked_context_sha256": "d7bf3c3cbfed7ed560147b50c7198f195ac427f8ec65526488e085cc9b54092f",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР",
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР"
+      ]
+    },
+    "identity/identity-numbers/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "8c5e7c9dfb1828ae1924fe574088b91b688fef72854d5cdf5733c736fc483cee",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР",
+        "ВУ_СЕРИЯ",
+        "ВУ_НОМЕР"
+      ]
+    },
+    "identity/identity-numbers/table": {
+      "documents": 4,
+      "masked_context_sha256": "2a6c86c188945367a99714989039406c9c81b6f13b930076d2a259911f06bdf4",
+      "raw_layouts": 1,
+      "slots": [
+        "ВУ_НОМЕР",
+        "ВУ_СЕРИЯ",
+        "ПАСПОРТ_НОМЕР",
+        "ПАСПОРТ_СЕРИЯ"
+      ]
+    },
+    "identity/issuing-office/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "813037e43a893aab6e0cc2444e2206665fc625fb2df24ab56d9b15880a929e1d",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"
+      ]
+    },
+    "identity/issuing-office/letter": {
+      "documents": 3,
+      "masked_context_sha256": "16a9d361b9aa49474a0239ed2e96ee70a733d46e32c7d67f69f4f7f0a7dc259d",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"
+      ]
+    },
+    "identity/issuing-office/log": {
+      "documents": 4,
+      "masked_context_sha256": "980e7f5b3418a420996d6966f1f9a9fb3398f839914481c0af8c56dc7f7b7749",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ",
+        "ПАСПОРТ_КЕМ_ВЫДАН"
+      ]
+    },
+    "identity/issuing-office/prose": {
+      "documents": 4,
+      "masked_context_sha256": "841097fd0e05ed89a1268592d6757d9497c3618fac9e38073f2da9fd5bf27261",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"
+      ]
+    },
+    "identity/issuing-office/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "c3894e938b70440aa697433c99d5d07e548bdd7f1660d5c907cdf80c6a524108",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ",
+        "ПАСПОРТ_КЕМ_ВЫДАН"
+      ]
+    },
+    "identity/issuing-office/table": {
+      "documents": 3,
+      "masked_context_sha256": "edcc0834a10613094c211bbebfeb43a055eb72b62d1a9b7e18a45e847765d1ec",
+      "raw_layouts": 1,
+      "slots": [
+        "ПАСПОРТ_КЕМ_ВЫДАН",
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"
+      ]
+    },
+    "network/device-location/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "8edc434ee53e34ae0a1fe95e2dc5d8dc6563579ee1c3cd4c169c08743cbf357a",
+      "raw_layouts": 1,
+      "slots": [
+        "ГЕОЛОКАЦИЯ",
+        "IP",
+        "MAC",
+        "COOKIE"
+      ]
+    },
+    "network/device-location/letter": {
+      "documents": 4,
+      "masked_context_sha256": "5c84ffc511b40352e2f7534788855bb9a9d701e8bf70acda87e507269812486a",
+      "raw_layouts": 1,
+      "slots": [
+        "ГЕОЛОКАЦИЯ",
+        "IP",
+        "MAC",
+        "COOKIE"
+      ]
+    },
+    "network/device-location/log": {
+      "documents": 3,
+      "masked_context_sha256": "70cf2ff3d83118add63ce5258ea78882a1344b7f11b11dc01b961640f22652c2",
+      "raw_layouts": 1,
+      "slots": [
+        "COOKIE",
+        "MAC",
+        "IP",
+        "ГЕОЛОКАЦИЯ"
+      ]
+    },
+    "network/device-location/prose": {
+      "documents": 3,
+      "masked_context_sha256": "783b3ab47146cf608f9521d7a11abccde729eaa18a7cfda7115b271ee55ce68f",
+      "raw_layouts": 1,
+      "slots": [
+        "ГЕОЛОКАЦИЯ",
+        "IP",
+        "MAC",
+        "COOKIE"
+      ]
+    },
+    "network/device-location/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "edf20e43db5ab2d8e0da50905def653af93517e152e94f51877a2895a2976908",
+      "raw_layouts": 1,
+      "slots": [
+        "COOKIE",
+        "ГЕОЛОКАЦИЯ",
+        "IP",
+        "MAC"
+      ]
+    },
+    "network/device-location/table": {
+      "documents": 3,
+      "masked_context_sha256": "ec0ed4c4029e78b106f7312af2dda564552464a7a84833fcbd89925e10feab76",
+      "raw_layouts": 1,
+      "slots": [
+        "ГЕОЛОКАЦИЯ",
+        "IP",
+        "MAC",
+        "COOKIE"
+      ]
+    },
+    "network/field-unit/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "8b9fb13601083f54e28dde6ec8fc21f33a52026dc19b05aca76b57194b0315c6",
+      "raw_layouts": 1,
+      "slots": [
+        "ГЕОЛОКАЦИЯ",
+        "IP",
+        "MAC",
+        "URL"
+      ]
+    },
+    "network/field-unit/letter": {
+      "documents": 4,
+      "masked_context_sha256": "bd4f808b8287a503349992a66509316c87f350a7b77d5b35880e0fa1c8ac57a2",
+      "raw_layouts": 2,
+      "slots": [
+        "ГЕОЛОКАЦИЯ",
+        "URL",
+        "IP",
+        "MAC"
+      ]
+    },
+    "network/field-unit/log": {
+      "documents": 3,
+      "masked_context_sha256": "f41266aa83960f797c5723521fb67c164a4e25ffdb52cb90751bae4f58e947f7",
+      "raw_layouts": 1,
+      "slots": [
+        "ГЕОЛОКАЦИЯ",
+        "IP",
+        "MAC",
+        "URL"
+      ]
+    },
+    "network/field-unit/prose": {
+      "documents": 3,
+      "masked_context_sha256": "f7eac70cbca6262a28a52807ba074416ef2bb2b3917d6d0a6fd4f5d530d3917c",
+      "raw_layouts": 1,
+      "slots": [
+        "ГЕОЛОКАЦИЯ",
+        "IP",
+        "MAC",
+        "URL"
+      ]
+    },
+    "network/field-unit/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "b7cf3e5ee9581ab89422118d1bf52308653280b1612e981e6936669f2fb85624",
+      "raw_layouts": 1,
+      "slots": [
+        "ГЕОЛОКАЦИЯ",
+        "IP",
+        "MAC",
+        "URL"
+      ]
+    },
+    "network/field-unit/table": {
+      "documents": 3,
+      "masked_context_sha256": "352307473e830037439768fb0b36f5bd420a42c9cda1bb9a8c4744beb75a7f52",
+      "raw_layouts": 1,
+      "slots": [
+        "MAC",
+        "IP",
+        "URL",
+        "ГЕОЛОКАЦИЯ"
+      ]
+    },
+    "network/gateway-audit/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "c6c2b1ab5d69f465c273be41f1a5b4d28b6f0ad3738da4e40d56c0067318fd62",
+      "raw_layouts": 1,
+      "slots": [
+        "IP",
+        "MAC",
+        "ТОКЕН",
+        "COOKIE"
+      ]
+    },
+    "network/gateway-audit/letter": {
+      "documents": 4,
+      "masked_context_sha256": "9fe84478352f30c7098e682cc84948990967f0c428c7e430be9ea735f792a57a",
+      "raw_layouts": 1,
+      "slots": [
+        "IP",
+        "MAC",
+        "ТОКЕН",
+        "COOKIE"
+      ]
+    },
+    "network/gateway-audit/log": {
+      "documents": 3,
+      "masked_context_sha256": "e1c239185d0b8d912c2096279f035e02bca44a9ec914ad48bcbe1a8571b0c309",
+      "raw_layouts": 1,
+      "slots": [
+        "IP",
+        "MAC",
+        "ТОКЕН",
+        "COOKIE"
+      ]
+    },
+    "network/gateway-audit/prose": {
+      "documents": 3,
+      "masked_context_sha256": "b2d7232fefd8273900ab530f831cb8ecde99bdedb056e518023416d9af0a5c80",
+      "raw_layouts": 1,
+      "slots": [
+        "IP",
+        "MAC",
+        "COOKIE",
+        "ТОКЕН"
+      ]
+    },
+    "network/gateway-audit/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "6b414d821f754ea93d7ff70194d78565874e571eae2bd75a5e1a775a70ace01b",
+      "raw_layouts": 1,
+      "slots": [
+        "IP",
+        "MAC",
+        "ТОКЕН",
+        "COOKIE"
+      ]
+    },
+    "network/gateway-audit/table": {
+      "documents": 3,
+      "masked_context_sha256": "2351e52377279046cb0c4ed7d44333915e5ae274f41c4d8b1625f29de9414bc2",
+      "raw_layouts": 1,
+      "slots": [
+        "ТОКЕН",
+        "COOKIE",
+        "MAC",
+        "IP"
+      ]
+    },
+    "payments/international-reference/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "03dd07279e3359eca1c158eb3a5c2b3f914129700fbad8d200a159b3a763e954",
+      "raw_layouts": 1,
+      "slots": [
+        "ЭСП",
+        "IBAN"
+      ]
+    },
+    "payments/international-reference/letter": {
+      "documents": 3,
+      "masked_context_sha256": "96723fe90729e1f2ad64d4a2ccb9474f60acd14a685a31b56cd83745cb31ddf1",
+      "raw_layouts": 1,
+      "slots": [
+        "IBAN",
+        "ЭСП"
+      ]
+    },
+    "payments/international-reference/log": {
+      "documents": 3,
+      "masked_context_sha256": "31bc14b83d861f7caeae9f9ddd1b42ce18dcc6badd9424efe60179227af7b78e",
+      "raw_layouts": 1,
+      "slots": [
+        "ЭСП",
+        "IBAN"
+      ]
+    },
+    "payments/international-reference/prose": {
+      "documents": 4,
+      "masked_context_sha256": "6493c56468c346ea05bc75489bdc33cc3a2ea27bfbc7d7ee144b8063601fe1e1",
+      "raw_layouts": 1,
+      "slots": [
+        "IBAN",
+        "ЭСП"
+      ]
+    },
+    "payments/international-reference/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "43aac61c9c023dbf4d73ea46b9b6f8a439e2867e77bb9e035bdff1869eb3685b",
+      "raw_layouts": 1,
+      "slots": [
+        "IBAN",
+        "ЭСП"
+      ]
+    },
+    "payments/international-reference/table": {
+      "documents": 3,
+      "masked_context_sha256": "26af8c6d7e36ea9885496b0bd84da430e0ff892e17af04e2ce706d318c4a08a2",
+      "raw_layouts": 1,
+      "slots": [
+        "ЭСП",
+        "IBAN"
+      ]
+    },
+    "payments/international-routing/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "cb80e6ea4127ad725fe3782920490f2021beeabf822a7f9bb28866a04ea00a3d",
+      "raw_layouts": 1,
+      "slots": [
+        "SWIFT",
+        "IBAN",
+        "ЭСП"
+      ]
+    },
+    "payments/international-routing/letter": {
+      "documents": 3,
+      "masked_context_sha256": "e0f10fd9677e3d8a16067aa7912519f3d1c0627bf4d4814a3f62361baf5cb577",
+      "raw_layouts": 2,
+      "slots": [
+        "SWIFT",
+        "IBAN",
+        "ЭСП"
+      ]
+    },
+    "payments/international-routing/log": {
+      "documents": 4,
+      "masked_context_sha256": "59926d13fa4a1a8014df15f8516bdfee03b78ee7bfea3431d6f05e8c4ec765ce",
+      "raw_layouts": 1,
+      "slots": [
+        "SWIFT",
+        "IBAN",
+        "ЭСП"
+      ]
+    },
+    "payments/international-routing/prose": {
+      "documents": 3,
+      "masked_context_sha256": "6bee2bdc6e058979e6d2bfdcb152fca7ab74d330c2c163f0005947b247a5e88f",
+      "raw_layouts": 2,
+      "slots": [
+        "SWIFT",
+        "IBAN",
+        "ЭСП"
+      ]
+    },
+    "payments/international-routing/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "75c09a99a33f7b9d42ce99b68decef5f83baae0a6c2a077342298b16a9714d59",
+      "raw_layouts": 1,
+      "slots": [
+        "SWIFT",
+        "IBAN",
+        "ЭСП"
+      ]
+    },
+    "payments/international-routing/table": {
+      "documents": 4,
+      "masked_context_sha256": "d1c1d55651a44be5e61004b44f59351b5964c9d34822d80a446036337b193d50",
+      "raw_layouts": 1,
+      "slots": [
+        "ЭСП",
+        "IBAN",
+        "SWIFT"
+      ]
+    },
+    "payments/personal-payment/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "6143b68b489eed5999e4ce05e89eb94f1b18954d6afde3f879d3da41aaf7963c",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "IBAN",
+        "ЭСП"
+      ]
+    },
+    "payments/personal-payment/letter": {
+      "documents": 3,
+      "masked_context_sha256": "a7bc91ca612d3108fc9a7ed4cfa079fb8837f980729e349c3d0b1fe41a64afc8",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "IBAN",
+        "ЭСП"
+      ]
+    },
+    "payments/personal-payment/log": {
+      "documents": 4,
+      "masked_context_sha256": "3fbda3322858b2a014a4601eb7494b3036bf70dd0853ffd7efc0ffe4b589dae7",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "IBAN",
+        "ЭСП"
+      ]
+    },
+    "payments/personal-payment/prose": {
+      "documents": 3,
+      "masked_context_sha256": "81a7e1855b03dea9f422630df5bb658886a835b4290de569c1416c88ab5f217a",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "IBAN",
+        "ЭСП"
+      ]
+    },
+    "payments/personal-payment/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "1221aee6b3e2b4272060a005f3b535257c66a3d4a015511e05d0e3931849466f",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "IBAN",
+        "ЭСП"
+      ]
+    },
+    "payments/personal-payment/table": {
+      "documents": 4,
+      "masked_context_sha256": "a66e76b435e628f43b69c309ad2b0b37288d08be6ad79e25c6faef506eae6484",
+      "raw_layouts": 1,
+      "slots": [
+        "ЭСП",
+        "IBAN",
+        "СЧЕТ"
+      ]
+    },
+    "payments/three-accounts/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "b5044a2df94badb1f79c22b1aef0f8a0b628c077831bf6db8393d798a93abedf",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "РАСЧЕТНЫЙ_СЧЕТ",
+        "КОРР_СЧЕТ"
+      ]
+    },
+    "payments/three-accounts/letter": {
+      "documents": 3,
+      "masked_context_sha256": "6c8d65026da1f3f4e8d1bbd4483cd658da25835e492bd86629cc0614f6852c5f",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "РАСЧЕТНЫЙ_СЧЕТ",
+        "КОРР_СЧЕТ"
+      ]
+    },
+    "payments/three-accounts/log": {
+      "documents": 4,
+      "masked_context_sha256": "ab639c991007ab13c01a9d4fc45d53859077c0e862102527aaf226823666939b",
+      "raw_layouts": 1,
+      "slots": [
+        "КОРР_СЧЕТ",
+        "РАСЧЕТНЫЙ_СЧЕТ",
+        "СЧЕТ"
+      ]
+    },
+    "payments/three-accounts/prose": {
+      "documents": 4,
+      "masked_context_sha256": "4f04b0749cb99edddcc99e2aac58197ddd03d547dbadfe9fe95538cd3c84e6b2",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "КОРР_СЧЕТ",
+        "РАСЧЕТНЫЙ_СЧЕТ"
+      ]
+    },
+    "payments/three-accounts/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "620cc3744681812b7a299cffcc5279083ec19b67467067e4feb2744ca16d849d",
+      "raw_layouts": 1,
+      "slots": [
+        "КОРР_СЧЕТ",
+        "СЧЕТ",
+        "РАСЧЕТНЫЙ_СЧЕТ"
+      ]
+    },
+    "payments/three-accounts/table": {
+      "documents": 3,
+      "masked_context_sha256": "227a62caaab03e42a46a12a17f7f0cc40cad6f50404cb8fe194198c440f65117",
+      "raw_layouts": 1,
+      "slots": [
+        "СЧЕТ",
+        "КОРР_СЧЕТ",
+        "РАСЧЕТНЫЙ_СЧЕТ"
+      ]
+    },
+    "personal/birth-declaration/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "7f94ce267b510f0a5d6cd902a81d6a420124c5cd73441134b3535da82a4c435d",
+      "raw_layouts": 1,
+      "slots": [
+        "МЕСТО_РОЖДЕНИЯ",
+        "ДАТА_РОЖДЕНИЯ",
+        "СТРАНА"
+      ]
+    },
+    "personal/birth-declaration/letter": {
+      "documents": 4,
+      "masked_context_sha256": "28f3ee369b57115aa2ea54d99185c34161210bfdd0aef335f59e49d3745da1b0",
+      "raw_layouts": 1,
+      "slots": [
+        "МЕСТО_РОЖДЕНИЯ",
+        "ДАТА_РОЖДЕНИЯ",
+        "СТРАНА"
+      ]
+    },
+    "personal/birth-declaration/log": {
+      "documents": 3,
+      "masked_context_sha256": "23c683f3fdd1dcb352b5d8d66ce9aa415b7d764da4b5434731bc6bf25207f914",
+      "raw_layouts": 1,
+      "slots": [
+        "СТРАНА",
+        "МЕСТО_РОЖДЕНИЯ",
+        "ДАТА_РОЖДЕНИЯ"
+      ]
+    },
+    "personal/birth-declaration/prose": {
+      "documents": 3,
+      "masked_context_sha256": "38cddaf087585cdcce10849d3de84ac0243be34c8addcdcd60deb87489a11aa5",
+      "raw_layouts": 1,
+      "slots": [
+        "СТРАНА",
+        "МЕСТО_РОЖДЕНИЯ",
+        "ДАТА_РОЖДЕНИЯ"
+      ]
+    },
+    "personal/birth-declaration/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "f8268c9eb956af6a948cd55d22f3fa3f2b823d26b6e499fe4e012a2887a2da93",
+      "raw_layouts": 1,
+      "slots": [
+        "МЕСТО_РОЖДЕНИЯ",
+        "ДАТА_РОЖДЕНИЯ",
+        "СТРАНА"
+      ]
+    },
+    "personal/birth-declaration/table": {
+      "documents": 3,
+      "masked_context_sha256": "adfab3379c2bfac6087df4b2020b5c419fb5ba7c7656d0f96a696b8d9ba59e02",
+      "raw_layouts": 1,
+      "slots": [
+        "СТРАНА",
+        "ДАТА_РОЖДЕНИЯ",
+        "МЕСТО_РОЖДЕНИЯ"
+      ]
+    },
+    "personal/birth-record/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "c795845bfd2989593b20a14904ff8bc4847a30685f50511435ba38803e616c83",
+      "raw_layouts": 1,
+      "slots": [
+        "МЕСТО_РОЖДЕНИЯ",
+        "ДАТА_РОЖДЕНИЯ",
+        "СТРАНА"
+      ]
+    },
+    "personal/birth-record/letter": {
+      "documents": 3,
+      "masked_context_sha256": "ef92714310fd29a02b086b0c873a9db8d207edf6f6aa50f8123ed0284e7da303",
+      "raw_layouts": 1,
+      "slots": [
+        "СТРАНА",
+        "ДАТА_РОЖДЕНИЯ",
+        "МЕСТО_РОЖДЕНИЯ"
+      ]
+    },
+    "personal/birth-record/log": {
+      "documents": 3,
+      "masked_context_sha256": "b94145705a40f1c3fe375b7060af4fad3664b58a0222176b35c00f289a308d5c",
+      "raw_layouts": 1,
+      "slots": [
+        "СТРАНА",
+        "ДАТА_РОЖДЕНИЯ",
+        "МЕСТО_РОЖДЕНИЯ"
+      ]
+    },
+    "personal/birth-record/prose": {
+      "documents": 4,
+      "masked_context_sha256": "a8c4cddea860ed7ea8a2d5e7f5867ac453167f937d05653c954889233342be55",
+      "raw_layouts": 1,
+      "slots": [
+        "СТРАНА",
+        "ДАТА_РОЖДЕНИЯ",
+        "МЕСТО_РОЖДЕНИЯ"
+      ]
+    },
+    "personal/birth-record/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "4e8a8de98a0675e6bf06654a05192340e8222ad1dab1507c6fdfe4a42f4eacf1",
+      "raw_layouts": 1,
+      "slots": [
+        "СТРАНА",
+        "ДАТА_РОЖДЕНИЯ",
+        "МЕСТО_РОЖДЕНИЯ"
+      ]
+    },
+    "personal/birth-record/table": {
+      "documents": 3,
+      "masked_context_sha256": "75738d4dbe538e6befe3c0268734f8ff0d6b85de636f65538f7a453f4a7033f9",
+      "raw_layouts": 1,
+      "slots": [
+        "СТРАНА",
+        "ДАТА_РОЖДЕНИЯ",
+        "МЕСТО_РОЖДЕНИЯ"
+      ]
+    },
+    "personal/person-tax-insurance/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "ac6bcbe98fff069b72913c5a0ec8ebd7995619c5886ed9a2721254baf10b793c",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "personal/person-tax-insurance/letter": {
+      "documents": 4,
+      "masked_context_sha256": "6c6929579cb8348e5065a99e48f0f655cbb82f19b85e0adbd4c0fbeebae5d93c",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "personal/person-tax-insurance/log": {
+      "documents": 3,
+      "masked_context_sha256": "ee2856bdc5d077e0a60d8d3938ca70da1f8bf272f1cfb18961a08dbacb47b147",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "personal/person-tax-insurance/prose": {
+      "documents": 3,
+      "masked_context_sha256": "5d5e231bd6cfdda7836953ace4dbaf4ce1005f1ccc2ffadd4626d685dbdbb2ad",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "personal/person-tax-insurance/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "1ae57de826ed6f0218dafe11ac8cf9d362edc65a487578f760cc1aa111daf061",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "personal/person-tax-insurance/table": {
+      "documents": 3,
+      "masked_context_sha256": "6fc4909e0500676e33f539162ed54ef0e20acccd7d01a9133e201dc21c39fb3a",
+      "raw_layouts": 1,
+      "slots": [
+        "СНИЛС",
+        "ИНН_ФЛ"
+      ]
+    },
+    "personal/personal-file/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "e72945a99cc63257f046be1dfe323f769f021cc30516265ea04b88a9854dd40d",
+      "raw_layouts": 1,
+      "slots": [
+        "ИМЯ",
+        "ОТЧЕСТВО",
+        "ФАМИЛИЯ",
+        "МЕСТО_РОЖДЕНИЯ",
+        "ДАТА_РОЖДЕНИЯ"
+      ]
+    },
+    "personal/personal-file/letter": {
+      "documents": 3,
+      "masked_context_sha256": "30ebcceedbf68a6a2a78c570e851bad89dc4a106a15e2121c1a0a14c449a4e5c",
+      "raw_layouts": 1,
+      "slots": [
+        "ИМЯ",
+        "ОТЧЕСТВО",
+        "ФАМИЛИЯ",
+        "ДАТА_РОЖДЕНИЯ",
+        "МЕСТО_РОЖДЕНИЯ"
+      ]
+    },
+    "personal/personal-file/log": {
+      "documents": 3,
+      "masked_context_sha256": "6890caf2ae41e896bc9eed61ca4c2d32c1e9357b361a90c15fd43bc7793780e1",
+      "raw_layouts": 1,
+      "slots": [
+        "ДАТА_РОЖДЕНИЯ",
+        "МЕСТО_РОЖДЕНИЯ",
+        "ФАМИЛИЯ",
+        "ОТЧЕСТВО",
+        "ИМЯ"
+      ]
+    },
+    "personal/personal-file/prose": {
+      "documents": 3,
+      "masked_context_sha256": "1fbc0f1767e168d0da06059e45f8038e067daf632a04ab61b9b2aa76dbf0e058",
+      "raw_layouts": 1,
+      "slots": [
+        "ФАМИЛИЯ",
+        "ИМЯ",
+        "ОТЧЕСТВО",
+        "ДАТА_РОЖДЕНИЯ",
+        "МЕСТО_РОЖДЕНИЯ"
+      ]
+    },
+    "personal/personal-file/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "a01707c2660b9b3593842dba67d18a8598131525a021296916b3d4e69c5f394a",
+      "raw_layouts": 1,
+      "slots": [
+        "МЕСТО_РОЖДЕНИЯ",
+        "ФАМИЛИЯ",
+        "ИМЯ",
+        "ОТЧЕСТВО",
+        "ДАТА_РОЖДЕНИЯ"
+      ]
+    },
+    "personal/personal-file/table": {
+      "documents": 4,
+      "masked_context_sha256": "a832823d118b11c95be4fcab88b6429e324f014b3ca8dfbfc3723e6141788b3e",
+      "raw_layouts": 1,
+      "slots": [
+        "ИМЯ",
+        "ОТЧЕСТВО",
+        "ФАМИЛИЯ",
+        "ДАТА_РОЖДЕНИЯ",
+        "МЕСТО_РОЖДЕНИЯ"
+      ]
+    },
+    "personal/registry-identifiers/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "4ca4c8143f9fac8719ec7cb20a630a8b42fa8e2035dc5873c15d1100d7c75386",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "personal/registry-identifiers/letter": {
+      "documents": 3,
+      "masked_context_sha256": "a57bb516eb73cdd691483884f1b10d93b45b5b92657a82f220517cf22a061313",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "personal/registry-identifiers/log": {
+      "documents": 3,
+      "masked_context_sha256": "c1a31ffd93a6266cbec72963eb441f0285d712a251a4f344565530b5b786fd45",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "personal/registry-identifiers/prose": {
+      "documents": 4,
+      "masked_context_sha256": "132a02c12865dc3b5b94722233bface4cd4d23c4f95f2fd1c17ae5f504b3a4d2",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "personal/registry-identifiers/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "81b2f7d3a8214fea850c2f7cea57826617e4563e965f227f44f2ba9e8e0f37b1",
+      "raw_layouts": 1,
+      "slots": [
+        "ИНН_ФЛ",
+        "СНИЛС"
+      ]
+    },
+    "personal/registry-identifiers/table": {
+      "documents": 3,
+      "masked_context_sha256": "2515e370ba09b5dc3624f850f23ea712357196c1d46c1cea37b0e78402d9ead1",
+      "raw_layouts": 1,
+      "slots": [
+        "СНИЛС",
+        "ИНН_ФЛ"
+      ]
+    },
+    "vehicle/garage/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "289f66b0b4479513f90f70cae62b9e3901dbbd22830fde8761ef5f83c9cd83dc",
+      "raw_layouts": 1,
+      "slots": [
+        "ПТС",
+        "ГОСНОМЕР",
+        "VIN",
+        "ОСАГО"
+      ]
+    },
+    "vehicle/garage/letter": {
+      "documents": 3,
+      "masked_context_sha256": "39b95ec07acdb1aafd508f14975f71933d6f34ac40e3272b8b1dc7f6fb41cb34",
+      "raw_layouts": 1,
+      "slots": [
+        "ГОСНОМЕР",
+        "VIN",
+        "ПТС",
+        "ОСАГО"
+      ]
+    },
+    "vehicle/garage/log": {
+      "documents": 3,
+      "masked_context_sha256": "abb9c1bb41c253ca605961703f437abaa6d1e9ead1485a58273f7fd529aa519c",
+      "raw_layouts": 1,
+      "slots": [
+        "ОСАГО",
+        "ПТС",
+        "ГОСНОМЕР",
+        "VIN"
+      ]
+    },
+    "vehicle/garage/prose": {
+      "documents": 3,
+      "masked_context_sha256": "724be563fe425bcee0d3dc5953743bc43eba16010718b3aefc6324b12756c78e",
+      "raw_layouts": 1,
+      "slots": [
+        "VIN",
+        "ГОСНОМЕР",
+        "ПТС",
+        "ОСАГО"
+      ]
+    },
+    "vehicle/garage/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "9ce4365af72e71f4fdb36d5928e41d3d54632dd7abc4725d979dd8e3fc589580",
+      "raw_layouts": 1,
+      "slots": [
+        "ОСАГО",
+        "ГОСНОМЕР",
+        "VIN",
+        "ПТС"
+      ]
+    },
+    "vehicle/garage/table": {
+      "documents": 4,
+      "masked_context_sha256": "52b5b01a4316f0cfbf60b349f04b391d1b2e1246f3e78837b523a088b96b9081",
+      "raw_layouts": 1,
+      "slots": [
+        "ПТС",
+        "ГОСНОМЕР",
+        "VIN",
+        "ОСАГО"
+      ]
+    },
+    "vehicle/insurance-copy/dialogue": {
+      "documents": 3,
+      "masked_context_sha256": "dc45300fd7eda7d500ed2070c4565e28c42ae89edabe10f4226096cbd939679d",
+      "raw_layouts": 1,
+      "slots": [
+        "ОСАГО",
+        "ПТС",
+        "VIN",
+        "ГОСНОМЕР"
+      ]
+    },
+    "vehicle/insurance-copy/letter": {
+      "documents": 3,
+      "masked_context_sha256": "c6d7cbc7eb8f11b0967a2b9ef75dcbfcf8be041021d5e918b6749a884f69a643",
+      "raw_layouts": 1,
+      "slots": [
+        "ОСАГО",
+        "VIN",
+        "ГОСНОМЕР",
+        "ПТС"
+      ]
+    },
+    "vehicle/insurance-copy/log": {
+      "documents": 3,
+      "masked_context_sha256": "2e2b495cd709f34840b3d655c3f2bdd7ead3298ca488a10026cdfe3eb561a9d7",
+      "raw_layouts": 1,
+      "slots": [
+        "ГОСНОМЕР",
+        "VIN",
+        "ПТС",
+        "ОСАГО"
+      ]
+    },
+    "vehicle/insurance-copy/prose": {
+      "documents": 3,
+      "masked_context_sha256": "59b9265cfea7f2b7c67a6705aff088f04a6b7ef1fb8ae80bd059bfc0dd3bbf28",
+      "raw_layouts": 1,
+      "slots": [
+        "ОСАГО",
+        "VIN",
+        "ГОСНОМЕР",
+        "ПТС"
+      ]
+    },
+    "vehicle/insurance-copy/short-form": {
+      "documents": 4,
+      "masked_context_sha256": "a44e7c030547424bd74050c4ed5b872311890d202ae02ed9ff68f4980ca435f6",
+      "raw_layouts": 1,
+      "slots": [
+        "ПТС",
+        "ОСАГО",
+        "VIN",
+        "ГОСНОМЕР"
+      ]
+    },
+    "vehicle/insurance-copy/table": {
+      "documents": 4,
+      "masked_context_sha256": "c7073ea64762b0cc0c0fdc81309f6636ace3ba5fa0debdc1a88241ef250119c4",
+      "raw_layouts": 1,
+      "slots": [
+        "ОСАГО",
+        "VIN",
+        "ГОСНОМЕР",
+        "ПТС"
+      ]
+    },
+    "vehicle/vehicle-registration/dialogue": {
+      "documents": 4,
+      "masked_context_sha256": "b60d01052591705bfd25c9f02bab9a46766f4beadf7a22302796d7dab4fd91df",
+      "raw_layouts": 1,
+      "slots": [
+        "ГОСНОМЕР",
+        "VIN",
+        "ПТС",
+        "ОСАГО"
+      ]
+    },
+    "vehicle/vehicle-registration/letter": {
+      "documents": 3,
+      "masked_context_sha256": "88e606902201eefebb0854ac8d912c028fc8dbe645d0fd06916f626e0d3dd728",
+      "raw_layouts": 1,
+      "slots": [
+        "VIN",
+        "ГОСНОМЕР",
+        "ПТС",
+        "ОСАГО"
+      ]
+    },
+    "vehicle/vehicle-registration/log": {
+      "documents": 3,
+      "masked_context_sha256": "d8e4dedda4b95d1ac35c41f8d2a771fbb8b9f7f40a961625bcaf88f11d52867e",
+      "raw_layouts": 1,
+      "slots": [
+        "VIN",
+        "ГОСНОМЕР",
+        "ПТС",
+        "ОСАГО"
+      ]
+    },
+    "vehicle/vehicle-registration/prose": {
+      "documents": 4,
+      "masked_context_sha256": "11c74491445e8eb9c0d03fd6722fab799a83e6fe06ec6e9b5d6be99823278370",
+      "raw_layouts": 1,
+      "slots": [
+        "ГОСНОМЕР",
+        "VIN",
+        "ПТС",
+        "ОСАГО"
+      ]
+    },
+    "vehicle/vehicle-registration/short-form": {
+      "documents": 3,
+      "masked_context_sha256": "02897e715875b6fb9f8da24687f773afe1f9bbc8f6a73e0f17ef70309e75b0b5",
+      "raw_layouts": 1,
+      "slots": [
+        "ГОСНОМЕР",
+        "VIN",
+        "ПТС",
+        "ОСАГО"
+      ]
+    },
+    "vehicle/vehicle-registration/table": {
+      "documents": 3,
+      "masked_context_sha256": "677ec038cf137c81a16753e81c5e0cfa2927a47a48b701121c517dff306338c0",
+      "raw_layouts": 1,
+      "slots": [
+        "ОСАГО",
+        "ПТС",
+        "VIN",
+        "ГОСНОМЕР"
+      ]
+    }
+  },
+  "country_docs_with_negative_lat_lon": [
+    "diverse-2-location-finder-20",
+    "diverse-2-location-finder-21",
+    "diverse-2-location-finder-22",
+    "diverse-2-location-finder-23",
+    "diverse-2-location-finder-24",
+    "diverse-2-location-finder-25",
+    "diverse-2-location-finder-26",
+    "diverse-2-location-finder-27",
+    "diverse-2-location-finder-28",
+    "diverse-2-location-finder-29",
+    "diverse-2-location-finder-30",
+    "diverse-2-location-finder-31",
+    "diverse-2-location-finder-32",
+    "diverse-2-location-finder-33",
+    "diverse-2-location-finder-34",
+    "diverse-2-location-finder-35",
+    "diverse-2-location-finder-36",
+    "diverse-2-location-finder-37",
+    "diverse-2-location-finder-38",
+    "diverse-2-location-finder-39"
+  ],
+  "distinct_compact": 3060,
+  "documents": 840,
+  "slots": 3060,
+  "templates": 252
+}

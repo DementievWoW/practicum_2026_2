@@ -1,0 +1,113 @@
+{
+  "agreement_f1": 0.9497206703910615,
+  "coverage": {
+    "references": [
+      {
+        "name": "external/input/text_input.jsonl",
+        "sha256": "9b02d34b35d4bef84fe0c24552e49277601dc1f820453b9e4556a66cb72086b1"
+      },
+      {
+        "name": "external2/input/text_input.jsonl",
+        "sha256": "4327847406edf822af15fbb8c2bf9c544965aff01881896f38c2b5b12cd2547e"
+      },
+      {
+        "name": "ml_scraber/c200/train.jsonl",
+        "sha256": "4142836cb3db509e06a98f04153fed2b0df15611205652a63aedfdbd67b3e43c"
+      },
+      {
+        "name": "ml_scraber/cpu90-15/cross.jsonl",
+        "sha256": "34c71c01c5a28e203a5195efa71d62816a6b3c562e074bed830b65f64ebde421"
+      },
+      {
+        "name": "ml_scraber/cpu90-16/unseen.jsonl",
+        "sha256": "9a91b51a9ead2d6ba6e5241ea63effcc247e05711582fa371ea3444d87e717c0"
+      },
+      {
+        "name": "ml_scraber/cpu90-20/reviewed.jsonl",
+        "sha256": "c452ab05437942334f86aa454b210faacbf20f7eb79e840dd918ae7f74c2b21c"
+      },
+      {
+        "name": "ml_scraber/cpu90-22/rewrite.jsonl",
+        "sha256": "5a4c0356f9905d0194f066ebf15503ec3f1d4b1ae832c6a49a2558b7ae736660"
+      }
+    ],
+    "sources": {
+      "alrosait": {
+        "distinct_new": 4500,
+        "total": 4500
+      },
+      "rmr": {
+        "distinct_new": 17097,
+        "duplicate": 40,
+        "total": 17137
+      },
+      "scanpatch": {
+        "distinct_new": 4779,
+        "duplicate": 7,
+        "total": 4786
+      },
+      "scanpatch_test": {
+        "distinct_new": 531,
+        "seen": 1,
+        "total": 532
+      }
+    },
+    "total_distinct_new": 26907
+  },
+  "pinned_files": {
+    "alrosait": [
+      "alrosait/pii-synthetic-ru",
+      "f4ca8b47473e6130fb9ff5b84e41a2844644c9fd",
+      "synthetic_pii.jsonl",
+      "205a6fad30babb1e4a0f58f40cd93139f6ed6929dc7d483a6d51e1b3c3323016"
+    ],
+    "rmr": [
+      "redmadrobot-rnd/pii_train",
+      "1a74b9f108bf8c4a5f06c00243ad3bc5c01d6aa5",
+      "train.csv",
+      "612586403223c0a1d8f23281b8f299e20c53287ceafeca4cb33e15937853f6c6"
+    ],
+    "scanpatch": [
+      "scanpatch/pii-ner-corpus-synthetic-controlled",
+      "6af0587dde068d90d8a1080285159c374b46a09b",
+      "data/train-00000-of-00001.parquet",
+      "8e742bf0d39d4db7f2eb1f6c6b6cf9480536769ab31bcfbc6cd986fd1a3be37e"
+    ],
+    "scanpatch_test": [
+      "scanpatch/pii-ner-corpus-synthetic-controlled",
+      "6af0587dde068d90d8a1080285159c374b46a09b",
+      "data/test-00000-of-00001.parquet",
+      "5d44f419692282285ae811bd54b69e57bb44121e31f3628408e203f9416371ba"
+    ]
+  },
+  "sources": {
+    "alrosait": {
+      "annotations": 393,
+      "consensus": 49,
+      "disputed": 11,
+      "documents": 60,
+      "shared": 185
+    },
+    "rmr": {
+      "annotations": 239,
+      "consensus": 57,
+      "disputed": 3,
+      "documents": 60,
+      "shared": 114
+    },
+    "scanpatch": {
+      "annotations": 263,
+      "consensus": 53,
+      "disputed": 7,
+      "documents": 60,
+      "shared": 126
+    }
+  },
+  "total": {
+    "annotations": 895,
+    "consensus": 159,
+    "disputed": 21,
+    "documents": 180,
+    "shared": 425
+  }
+}

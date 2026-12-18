@@ -1,0 +1,84 @@
+{"id": "transfer-registration-00", "text_sha256": "c6f361dbab6f8e51d1dfb046be49e93b920c7985eec8058ab8532b7a8bbd6512", "entities": [{"start": 26, "end": 36, "type": "ДАТА_РОЖДЕНИЯ"}, {"start": 62, "end": 76, "type": "МЕСТО_РОЖДЕНИЯ"}, {"start": 96, "end": 120, "type": "ПАСПОРТ_КЕМ_ВЫДАН"}, {"start": 140, "end": 147, "type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"}]}
+{"id": "transfer-session-00", "text_sha256": "fb7377125ffbd7aa757b275245d5ba8047dd8f3172678fe92c68e35b60b9d38a", "entities": [{"start": 40, "end": 54, "type": "ЛОГИН"}, {"start": 91, "end": 104, "type": "ПАРОЛЬ"}, {"start": 112, "end": 149, "type": "ТОКЕН"}, {"start": 158, "end": 181, "type": "COOKIE"}]}
+{"id": "transfer-delivery-00", "text_sha256": "78d3884a90969a450101200e0328be413479420968958ef412bd5c606be6241b", "entities": [{"start": 32, "end": 38, "type": "ИНДЕКС"}, {"start": 71, "end": 83, "type": "ГОРОД"}, {"start": 116, "end": 133, "type": "УЛИЦА"}, {"start": 166, "end": 187, "type": "ДОМ_КВАРТИРА"}, {"start": 220, "end": 222, "type": "СТРАНА"}, {"start": 255, "end": 268, "type": "МЕСТОПОЛОЖЕНИЕ"}]}
+{"id": "transfer-bank-00", "text_sha256": "d24ab3dde1b22397e6ad90f55cfc8e38291bc980254e9550723ad2ec9ae612ad", "entities": [{"start": 11, "end": 33, "type": "БАНК"}, {"start": 41, "end": 52, "type": "SWIFT"}, {"start": 57, "end": 66, "type": "БИК"}, {"start": 89, "end": 109, "type": "КОРР_СЧЕТ"}]}
+{"id": "transfer-payee-00", "text_sha256": "8fc6e40bb92d94415154fda6cb1d5eba9ca4874ac92c34c9cd00ff533a084169", "entities": [{"start": 40, "end": 60, "type": "СЧЕТ"}, {"start": 90, "end": 110, "type": "РАСЧЕТНЫЙ_СЧЕТ"}, {"start": 122, "end": 136, "type": "ЭСП"}, {"start": 157, "end": 179, "type": "IBAN"}]}
+{"id": "transfer-payment-card-00", "text_sha256": "1d22277881165ad7a71592d6dc7915032011649cb67db1ea07cc57eaed22b193", "entities": [{"start": 34, "end": 39, "type": "КАРТА_СРОК"}, {"start": 53, "end": 69, "type": "КАРТА_PAN"}, {"start": 92, "end": 95, "type": "КАРТА_CVV"}, {"start": 107, "end": 111, "type": "КАРТА_PIN"}]}
+{"id": "transfer-garage-00", "text_sha256": "5082c79793537319bfaf143da797b0a372118e1634733a880a01c9382c3e1eb8", "entities": [{"start": 35, "end": 45, "type": "ГОСНОМЕР"}, {"start": 51, "end": 68, "type": "VIN"}, {"start": 75, "end": 90, "type": "ПТС"}, {"start": 99, "end": 113, "type": "ОСАГО"}]}
+{"id": "transfer-document-ids-00", "text_sha256": "3e4f98a10803e733ddd334886aa61ac1df9af66fd56a738218e5a9cd28117a1f", "entities": [{"start": 7, "end": 21, "type": "СНИЛС"}, {"start": 43, "end": 48, "type": "ПАСПОРТ_СЕРИЯ"}, {"start": 58, "end": 64, "type": "ПАСПОРТ_НОМЕР"}, {"start": 89, "end": 94, "type": "ВУ_СЕРИЯ"}, {"start": 104, "end": 110, "type": "ВУ_НОМЕР"}]}
+{"id": "transfer-organization-00", "text_sha256": "0458e86b9c018610e88c9930719c2a75002d6c1e1209ac72fa80f61fc9a69f36", "entities": [{"start": 14, "end": 35, "type": "ОРГАНИЗАЦИЯ"}, {"start": 45, "end": 68, "type": "ОТРАСЛЬ"}, {"start": 75, "end": 88, "type": "ОГРН"}, {"start": 104, "end": 114, "type": "ИНН_ЮЛ"}]}
+{"id": "transfer-employment-00", "text_sha256": "8674488ef0cfd48bd3f5672749eda4bd705e8ea10b8a6ecf56d3a8b70b25ccc2", "entities": [{"start": 36, "end": 44, "type": "ДОЛЖНОСТЬ"}, {"start": 66, "end": 85, "type": "ЗАРПЛАТА"}, {"start": 112, "end": 124, "type": "ИНН_ФЛ"}]}
+{"id": "transfer-telemetry-00", "text_sha256": "5bc8e00e051487975b14a0e187522fd1dfa8e529e4b547b7a4340abdc5f15882", "entities": [{"start": 25, "end": 47, "type": "ГЕОЛОКАЦИЯ"}, {"start": 60, "end": 77, "type": "MAC"}, {"start": 90, "end": 102, "type": "IP"}, {"start": 111, "end": 149, "type": "URL"}]}
+{"id": "transfer-signature-01", "text_sha256": "3e11f277c26c66802a4380ba4a4658943986eca622544167536458369dfdcfc2", "entities": [{"start": 25, "end": 37, "type": "ФАМИЛИЯ"}, {"start": 38, "end": 45, "type": "ИМЯ"}, {"start": 46, "end": 57, "type": "ОТЧЕСТВО"}, {"start": 64, "end": 81, "type": "ТЕЛЕФОН"}, {"start": 92, "end": 122, "type": "EMAIL"}]}
+{"id": "transfer-signature-negative-00", "text_sha256": "f99499623c0b7fd09cb0d5febe7e046518b884c77c73991a250339f1f4b57344", "entities": []}
+{"id": "transfer-signature-negative-01", "text_sha256": "34cf64fda779486229da5e032ffa032b274592a88aa8e5d846994f4895b509fa", "entities": []}
+{"id": "transfer-signature-negative-02", "text_sha256": "bbb683e98b929444ec5c3c2533ec5054c23ac7799f64bf2bebe6d82736c69798", "entities": []}
+{"id": "transfer-signature-negative-03", "text_sha256": "301b938a34ea098fb2909ed5350f7e7594072b2cf06d4ef30db2e6131727e789", "entities": []}
+{"id": "transfer-signature-negative-04", "text_sha256": "e5724c02fe056e776f4a777b08deeb44343bc6dd89073d0c1a9338bb740d2052", "entities": []}
+{"id": "transfer-signature-negative-05", "text_sha256": "4d3e520633b8c27c727c8b9195a028460400f0b6638d5fd6bd2aa94630b5526f", "entities": []}
+{"id": "transfer-registration-negative-00", "text_sha256": "d11f23ab523ad081298cf1c2a4f2b1dbba24fdd08914b2f645ee0575edbac7c9", "entities": []}
+{"id": "transfer-registration-negative-01", "text_sha256": "c8f9ed84868935408f15b4c2ca2fa00f4d1c3ba96f47b2a6fd394c711182d3bc", "entities": []}
+{"id": "transfer-registration-negative-02", "text_sha256": "5a1dc9dba17491cae3ff758ff00dc600c2f27b18fff5ea5c9a2aaff7152ddf5d", "entities": []}
+{"id": "transfer-registration-negative-03", "text_sha256": "7bfb40ff8e5c3f9db03a7a20c55ec68f5f0b6004543f3ad1f30d9369a4afe403", "entities": []}
+{"id": "transfer-registration-negative-04", "text_sha256": "c600be9fa6d7abaa1d4e9e0a9f1eaf84f92040f4a62a33b6c2a3eef613078637", "entities": []}
+{"id": "transfer-registration-negative-05", "text_sha256": "4322c8d8ee61a8545c31d1442c8543a0edc0b4d6fb342153bc6719c0ea67025b", "entities": []}
+{"id": "transfer-session-negative-00", "text_sha256": "34822eea125f27a4416145f1a21422294338fa484495dc4ddfa285c8f1f105f9", "entities": []}
+{"id": "transfer-session-negative-01", "text_sha256": "667dd5426265014528d59c90f06299f3f7a7c3994c96d84a82419ece462063a9", "entities": []}
+{"id": "transfer-session-negative-02", "text_sha256": "175ea478b51e0b2bbc7b83fa692a2758355a991c81b22c058615bf94b5c68617", "entities": []}
+{"id": "transfer-session-negative-03", "text_sha256": "f20ae71061788e947390267b6abd67924738b186768e6b990fdfb5dd1dbc7588", "entities": []}
+{"id": "transfer-session-negative-04", "text_sha256": "c933217f9d1a66dd5ab95779ee526f45941880766b078d258ed1cddc34179d1d", "entities": []}
+{"id": "transfer-session-negative-05", "text_sha256": "7867b9d69fe587968066c8a675203d9c1cb32ef05abb54c70bd43591a2c7812a", "entities": []}
+{"id": "transfer-delivery-negative-00", "text_sha256": "99ea03b26d91be68b4168c659f0489168af545e45a4f1e243999fd52911884d6", "entities": []}
+{"id": "transfer-delivery-negative-01", "text_sha256": "954c2c18fc1acd3f343700e74651d8bdd8c9226749c5f3db195772a64197d1e2", "entities": []}
+{"id": "transfer-delivery-negative-02", "text_sha256": "4c6c1527267c46d5b595c4e46f2b18037c4d77fcd064261ff270539bfab0a967", "entities": []}
+{"id": "transfer-delivery-negative-03", "text_sha256": "093133d82ca0e1d6c6fbffcc13677b4ded69aad03bafd3c823c278c5bc4fd62c", "entities": []}
+{"id": "transfer-delivery-negative-04", "text_sha256": "a353eaa7ae2ea9efc16cd74f462bbb0f16143da8d8c7497a232eef6f0e26e369", "entities": []}
+{"id": "transfer-delivery-negative-05", "text_sha256": "e51eaf94cf413e4a8a1b9bf66a5e536292fed2ab50bd0ce7e02e4ae8efb26d1c", "entities": []}
+{"id": "transfer-bank-negative-00", "text_sha256": "2e1995766697894eaecb0dcad3563970ba6afbc15eea0782ec3222f339de87b1", "entities": []}
+{"id": "transfer-bank-negative-01", "text_sha256": "837bd42a22446c66e6d8f69782996d292726121f04f5a75923352e95162ad38c", "entities": []}
+{"id": "transfer-bank-negative-02", "text_sha256": "5a0cc8fd96af95bada1fe2fd1c9db8ac98a30227dddc07703793ec3105d0abd3", "entities": []}
+{"id": "transfer-bank-negative-03", "text_sha256": "9f15fe0d669b453664de9144336eb004b8595ebd9d15d70dd27ac2f59edd9915", "entities": []}
+{"id": "transfer-bank-negative-04", "text_sha256": "1154d18a00ba8445b2e3e5459ccc09e23589cc858aac958dc5cdc9322fa0f96b", "entities": []}
+{"id": "transfer-bank-negative-05", "text_sha256": "93147d70052f687bd7246c88fabf8e4fdd80a84194c8169ea5ad286fcdb7af45", "entities": []}
+{"id": "transfer-payee-negative-00", "text_sha256": "54075c3e3808ae129df99b89a179cf007b5b341a4e0e4d9e1e64eba8441ec07f", "entities": []}
+{"id": "transfer-payee-negative-01", "text_sha256": "8582f8bd1905ad6cb610eeeb148a2442089da65da7142cd33498287e8e60ff91", "entities": []}
+{"id": "transfer-payee-negative-02", "text_sha256": "fc8936936212ba1aa13e096867e17ce7c35b17c3a27a823652ed81d51838558d", "entities": []}
+{"id": "transfer-payee-negative-03", "text_sha256": "8134680c923fa149690a22ea27e138fb1f512e277620dd01a3a640c3b8470ced", "entities": []}
+{"id": "transfer-payee-negative-04", "text_sha256": "5b9e665acf5bae2a768ee83724c1456dfcb8490edb12a394ff5b939e4d8d7833", "entities": []}
+{"id": "transfer-payee-negative-05", "text_sha256": "0ca5e4b5ba7a5e839e142001808f63c13824b0eda99f4d650a68105a0577e6bb", "entities": []}
+{"id": "transfer-payment-card-negative-00", "text_sha256": "fe31c718bcf449e15b2b6cc92ffd58896ce6821ee0bb0911168fd2e9c5efac43", "entities": []}
+{"id": "transfer-payment-card-negative-01", "text_sha256": "ae56d2e01f674e429cec75a5490937c3d25bc2dc117938095c39f1287c511637", "entities": []}
+{"id": "transfer-payment-card-negative-02", "text_sha256": "1a7563118154235eafeba8f12cbc9e525c324e3e2e5d19ade77570ce4358426d", "entities": []}
+{"id": "transfer-payment-card-negative-03", "text_sha256": "92d35ed9cc80e3612f7dd2a67ab2fc87e2c8ba8709fb1a36b1272a315a7e7103", "entities": []}
+{"id": "transfer-payment-card-negative-04", "text_sha256": "586d711b3da35ea35fa1b844bb4a5e9942677484182e1dce835ae55eda1b8796", "entities": []}
+{"id": "transfer-payment-card-negative-05", "text_sha256": "c1670e8241664c6793b875a3a15484560bf18a090420019d0b7a55f32fa3fb5c", "entities": []}
+{"id": "transfer-garage-negative-00", "text_sha256": "a77a5bd0517b345b4c63f77c816d3838af2e983d4bbbb1788dd2250defcf399b", "entities": []}
+{"id": "transfer-garage-negative-01", "text_sha256": "6190f42b59bd11f3389ec4424687f995af8024c0ce9ad099620dadfc6423df2b", "entities": []}
+{"id": "transfer-garage-negative-02", "text_sha256": "658a6ab126c81d2d5188621a61c519c3ffa31d827b5816834f1bedf8964cd9ac", "entities": []}
+{"id": "transfer-garage-negative-03", "text_sha256": "751ff7b111c3bf2c566b9511a7d10c3e63f2e0383560f700326f2caf7e91ff80", "entities": []}
+{"id": "transfer-garage-negative-04", "text_sha256": "cc7e54d6e8a3a5dc6d9b15333c1b4b68cbf08a84419a2f9168cc21bf259e4542", "entities": []}
+{"id": "transfer-garage-negative-05", "text_sha256": "fdf04417c56ddb2b2836bb2ad92c6fea334a4c643b2bb3668e53a31cf61e5984", "entities": []}
+{"id": "transfer-document-ids-negative-00", "text_sha256": "8aad1aba16a7932b7a130326c14195a23f2ffc77f6c02123243fd5463f8c4e54", "entities": []}
+{"id": "transfer-document-ids-negative-01", "text_sha256": "69049d5e6be5d05aa5268c5fe98b3debe6a66a44678534fb0b1b36700f37ecde", "entities": []}
+{"id": "transfer-document-ids-negative-02", "text_sha256": "9521875c580c176af442501906678642c9d83ecbe6c12850e59ea73540ac93e7", "entities": []}
+{"id": "transfer-document-ids-negative-03", "text_sha256": "87a1e9dc8f38a3ec732cf7764637b701b22dff30b8e17d7c7d3edcaba7fe1a1d", "entities": []}
+{"id": "transfer-document-ids-negative-04", "text_sha256": "9f0efdb5866ff25b4aa9cfaa3ad4a1d69602abfd68eff2d5c174957383a70753", "entities": []}
+{"id": "transfer-document-ids-negative-05", "text_sha256": "3c57beff1d302fe60deeff607ae79f7f7355dc57f109479f0b684ea941a930e7", "entities": []}
+{"id": "transfer-organization-negative-00", "text_sha256": "aea9e28c1266b3878c29d5987ac89c4dea8794814b5bc322619454fb661bc68b", "entities": []}
+{"id": "transfer-organization-negative-01", "text_sha256": "a2477d3871ec01fb58a66d587a36b73832c7c731ff41837a297ff0a5ddf70ebd", "entities": []}
+{"id": "transfer-organization-negative-02", "text_sha256": "0ba779386dc5159be8698bf58b5cf8753b2837cb870ba24d3530d8cb0dd5de9c", "entities": []}
+{"id": "transfer-organization-negative-03", "text_sha256": "ea0faf01c857f0f598c5fb8cbb0edf7548866d038f67432b7618ac087b78b7e8", "entities": []}
+{"id": "transfer-organization-negative-04", "text_sha256": "c5d1b5ee147615aa7fcae9342b52a0c720cad36cdf580594dd7a356c80e0f4b0", "entities": []}
+{"id": "transfer-organization-negative-05", "text_sha256": "0c5db15a768216b44e9815dd3d993759f9c6ba7d9c10ea5a1a6ae6788390fcb2", "entities": []}
+{"id": "transfer-employment-negative-00", "text_sha256": "434cb163c07c0b7f960b7ac933b7aaade370e96896fc76170dcc56fd548c92f9", "entities": []}
+{"id": "transfer-employment-negative-01", "text_sha256": "6cf75abd49f6332c21726f7b3f41834bf99b5a1d7effda48c91d7a9b9a0bc6b2", "entities": []}
+{"id": "transfer-employment-negative-02", "text_sha256": "32131bf6b5da847f9456d4a7bd5353902ccf7cd6e7f4ddd4c6d54de025398b02", "entities": []}
+{"id": "transfer-employment-negative-03", "text_sha256": "321fc90acf25670ace226c7dd637e34571d24461f2edaf5d2e19759ee7d33d78", "entities": []}
+{"id": "transfer-employment-negative-04", "text_sha256": "077dbeb48329c0a265969c4911914c9f0b50ae2a460a22b2408f3fb502e82240", "entities": []}
+{"id": "transfer-employment-negative-05", "text_sha256": "2118f189587cd2d638ac4ef2d7880551f41bcf92e6c585d075fcf2fd64425e45", "entities": []}
+{"id": "transfer-telemetry-negative-00", "text_sha256": "81db00d0400c2adf5c60f2538350b1ce9375ae36e80d79fbc42db8afcd8369c1", "entities": []}
+{"id": "transfer-telemetry-negative-01", "text_sha256": "2be281888c45a9448fdf44afad970b94520a0e99a21fcb2f4de3a283f8e739c1", "entities": []}
+{"id": "transfer-telemetry-negative-02", "text_sha256": "8b6f3e59f91a4ace369f0a72b8b66922bb9d4344b991da8d1f0bbd50e77efbd5", "entities": []}
+{"id": "transfer-telemetry-negative-03", "text_sha256": "915aaeb40aa3e47bdc88e82de0f39ebe0dc85da63fa43b8ab098ef22772063bf", "entities": []}
+{"id": "transfer-telemetry-negative-04", "text_sha256": "d776c6a09e8945a357a9a422e92b4c6496055936314294debde77b7932f82f40", "entities": []}
+{"id": "transfer-telemetry-negative-05", "text_sha256": "d2e6596fe4229b6afec07c2910d198d1bb1c8e21579bc9b8e1e360f0304368eb", "entities": []}

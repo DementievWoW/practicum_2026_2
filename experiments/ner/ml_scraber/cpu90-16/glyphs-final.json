@@ -1,0 +1,317 @@
+{
+  "results": {
+    "balanced": {
+      "dataset_sha256": "af6715b284c936cfff5a53b0f387af02796288a5b668c2fbeffe219fecfd3a14",
+      "inputs": {
+        "font_sha256": {
+          "DejaVuSans": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+          "DejaVuSansMono": "c805f9436dbc268644c1d9584f01a601a653e028e08fd74b9b949f6cf8304d88",
+          "DejaVuSerif": "8f2c103bfa3fd5de71f1b92b18f21906b5a26871fb7e19a9a4c9af539c3cc7ab"
+        },
+        "ordered_page_digests_sha256": "b3d5873764f3636d91712be577c2bfb241a4bd778bcbc500df1cd54e112e329b",
+        "style_seed": 618,
+        "styles": {
+          "jpg.DejaVuSans.18": 14,
+          "jpg.DejaVuSans.24": 14,
+          "jpg.DejaVuSans.30": 14,
+          "jpg.DejaVuSansMono.18": 14,
+          "jpg.DejaVuSansMono.24": 14,
+          "jpg.DejaVuSansMono.30": 14,
+          "jpg.DejaVuSerif.18": 14,
+          "jpg.DejaVuSerif.24": 14,
+          "jpg.DejaVuSerif.30": 14,
+          "pdf.DejaVuSans.18": 14,
+          "pdf.DejaVuSans.24": 14,
+          "pdf.DejaVuSans.30": 14,
+          "pdf.DejaVuSansMono.18": 14,
+          "pdf.DejaVuSansMono.24": 14,
+          "pdf.DejaVuSansMono.30": 14,
+          "pdf.DejaVuSerif.18": 14,
+          "pdf.DejaVuSerif.24": 14,
+          "pdf.DejaVuSerif.30": 14,
+          "png.DejaVuSans.18": 15,
+          "png.DejaVuSans.24": 15,
+          "png.DejaVuSans.30": 15,
+          "png.DejaVuSansMono.18": 14,
+          "png.DejaVuSansMono.24": 14,
+          "png.DejaVuSansMono.30": 14,
+          "png.DejaVuSerif.18": 15,
+          "png.DejaVuSerif.24": 15,
+          "png.DejaVuSerif.30": 15
+        },
+        "text_sha256": "8d2b26cf40b29fe48cd97b1eabc111a12899371f9c88e3eb85bc313c3d6b9d25"
+      },
+      "variants": {
+        "base": {
+          "Q_active": 0.9027181379300073,
+          "classes": 51,
+          "empty_fp": 6,
+          "micro": {
+            "f1": 0.9499417927823051,
+            "gold": 872,
+            "matched": 816,
+            "mean_matched_iou": 0.95309567800437,
+            "precision": 0.9645390070921985,
+            "predicted": 846,
+            "q": 0.9053854170565377,
+            "recall": 0.9357798165137615
+          },
+          "negative_pages": 128
+        },
+        "full": {
+          "Q_active": 0.9185238837491317,
+          "classes": 51,
+          "empty_fp": 6,
+          "micro": {
+            "f1": 0.9648414985590779,
+            "gold": 872,
+            "matched": 837,
+            "mean_matched_iou": 0.9533423102379954,
+            "precision": 0.9698725376593279,
+            "predicted": 863,
+            "q": 0.9198242232498008,
+            "recall": 0.9598623853211009
+          },
+          "negative_pages": 128
+        },
+        "no_geometry": {
+          "Q_active": 0.9188762749615674,
+          "classes": 51,
+          "empty_fp": 6,
+          "micro": {
+            "f1": 0.9648414985590779,
+            "gold": 872,
+            "matched": 837,
+            "mean_matched_iou": 0.9536775717062391,
+            "precision": 0.9698725376593279,
+            "predicted": 863,
+            "q": 0.9201476974272302,
+            "recall": 0.9598623853211009
+          },
+          "negative_pages": 128
+        },
+        "only_geometry": {
+          "Q_active": 0.902374352482484,
+          "classes": 51,
+          "empty_fp": 6,
+          "micro": {
+            "f1": 0.9499417927823051,
+            "gold": 872,
+            "matched": 816,
+            "mean_matched_iou": 0.9527517884836347,
+            "precision": 0.9645390070921985,
+            "predicted": 846,
+            "q": 0.9050587420286915,
+            "recall": 0.9357798165137615
+          },
+          "negative_pages": 128
+        },
+        "without_banking": {
+          "Q_active": 0.9166204269028061,
+          "classes": 51,
+          "empty_fp": 6,
+          "micro": {
+            "f1": 0.9630484988452656,
+            "gold": 872,
+            "matched": 834,
+            "mean_matched_iou": 0.9533188647085005,
+            "precision": 0.9697674418604652,
+            "predicted": 860,
+            "q": 0.9180923015783942,
+            "recall": 0.9564220183486238
+          },
+          "negative_pages": 128
+        },
+        "without_cards": {
+          "Q_active": 0.9145365898336659,
+          "classes": 51,
+          "empty_fp": 6,
+          "micro": {
+            "f1": 0.9613832853025936,
+            "gold": 872,
+            "matched": 834,
+            "mean_matched_iou": 0.9533922180335197,
+            "precision": 0.966396292004635,
+            "predicted": 863,
+            "q": 0.9165753427549919,
+            "recall": 0.9564220183486238
+          },
+          "negative_pages": 128
+        },
+        "without_structured": {
+          "Q_active": 0.9082651032442755,
+          "classes": 51,
+          "empty_fp": 6,
+          "micro": {
+            "f1": 0.9552585705984893,
+            "gold": 872,
+            "matched": 822,
+            "mean_matched_iou": 0.9527292502849216,
+            "precision": 0.9681978798586572,
+            "predicted": 849,
+            "q": 0.9101027817945445,
+            "recall": 0.9426605504587156
+          },
+          "negative_pages": 128
+        }
+      }
+    },
+    "cross": {
+      "dataset_sha256": "34c71c01c5a28e203a5195efa71d62816a6b3c562e074bed830b65f64ebde421",
+      "inputs": {
+        "font_sha256": {
+          "DejaVuSans": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+          "DejaVuSansMono": "c805f9436dbc268644c1d9584f01a601a653e028e08fd74b9b949f6cf8304d88",
+          "DejaVuSerif": "8f2c103bfa3fd5de71f1b92b18f21906b5a26871fb7e19a9a4c9af539c3cc7ab"
+        },
+        "ordered_page_digests_sha256": "7e6cebb155c6e21c45af963fc5fbbe197229302594cda0739faae79c414e0a2e",
+        "style_seed": 618,
+        "styles": {
+          "jpg.DejaVuSans.18": 17,
+          "jpg.DejaVuSans.24": 17,
+          "jpg.DejaVuSans.30": 17,
+          "jpg.DejaVuSansMono.18": 17,
+          "jpg.DejaVuSansMono.24": 17,
+          "jpg.DejaVuSansMono.30": 17,
+          "jpg.DejaVuSerif.18": 17,
+          "jpg.DejaVuSerif.24": 17,
+          "jpg.DejaVuSerif.30": 17,
+          "pdf.DejaVuSans.18": 16,
+          "pdf.DejaVuSans.24": 16,
+          "pdf.DejaVuSans.30": 16,
+          "pdf.DejaVuSansMono.18": 16,
+          "pdf.DejaVuSansMono.24": 16,
+          "pdf.DejaVuSansMono.30": 16,
+          "pdf.DejaVuSerif.18": 16,
+          "pdf.DejaVuSerif.24": 16,
+          "pdf.DejaVuSerif.30": 16,
+          "png.DejaVuSans.18": 17,
+          "png.DejaVuSans.24": 17,
+          "png.DejaVuSans.30": 17,
+          "png.DejaVuSansMono.18": 17,
+          "png.DejaVuSansMono.24": 17,
+          "png.DejaVuSansMono.30": 17,
+          "png.DejaVuSerif.18": 17,
+          "png.DejaVuSerif.24": 17,
+          "png.DejaVuSerif.30": 17
+        },
+        "text_sha256": "23d5c9af27eb6a10d4ee12562cf553720dedb47fe2fc604d3cf70862ecb0707b"
+      },
+      "variants": {
+        "base": {
+          "Q_active": 0.9032590045851298,
+          "classes": 51,
+          "empty_fp": 2,
+          "micro": {
+            "f1": 0.9533941236068896,
+            "gold": 1020,
+            "matched": 941,
+            "mean_matched_iou": 0.9507638794321245,
+            "precision": 0.9863731656184487,
+            "predicted": 954,
+            "q": 0.9064526955882768,
+            "recall": 0.9225490196078432
+          },
+          "negative_pages": 150
+        },
+        "full": {
+          "Q_active": 0.9221647850347524,
+          "classes": 51,
+          "empty_fp": 2,
+          "micro": {
+            "f1": 0.9715994020926756,
+            "gold": 1020,
+            "matched": 975,
+            "mean_matched_iou": 0.9499302311985689,
+            "precision": 0.9878419452887538,
+            "predicted": 987,
+            "q": 0.9229516446622866,
+            "recall": 0.9558823529411765
+          },
+          "negative_pages": 150
+        },
+        "no_geometry": {
+          "Q_active": 0.921746067332433,
+          "classes": 51,
+          "empty_fp": 2,
+          "micro": {
+            "f1": 0.9706028898854011,
+            "gold": 1020,
+            "matched": 974,
+            "mean_matched_iou": 0.9504970887771892,
+            "precision": 0.9868287740628167,
+            "predicted": 987,
+            "q": 0.9225552211948005,
+            "recall": 0.9549019607843138
+          },
+          "negative_pages": 150
+        },
+        "only_geometry": {
+          "Q_active": 0.9024784249529898,
+          "classes": 51,
+          "empty_fp": 2,
+          "micro": {
+            "f1": 0.9533941236068896,
+            "gold": 1020,
+            "matched": 941,
+            "mean_matched_iou": 0.949925059193374,
+            "precision": 0.9863731656184487,
+            "predicted": 954,
+            "q": 0.9056529693018895,
+            "recall": 0.9225490196078432
+          },
+          "negative_pages": 150
+        },
+        "without_banking": {
+          "Q_active": 0.9143276990192604,
+          "classes": 51,
+          "empty_fp": 2,
+          "micro": {
+            "f1": 0.9654135338345865,
+            "gold": 1020,
+            "matched": 963,
+            "mean_matched_iou": 0.9499633151023503,
+            "precision": 0.9876923076923076,
+            "predicted": 975,
+            "q": 0.9171074410461788,
+            "recall": 0.9441176470588235
+          },
+          "negative_pages": 150
+        },
+        "without_cards": {
+          "Q_active": 0.9187744368234735,
+          "classes": 51,
+          "empty_fp": 2,
+          "micro": {
+            "f1": 0.968,
+            "gold": 1020,
+            "matched": 968,
+            "mean_matched_iou": 0.9502810325017667,
+            "precision": 0.9877551020408163,
+            "predicted": 980,
+            "q": 0.9198720394617101,
+            "recall": 0.9490196078431372
+          },
+          "negative_pages": 150
+        },
+        "without_structured": {
+          "Q_active": 0.9137058591797609,
+          "classes": 51,
+          "empty_fp": 2,
+          "micro": {
+            "f1": 0.963371801304566,
+            "gold": 1020,
+            "matched": 960,
+            "mean_matched_iou": 0.949538249617605,
+            "precision": 0.986639260020555,
+            "predicted": 973,
+            "q": 0.9147583739416968,
+            "recall": 0.9411764705882353
+          },
+          "negative_pages": 150
+        }
+      }
+    }
+  },
+  "sha256": "1bd53769a3ac2badbb80371fd4f2a77fd8c767a4d8884ab3c713179711b868c5"
+}

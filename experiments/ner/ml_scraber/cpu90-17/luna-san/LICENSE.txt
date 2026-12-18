@@ -1,0 +1,2 @@
+Dataset card declares MIT license.
+https://huggingface.co/datasets/Sanorian/ru-pii-synthetic/blob/4a12c9325692ebb16c7b6556552f344194caf59a/README.md

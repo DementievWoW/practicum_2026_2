@@ -1,0 +1,16 @@
+{
+  "source_sha256": "0a60323ff49378f8ad5e492599fc203febdfb5f679703d5d18ca69529e2530ad",
+  "generated_jsonl_sha256": "c452ab05437942334f86aa454b210faacbf20f7eb79e840dd918ae7f74c2b21c",
+  "unchanged_texts": true,
+  "classes": 24,
+  "edits": [
+    {
+      "id": "hold20-0008",
+      "added": {
+        "type": "ИМЯ",
+        "start": 0,
+        "end": 3
+      }
+    }
+  ]
+}

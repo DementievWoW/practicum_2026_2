@@ -1,0 +1,182 @@
+{
+  "empty": {
+    "gold": 0,
+    "length": 0,
+    "whole": {
+      "duplicates": 0,
+      "exact": 0,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 4.344098852016032e-05
+    },
+    "windowed": {
+      "duplicates": 0,
+      "exact": 0,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 7.194001227617264e-06
+    }
+  },
+  "json": {
+    "gold": 1,
+    "length": 35,
+    "whole": {
+      "duplicates": 0,
+      "exact": 1,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.0037549069966189563
+    },
+    "windowed": {
+      "duplicates": 0,
+      "exact": 1,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.0059811859973706305
+    }
+  },
+  "length-25000": {
+    "gold": 8,
+    "length": 25000,
+    "whole": {
+      "duplicates": 0,
+      "exact": 8,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.7362586740055121
+    },
+    "windowed": {
+      "duplicates": 0,
+      "exact": 8,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.9433220759965479
+    }
+  },
+  "length-512": {
+    "gold": 2,
+    "length": 512,
+    "whole": {
+      "duplicates": 0,
+      "exact": 2,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.015226220013573766
+    },
+    "windowed": {
+      "duplicates": 0,
+      "exact": 2,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.01766356101143174
+    }
+  },
+  "one": {
+    "gold": 0,
+    "length": 1,
+    "whole": {
+      "duplicates": 0,
+      "exact": 0,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.002161885000532493
+    },
+    "windowed": {
+      "duplicates": 0,
+      "exact": 0,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.006341360014630482
+    }
+  },
+  "quoted": {
+    "gold": 1,
+    "length": 49,
+    "whole": {
+      "duplicates": 0,
+      "exact": 1,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.003665719006676227
+    },
+    "windowed": {
+      "duplicates": 0,
+      "exact": 1,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.0038762930198572576
+    }
+  },
+  "separators": {
+    "gold": 0,
+    "length": 25000,
+    "whole": {
+      "duplicates": 0,
+      "exact": 0,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 2.2989433059992734
+    },
+    "windowed": {
+      "duplicates": 0,
+      "exact": 0,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 2.4640042029786855
+    }
+  },
+  "tab": {
+    "gold": 1,
+    "length": 38,
+    "whole": {
+      "duplicates": 0,
+      "exact": 1,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.0030517400009557605
+    },
+    "windowed": {
+      "duplicates": 0,
+      "exact": 1,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.005442285997560248
+    }
+  },
+  "unbroken": {
+    "gold": 0,
+    "length": 25000,
+    "whole": {
+      "duplicates": 0,
+      "exact": 0,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.18357118201674893
+    },
+    "windowed": {
+      "duplicates": 0,
+      "exact": 0,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.2939236689999234
+    }
+  },
+  "yaml": {
+    "gold": 1,
+    "length": 45,
+    "whole": {
+      "duplicates": 0,
+      "exact": 1,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.0033950819924939424
+    },
+    "windowed": {
+      "duplicates": 0,
+      "exact": 1,
+      "extra": 0,
+      "missed": 0,
+      "seconds": 0.0043349440093152225
+    }
+  }
+}

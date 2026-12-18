@@ -1,0 +1,1504 @@
+{
+  "tests": {
+    "passed": 55,
+    "failed": 0
+  },
+  "source_sha256": "b9b86f547c18f24f57358cdb488645b491d897e74e0d13a65fdabf2768123e9e",
+  "tests_sha256": "9c8255754fb294910b6ba0eab5497f3f1c06670f4cc338e40ce1171a5ce8ad59",
+  "real_valid_run_parity": {
+    "expected_and_actual_fields_identical": [
+      "datasets",
+      "sha256",
+      "counts"
+    ],
+    "strict_parity": true,
+    "score": {
+      "seen": {
+        "text": {
+          "Q": 0.9687404336363145,
+          "TP": 297,
+          "FP": 5,
+          "FN": 9
+        },
+        "image": {
+          "Q": 0.7908972413880601,
+          "TP": 503,
+          "FP": 47,
+          "FN": 131
+        },
+        "mix": 0.9153874759618381
+      },
+      "shift": {
+        "text": {
+          "Q": 0.9433765102000397,
+          "TP": 237,
+          "FP": 6,
+          "FN": 18
+        },
+        "image": {
+          "Q": 0.8743967476874217,
+          "TP": 219,
+          "FP": 5,
+          "FN": 36
+        },
+        "mix": 0.9226825814462543
+      }
+    },
+    "counts": {
+      "text": 516,
+      "image": 434
+    },
+    "sha256": {
+      "text_pred.jsonl": "ad4b2d9df3171d04444d1cb0457d5d3195e1b87ad8d53f540966c77c85b784f7",
+      "img_pred.jsonl": "643a8141014fe9a2d14608119d2cd1ad2ae62e6cbb2300bdb7cecdcf294fefbc"
+    },
+    "format": {
+      "file_valid": {
+        "text": true,
+        "image": true
+      },
+      "files": {
+        "text": {},
+        "image": {}
+      },
+      "groups": {
+        "seen": {
+          "text": {},
+          "image": {}
+        },
+        "shift": {
+          "text": {},
+          "image": {}
+        }
+      }
+    }
+  },
+  "mutation_fixture": {
+    "documents": {
+      "text": 3,
+      "image": 2
+    },
+    "mutation_results": {
+      "perfect": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 1.0,
+              "TP": 2,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {},
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "missing_file": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 2
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.3
+          },
+          "shift": {
+            "text": {
+              "Q": 0.0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.3
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": false,
+            "image": true
+          },
+          "files": {
+            "text": {
+              "missing_or_unreadable_file": 1
+            },
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "missing_record": 2
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {
+                "missing_record": 1
+              },
+              "image": {}
+            }
+          }
+        }
+      },
+      "non_utf8": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 2
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.3
+          },
+          "shift": {
+            "text": {
+              "Q": 0.0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.3
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": false,
+            "image": true
+          },
+          "files": {
+            "text": {
+              "non_utf8_file": 1
+            },
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "missing_record": 2
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {
+                "missing_record": 1
+              },
+              "image": {}
+            }
+          }
+        }
+      },
+      "missing_record": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.5,
+              "TP": 1,
+              "FP": 0,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.6499999999999999
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "missing_record": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "malformed_json": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.5,
+              "TP": 1,
+              "FP": 0,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.6499999999999999
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {
+              "invalid_json_line": 1
+            },
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "missing_record": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "blank_line": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.5,
+              "TP": 1,
+              "FP": 0,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.6499999999999999
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {
+              "invalid_json_line": 1
+            },
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "missing_record": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "missing_id": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.5,
+              "TP": 1,
+              "FP": 0,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.6499999999999999
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {
+              "invalid_record": 1
+            },
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "missing_record": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "missing_entities": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.5,
+              "TP": 1,
+              "FP": 0,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.6499999999999999
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {
+              "invalid_record": 1
+            },
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "missing_record": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "non_array_entities": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.5,
+              "TP": 1,
+              "FP": 0,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.6499999999999999
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {
+              "invalid_record": 1
+            },
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "missing_record": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "unknown_id": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.5,
+              "TP": 1,
+              "FP": 0,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.6499999999999999
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {
+              "unknown_id_or_page": 1
+            },
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "missing_record": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "unknown_page": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 1.0,
+              "TP": 2,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 0.0,
+              "TP": 0,
+              "FP": 0,
+              "FN": 1
+            },
+            "mix": 0.7
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {
+              "unknown_id_or_page": 1
+            }
+          },
+          "groups": {
+            "seen": {
+              "text": {},
+              "image": {
+                "missing_record": 1
+              }
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "duplicate_record": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 1.0,
+              "TP": 2,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {
+              "duplicate_record": 1
+            },
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {},
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "duplicate_entity": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.8333333333333333,
+              "TP": 2,
+              "FP": 1,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.8833333333333333
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {},
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "unknown_type": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.3333333333333333,
+              "TP": 1,
+              "FP": 1,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.5333333333333333
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "unknown_type": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "wrong_known_type": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.3333333333333333,
+              "TP": 1,
+              "FP": 1,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.5333333333333333
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {},
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "missing_type": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.3333333333333333,
+              "TP": 1,
+              "FP": 1,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.5333333333333333
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "missing_or_invalid_type": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "wrong_category": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.5,
+              "TP": 1,
+              "FP": 1,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.6499999999999999
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "invalid_category": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "missing_category": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.5,
+              "TP": 1,
+              "FP": 1,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.6499999999999999
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "invalid_category": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "missing_confidence": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.5,
+              "TP": 1,
+              "FP": 1,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.6499999999999999
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "invalid_confidence": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "outside_confidence": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.5,
+              "TP": 1,
+              "FP": 1,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.6499999999999999
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "invalid_confidence": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "invalid_offset": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 0.5,
+              "TP": 1,
+              "FP": 1,
+              "FN": 1
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.6499999999999999
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {
+                "invalid_coordinates": 1
+              },
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "zero_area_box": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 1.0,
+              "TP": 2,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 0.0,
+              "TP": 0,
+              "FP": 1,
+              "FN": 1
+            },
+            "mix": 0.7
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {},
+              "image": {
+                "invalid_coordinates": 1
+              }
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "out_of_bounds_box_clipped": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 1.0,
+              "TP": 2,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {},
+              "image": {
+                "clipped_bbox": 1
+              }
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "fractional_box": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 1.0,
+              "TP": 2,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 0.75,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 0.9249999999999999
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {},
+              "image": {}
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      },
+      "missing_bbox": {
+        "scores": {
+          "seen": {
+            "text": {
+              "Q": 1.0,
+              "TP": 2,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 0.0,
+              "TP": 0,
+              "FP": 1,
+              "FN": 1
+            },
+            "mix": 0.7
+          },
+          "shift": {
+            "text": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "image": {
+              "Q": 1.0,
+              "TP": 1,
+              "FP": 0,
+              "FN": 0
+            },
+            "mix": 1.0
+          }
+        },
+        "format": {
+          "file_valid": {
+            "text": true,
+            "image": true
+          },
+          "files": {
+            "text": {},
+            "image": {}
+          },
+          "groups": {
+            "seen": {
+              "text": {},
+              "image": {
+                "invalid_coordinates": 1
+              }
+            },
+            "shift": {
+              "text": {},
+              "image": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  "interpretation": {
+    "missing_or_nonstring_type": "dedicated zero-Q class for otherwise unattributable FP",
+    "invalid_entities_array": "ignored record like missing entities",
+    "empty_metric": "None when valid file and neither gold nor predictions in this group",
+    "gold_format": "cpu90_e2e.py keys are string ID; image keys denote PNG page zero"
+  }
+}

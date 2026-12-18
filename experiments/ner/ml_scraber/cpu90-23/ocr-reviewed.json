@@ -1,0 +1,208 @@
+{
+  "checked": {
+    "image": {
+      "gold": 231,
+      "matched": 131,
+      "mean_matched_iou": 0.9332695333667623,
+      "predicted": 142
+    },
+    "text": {
+      "gold": 231,
+      "matched": 142,
+      "mean_matched_iou": 1.0,
+      "predicted": 156
+    }
+  },
+  "groups": {
+    "class": {
+      "EMAIL": {
+        "both_hit": 4,
+        "lost_on_page": 1
+      },
+      "IBAN": {
+        "both_missed": 3,
+        "lost_on_page": 2
+      },
+      "IP": {
+        "both_hit": 5
+      },
+      "MAC": {
+        "both_hit": 5
+      },
+      "URL": {
+        "both_hit": 5
+      },
+      "VIN": {
+        "both_hit": 3,
+        "lost_on_page": 2
+      },
+      "ГЕОЛОКАЦИЯ": {
+        "both_hit": 5,
+        "both_missed": 5
+      },
+      "ГОРОД": {
+        "both_hit": 4,
+        "both_missed": 11
+      },
+      "ДАТА_РОЖДЕНИЯ": {
+        "both_hit": 3,
+        "both_missed": 2
+      },
+      "ДОМ_КВАРТИРА": {
+        "both_hit": 10,
+        "both_missed": 4,
+        "lost_on_page": 1
+      },
+      "ИМЯ": {
+        "both_missed": 1
+      },
+      "ИНДЕКС": {
+        "both_hit": 4,
+        "both_missed": 1
+      },
+      "КАРТА_CVV": {
+        "both_hit": 10,
+        "both_missed": 16,
+        "gained_on_page": 1,
+        "lost_on_page": 3
+      },
+      "КАРТА_PAN": {
+        "both_hit": 3,
+        "both_missed": 2
+      },
+      "КАРТА_PIN": {
+        "both_hit": 7,
+        "both_missed": 13
+      },
+      "КАРТА_СРОК": {
+        "both_hit": 12,
+        "both_missed": 8
+      },
+      "КОРР_СЧЕТ": {
+        "both_hit": 5
+      },
+      "ЛОГИН": {
+        "both_hit": 3,
+        "lost_on_page": 2
+      },
+      "МЕСТО_РОЖДЕНИЯ": {
+        "both_hit": 7,
+        "both_missed": 8
+      },
+      "МЕСТОПОЛОЖЕНИЕ": {
+        "both_hit": 3,
+        "both_missed": 11,
+        "gained_on_page": 1
+      },
+      "ПАРОЛЬ": {
+        "both_hit": 3,
+        "lost_on_page": 2
+      },
+      "РАСЧЕТНЫЙ_СЧЕТ": {
+        "both_hit": 5
+      },
+      "СЧЕТ": {
+        "both_hit": 10
+      },
+      "УЛИЦА": {
+        "both_hit": 13,
+        "both_missed": 2
+      }
+    },
+    "format": {
+      "jpg": {
+        "both_hit": 45,
+        "both_missed": 41,
+        "gained_on_page": 2,
+        "lost_on_page": 3
+      },
+      "pdf": {
+        "both_hit": 41,
+        "both_missed": 22,
+        "lost_on_page": 6
+      },
+      "png": {
+        "both_hit": 43,
+        "both_missed": 24,
+        "lost_on_page": 4
+      }
+    }
+  },
+  "image_id": "sha256:6a55ddbf408dfe314e5b0b7a9fa215aad77b4ceff399058bac767fbdbffd5922",
+  "limits": "Open development data. Differences include geometry and context effects. No causal attribution. Counts concern gold mentions, excluding false positives.",
+  "method": "Same class, IoU >= 0.5, unique edges checked. Gold pairs by render order. OCR slice from first to last glyph centered inside gold box.",
+  "page_miss_evidence": {
+    "both_missed": {
+      "ocr_by_class": {
+        "IBAN|different": 3,
+        "ГЕОЛОКАЦИЯ|different": 5,
+        "ГОРОД|different": 6,
+        "ГОРОД|exact": 5,
+        "ДАТА_РОЖДЕНИЯ|different": 1,
+        "ДАТА_РОЖДЕНИЯ|exact": 1,
+        "ДОМ_КВАРТИРА|different": 1,
+        "ДОМ_КВАРТИРА|exact": 3,
+        "ИМЯ|exact": 1,
+        "ИНДЕКС|exact": 1,
+        "КАРТА_CVV|different": 2,
+        "КАРТА_CVV|exact": 14,
+        "КАРТА_PAN|different": 1,
+        "КАРТА_PAN|exact": 1,
+        "КАРТА_PIN|different": 7,
+        "КАРТА_PIN|exact": 6,
+        "КАРТА_СРОК|different": 3,
+        "КАРТА_СРОК|exact": 5,
+        "МЕСТО_РОЖДЕНИЯ|different": 4,
+        "МЕСТО_РОЖДЕНИЯ|exact": 4,
+        "МЕСТОПОЛОЖЕНИЕ|different": 6,
+        "МЕСТОПОЛОЖЕНИЕ|exact": 5,
+        "УЛИЦА|exact": 2
+      },
+      "ocr_inside_box": {
+        "different": 39,
+        "exact": 48
+      },
+      "page_text": {
+        "different": 30,
+        "exact": 57
+      },
+      "prediction_overlap": {
+        "no_prediction_overlap": 85,
+        "other_type_below_half": 2
+      }
+    },
+    "lost_on_page": {
+      "ocr_by_class": {
+        "EMAIL|different": 1,
+        "IBAN|different": 2,
+        "VIN|different": 2,
+        "ДОМ_КВАРТИРА|different": 1,
+        "КАРТА_CVV|different": 1,
+        "КАРТА_CVV|exact": 2,
+        "ЛОГИН|different": 1,
+        "ЛОГИН|exact": 1,
+        "ПАРОЛЬ|different": 2
+      },
+      "ocr_inside_box": {
+        "different": 10,
+        "exact": 3
+      },
+      "page_text": {
+        "different": 13
+      },
+      "prediction_overlap": {
+        "no_prediction_overlap": 12,
+        "same_type_below_half": 1
+      }
+    }
+  },
+  "paired_sha256": "30b6014649fa375f7263d71dd79b9d14a79f13e60f5d24bcf6787dec21090d01",
+  "records": 240,
+  "reference_sha256": "8978ee2c1c4240b4da77347a3297aff3ce5ade7db191655246e2b73cccd78b36",
+  "transitions": {
+    "both_hit": 129,
+    "both_missed": 87,
+    "gained_on_page": 2,
+    "lost_on_page": 13
+  }
+}

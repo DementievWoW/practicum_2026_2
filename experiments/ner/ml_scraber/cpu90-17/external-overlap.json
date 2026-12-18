@@ -1,0 +1,476 @@
+{
+  "datasets": {
+    "multi": {
+      "classes": {
+        "EMAIL": {
+          "annotations": 551
+        },
+        "IBAN": {
+          "annotations": 69
+        },
+        "IP": {
+          "annotations": 278
+        },
+        "SWIFT": {
+          "annotations": 112
+        },
+        "URL": {
+          "annotations": 204
+        },
+        "ГОРОД": {
+          "annotations": 337
+        },
+        "ДАТА_РОЖДЕНИЯ": {
+          "annotations": 126,
+          "any_class_in_train": 3,
+          "typed_in_train": 3
+        },
+        "ДОМ_КВАРТИРА": {
+          "annotations": 161,
+          "any_class_in_train": 26,
+          "typed_in_train": 26
+        },
+        "ИМЯ": {
+          "annotations": 658,
+          "any_class_in_train": 39,
+          "typed_in_train": 39
+        },
+        "КАРТА_CVV": {
+          "annotations": 76,
+          "any_class_in_train": 62,
+          "typed_in_train": 15
+        },
+        "КАРТА_PAN": {
+          "annotations": 286
+        },
+        "ЛОГИН": {
+          "annotations": 32
+        },
+        "МЕСТОПОЛОЖЕНИЕ": {
+          "annotations": 176
+        },
+        "ОТЧЕСТВО": {
+          "annotations": 308,
+          "any_class_in_train": 3,
+          "typed_in_train": 3
+        },
+        "ПАРОЛЬ": {
+          "annotations": 47
+        },
+        "СНИЛС": {
+          "annotations": 223,
+          "any_class_in_train": 20
+        },
+        "СТРАНА": {
+          "annotations": 239,
+          "any_class_in_train": 15,
+          "typed_in_train": 15
+        },
+        "ТЕЛЕФОН": {
+          "annotations": 651
+        },
+        "ТОКЕН": {
+          "annotations": 54
+        },
+        "УЛИЦА": {
+          "annotations": 169,
+          "any_class_in_train": 6,
+          "typed_in_train": 4
+        },
+        "ФАМИЛИЯ": {
+          "annotations": 539,
+          "any_class_in_train": 7,
+          "typed_in_train": 7
+        }
+      },
+      "counts": {
+        "annotations": 5296,
+        "any_class_in_train": 181,
+        "control:cycle/data/dev.jsonl": 0,
+        "control:cycle/data/holdout.jsonl": 0,
+        "control:hard-c4/experiment/held.jsonl": 0,
+        "control:lex-data/train.jsonl": 0,
+        "control:ml_scraber/c200/blind.jsonl": 0,
+        "control:ml_scraber/c200/cal.jsonl": 0,
+        "control:ml_scraber/c200/dev.jsonl": 0,
+        "control:ml_scraber/cpu90-15/sol-cross-blind.jsonl": 0,
+        "control:ml_scraber/cpu90-15/sol-cross-extra-blind.jsonl": 0,
+        "control:ml_scraber/cpu90-16/sol-unseen-blind.jsonl": 0,
+        "control:ml_scraber/roadmap/controls/calibration.jsonl": 0,
+        "control:ml_scraber/roadmap/controls/dev.jsonl": 0,
+        "control:ml_scraber/roadmap/controls/final.jsonl": 0,
+        "control:public-example:text_input": 0,
+        "documents_in_any_control": 0,
+        "documents_in_train": 0,
+        "rows": 5730,
+        "typed_in_train": 112
+      },
+      "sha256": "ac080c5568b014a627f0dc1e4ca231a3e5675ef5a0f1542577bceb06c916cd40",
+      "unique_typed_in_train": 50,
+      "unique_typed_values": 3292
+    },
+    "pow": {
+      "classes": {
+        "EMAIL": {
+          "annotations": 1355
+        },
+        "INN": {
+          "annotations": 883
+        },
+        "PASSPORT": {
+          "annotations": 2324
+        },
+        "PERSON": {
+          "annotations": 3149,
+          "any_class_in_train": 10
+        },
+        "ГОРОД": {
+          "annotations": 3462,
+          "any_class_in_train": 5,
+          "typed_in_train": 1
+        },
+        "ДАТА_РОЖДЕНИЯ": {
+          "annotations": 3010,
+          "any_class_in_train": 163,
+          "typed_in_train": 161
+        },
+        "ИНДЕКС": {
+          "annotations": 2157,
+          "any_class_in_train": 5,
+          "typed_in_train": 1
+        },
+        "КАРТА_CVV": {
+          "annotations": 770,
+          "any_class_in_train": 358,
+          "typed_in_train": 97
+        },
+        "КАРТА_PAN": {
+          "annotations": 1125
+        },
+        "КАРТА_PIN": {
+          "annotations": 494,
+          "any_class_in_train": 4,
+          "typed_in_train": 4
+        },
+        "МЕСТО_РОЖДЕНИЯ": {
+          "annotations": 2071,
+          "any_class_in_train": 1
+        },
+        "ПАСПОРТ_КЕМ_ВЫДАН": {
+          "annotations": 1451
+        },
+        "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": {
+          "annotations": 1128
+        },
+        "СТРАНА": {
+          "annotations": 1328,
+          "any_class_in_train": 150,
+          "typed_in_train": 150
+        },
+        "ТЕЛЕФОН": {
+          "annotations": 1823
+        },
+        "УЛИЦА": {
+          "annotations": 4104,
+          "any_class_in_train": 39,
+          "typed_in_train": 37
+        }
+      },
+      "counts": {
+        "annotations": 30634,
+        "any_class_in_train": 735,
+        "control:cycle/data/dev.jsonl": 0,
+        "control:cycle/data/holdout.jsonl": 0,
+        "control:hard-c4/experiment/held.jsonl": 0,
+        "control:lex-data/train.jsonl": 0,
+        "control:ml_scraber/c200/blind.jsonl": 0,
+        "control:ml_scraber/c200/cal.jsonl": 0,
+        "control:ml_scraber/c200/dev.jsonl": 0,
+        "control:ml_scraber/cpu90-15/sol-cross-blind.jsonl": 0,
+        "control:ml_scraber/cpu90-15/sol-cross-extra-blind.jsonl": 0,
+        "control:ml_scraber/cpu90-16/sol-unseen-blind.jsonl": 0,
+        "control:ml_scraber/roadmap/controls/calibration.jsonl": 0,
+        "control:ml_scraber/roadmap/controls/dev.jsonl": 0,
+        "control:ml_scraber/roadmap/controls/final.jsonl": 0,
+        "control:public-example:text_input": 0,
+        "documents_in_any_control": 0,
+        "documents_in_train": 0,
+        "rows": 11298,
+        "typed_in_train": 451
+      },
+      "sha256": "1d4d215bd8030b1b959b10615d57be23792acb05678ef02d97a805ae90edc7a2",
+      "unique_typed_in_train": 270,
+      "unique_typed_values": 23725
+    },
+    "ru": {
+      "classes": {
+        "AGE": {
+          "annotations": 1193,
+          "any_class_in_train": 165
+        },
+        "AWARD": {
+          "annotations": 755
+        },
+        "CITY": {
+          "annotations": 2293,
+          "any_class_in_train": 2
+        },
+        "COUNTRY": {
+          "annotations": 4448,
+          "any_class_in_train": 29
+        },
+        "CRIME": {
+          "annotations": 591
+        },
+        "DATE": {
+          "annotations": 4921,
+          "any_class_in_train": 42
+        },
+        "DISEASE": {
+          "annotations": 560,
+          "any_class_in_train": 2
+        },
+        "DISTRICT": {
+          "annotations": 203
+        },
+        "EVENT": {
+          "annotations": 6102
+        },
+        "FACILITY": {
+          "annotations": 746
+        },
+        "FAMILY": {
+          "annotations": 53
+        },
+        "IDEOLOGY": {
+          "annotations": 525,
+          "any_class_in_train": 1
+        },
+        "LANGUAGE": {
+          "annotations": 85
+        },
+        "LAW": {
+          "annotations": 706
+        },
+        "LOCATION": {
+          "annotations": 530
+        },
+        "MONEY": {
+          "annotations": 325
+        },
+        "NATIONALITY": {
+          "annotations": 756
+        },
+        "NUMBER": {
+          "annotations": 1913,
+          "any_class_in_train": 613
+        },
+        "ORDINAL": {
+          "annotations": 1020,
+          "any_class_in_train": 188
+        },
+        "ORGANIZATION": {
+          "annotations": 7056,
+          "any_class_in_train": 3
+        },
+        "PENALTY": {
+          "annotations": 379
+        },
+        "PERCENT": {
+          "annotations": 118
+        },
+        "PERSON": {
+          "annotations": 9685,
+          "any_class_in_train": 43
+        },
+        "PRODUCT": {
+          "annotations": 492,
+          "any_class_in_train": 1
+        },
+        "PROFESSION": {
+          "annotations": 8730,
+          "any_class_in_train": 22
+        },
+        "RELIGION": {
+          "annotations": 175,
+          "any_class_in_train": 13
+        },
+        "STATE_OR_PROVINCE": {
+          "annotations": 745
+        },
+        "TIME": {
+          "annotations": 336
+        },
+        "WORK_OF_ART": {
+          "annotations": 689,
+          "any_class_in_train": 1
+        }
+      },
+      "counts": {
+        "annotations": 56130,
+        "any_class_in_train": 1125,
+        "control:cycle/data/dev.jsonl": 0,
+        "control:cycle/data/holdout.jsonl": 0,
+        "control:hard-c4/experiment/held.jsonl": 0,
+        "control:lex-data/train.jsonl": 0,
+        "control:ml_scraber/c200/blind.jsonl": 0,
+        "control:ml_scraber/c200/cal.jsonl": 0,
+        "control:ml_scraber/c200/dev.jsonl": 0,
+        "control:ml_scraber/cpu90-15/sol-cross-blind.jsonl": 0,
+        "control:ml_scraber/cpu90-15/sol-cross-extra-blind.jsonl": 0,
+        "control:ml_scraber/cpu90-16/sol-unseen-blind.jsonl": 0,
+        "control:ml_scraber/roadmap/controls/calibration.jsonl": 0,
+        "control:ml_scraber/roadmap/controls/dev.jsonl": 0,
+        "control:ml_scraber/roadmap/controls/final.jsonl": 0,
+        "control:public-example:text_input": 0,
+        "documents_in_any_control": 0,
+        "documents_in_train": 0,
+        "rows": 933,
+        "typed_in_train": 0
+      },
+      "sha256": "effa17afd65a8a8aefe704bdfe678032b66fca8923087743940b5fc23f5505ad",
+      "unique_typed_in_train": 0,
+      "unique_typed_values": 28743
+    },
+    "san": {
+      "classes": {
+        "EMAIL": {
+          "annotations": 119
+        },
+        "INN": {
+          "annotations": 155
+        },
+        "PASSPORT": {
+          "annotations": 934
+        },
+        "PERSON": {
+          "annotations": 209
+        },
+        "URL": {
+          "annotations": 442
+        },
+        "ОРГАНИЗАЦИЯ": {
+          "annotations": 121
+        },
+        "СНИЛС": {
+          "annotations": 67
+        },
+        "ТЕЛЕФОН": {
+          "annotations": 296
+        }
+      },
+      "counts": {
+        "annotations": 2343,
+        "any_class_in_train": 0,
+        "control:cycle/data/dev.jsonl": 0,
+        "control:cycle/data/holdout.jsonl": 0,
+        "control:hard-c4/experiment/held.jsonl": 0,
+        "control:lex-data/train.jsonl": 0,
+        "control:ml_scraber/c200/blind.jsonl": 0,
+        "control:ml_scraber/c200/cal.jsonl": 0,
+        "control:ml_scraber/c200/dev.jsonl": 0,
+        "control:ml_scraber/cpu90-15/sol-cross-blind.jsonl": 0,
+        "control:ml_scraber/cpu90-15/sol-cross-extra-blind.jsonl": 0,
+        "control:ml_scraber/cpu90-16/sol-unseen-blind.jsonl": 0,
+        "control:ml_scraber/roadmap/controls/calibration.jsonl": 0,
+        "control:ml_scraber/roadmap/controls/dev.jsonl": 0,
+        "control:ml_scraber/roadmap/controls/final.jsonl": 0,
+        "control:public-example:text_input": 0,
+        "documents_in_any_control": 0,
+        "documents_in_train": 0,
+        "rows": 2210,
+        "typed_in_train": 0
+      },
+      "sha256": "9a77ade4c89eafea537392627a27571d2e933929d335659f3c8aadf541ddec63",
+      "unique_typed_in_train": 0,
+      "unique_typed_values": 1976
+    }
+  },
+  "limits": [
+    "Exact normalized equality only; no fuzzy, substring, template or semantic matching.",
+    "Values use original character offsets and the exported label mapping; typed matches require identical labels.",
+    "Untyped matches include values in any class. Counts of occurrences and unique typed values are separate.",
+    "Reference controls are the enumerated local seen sets; coverage is not exhaustive of all historical experiments.",
+    "No model was run. External corpora may be synthetic or partially annotated."
+  ],
+  "normalization": "Unicode NFKC, casefold, whitespace split/join",
+  "reference_controls": {
+    "cycle/data/dev.jsonl": {
+      "rows": 8520,
+      "sha256": "de90be9dd1b76fc9c9f2805a40ae1c67cdc23ee9c3f0bb3d4bbde6c943aa0c1e",
+      "unique_documents": 8520
+    },
+    "cycle/data/holdout.jsonl": {
+      "rows": 8031,
+      "sha256": "48c04d5f47f99fced5d8e73934c45a7f55ee3569c3f54cac0451d1cc27ba8f01",
+      "unique_documents": 8031
+    },
+    "hard-c4/experiment/held.jsonl": {
+      "rows": 2000,
+      "sha256": "dba9149f199b73ae9dd9afbdf30397a16f8e96ecd8f783585924bf6556b315cc",
+      "unique_documents": 2000
+    },
+    "lex-data/train.jsonl": {
+      "rows": 4096,
+      "sha256": "05c05a1af856fbfd058d1b43ef6d2171644f9c8c7dc21e29628a663e4eaf248a",
+      "unique_documents": 4096
+    },
+    "ml_scraber/c200/blind.jsonl": {
+      "rows": 406,
+      "sha256": "dc5460e4492d3fbf58689a615ca7c483bfbd77bad6a78d8d1261996f56227e9c",
+      "unique_documents": 406
+    },
+    "ml_scraber/c200/cal.jsonl": {
+      "rows": 406,
+      "sha256": "f78ff13dc06abdc577a8f4b972d3fd4c08a56d7fa287442b5dc113491a60a673",
+      "unique_documents": 406
+    },
+    "ml_scraber/c200/dev.jsonl": {
+      "rows": 406,
+      "sha256": "d7d2f5ce5ab09d5572ce7fa72006535e9eb659480ea95f086f2804c4217acd59",
+      "unique_documents": 406
+    },
+    "ml_scraber/cpu90-15/sol-cross-blind.jsonl": {
+      "rows": 165,
+      "sha256": "8208c5817bdca7119b07d580058e4932790014d910fe83ad72f377309458eb6b",
+      "unique_documents": 165
+    },
+    "ml_scraber/cpu90-15/sol-cross-extra-blind.jsonl": {
+      "rows": 285,
+      "sha256": "724ba35c8dc5619516773d57d11f2a8dbba34e7819725c5263d334fbbf4c9365",
+      "unique_documents": 285
+    },
+    "ml_scraber/cpu90-16/sol-unseen-blind.jsonl": {
+      "rows": 152,
+      "sha256": "0c429b9119d262ea2e5d99c8f9128dac9cf1eeb5de7bc338bad62a6bbbdcfc3f",
+      "unique_documents": 152
+    },
+    "ml_scraber/roadmap/controls/calibration.jsonl": {
+      "rows": 455,
+      "sha256": "52d9ba56dd63b5d602ad5207cff4c674646472f1d702cdb723fc311bced20880",
+      "unique_documents": 455
+    },
+    "ml_scraber/roadmap/controls/dev.jsonl": {
+      "rows": 455,
+      "sha256": "953aaace7eb2ec20cc1e8db3f938fc3ca20f5c35b0acc3df3189882d7df0045e",
+      "unique_documents": 455
+    },
+    "ml_scraber/roadmap/controls/final.jsonl": {
+      "rows": 455,
+      "sha256": "4b0c2476b0cf93013d7add18d73314fac5b7baf9d9a061a1f242c9b954ec595f",
+      "unique_documents": 455
+    },
+    "public-example:text_input": {
+      "rows": 100,
+      "sha256": "633385acafd62eee0142c358964fc30066491fe9ce46118b1a29585b32a35a38",
+      "unique_documents": 100
+    }
+  },
+  "train": {
+    "rows": 210200,
+    "sha256": "4142836cb3db509e06a98f04153fed2b0df15611205652a63aedfdbd67b3e43c",
+    "unique_documents": 210200,
+    "unique_typed_values": 142069,
+    "unique_values": 140786
+  }
+}

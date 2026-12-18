@@ -1,0 +1,21 @@
+{
+  "datasets": [
+    {
+      "rows": 1152,
+      "sha256": "8b700a0b9c4bb7c6c01dd7c7d6294792e7cbed976b3c44049467be42f3454a4d"
+    }
+  ],
+  "inputs_sha256": "24d386437f163b647c644c91db5fe40cbc57c49ce611369d7e86015c821ed763",
+  "arms": {
+    "baseline": {
+      "image": "sha256:ed8f47130f0468779ec5e2aa258b12c7160a77d9c2170ff420297ea81f2cc907",
+      "seconds": 6.590549854998244,
+      "sha256": "43e60e18679309a0f03d27132d4b0bdb183d809f3c0fe555f0b058b58e867607"
+    },
+    "candidate": {
+      "image": "sha256:a18badde1833fbd14e48fd9e53c612f9e84a9db9a39d315d6f6aa92641e72459",
+      "seconds": 6.087015085999155,
+      "sha256": "4fb1cad817b7c03869524816a63c663bb7d59c6f8eea893b45e77b56668a0f59"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "code": "ccbdc4226207d07fb41cd26493586d6328b4313037c014d3c6112d588cfe23b2",
+  "image": "sha256:6a55ddbf408dfe314e5b0b7a9fa215aad77b4ceff399058bac767fbdbffd5922",
+  "inputs": {
+    "font_sha256": {
+      "DejaVuSans": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+      "DejaVuSansMono": "c805f9436dbc268644c1d9584f01a601a653e028e08fd74b9b949f6cf8304d88",
+      "DejaVuSerif": "8f2c103bfa3fd5de71f1b92b18f21906b5a26871fb7e19a9a4c9af539c3cc7ab"
+    },
+    "ordered_page_digests_sha256": "7fa2f49dde7804182e854457183d43e9729f5c7c4824fe50394c7c47a3f155d4",
+    "style_seed": 618,
+    "styles": {
+      "jpg.DejaVuSans.18": 9,
+      "jpg.DejaVuSans.24": 9,
+      "jpg.DejaVuSans.30": 9,
+      "jpg.DejaVuSansMono.18": 9,
+      "jpg.DejaVuSansMono.24": 9,
+      "jpg.DejaVuSansMono.30": 9,
+      "jpg.DejaVuSerif.18": 9,
+      "jpg.DejaVuSerif.24": 9,
+      "jpg.DejaVuSerif.30": 9,
+      "pdf.DejaVuSans.18": 9,
+      "pdf.DejaVuSans.24": 9,
+      "pdf.DejaVuSans.30": 9,
+      "pdf.DejaVuSansMono.18": 8,
+      "pdf.DejaVuSansMono.24": 8,
+      "pdf.DejaVuSansMono.30": 8,
+      "pdf.DejaVuSerif.18": 9,
+      "pdf.DejaVuSerif.24": 9,
+      "pdf.DejaVuSerif.30": 9,
+      "png.DejaVuSans.18": 9,
+      "png.DejaVuSans.24": 9,
+      "png.DejaVuSans.30": 9,
+      "png.DejaVuSansMono.18": 9,
+      "png.DejaVuSansMono.24": 9,
+      "png.DejaVuSansMono.30": 9,
+      "png.DejaVuSerif.18": 9,
+      "png.DejaVuSerif.24": 9,
+      "png.DejaVuSerif.30": 9
+    },
+    "text_sha256": "27fccfec64315770119c9d0e3add8a528e3ba528f3653e9812618aca9055b9f3"
+  },
+  "paired_sha256": "30b6014649fa375f7263d71dd79b9d14a79f13e60f5d24bcf6787dec21090d01",
+  "source_sha256": "c452ab05437942334f86aa454b210faacbf20f7eb79e840dd918ae7f74c2b21c"
+}

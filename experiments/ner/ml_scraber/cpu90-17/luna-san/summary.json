@@ -1,0 +1,38 @@
+{
+  "source": "https://huggingface.co/datasets/Sanorian/ru-pii-synthetic",
+  "revision": "4a12c9325692ebb16c7b6556552f344194caf59a",
+  "license": "MIT (dataset card)",
+  "text_reconstructed": "Tokens joined with single spaces; original whitespace unavailable.",
+  "span_convention": "source token indices inclusive; output character offsets half-open",
+  "mapping": {
+    "person": "PERSON",
+    "passport": "PASSPORT",
+    "inn": "INN",
+    "phone": "ТЕЛЕФОН",
+    "url": "URL",
+    "email": "EMAIL",
+    "snils": "СНИЛС",
+    "organization": "ОРГАНИЗАЦИЯ"
+  },
+  "excluded_and_filtered": {
+    "excluded_label:group code": 192,
+    "excluded_label:doc number": 971,
+    "filtered": 13
+  },
+  "rows": 2210,
+  "entities": {
+    "ОРГАНИЗАЦИЯ": 121,
+    "ТЕЛЕФОН": 296,
+    "EMAIL": 119,
+    "PERSON": 209,
+    "URL": 442,
+    "PASSPORT": 934,
+    "СНИЛС": 67,
+    "INN": 155
+  },
+  "sha256_inputs": {
+    "synth_domain.json": "13059a3c04fd2a5e2a77872b49da7614864a111e865afe290c7674e3ccee57de",
+    "synth_weak_v2.json": "6eaa4a0d36ae9b1a2fed855e66a86ef3b92a7d1fdd319c50af9540cef22e9d8a"
+  },
+  "sha256_eval": "9a77ade4c89eafea537392627a27571d2e933929d335659f3c8aadf541ddec63"
+}

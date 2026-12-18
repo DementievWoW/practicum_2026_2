@@ -1,0 +1,240 @@
+{"id": "hold20-0126", "family": "network-26", "text": "Запись DHCP: MAC 02:cb:95:22:c5:e5, адрес IP 192.0.2.50.", "entities": [{"start": 17, "end": 34, "type": "MAC"}, {"start": 45, "end": 55, "type": "IP"}]}
+{"id": "hold20-0047", "family": "form-10", "text": "Демо-пластик: пин 6422; три цифры сзади 559; годна до 06/28.", "entities": [{"start": 18, "end": 22, "type": "КАРТА_PIN"}, {"start": 40, "end": 43, "type": "КАРТА_CVV"}, {"start": 54, "end": 59, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0228", "family": "geo-46", "text": "Схематический план помещения: ячейка 871, стеллаж у стены.", "entities": []}
+{"id": "hold20-0026", "family": "atm-06", "text": "Sample ATM walkthrough: debit card PIN 3480.", "entities": [{"start": 39, "end": 43, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0158", "family": "log-32", "text": "Строка 313 в таблице расчёта уже пересчитана.", "entities": []}
+{"id": "hold20-0063", "family": "address-13", "text": "На конверте в качестве адреса: 000731 Пади́нский округ, пос. Вязовые Ключи, б-р Кедрового Снега, д. 8, стр. 2, кв. 11.", "entities": [{"start": 31, "end": 37, "type": "ИНДЕКС"}, {"start": 38, "end": 54, "type": "МЕСТОПОЛОЖЕНИЕ"}, {"start": 56, "end": 74, "type": "ГОРОД"}, {"start": 76, "end": 95, "type": "УЛИЦА"}, {"start": 97, "end": 117, "type": "ДОМ_КВАРТИРА"}]}
+{"id": "hold20-0188", "family": "math-38", "text": "В таблице координаты в текстуре (832.675, 275.111) по горизонтали и вертикали.", "entities": []}
+{"id": "hold20-0141", "family": "credential-29", "text": "Настроить вход: логин owl_mock_12705, пароль Mock!61497?.", "entities": [{"start": 22, "end": 36, "type": "ЛОГИН"}, {"start": 45, "end": 56, "type": "ПАРОЛЬ"}]}
+{"id": "hold20-0166", "family": "inventory-34", "text": "Инвентарный номер холодильника ZZZAA00AA00340882, модель снята с производства.", "entities": []}
+{"id": "hold20-0086", "family": "coords-18", "text": "GPS fix at 45°10′N 157°00′W; elevation 830 m.", "entities": [{"start": 11, "end": 27, "type": "ГЕОЛОКАЦИЯ"}]}
+{"id": "hold20-0120", "family": "bank-24", "text": "This mock withdrawal is from personal bank account 40817076048994851128.", "entities": [{"start": 51, "end": 71, "type": "СЧЕТ"}]}
+{"id": "hold20-0125", "family": "bank-25", "text": "Предоставленный IBAN для теста реквизитов (ZZ00 7214 8569 7994 2175 00).", "entities": [{"start": 43, "end": 70, "type": "IBAN"}]}
+{"id": "hold20-0202", "family": "misc-41", "text": "Count of damaged screws: 910.", "entities": []}
+{"id": "hold20-0136", "family": "registration-28", "text": "У машины в акте указан VIN ZZZAA00AA00272502.", "entities": [{"start": 27, "end": 44, "type": "VIN"}]}
+{"id": "hold20-0133", "family": "network-27", "text": "Open this fictional status URL: https://example.invalid/sandbox/174128.", "entities": [{"start": 32, "end": 70, "type": "URL"}]}
+{"id": "hold20-0032", "family": "envelope-07", "text": "У карточки без конверта заводской ПИН-код 8791.", "entities": [{"start": 42, "end": 46, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0075", "family": "geography-15", "text": "Для северной части обследовали участок Сумеречный хребет.", "entities": [{"start": 39, "end": 56, "type": "МЕСТОПОЛОЖЕНИЕ"}]}
+{"id": "hold20-0023", "family": "atm-05", "text": "Набрал 8577 на клавиатуре банкомата: это PIN кредитки.", "entities": [{"start": 7, "end": 11, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0067", "family": "address-14", "text": "Please drop the booklet at No. 129A, Flat 2, Siltglass Avenue, Mothweld.", "entities": [{"start": 27, "end": 43, "type": "ДОМ_КВАРТИРА"}, {"start": 45, "end": 61, "type": "УЛИЦА"}, {"start": 63, "end": 71, "type": "ГОРОД"}]}
+{"id": "hold20-0010", "family": "dialog-02", "text": "Notes from the card mockup: security digits printed next to signature strip = 006.", "entities": [{"start": 78, "end": 81, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0227", "family": "geo-46", "text": "At the northern gate, look for a crate marked 895.", "entities": []}
+{"id": "hold20-0127", "family": "network-26", "text": "NIC hardware address: 02:73:2c:30:f5:99. Static IP: 192.0.2.109.", "entities": [{"start": 22, "end": 39, "type": "MAC"}, {"start": 52, "end": 63, "type": "IP"}]}
+{"id": "hold20-0178", "family": "expiry-36", "text": "Срок хранения сухой смеси до 04/37.", "entities": []}
+{"id": "hold20-0034", "family": "envelope-07", "text": "В памятке к новому банковскому пластику четыре цифры 5717 обозначены как персональный идентификационный номер.", "entities": [{"start": 53, "end": 57, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0099", "family": "birth-20", "text": "The original certificate lists the place of birth as North Vellock.", "entities": [{"start": 53, "end": 66, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0022", "family": "atm-05", "text": "Чтобы снять наличные, пробный ПИН от карты был 5254.", "entities": [{"start": 47, "end": 51, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0013", "family": "note-03", "text": "У тестового банковского пластика код безопасности (970) виден на макете.", "entities": [{"start": 51, "end": 54, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0107", "family": "bank-22", "text": "Физлицо указало в документе номер счёта 40817728000282989570.", "entities": [{"start": 40, "end": 60, "type": "СЧЕТ"}]}
+{"id": "hold20-0196", "family": "meter-40", "text": "Номер прибора учёта показаний 90770406092549507494; поверка выполнена.", "entities": []}
+{"id": "hold20-0091", "family": "birth-19", "text": "Где родились: г. Солнцеполье.", "entities": [{"start": 14, "end": 28, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0005", "family": "chat-01", "text": "Последовательность из трёх цифр, напечатанная рядом с подписью на карточке — 791.", "entities": [{"start": 77, "end": 80, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0218", "family": "nearcard-44", "text": "На карточке книги номер каталога 718.", "entities": []}
+{"id": "hold20-0146", "family": "mail-30", "text": "Прислать выписку на почту fiction-01407@example.invalid.", "entities": [{"start": 26, "end": 55, "type": "EMAIL"}]}
+{"id": "hold20-0150", "family": "mail-30", "text": "Для обратной связи указан электронный адрес fiction-28322@example.invalid.", "entities": [{"start": 44, "end": 73, "type": "EMAIL"}]}
+{"id": "hold20-0122", "family": "bank-25", "text": "Please put the receiver’s IBAN as ZZ00 7212 5758 1247 0763 00.", "entities": [{"start": 34, "end": 61, "type": "IBAN"}]}
+{"id": "hold20-0053", "family": "form-11", "text": "Card payment demo records: 0000 7402 1753 3306 (card number), valid thru 08/27; CVV 127.", "entities": [{"start": 27, "end": 46, "type": "КАРТА_PAN"}, {"start": 73, "end": 78, "type": "КАРТА_СРОК"}, {"start": 84, "end": 87, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0235", "family": "serial-47", "text": "Для графического редактора поставили версию 1.9.872.", "entities": []}
+{"id": "hold20-0140", "family": "registration-28", "text": "При оформлении автомобиля переписали идентификационный номер машины ZZZAA00AA00491040.", "entities": [{"start": 68, "end": 85, "type": "VIN"}]}
+{"id": "hold20-0077", "family": "geography-16", "text": "Observations at Cindermoss Point were suspended due to fog.", "entities": [{"start": 16, "end": 32, "type": "МЕСТОПОЛОЖЕНИЕ"}]}
+{"id": "hold20-0221", "family": "dates-45", "text": "The ending scene starts at timestamp 2132 in our edit sheet.", "entities": []}
+{"id": "hold20-0200", "family": "meter-40", "text": "Печь с маркировкой 59896759102432001608 отправили на ремонт.", "entities": []}
+{"id": "hold20-0184", "family": "date-37", "text": "The comic issue’s publication month is 11/2035.", "entities": []}
+{"id": "hold20-0088", "family": "coords-18", "text": "Navigational waypoint = 48°05′N 51°40′W.", "entities": [{"start": 24, "end": 39, "type": "ГЕОЛОКАЦИЯ"}]}
+{"id": "hold20-0174", "family": "software-35", "text": "Build revision 8.5.476, test suite passed.", "entities": []}
+{"id": "hold20-0058", "family": "address-12", "text": "Посылку отправлять по адресу\nпос. Вязовые Ключи\nб-р Кедрового Снега\nд. 8, стр. 2, кв. 11.", "entities": [{"start": 29, "end": 47, "type": "ГОРОД"}, {"start": 48, "end": 67, "type": "УЛИЦА"}, {"start": 68, "end": 88, "type": "ДОМ_КВАРТИРА"}]}
+{"id": "hold20-0205", "family": "misc-41", "text": "За последнюю смену успели изготовить 217 пружин.", "entities": []}
+{"id": "hold20-0040", "family": "expiry-08", "text": "Месяц и год окончания действия кредитки отмечены как 04/35.", "entities": [{"start": 53, "end": 58, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0130", "family": "network-26", "text": "Discovered device: ethernet MAC 02:a3:4f:7c:e6:68; IPv4=192.0.2.66.", "entities": [{"start": 32, "end": 49, "type": "MAC"}, {"start": 56, "end": 66, "type": "IP"}]}
+{"id": "hold20-0081", "family": "coords-17", "text": "Координаты контрольной точки GPS: 54.364434, -143.301367.", "entities": [{"start": 34, "end": 56, "type": "ГЕОЛОКАЦИЯ"}]}
+{"id": "hold20-0117", "family": "bank-24", "text": "Refund instructions: personal bank account no. 40817366147420126180.", "entities": [{"start": 47, "end": 67, "type": "СЧЕТ"}]}
+{"id": "hold20-0131", "family": "network-27", "text": "Проверил сайт https://example.invalid/sandbox/056897, на тестовом DNS резолвится.", "entities": [{"start": 14, "end": 52, "type": "URL"}]}
+{"id": "hold20-0052", "family": "form-11", "text": "The mock card number is 0000 1901 5254 5728 with a security code of 252 and expiry 02/35.", "entities": [{"start": 24, "end": 43, "type": "КАРТА_PAN"}, {"start": 68, "end": 71, "type": "КАРТА_CVV"}, {"start": 83, "end": 88, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0201", "family": "misc-41", "text": "Номер страницы 191 в бумажном журнале содержит график.", "entities": []}
+{"id": "hold20-0006", "family": "dialog-02", "text": "A: What does the little security box on the back of your bank card show? B: 531.", "entities": [{"start": 76, "end": 79, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0147", "family": "mail-30", "text": "Email for the fictional profile: fiction-45290@example.invalid.", "entities": [{"start": 33, "end": 62, "type": "EMAIL"}]}
+{"id": "hold20-0079", "family": "geography-16", "text": "The brochure shows a map of Glittermere Fjord.", "entities": [{"start": 28, "end": 45, "type": "МЕСТОПОЛОЖЕНИЕ"}]}
+{"id": "hold20-0009", "family": "dialog-02", "text": "The payment form asks for the number beside the signature panel. I entered 506.", "entities": [{"start": 75, "end": 78, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0064", "family": "address-13", "text": "Получатель переехал. Новый адрес — Лавандовый мыс, д. Синяя Падь, пр-д Кленового Дыма, д. 33/2, пом. 4, индекс 000300.", "entities": [{"start": 35, "end": 49, "type": "МЕСТОПОЛОЖЕНИЕ"}, {"start": 51, "end": 64, "type": "ГОРОД"}, {"start": 66, "end": 85, "type": "УЛИЦА"}, {"start": 87, "end": 102, "type": "ДОМ_КВАРТИРА"}, {"start": 111, "end": 117, "type": "ИНДЕКС"}]}
+{"id": "hold20-0123", "family": "bank-25", "text": "В форме поле IBAN договора заполнено: ZZ00 6217 7291 8827 2718 00.", "entities": [{"start": 38, "end": 65, "type": "IBAN"}]}
+{"id": "hold20-0018", "family": "payment-04", "text": "Packing note has nothing to do with the card security code, which is 494.", "entities": [{"start": 69, "end": 72, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0231", "family": "serial-47", "text": "Маркировка микросхемы 8.10.838 совпадает с паспортом детали.", "entities": []}
+{"id": "hold20-0115", "family": "bank-23", "text": "Платёжные реквизиты ИП — расчётный счёт 40702817127437485231; корреспондентский 30101283080100908836.", "entities": [{"start": 40, "end": 60, "type": "РАСЧЕТНЫЙ_СЧЕТ"}, {"start": 80, "end": 100, "type": "КОРР_СЧЕТ"}]}
+{"id": "hold20-0073", "family": "geography-15", "text": "Панорама района Пади́нский округ на обороте буклета.", "entities": [{"start": 16, "end": 32, "type": "МЕСТОПОЛОЖЕНИЕ"}]}
+{"id": "hold20-0219", "family": "nearcard-44", "text": "The museum membership card shows exhibit group 765.", "entities": []}
+{"id": "hold20-0149", "family": "mail-30", "text": "The mailbox listed on the invoice is fiction-59876@example.invalid.", "entities": [{"start": 37, "end": 66, "type": "EMAIL"}]}
+{"id": "hold20-0214", "family": "banking-43", "text": "Transaction status 246, operation complete.", "entities": []}
+{"id": "hold20-0172", "family": "software-35", "text": "Installed package version 5.6.400; no update required.", "entities": []}
+{"id": "hold20-0069", "family": "address-14", "text": "Return envelope address\nNo. 88, Suite 12\nLanternquill Street\nVelvetwick.", "entities": [{"start": 24, "end": 40, "type": "ДОМ_КВАРТИРА"}, {"start": 41, "end": 60, "type": "УЛИЦА"}, {"start": 61, "end": 71, "type": "ГОРОД"}]}
+{"id": "hold20-0029", "family": "atm-06", "text": "Cardholder verification at cashpoint: personal identification number 9776.", "entities": [{"start": 69, "end": 73, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0020", "family": "payment-04", "text": "Security digits for the debit card (CVV): 992.", "entities": [{"start": 42, "end": 45, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0011", "family": "note-03", "text": "180 — это CVC моей демонстрационной карточки; сумма 385.", "entities": [{"start": 0, "end": 3, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0043", "family": "expiry-09", "text": "The front of the debit card says expires 01/2034.", "entities": [{"start": 41, "end": 48, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0092", "family": "birth-19", "text": "— Укажите место рождения, пожалуйста. — пос. Зоревый Луг.", "entities": [{"start": 40, "end": 56, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0163", "family": "access-33", "text": "Код двери гаража 5159 выбит на сменном модуле.", "entities": []}
+{"id": "hold20-0195", "family": "invoice-39", "text": "Бухгалтер выгрузил строку счёта-фактуры с номером 40817144240040973765.", "entities": []}
+{"id": "hold20-0116", "family": "bank-24", "text": "The account number of the individual beneficiary is 40817481484709016253.", "entities": [{"start": 52, "end": 72, "type": "СЧЕТ"}]}
+{"id": "hold20-0185", "family": "date-37", "text": "Отчёт за период 06/2031 опубликован.", "entities": []}
+{"id": "hold20-0240", "family": "password-48", "text": "Получение банковского перевода подтвердили одноразовым кодом 183014 из SMS.", "entities": []}
+{"id": "hold20-0059", "family": "address-12", "text": "Заказ самовывоза ошибочно поставили на д. Синяя Падь, пр-д Кленового Дыма, д. 33/2, пом. 4.", "entities": [{"start": 39, "end": 52, "type": "ГОРОД"}, {"start": 54, "end": 73, "type": "УЛИЦА"}, {"start": 75, "end": 90, "type": "ДОМ_КВАРТИРА"}]}
+{"id": "hold20-0037", "family": "expiry-08", "text": "В окошке «действительна до» стоит 09/29; карту потом заменю.", "entities": [{"start": 34, "end": 39, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0233", "family": "serial-47", "text": "На устройстве указан выпуск ПО 5.16.294.", "entities": []}
+{"id": "hold20-0132", "family": "network-27", "text": "Устройство выставляет служебный URL https://example.invalid/sandbox/258281.", "entities": [{"start": 36, "end": 74, "type": "URL"}]}
+{"id": "hold20-0134", "family": "network-27", "text": "The issue tracker link in the log is https://example.invalid/sandbox/821231.", "entities": [{"start": 37, "end": 75, "type": "URL"}]}
+{"id": "hold20-0144", "family": "credential-29", "text": "Для аутентификации используйте username owl_mock_09257 and password Mock!74705?.", "entities": [{"start": 40, "end": 54, "type": "ЛОГИН"}, {"start": 68, "end": 79, "type": "ПАРОЛЬ"}]}
+{"id": "hold20-0038", "family": "expiry-08", "text": "На лицевой стороне карты есть VALID THRU 11/31.", "entities": [{"start": 41, "end": 46, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0070", "family": "address-14", "text": "New mailing address has been logged as No. 63, Apt. 4, Drywillow Court, Quartzbrook.", "entities": [{"start": 39, "end": 53, "type": "ДОМ_КВАРТИРА"}, {"start": 55, "end": 70, "type": "УЛИЦА"}, {"start": 72, "end": 83, "type": "ГОРОД"}]}
+{"id": "hold20-0051", "family": "form-11", "text": "Test debit card details\nPAN: 0000 5389 3052 7911\nEXP: 01/30\nCVC: 788", "entities": [{"start": 29, "end": 48, "type": "КАРТА_PAN"}, {"start": 54, "end": 59, "type": "КАРТА_СРОК"}, {"start": 65, "end": 68, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0177", "family": "expiry-36", "text": "Warranty for the lamp is valid thru 08/36.", "entities": []}
+{"id": "hold20-0044", "family": "expiry-09", "text": "Card expiry date on the prototype — 01/2033.", "entities": [{"start": 36, "end": 43, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0039", "family": "expiry-08", "text": "В приложении дата истечения срока карты — 04/36.", "entities": [{"start": 42, "end": 47, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0001", "family": "chat-01", "text": "Переверни пластик. Какие три цифры видишь после полосы для подписи? — 173.", "entities": [{"start": 70, "end": 73, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0164", "family": "access-33", "text": "Защёлка шкафа использует четырёхзначный механический код 7489.", "entities": []}
+{"id": "hold20-0096", "family": "birth-20", "text": "Place of birth: Brindlewick.", "entities": [{"start": 16, "end": 27, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0054", "family": "form-11", "text": "POS lab: 0000 5635 6045 0429 is the card account number; verification digits 858; expiration 10/27.", "entities": [{"start": 9, "end": 28, "type": "КАРТА_PAN"}, {"start": 77, "end": 80, "type": "КАРТА_CVV"}, {"start": 93, "end": 98, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0169", "family": "inventory-34", "text": "Equipment asset serial ZZZAA00AA00632782 replaced during maintenance.", "entities": []}
+{"id": "hold20-0071", "family": "geography-15", "text": "Метеопост на карте расположен в точке Верхнелунская область.", "entities": [{"start": 38, "end": 59, "type": "МЕСТОПОЛОЖЕНИЕ"}]}
+{"id": "hold20-0182", "family": "date-37", "text": "Expected shipment month/year: 03/2029.", "entities": []}
+{"id": "hold20-0179", "family": "expiry-36", "text": "The library access pass expires in 06/29.", "entities": []}
+{"id": "hold20-0206", "family": "form-42", "text": "В бумажной анкете номер заявления 742797; подписи нет.", "entities": []}
+{"id": "hold20-0085", "family": "coords-17", "text": "Географическая точка в журнале сохранена как 33.933778, 9.511189.", "entities": [{"start": 45, "end": 64, "type": "ГЕОЛОКАЦИЯ"}]}
+{"id": "hold20-0222", "family": "dates-45", "text": "В расписании значится учебная неделя 7972.", "entities": []}
+{"id": "hold20-0207", "family": "form-42", "text": "Application number 327092; form issue pending.", "entities": []}
+{"id": "hold20-0198", "family": "meter-40", "text": "К заводскому номеру резца 80349178102074642345 приложили схему.", "entities": []}
+{"id": "hold20-0165", "family": "access-33", "text": "The elevator maintenance keypad shows diagnostic PIN 5385.", "entities": []}
+{"id": "hold20-0157", "family": "log-32", "text": "The printer reports diagnostic code 398.", "entities": []}
+{"id": "hold20-0030", "family": "atm-06", "text": "My mock card uses PIN (6697), but online banking uses a different password.", "entities": [{"start": 23, "end": 27, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0065", "family": "address-13", "text": "Для вывески у курьера оформите так: 000724\nСумеречный хребет\nпгт. Луновесь\nпр-т Медный Ветер\nд. 51, кв. 5.", "entities": [{"start": 36, "end": 42, "type": "ИНДЕКС"}, {"start": 43, "end": 60, "type": "МЕСТОПОЛОЖЕНИЕ"}, {"start": 61, "end": 74, "type": "ГОРОД"}, {"start": 75, "end": 92, "type": "УЛИЦА"}, {"start": 93, "end": 105, "type": "ДОМ_КВАРТИРА"}]}
+{"id": "hold20-0239", "family": "password-48", "text": "Verification number from the text message 671410; expires immediately.", "entities": []}
+{"id": "hold20-0033", "family": "envelope-07", "text": "PIN для оплаты в магазине на этой карте: #5180.", "entities": [{"start": 42, "end": 46, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0090", "family": "coords-18", "text": "The drone launch coordinates read 16°37′N 100°49′W.", "entities": [{"start": 34, "end": 50, "type": "ГЕОЛОКАЦИЯ"}]}
+{"id": "hold20-0232", "family": "serial-47", "text": "Firmware release 6.14.261 was rolled back at noon.", "entities": []}
+{"id": "hold20-0066", "family": "address-14", "text": "Delivery address: No. 38, Flat 7, Falconshadow Lane, Hollowspark.", "entities": [{"start": 18, "end": 32, "type": "ДОМ_КВАРТИРА"}, {"start": 34, "end": 51, "type": "УЛИЦА"}, {"start": 53, "end": 64, "type": "ГОРОД"}]}
+{"id": "hold20-0194", "family": "invoice-39", "text": "Tracking reference for our test parcel: 40817194926542664962.", "entities": []}
+{"id": "hold20-0097", "family": "birth-20", "text": "Where were you born? — Old Quill Bay.", "entities": [{"start": 23, "end": 36, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0153", "family": "otp-31", "text": "Курьер просит назвать код подтверждения выдачи 1623.", "entities": []}
+{"id": "hold20-0180", "family": "expiry-36", "text": "Окончание курса по расписанию 02/31.", "entities": []}
+{"id": "hold20-0012", "family": "note-03", "text": "Cvv2→711; корзина сохранилась.", "entities": [{"start": 5, "end": 8, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0237", "family": "password-48", "text": "Temporary SMS passcode for bank login 938098, valid once.", "entities": []}
+{"id": "hold20-0160", "family": "log-32", "text": "Заявка на ремонт зарегистрирована под номером 765.", "entities": []}
+{"id": "hold20-0212", "family": "banking-43", "text": "The sample balance was 539 dollars before the mock refund.", "entities": []}
+{"id": "hold20-0114", "family": "bank-23", "text": "Сначала заполняем поле «корр. счёт» 30101084704180255869, затем р/с контрагента 40702377425965861081.", "entities": [{"start": 36, "end": 56, "type": "КОРР_СЧЕТ"}, {"start": 80, "end": 100, "type": "РАСЧЕТНЫЙ_СЧЕТ"}]}
+{"id": "hold20-0028", "family": "atm-06", "text": "Enter 2596 when the ATM requests the four-digit card PIN.", "entities": [{"start": 6, "end": 10, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0216", "family": "nearcard-44", "text": "На карте местности квадрат 807 выделен серым цветом.", "entities": []}
+{"id": "hold20-0112", "family": "bank-23", "text": "Для договора: р/с 40702189620644142585, к/с 30101552151499660696.", "entities": [{"start": 18, "end": 38, "type": "РАСЧЕТНЫЙ_СЧЕТ"}, {"start": 44, "end": 64, "type": "КОРР_СЧЕТ"}]}
+{"id": "hold20-0208", "family": "form-42", "text": "Идентификатор записи центра тестирования 100965.", "entities": []}
+{"id": "hold20-0128", "family": "network-26", "text": "Роутер видит узел 192.0.2.38 с MAC-адресом 02:99:85:59:20:39.", "entities": [{"start": 18, "end": 28, "type": "IP"}, {"start": 43, "end": 60, "type": "MAC"}]}
+{"id": "hold20-0203", "family": "misc-41", "text": "Номер детали на рисунке — 342.", "entities": []}
+{"id": "hold20-0108", "family": "bank-22", "text": "Реквизиты для выплаты участнику: личный банковский счёт 40817620279126636371.", "entities": [{"start": 56, "end": 76, "type": "СЧЕТ"}]}
+{"id": "hold20-0211", "family": "banking-43", "text": "Оператор сказал сумму комиссии 366 руб., попросил подождать.", "entities": []}
+{"id": "hold20-0190", "family": "math-38", "text": "Вектор признаков содержит два элемента 145.468, 351.710.", "entities": []}
+{"id": "hold20-0167", "family": "inventory-34", "text": "Serial number for a pump module: ZZZAA00AA00377436.", "entities": []}
+{"id": "hold20-0171", "family": "software-35", "text": "Версия прошивки платы 4.0.113; перезагрузка штатная.", "entities": []}
+{"id": "hold20-0060", "family": "address-12", "text": "Графа «Место жительства»: пгт. Луновесь / пр-т Медный Ветер / д. 51, кв. 5.", "entities": [{"start": 26, "end": 39, "type": "ГОРОД"}, {"start": 42, "end": 59, "type": "УЛИЦА"}, {"start": 62, "end": 74, "type": "ДОМ_КВАРТИРА"}]}
+{"id": "hold20-0110", "family": "bank-22", "text": "Мой личный счёт в банке — 40817174874975344072.", "entities": [{"start": 26, "end": 46, "type": "СЧЕТ"}]}
+{"id": "hold20-0101", "family": "identity-21", "text": "В анкете дата рождения 04.03.1960; место рождения г. Солнцеполье.", "entities": [{"start": 23, "end": 33, "type": "ДАТА_РОЖДЕНИЯ"}, {"start": 50, "end": 64, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0106", "family": "bank-22", "text": "Возврат отправить на мой банковский счёт 40817716694685514208.", "entities": [{"start": 41, "end": 61, "type": "СЧЕТ"}]}
+{"id": "hold20-0151", "family": "otp-31", "text": "Из SMS одноразовый код для оплаты заказа 4126; не записывай его.", "entities": []}
+{"id": "hold20-0170", "family": "inventory-34", "text": "Колесный токарный станок: инвентарный идентификатор ZZZAA00AA00778370.", "entities": []}
+{"id": "hold20-0056", "family": "address-12", "text": "Куда подъезжать курьеру: г. Озёрный Бор, пер. Мшистый, д. 8А, кв. 93.", "entities": [{"start": 25, "end": 39, "type": "ГОРОД"}, {"start": 41, "end": 53, "type": "УЛИЦА"}, {"start": 55, "end": 68, "type": "ДОМ_КВАРТИРА"}]}
+{"id": "hold20-0234", "family": "serial-47", "text": "Software build 8.9.388 was signed by the pipeline.", "entities": []}
+{"id": "hold20-0055", "family": "form-11", "text": "Printed on replica card front: 0000 4292 1058 1037, 01/27. Printed on back as CVV: 530.", "entities": [{"start": 31, "end": 50, "type": "КАРТА_PAN"}, {"start": 52, "end": 57, "type": "КАРТА_СРОК"}, {"start": 83, "end": 86, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0103", "family": "identity-21", "text": "Где и когда родились: д. Ржавый Клён, 26.10.1994.", "entities": [{"start": 22, "end": 36, "type": "МЕСТО_РОЖДЕНИЯ"}, {"start": 38, "end": 48, "type": "ДАТА_РОЖДЕНИЯ"}]}
+{"id": "hold20-0057", "family": "address-12", "text": "В заявлении указан адрес проживания — г. Тихоречье; ул. Трёх Ласточек; д. 117, корп. 4.", "entities": [{"start": 38, "end": 50, "type": "ГОРОД"}, {"start": 52, "end": 69, "type": "УЛИЦА"}, {"start": 71, "end": 86, "type": "ДОМ_КВАРТИРА"}]}
+{"id": "hold20-0068", "family": "address-14", "text": "Billing location as entered: No. 14, Unit B; Moonsedge Road; Fablehaven.", "entities": [{"start": 29, "end": 43, "type": "ДОМ_КВАРТИРА"}, {"start": 45, "end": 59, "type": "УЛИЦА"}, {"start": 61, "end": 71, "type": "ГОРОД"}]}
+{"id": "hold20-0061", "family": "address-13", "text": "Почтовый адрес: 000567, Верхнелунская область, г. Озёрный Бор, пер. Мшистый, д. 8А, кв. 93.", "entities": [{"start": 16, "end": 22, "type": "ИНДЕКС"}, {"start": 24, "end": 45, "type": "МЕСТОПОЛОЖЕНИЕ"}, {"start": 47, "end": 61, "type": "ГОРОД"}, {"start": 63, "end": 75, "type": "УЛИЦА"}, {"start": 77, "end": 90, "type": "ДОМ_КВАРТИРА"}]}
+{"id": "hold20-0213", "family": "banking-43", "text": "Платёж принят на сумму 114 рублей.", "entities": []}
+{"id": "hold20-0094", "family": "birth-19", "text": "Родом из Верхнегранский округ; дальнейшую биографию уточняла комиссия.", "entities": [{"start": 9, "end": 29, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0025", "family": "atm-05", "text": "Для ввода на терминале код банковской карты — 2529.", "entities": [{"start": 46, "end": 50, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0176", "family": "expiry-36", "text": "Срок годности йогурта указан на упаковке как 06/27.", "entities": []}
+{"id": "hold20-0191", "family": "invoice-39", "text": "Номер внутренней накладной 40817019248729717425; склад разгрузил партию.", "entities": []}
+{"id": "hold20-0204", "family": "misc-41", "text": "The recipe requires 870 grams of flour.", "entities": []}
+{"id": "hold20-0224", "family": "dates-45", "text": "The score sheet lists round ID 9490.", "entities": []}
+{"id": "hold20-0019", "family": "payment-04", "text": "For the demo bank card, CVN = 221.", "entities": [{"start": 30, "end": 33, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0229", "family": "geo-46", "text": "The stage layout uses position marker 839.", "entities": []}
+{"id": "hold20-0159", "family": "log-32", "text": "В каталоге запасных частей позиция 362.", "entities": []}
+{"id": "hold20-0215", "family": "banking-43", "text": "Возврат по чеку 082, статус выполнен.", "entities": []}
+{"id": "hold20-0087", "family": "coords-18", "text": "Mark the latitude and longitude coordinates 71°42′N 81°38′W on your paper chart.", "entities": [{"start": 44, "end": 59, "type": "ГЕОЛОКАЦИЯ"}]}
+{"id": "hold20-0226", "family": "geo-46", "text": "На стенде пометка «северная сторона», сектор 159.", "entities": []}
+{"id": "hold20-0199", "family": "meter-40", "text": "Test battery serial number 53762197218264616501; returned to lab.", "entities": []}
+{"id": "hold20-0186", "family": "math-38", "text": "Вычислительная сетка: узел (794.798, 543.944) в пикселях.", "entities": []}
+{"id": "hold20-0049", "family": "form-10", "text": "Платёжная карта (прототип): действительна до 06/27. Код проверки: 502. PIN: 6999.", "entities": [{"start": 45, "end": 50, "type": "КАРТА_СРОК"}, {"start": 66, "end": 69, "type": "КАРТА_CVV"}, {"start": 76, "end": 80, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0175", "family": "software-35", "text": "Номер релиза инструмента 8.3.799; архив распакован.", "entities": []}
+{"id": "hold20-0113", "family": "bank-23", "text": "Выписка по юридическому лицу: расчётный 40702509552090323250. Корреспондентский счёт обслуживающего банка 30101685291492386886.", "entities": [{"start": 40, "end": 60, "type": "РАСЧЕТНЫЙ_СЧЕТ"}, {"start": 106, "end": 126, "type": "КОРР_СЧЕТ"}]}
+{"id": "hold20-0119", "family": "bank-24", "text": "The example beneficiary holds bank account 40817102314792184088.", "entities": [{"start": 43, "end": 63, "type": "СЧЕТ"}]}
+{"id": "hold20-0121", "family": "bank-25", "text": "Международный перевод оформлен по IBAN ZZ00 7809 2153 9507 1118 00.", "entities": [{"start": 39, "end": 66, "type": "IBAN"}]}
+{"id": "hold20-0135", "family": "network-27", "text": "Ссылка для проверки приложения записана как https://example.invalid/sandbox/816522.", "entities": [{"start": 44, "end": 82, "type": "URL"}]}
+{"id": "hold20-0209", "family": "form-42", "text": "The sample ticket ID is 692140.", "entities": []}
+{"id": "hold20-0161", "family": "access-33", "text": "PIN для отключения детской блокировки телевизора: 7838.", "entities": []}
+{"id": "hold20-0076", "family": "geography-16", "text": "The hikers made it to Wrenwhistle Ridge before lunch.", "entities": [{"start": 22, "end": 39, "type": "МЕСТОПОЛОЖЕНИЕ"}]}
+{"id": "hold20-0104", "family": "identity-21", "text": "Дата рождения гражданина — 19.06.1971\nМесто рождения — Верхнегранский округ.", "entities": [{"start": 27, "end": 37, "type": "ДАТА_РОЖДЕНИЯ"}, {"start": 55, "end": 75, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0015", "family": "note-03", "text": "Код подлинности платежной карты: «236».", "entities": [{"start": 34, "end": 37, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0181", "family": "date-37", "text": "Тестовую сборку запланировали на 12/2038.", "entities": []}
+{"id": "hold20-0230", "family": "geo-46", "text": "Сменный модуль лежит у входа; номер полки 909.", "entities": []}
+{"id": "hold20-0225", "family": "dates-45", "text": "Код упражнения 8526, контрольная закончена.", "entities": []}
+{"id": "hold20-0062", "family": "address-13", "text": "В бланке рассылки: индекс 000730; область Мохолесский край; населенный пункт г. Тихоречье; ул. Трёх Ласточек; д. 117, корп. 4.", "entities": [{"start": 26, "end": 32, "type": "ИНДЕКС"}, {"start": 42, "end": 58, "type": "МЕСТОПОЛОЖЕНИЕ"}, {"start": 77, "end": 89, "type": "ГОРОД"}, {"start": 91, "end": 108, "type": "УЛИЦА"}, {"start": 110, "end": 125, "type": "ДОМ_КВАРТИРА"}]}
+{"id": "hold20-0008", "family": "dialog-02", "text": "Jay asked for the three tiny security digits printed behind the card; the sample reply says 153.", "entities": [{"start": 92, "end": 95, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0220", "family": "nearcard-44", "text": "Три цифры кодировки карточки товара 153 напечатаны у штрихкода.", "entities": []}
+{"id": "hold20-0148", "family": "mail-30", "text": "Пользователь входит с email fiction-55265@example.invalid.", "entities": [{"start": 28, "end": 57, "type": "EMAIL"}]}
+{"id": "hold20-0142", "family": "credential-29", "text": "Account login name owl_mock_23533; password Mock!72218?.", "entities": [{"start": 19, "end": 33, "type": "ЛОГИН"}, {"start": 44, "end": 55, "type": "ПАРОЛЬ"}]}
+{"id": "hold20-0046", "family": "form-10", "text": "Анкета карты: срок 04/34, СVC 357, ПИН 0019.", "entities": [{"start": 19, "end": 24, "type": "КАРТА_СРОК"}, {"start": 30, "end": 33, "type": "КАРТА_CVV"}, {"start": 39, "end": 43, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0050", "family": "form-10", "text": "Для макета карточки: security code 664, срок 10/31, код для ATM 0296.", "entities": [{"start": 35, "end": 38, "type": "КАРТА_CVV"}, {"start": 45, "end": 50, "type": "КАРТА_СРОК"}, {"start": 64, "end": 68, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0041", "family": "expiry-09", "text": "card.validThrough: 09/2033; auth pending", "entities": [{"start": 19, "end": 26, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0105", "family": "identity-21", "text": "В биографическом разделе указаны 04.08.1986 (дата рождения) и г. Звездоречье (место рождения).", "entities": [{"start": 33, "end": 43, "type": "ДАТА_РОЖДЕНИЯ"}, {"start": 62, "end": 76, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0095", "family": "birth-19", "text": "Местом моего рождения значится г. Звездоречье.", "entities": [{"start": 31, "end": 45, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0045", "family": "expiry-09", "text": "Your sample payment card is good until 05/2033.", "entities": [{"start": 39, "end": 46, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0048", "family": "form-10", "text": "Код для банкомата 1524; за картой 820 (CVV); expires 12/36.", "entities": [{"start": 18, "end": 22, "type": "КАРТА_PIN"}, {"start": 34, "end": 37, "type": "КАРТА_CVV"}, {"start": 53, "end": 58, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0072", "family": "geography-15", "text": "Добрались наконец в Мохолесский край, завтра осмотрим местность.", "entities": [{"start": 20, "end": 36, "type": "МЕСТОПОЛОЖЕНИЕ"}]}
+{"id": "hold20-0129", "family": "network-26", "text": "Сетевая карта [02:63:6b:2d:88:f6] получает IP 192.0.2.249.", "entities": [{"start": 15, "end": 32, "type": "MAC"}, {"start": 46, "end": 57, "type": "IP"}]}
+{"id": "hold20-0187", "family": "math-38", "text": "In the plot, x=991.254, y=388.126; axes are in millimeters.", "entities": []}
+{"id": "hold20-0017", "family": "payment-04", "text": "Sample payment: card verification value [580].", "entities": [{"start": 41, "end": 44, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0078", "family": "geography-16", "text": "Send the boat toward Ashquill Island after dawn.", "entities": [{"start": 21, "end": 36, "type": "МЕСТОПОЛОЖЕНИЕ"}]}
+{"id": "hold20-0139", "family": "registration-28", "text": "The demo vehicle record is keyed by VIN [ZZZAA00AA00691713].", "entities": [{"start": 41, "end": 58, "type": "VIN"}]}
+{"id": "hold20-0145", "family": "credential-29", "text": "Тестовые учётные данные: логин=owl_mock_38024, пароль=Mock!76822?.", "entities": [{"start": 31, "end": 45, "type": "ЛОГИН"}, {"start": 54, "end": 65, "type": "ПАРОЛЬ"}]}
+{"id": "hold20-0042", "family": "expiry-09", "text": "The month/year printed beneath the card number is 02/2030.", "entities": [{"start": 50, "end": 57, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0016", "family": "payment-04", "text": "The CVC value is 106; checkout total is 9.40.", "entities": [{"start": 17, "end": 20, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0154", "family": "otp-31", "text": "Вход подтверждается временным кодом из пуша: 7277.", "entities": []}
+{"id": "hold20-0192", "family": "invoice-39", "text": "Order identifier: 40817607039092931526; ship after inspection.", "entities": []}
+{"id": "hold20-0155", "family": "otp-31", "text": "OTP for checkout (expires in ten seconds): 3846.", "entities": []}
+{"id": "hold20-0007", "family": "dialog-02", "text": "Agent: Three-digit verification number on the reverse of the card? Customer: 921.", "entities": [{"start": 77, "end": 80, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0210", "family": "form-42", "text": "В журнале контролёра номер пропуска 852784, отметка о выходе имеется.", "entities": []}
+{"id": "hold20-0183", "family": "date-37", "text": "Период инвентаризации обозначили 06/2037.", "entities": []}
+{"id": "hold20-0109", "family": "bank-22", "text": "Средства зачислили на вклад, счёт 40817119308356601242.", "entities": [{"start": 34, "end": 54, "type": "СЧЕТ"}]}
+{"id": "hold20-0111", "family": "bank-23", "text": "Расчётный счёт поставщика 40702190202520943059; корсчёт банка 30101960164479630841.", "entities": [{"start": 26, "end": 46, "type": "РАСЧЕТНЫЙ_СЧЕТ"}, {"start": 62, "end": 82, "type": "КОРР_СЧЕТ"}]}
+{"id": "hold20-0002", "family": "chat-01", "text": "— А на обороте самой карты что стоит? — 153, ровно три цифры.", "entities": [{"start": 40, "end": 43, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0004", "family": "chat-01", "text": "Нашёл! С обратной стороны пластиковой карты мелким шрифтом 260.", "entities": [{"start": 59, "end": 62, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0189", "family": "math-38", "text": "Calibration point (145.565, 513.208) is expressed in volts.", "entities": []}
+{"id": "hold20-0014", "family": "note-03", "text": "Номер заказа 227. CVV2 карты — 995.", "entities": [{"start": 31, "end": 34, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0080", "family": "geography-16", "text": "Weather event reported near Copperfin Pass.", "entities": [{"start": 28, "end": 42, "type": "МЕСТОПОЛОЖЕНИЕ"}]}
+{"id": "hold20-0093", "family": "birth-19", "text": "В свидетельстве о рождении в соответствующей графе — д. Ржавый Клён.", "entities": [{"start": 53, "end": 67, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0168", "family": "inventory-34", "text": "Код партии бумажных рулонов ZZZAA00AA00789639.", "entities": []}
+{"id": "hold20-0074", "family": "geography-15", "text": "Следующая точка маршрута — Лавандовый мыс.", "entities": [{"start": 27, "end": 41, "type": "МЕСТОПОЛОЖЕНИЕ"}]}
+{"id": "hold20-0035", "family": "envelope-07", "text": "Записано на бумажке: код для снятия наличных по карте 9144.", "entities": [{"start": 54, "end": 58, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0102", "family": "identity-21", "text": "Родившаяся 20.07.1970 в пос. Зоревый Луг, участница отметилась в журнале.", "entities": [{"start": 11, "end": 21, "type": "ДАТА_РОЖДЕНИЯ"}, {"start": 24, "end": 40, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0027", "family": "atm-06", "text": "The card unlocks at the cash machine using 9076 as its PIN.", "entities": [{"start": 43, "end": 47, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0137", "family": "registration-28", "text": "Номер кузова (VIN) на тестовой табличке ZZZAA00AA00327056.", "entities": [{"start": 40, "end": 57, "type": "VIN"}]}
+{"id": "hold20-0124", "family": "bank-25", "text": "International account identifier: IBAN = ZZ00 8059 2216 4695 0704 00.", "entities": [{"start": 41, "end": 68, "type": "IBAN"}]}
+{"id": "hold20-0238", "family": "password-48", "text": "Сервис прислал код подтверждения 435431 для одноразового входа.", "entities": []}
+{"id": "hold20-0100", "family": "birth-20", "text": "They were born in Fablecroft, according to the test biography.", "entities": [{"start": 18, "end": 28, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0217", "family": "nearcard-44", "text": "Grid number on the park map: 650.", "entities": []}
+{"id": "hold20-0082", "family": "coords-17", "text": "На карту добавили геометку (-21.947724, -106.836083).", "entities": [{"start": 28, "end": 51, "type": "ГЕОЛОКАЦИЯ"}]}
+{"id": "hold20-0003", "family": "chat-01", "text": "Три цифры на задней стороне банковской карты: 038.", "entities": [{"start": 46, "end": 49, "type": "КАРТА_CVV"}]}
+{"id": "hold20-0024", "family": "atm-05", "text": "Записал четыре цифры для банковской карты: пин 3789.", "entities": [{"start": 47, "end": 51, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0036", "family": "expiry-08", "text": "До какого месяца годна банковская карточка? — 12/37.", "entities": [{"start": 46, "end": 51, "type": "КАРТА_СРОК"}]}
+{"id": "hold20-0193", "family": "invoice-39", "text": "Уникальный номер протокола 40817706959970089816, подписи собраны.", "entities": []}
+{"id": "hold20-0098", "family": "birth-20", "text": "Birthplace field on naturalization form: Marshglint.", "entities": [{"start": 41, "end": 51, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "hold20-0236", "family": "password-48", "text": "Водителю передали SMS для получения заказа: 498951.", "entities": []}
+{"id": "hold20-0173", "family": "software-35", "text": "В меню диагностики app version 8.13.721.", "entities": []}
+{"id": "hold20-0089", "family": "coords-18", "text": "Survey pin placed at geographic coordinates (43°38′N 48°06′W).", "entities": [{"start": 45, "end": 60, "type": "ГЕОЛОКАЦИЯ"}]}
+{"id": "hold20-0143", "family": "credential-29", "text": "Форма доступа: имя пользователя — owl_mock_32890; секретный пароль — Mock!56677?.", "entities": [{"start": 34, "end": 48, "type": "ЛОГИН"}, {"start": 69, "end": 80, "type": "ПАРОЛЬ"}]}
+{"id": "hold20-0152", "family": "otp-31", "text": "The bank texted a one-time verification code 2379 for this transaction.", "entities": []}
+{"id": "hold20-0021", "family": "atm-05", "text": "У банкомата спрашивают четыре цифры, которыми открывается доступ к карте. У меня 1373.", "entities": [{"start": 81, "end": 85, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0197", "family": "meter-40", "text": "The washing machine’s appliance ID is 45491098401460459207.", "entities": []}
+{"id": "hold20-0138", "family": "registration-28", "text": "Vehicle identification number: ZZZAA00AA00860322.", "entities": [{"start": 31, "end": 48, "type": "VIN"}]}
+{"id": "hold20-0084", "family": "coords-17", "text": "Мои текущие координаты на земле: 23.785776, 163.321936.", "entities": [{"start": 33, "end": 54, "type": "ГЕОЛОКАЦИЯ"}]}
+{"id": "hold20-0083", "family": "coords-17", "text": "В навигатор введи широту и долготу 76.595957, -75.577904.", "entities": [{"start": 35, "end": 56, "type": "ГЕОЛОКАЦИЯ"}]}
+{"id": "hold20-0156", "family": "log-32", "text": "Статус HTTP 925; метод POST завершился.", "entities": []}
+{"id": "hold20-0031", "family": "envelope-07", "text": "С конвертом тестовой карты прислали секретный PIN 9251; конверт выбросили.", "entities": [{"start": 50, "end": 54, "type": "КАРТА_PIN"}]}
+{"id": "hold20-0223", "family": "dates-45", "text": "Тетрадь с номером 9005 передана проверяющему.", "entities": []}
+{"id": "hold20-0162", "family": "access-33", "text": "The luggage combination wheel was set to 5869.", "entities": []}
+{"id": "hold20-0118", "family": "bank-24", "text": "Send the money to my bank account, number 40817628282639266010.", "entities": [{"start": 42, "end": 62, "type": "СЧЕТ"}]}

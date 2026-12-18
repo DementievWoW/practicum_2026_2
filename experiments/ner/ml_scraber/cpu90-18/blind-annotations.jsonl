@@ -1,0 +1,288 @@
+{"id": "01-00", "entities": [{"type": "ИНН_ФЛ", "start": 35, "end": 47}, {"type": "СНИЛС", "start": 63, "end": 77}, {"type": "СЧЕТ", "start": 131, "end": 151}]}
+{"id": "01-01", "entities": [{"type": "URL", "start": 19, "end": 56}, {"type": "COOKIE", "start": 79, "end": 111}, {"type": "ТОКЕН", "start": 120, "end": 155}]}
+{"id": "01-02", "entities": [{"type": "ОСАГО", "start": 25, "end": 41}, {"type": "ИМЯ", "start": 60, "end": 65}, {"type": "ФАМИЛИЯ", "start": 66, "end": 76}, {"type": "ВУ_СЕРИЯ", "start": 81, "end": 86}, {"type": "ВУ_НОМЕР", "start": 89, "end": 95}]}
+{"id": "01-03", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 26, "end": 44}, {"type": "ДОЛЖНОСТЬ", "start": 62, "end": 71}, {"type": "ЗАРПЛАТА", "start": 103, "end": 127}, {"type": "ОТРАСЛЬ", "start": 162, "end": 180}]}
+{"id": "01-04", "entities": [{"type": "IP", "start": 28, "end": 42}, {"type": "MAC", "start": 55, "end": 72}, {"type": "EMAIL", "start": 91, "end": 122}]}
+{"id": "01-05", "entities": [{"type": "ИНН_ФЛ", "start": 37, "end": 49}, {"type": "СНИЛС", "start": 58, "end": 72}, {"type": "СЧЕТ", "start": 116, "end": 136}]}
+{"id": "01-06", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 69, "end": 90}, {"type": "ИНН_ЮЛ", "start": 93, "end": 103}, {"type": "ОГРН", "start": 106, "end": 119}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 122, "end": 142}]}
+{"id": "01-07", "entities": [{"type": "ДОЛЖНОСТЬ", "start": 19, "end": 28}, {"type": "ОРГАНИЗАЦИЯ", "start": 51, "end": 70}, {"type": "ОТРАСЛЬ", "start": 91, "end": 112}, {"type": "ЗАРПЛАТА", "start": 147, "end": 163}]}
+{"id": "01-08", "entities": [{"type": "ПАСПОРТ_СЕРИЯ", "start": 60, "end": 65}, {"type": "ПАСПОРТ_НОМЕР", "start": 68, "end": 74}, {"type": "ФАМИЛИЯ", "start": 82, "end": 93}, {"type": "ИМЯ", "start": 94, "end": 103}, {"type": "ОТЧЕСТВО", "start": 104, "end": 114}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 130, "end": 140}]}
+{"id": "01-09", "entities": [{"type": "ОСАГО", "start": 46, "end": 60}, {"type": "ВУ_СЕРИЯ", "start": 111, "end": 116}, {"type": "ВУ_НОМЕР", "start": 117, "end": 123}]}
+{"id": "01-10", "entities": [{"type": "КАРТА_PIN", "start": 31, "end": 35}, {"type": "ЛОГИН", "start": 92, "end": 106}, {"type": "ПАРОЛЬ", "start": 120, "end": 134}]}
+{"id": "01-11", "entities": [{"type": "EMAIL", "start": 9, "end": 39}, {"type": "ЭСП", "start": 102, "end": 116}, {"type": "ТЕЛЕФОН", "start": 146, "end": 162}]}
+{"id": "01-12", "entities": [{"type": "СТРАНА", "start": 25, "end": 35}, {"type": "МЕСТОПОЛОЖЕНИЕ", "start": 43, "end": 65}, {"type": "ГЕОЛОКАЦИЯ", "start": 102, "end": 122}]}
+{"id": "01-13", "entities": [{"type": "СТРАНА", "start": 31, "end": 37}, {"type": "МЕСТОПОЛОЖЕНИЕ", "start": 69, "end": 83}, {"type": "ГЕОЛОКАЦИЯ", "start": 116, "end": 137}]}
+{"id": "01-14", "entities": [{"type": "ПТС", "start": 35, "end": 47}, {"type": "VIN", "start": 85, "end": 102}, {"type": "ГОСНОМЕР", "start": 136, "end": 145}]}
+{"id": "02-00", "entities": [{"type": "ГОСНОМЕР", "start": 37, "end": 46}, {"type": "ПТС", "start": 54, "end": 66}, {"type": "VIN", "start": 77, "end": 94}]}
+{"id": "02-01", "entities": [{"type": "VIN", "start": 16, "end": 33}, {"type": "ПТС", "start": 52, "end": 64}, {"type": "ГОСНОМЕР", "start": 98, "end": 107}]}
+{"id": "02-02", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 68, "end": 88}, {"type": "ОТРАСЛЬ", "start": 100, "end": 114}, {"type": "ИМЯ", "start": 125, "end": 134}, {"type": "ФАМИЛИЯ", "start": 135, "end": 146}, {"type": "ДОЛЖНОСТЬ", "start": 158, "end": 174}, {"type": "ЗАРПЛАТА", "start": 192, "end": 207}]}
+{"id": "02-03", "entities": [{"type": "БАНК", "start": 49, "end": 71}, {"type": "БИК", "start": 78, "end": 87}, {"type": "КОРР_СЧЕТ", "start": 97, "end": 117}]}
+{"id": "02-04", "entities": [{"type": "ЛОГИН", "start": 25, "end": 36}, {"type": "ПАРОЛЬ", "start": 55, "end": 66}, {"type": "КАРТА_PIN", "start": 108, "end": 112}]}
+{"id": "02-05", "entities": [{"type": "ДОМ_КВАРТИРА", "start": 62, "end": 76}, {"type": "УЛИЦА", "start": 78, "end": 94}, {"type": "ГОРОД", "start": 101, "end": 114}, {"type": "ИНДЕКС", "start": 116, "end": 122}]}
+{"id": "02-06", "entities": [{"type": "ОГРН", "start": 40, "end": 53}, {"type": "ИНН_ЮЛ", "start": 75, "end": 85}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 123, "end": 143}]}
+{"id": "02-07", "entities": [{"type": "БАНК", "start": 47, "end": 66}, {"type": "КОРР_СЧЕТ", "start": 72, "end": 92}, {"type": "БИК", "start": 98, "end": 107}]}
+{"id": "02-08", "entities": [{"type": "ДОЛЖНОСТЬ", "start": 19, "end": 28}, {"type": "ОРГАНИЗАЦИЯ", "start": 51, "end": 68}, {"type": "ОТРАСЛЬ", "start": 89, "end": 105}, {"type": "ЗАРПЛАТА", "start": 140, "end": 155}]}
+{"id": "02-09", "entities": [{"type": "IP", "start": 43, "end": 57}, {"type": "MAC", "start": 76, "end": 93}]}
+{"id": "02-10", "entities": [{"type": "СТРАНА", "start": 25, "end": 31}, {"type": "МЕСТОПОЛОЖЕНИЕ", "start": 39, "end": 55}, {"type": "ГЕОЛОКАЦИЯ", "start": 92, "end": 112}]}
+{"id": "02-11", "entities": [{"type": "ОСАГО", "start": 37, "end": 53}, {"type": "ВУ_НОМЕР", "start": 97, "end": 103}, {"type": "ВУ_СЕРИЯ", "start": 111, "end": 116}]}
+{"id": "02-12", "entities": [{"type": "ФАМИЛИЯ", "start": 23, "end": 35}, {"type": "ИМЯ", "start": 37, "end": 43}, {"type": "ОТЧЕСТВО", "start": 44, "end": 54}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 77, "end": 91}, {"type": "ПАСПОРТ_СЕРИЯ", "start": 110, "end": 115}, {"type": "ПАСПОРТ_НОМЕР", "start": 121, "end": 127}]}
+{"id": "02-13", "entities": [{"type": "КАРТА_PAN", "start": 38, "end": 54}, {"type": "КАРТА_СРОК", "start": 79, "end": 86}, {"type": "КАРТА_CVV", "start": 94, "end": 97}]}
+{"id": "02-14", "entities": [{"type": "ПТС", "start": 35, "end": 50}, {"type": "VIN", "start": 88, "end": 105}, {"type": "ГОСНОМЕР", "start": 139, "end": 148}]}
+{"id": "03-00", "entities": [{"type": "ОСАГО", "start": 32, "end": 48}, {"type": "ВУ_СЕРИЯ", "start": 81, "end": 86}, {"type": "ВУ_НОМЕР", "start": 94, "end": 100}]}
+{"id": "03-01", "entities": [{"type": "SWIFT", "start": 52, "end": 63}, {"type": "IBAN", "start": 96, "end": 118}]}
+{"id": "03-02", "entities": [{"type": "ЛОГИН", "start": 21, "end": 34}, {"type": "ПАРОЛЬ", "start": 44, "end": 57}, {"type": "КАРТА_PIN", "start": 114, "end": 118}]}
+{"id": "03-03", "entities": [{"type": "ИНН_ЮЛ", "start": 42, "end": 52}, {"type": "ОГРН", "start": 84, "end": 97}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 134, "end": 154}]}
+{"id": "03-04", "entities": [{"type": "EMAIL", "start": 27, "end": 59}, {"type": "ТЕЛЕФОН", "start": 87, "end": 103}, {"type": "ЭСП", "start": 162, "end": 176}]}
+{"id": "03-05", "entities": [{"type": "ФАМИЛИЯ", "start": 52, "end": 62}, {"type": "ИМЯ", "start": 63, "end": 68}, {"type": "ОТЧЕСТВО", "start": 69, "end": 78}, {"type": "ИНН_ФЛ", "start": 91, "end": 103}, {"type": "СНИЛС", "start": 110, "end": 124}, {"type": "СЧЕТ", "start": 138, "end": 158}]}
+{"id": "03-06", "entities": [{"type": "ПАСПОРТ_СЕРИЯ", "start": 60, "end": 65}, {"type": "ПАСПОРТ_НОМЕР", "start": 68, "end": 74}, {"type": "ФАМИЛИЯ", "start": 82, "end": 91}, {"type": "ИМЯ", "start": 92, "end": 98}, {"type": "ОТЧЕСТВО", "start": 99, "end": 108}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 124, "end": 134}]}
+{"id": "03-07", "entities": [{"type": "ИНН_ФЛ", "start": 34, "end": 46}, {"type": "СЧЕТ", "start": 60, "end": 80}, {"type": "СНИЛС", "start": 157, "end": 171}]}
+{"id": "03-08", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 3, "end": 22}, {"type": "ОТРАСЛЬ", "start": 44, "end": 62}, {"type": "ДОЛЖНОСТЬ", "start": 85, "end": 95}, {"type": "ЗАРПЛАТА", "start": 127, "end": 143}]}
+{"id": "03-09", "entities": [{"type": "ГОСНОМЕР", "start": 47, "end": 56}, {"type": "VIN", "start": 75, "end": 92}, {"type": "ПТС", "start": 122, "end": 134}]}
+{"id": "03-10", "entities": [{"type": "КАРТА_PIN", "start": 31, "end": 35}, {"type": "ЛОГИН", "start": 92, "end": 106}, {"type": "ПАРОЛЬ", "start": 120, "end": 134}]}
+{"id": "03-11", "entities": [{"type": "IP", "start": 35, "end": 50}, {"type": "MAC", "start": 74, "end": 91}]}
+{"id": "03-12", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 27, "end": 44}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 76, "end": 122}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 150, "end": 157}]}
+{"id": "03-13", "entities": [{"type": "ДОЛЖНОСТЬ", "start": 19, "end": 39}, {"type": "ОРГАНИЗАЦИЯ", "start": 62, "end": 79}, {"type": "ОТРАСЛЬ", "start": 100, "end": 124}, {"type": "ЗАРПЛАТА", "start": 159, "end": 175}]}
+{"id": "03-14", "entities": [{"type": "IP", "start": 28, "end": 42}, {"type": "MAC", "start": 55, "end": 72}, {"type": "EMAIL", "start": 91, "end": 121}]}
+{"id": "04-00", "entities": [{"type": "ФАМИЛИЯ", "start": 33, "end": 44}, {"type": "ИМЯ", "start": 45, "end": 51}, {"type": "ОТЧЕСТВО", "start": 52, "end": 61}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 69, "end": 79}, {"type": "ПАСПОРТ_СЕРИЯ", "start": 95, "end": 100}, {"type": "ПАСПОРТ_НОМЕР", "start": 108, "end": 114}]}
+{"id": "04-01", "entities": [{"type": "ИМЯ", "start": 52, "end": 57}, {"type": "ОТЧЕСТВО", "start": 58, "end": 67}, {"type": "ФАМИЛИЯ", "start": 68, "end": 78}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 89, "end": 99}, {"type": "ПАСПОРТ_СЕРИЯ", "start": 109, "end": 114}, {"type": "ПАСПОРТ_НОМЕР", "start": 115, "end": 121}]}
+{"id": "04-02", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 69, "end": 85}, {"type": "ИНН_ЮЛ", "start": 88, "end": 98}, {"type": "ОГРН", "start": 101, "end": 114}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 117, "end": 137}]}
+{"id": "04-03", "entities": [{"type": "ЭСП", "start": 36, "end": 50}, {"type": "EMAIL", "start": 79, "end": 109}, {"type": "ТЕЛЕФОН", "start": 130, "end": 145}]}
+{"id": "04-04", "entities": [{"type": "ФАМИЛИЯ", "start": 52, "end": 63}, {"type": "ИМЯ", "start": 64, "end": 70}, {"type": "ОТЧЕСТВО", "start": 71, "end": 79}, {"type": "ИНН_ФЛ", "start": 92, "end": 104}, {"type": "СНИЛС", "start": 111, "end": 125}, {"type": "СЧЕТ", "start": 139, "end": 159}]}
+{"id": "04-05", "entities": [{"type": "КАРТА_СРОК", "start": 49, "end": 56}, {"type": "КАРТА_PAN", "start": 82, "end": 98}, {"type": "КАРТА_CVV", "start": 125, "end": 128}]}
+{"id": "04-06", "entities": [{"type": "ФАМИЛИЯ", "start": 33, "end": 43}, {"type": "ИМЯ", "start": 44, "end": 49}, {"type": "ОТЧЕСТВО", "start": 50, "end": 59}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 67, "end": 80}, {"type": "ПАСПОРТ_СЕРИЯ", "start": 96, "end": 101}, {"type": "ПАСПОРТ_НОМЕР", "start": 109, "end": 115}]}
+{"id": "04-07", "entities": [{"type": "IBAN", "start": 44, "end": 66}, {"type": "SWIFT", "start": 81, "end": 92}]}
+{"id": "04-08", "entities": [{"type": "ЭСП", "start": 61, "end": 75}, {"type": "EMAIL", "start": 109, "end": 142}, {"type": "ТЕЛЕФОН", "start": 147, "end": 162}]}
+{"id": "04-09", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 10, "end": 31}, {"type": "ДОЛЖНОСТЬ", "start": 44, "end": 61}, {"type": "ОТРАСЛЬ", "start": 81, "end": 100}, {"type": "ЗАРПЛАТА", "start": 130, "end": 154}]}
+{"id": "04-10", "entities": [{"type": "ЛОГИН", "start": 75, "end": 87}, {"type": "ПАРОЛЬ", "start": 96, "end": 108}, {"type": "КАРТА_PIN", "start": 153, "end": 157}]}
+{"id": "04-11", "entities": [{"type": "МЕСТОПОЛОЖЕНИЕ", "start": 47, "end": 60}, {"type": "СТРАНА", "start": 69, "end": 79}, {"type": "ГЕОЛОКАЦИЯ", "start": 95, "end": 115}]}
+{"id": "04-12", "entities": [{"type": "БАНК", "start": 47, "end": 71}, {"type": "КОРР_СЧЕТ", "start": 77, "end": 97}, {"type": "БИК", "start": 103, "end": 112}]}
+{"id": "04-13", "entities": [{"type": "EMAIL", "start": 49, "end": 82}, {"type": "ТЕЛЕФОН", "start": 95, "end": 111}, {"type": "ЭСП", "start": 127, "end": 141}]}
+{"id": "04-14", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 69, "end": 87}, {"type": "ИНН_ЮЛ", "start": 90, "end": 100}, {"type": "ОГРН", "start": 103, "end": 116}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 119, "end": 139}]}
+{"id": "05-00", "entities": [{"type": "IP", "start": 70, "end": 84}, {"type": "MAC", "start": 87, "end": 104}]}
+{"id": "05-01", "entities": [{"type": "EMAIL", "start": 9, "end": 42}, {"type": "ЭСП", "start": 105, "end": 119}, {"type": "ТЕЛЕФОН", "start": 149, "end": 165}]}
+{"id": "05-02", "entities": [{"type": "ПТС", "start": 34, "end": 49}, {"type": "ГОСНОМЕР", "start": 67, "end": 76}, {"type": "VIN", "start": 100, "end": 117}]}
+{"id": "05-03", "entities": [{"type": "ЭСП", "start": 61, "end": 75}, {"type": "EMAIL", "start": 109, "end": 142}, {"type": "ТЕЛЕФОН", "start": 147, "end": 162}]}
+{"id": "05-04", "entities": [{"type": "БАНК", "start": 36, "end": 61}, {"type": "БИК", "start": 91, "end": 100}, {"type": "КОРР_СЧЕТ", "start": 125, "end": 145}]}
+{"id": "05-05", "entities": [{"type": "SWIFT", "start": 43, "end": 51}, {"type": "IBAN", "start": 71, "end": 98}]}
+{"id": "05-06", "entities": [{"type": "IBAN", "start": 32, "end": 59}, {"type": "SWIFT", "start": 68, "end": 79}]}
+{"id": "05-07", "entities": [{"type": "КАРТА_PAN", "start": 40, "end": 59}, {"type": "КАРТА_СРОК", "start": 74, "end": 79}, {"type": "КАРТА_CVV", "start": 98, "end": 101}]}
+{"id": "05-08", "entities": [{"type": "ДОЛЖНОСТЬ", "start": 19, "end": 36}, {"type": "ОРГАНИЗАЦИЯ", "start": 59, "end": 79}, {"type": "ОТРАСЛЬ", "start": 100, "end": 119}, {"type": "ЗАРПЛАТА", "start": 154, "end": 170}]}
+{"id": "05-09", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 3, "end": 21}, {"type": "ОТРАСЛЬ", "start": 43, "end": 53}, {"type": "ДОЛЖНОСТЬ", "start": 76, "end": 100}, {"type": "ЗАРПЛАТА", "start": 132, "end": 156}]}
+{"id": "05-10", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 42, "end": 50}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 88, "end": 133}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 153, "end": 160}]}
+{"id": "05-11", "entities": [{"type": "ИНН_ФЛ", "start": 37, "end": 49}, {"type": "СНИЛС", "start": 58, "end": 72}, {"type": "СЧЕТ", "start": 116, "end": 136}]}
+{"id": "05-12", "entities": [{"type": "ФАМИЛИЯ", "start": 23, "end": 31}, {"type": "ИМЯ", "start": 33, "end": 37}, {"type": "ОТЧЕСТВО", "start": 38, "end": 49}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 72, "end": 82}, {"type": "ПАСПОРТ_СЕРИЯ", "start": 101, "end": 106}, {"type": "ПАСПОРТ_НОМЕР", "start": 112, "end": 118}]}
+{"id": "05-13", "entities": [{"type": "COOKIE", "start": 36, "end": 68}, {"type": "URL", "start": 102, "end": 139}, {"type": "ТОКЕН", "start": 168, "end": 203}]}
+{"id": "05-14", "entities": [{"type": "ЛОГИН", "start": 21, "end": 33}, {"type": "ПАРОЛЬ", "start": 43, "end": 55}, {"type": "КАРТА_PIN", "start": 112, "end": 116}]}
+{"id": "06-00", "entities": [{"type": "ПАСПОРТ_СЕРИЯ", "start": 54, "end": 59}, {"type": "ПАСПОРТ_НОМЕР", "start": 68, "end": 74}, {"type": "ИМЯ", "start": 82, "end": 89}, {"type": "ОТЧЕСТВО", "start": 90, "end": 100}, {"type": "ФАМИЛИЯ", "start": 101, "end": 113}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 120, "end": 130}]}
+{"id": "06-01", "entities": [{"type": "КАРТА_PIN", "start": 31, "end": 35}, {"type": "ЛОГИН", "start": 92, "end": 104}, {"type": "ПАРОЛЬ", "start": 118, "end": 130}]}
+{"id": "06-02", "entities": [{"type": "IBAN", "start": 32, "end": 54}, {"type": "SWIFT", "start": 63, "end": 71}]}
+{"id": "06-03", "entities": [{"type": "IP", "start": 35, "end": 50}, {"type": "MAC", "start": 74, "end": 91}]}
+{"id": "06-04", "entities": [{"type": "БИК", "start": 12, "end": 21}, {"type": "БАНК", "start": 28, "end": 52}, {"type": "КОРР_СЧЕТ", "start": 92, "end": 112}]}
+{"id": "06-05", "entities": [{"type": "IP", "start": 70, "end": 85}, {"type": "MAC", "start": 88, "end": 105}]}
+{"id": "06-06", "entities": [{"type": "ПТС", "start": 34, "end": 46}, {"type": "ГОСНОМЕР", "start": 64, "end": 72}, {"type": "VIN", "start": 96, "end": 113}]}
+{"id": "06-07", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 3, "end": 23}, {"type": "ОТРАСЛЬ", "start": 45, "end": 59}, {"type": "ДОЛЖНОСТЬ", "start": 82, "end": 111}, {"type": "ЗАРПЛАТА", "start": 143, "end": 167}]}
+{"id": "06-08", "entities": [{"type": "ФАМИЛИЯ", "start": 23, "end": 34}, {"type": "ИМЯ", "start": 36, "end": 42}, {"type": "ОТЧЕСТВО", "start": 43, "end": 51}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 74, "end": 84}, {"type": "ПАСПОРТ_СЕРИЯ", "start": 103, "end": 108}, {"type": "ПАСПОРТ_НОМЕР", "start": 114, "end": 120}]}
+{"id": "06-09", "entities": [{"type": "IBAN", "start": 68, "end": 90}, {"type": "SWIFT", "start": 110, "end": 118}]}
+{"id": "06-10", "entities": [{"type": "EMAIL", "start": 49, "end": 80}, {"type": "ТЕЛЕФОН", "start": 93, "end": 109}, {"type": "ЭСП", "start": 125, "end": 139}]}
+{"id": "06-11", "entities": [{"type": "ЭСП", "start": 36, "end": 50}, {"type": "EMAIL", "start": 79, "end": 112}, {"type": "ТЕЛЕФОН", "start": 133, "end": 148}]}
+{"id": "06-12", "entities": [{"type": "URL", "start": 28, "end": 64}, {"type": "ТОКЕН", "start": 90, "end": 125}, {"type": "COOKIE", "start": 145, "end": 176}]}
+{"id": "06-13", "entities": [{"type": "КАРТА_СРОК", "start": 49, "end": 56}, {"type": "КАРТА_PAN", "start": 82, "end": 101}, {"type": "КАРТА_CVV", "start": 128, "end": 131}]}
+{"id": "06-14", "entities": [{"type": "СЧЕТ", "start": 65, "end": 85}, {"type": "СНИЛС", "start": 110, "end": 124}, {"type": "ИНН_ФЛ", "start": 131, "end": 143}]}
+{"id": "07-00", "entities": [{"type": "ГОСНОМЕР", "start": 47, "end": 56}, {"type": "VIN", "start": 75, "end": 92}, {"type": "ПТС", "start": 122, "end": 137}]}
+{"id": "07-01", "entities": [{"type": "ПАСПОРТ_СЕРИЯ", "start": 54, "end": 59}, {"type": "ПАСПОРТ_НОМЕР", "start": 68, "end": 74}, {"type": "ИМЯ", "start": 82, "end": 88}, {"type": "ОТЧЕСТВО", "start": 89, "end": 98}, {"type": "ФАМИЛИЯ", "start": 99, "end": 110}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 117, "end": 127}]}
+{"id": "07-02", "entities": [{"type": "URL", "start": 28, "end": 62}, {"type": "ТОКЕН", "start": 88, "end": 123}, {"type": "COOKIE", "start": 143, "end": 172}]}
+{"id": "07-03", "entities": [{"type": "ГОРОД", "start": 39, "end": 53}, {"type": "УЛИЦА", "start": 55, "end": 70}, {"type": "ДОМ_КВАРТИРА", "start": 89, "end": 103}, {"type": "ИНДЕКС", "start": 122, "end": 128}]}
+{"id": "07-04", "entities": [{"type": "ЛОГИН", "start": 25, "end": 38}, {"type": "ПАРОЛЬ", "start": 57, "end": 70}, {"type": "КАРТА_PIN", "start": 112, "end": 116}]}
+{"id": "07-05", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 57, "end": 67}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 104, "end": 153}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 174, "end": 181}]}
+{"id": "07-06", "entities": [{"type": "ЛОГИН", "start": 25, "end": 37}, {"type": "ПАРОЛЬ", "start": 56, "end": 68}, {"type": "КАРТА_PIN", "start": 110, "end": 114}]}
+{"id": "07-07", "entities": [{"type": "БАНК", "start": 36, "end": 55}, {"type": "БИК", "start": 85, "end": 94}, {"type": "КОРР_СЧЕТ", "start": 119, "end": 139}]}
+{"id": "07-08", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 26, "end": 46}, {"type": "ДОЛЖНОСТЬ", "start": 64, "end": 89}, {"type": "ЗАРПЛАТА", "start": 121, "end": 137}, {"type": "ОТРАСЛЬ", "start": 171, "end": 187}]}
+{"id": "07-09", "entities": [{"type": "БАНК", "start": 36, "end": 58}, {"type": "БИК", "start": 88, "end": 97}, {"type": "КОРР_СЧЕТ", "start": 122, "end": 142}]}
+{"id": "07-10", "entities": [{"type": "ФАМИЛИЯ", "start": 52, "end": 60}, {"type": "ИМЯ", "start": 61, "end": 65}, {"type": "ОТЧЕСТВО", "start": 66, "end": 77}, {"type": "ИНН_ФЛ", "start": 90, "end": 102}, {"type": "СНИЛС", "start": 109, "end": 123}, {"type": "СЧЕТ", "start": 137, "end": 157}]}
+{"id": "07-11", "entities": [{"type": "SWIFT", "start": 52, "end": 63}, {"type": "IBAN", "start": 96, "end": 123}]}
+{"id": "07-12", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 57, "end": 65}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 102, "end": 148}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 169, "end": 176}]}
+{"id": "07-13", "entities": [{"type": "ЭСП", "start": 36, "end": 50}, {"type": "EMAIL", "start": 79, "end": 111}, {"type": "ТЕЛЕФОН", "start": 132, "end": 147}]}
+{"id": "07-14", "entities": [{"type": "МЕСТОПОЛОЖЕНИЕ", "start": 40, "end": 56}, {"type": "СТРАНА", "start": 97, "end": 102}, {"type": "ГЕОЛОКАЦИЯ", "start": 123, "end": 142}]}
+{"id": "08-00", "entities": [{"type": "КАРТА_PAN", "start": 68, "end": 84}, {"type": "КАРТА_СРОК", "start": 89, "end": 94}, {"type": "КАРТА_CVV", "start": 112, "end": 115}]}
+{"id": "08-01", "entities": [{"type": "КАРТА_PAN", "start": 68, "end": 87}, {"type": "КАРТА_СРОК", "start": 92, "end": 99}, {"type": "КАРТА_CVV", "start": 117, "end": 120}]}
+{"id": "08-02", "entities": [{"type": "ГОРОД", "start": 49, "end": 61}, {"type": "УЛИЦА", "start": 63, "end": 81}, {"type": "ДОМ_КВАРТИРА", "start": 83, "end": 106}, {"type": "ИНДЕКС", "start": 115, "end": 121}]}
+{"id": "08-03", "entities": [{"type": "ПТС", "start": 34, "end": 46}, {"type": "ГОСНОМЕР", "start": 64, "end": 73}, {"type": "VIN", "start": 97, "end": 114}]}
+{"id": "08-04", "entities": [{"type": "ПТС", "start": 35, "end": 47}, {"type": "VIN", "start": 85, "end": 102}, {"type": "ГОСНОМЕР", "start": 136, "end": 144}]}
+{"id": "08-05", "entities": [{"type": "EMAIL", "start": 27, "end": 58}, {"type": "ТЕЛЕФОН", "start": 86, "end": 101}, {"type": "ЭСП", "start": 160, "end": 174}]}
+{"id": "08-06", "entities": [{"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 48, "end": 68}, {"type": "ОГРН", "start": 109, "end": 122}, {"type": "ИНН_ЮЛ", "start": 128, "end": 138}]}
+{"id": "08-07", "entities": [{"type": "ИНДЕКС", "start": 34, "end": 40}, {"type": "ГОРОД", "start": 42, "end": 58}, {"type": "УЛИЦА", "start": 60, "end": 82}, {"type": "ДОМ_КВАРТИРА", "start": 84, "end": 107}]}
+{"id": "08-08", "entities": [{"type": "ИМЯ", "start": 52, "end": 56}, {"type": "ОТЧЕСТВО", "start": 57, "end": 69}, {"type": "ФАМИЛИЯ", "start": 70, "end": 79}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 90, "end": 105}, {"type": "ПАСПОРТ_СЕРИЯ", "start": 115, "end": 120}, {"type": "ПАСПОРТ_НОМЕР", "start": 121, "end": 127}]}
+{"id": "08-09", "entities": [{"type": "ЛОГИН", "start": 75, "end": 88}, {"type": "ПАРОЛЬ", "start": 97, "end": 110}, {"type": "КАРТА_PIN", "start": 155, "end": 159}]}
+{"id": "08-10", "entities": [{"type": "ГЕОЛОКАЦИЯ", "start": 17, "end": 37}, {"type": "МЕСТОПОЛОЖЕНИЕ", "start": 77, "end": 93}, {"type": "СТРАНА", "start": 126, "end": 131}]}
+{"id": "08-11", "entities": [{"type": "ИНН_ФЛ", "start": 37, "end": 49}, {"type": "СНИЛС", "start": 58, "end": 72}, {"type": "СЧЕТ", "start": 116, "end": 136}]}
+{"id": "08-12", "entities": [{"type": "ВУ_СЕРИЯ", "start": 42, "end": 47}, {"type": "ВУ_НОМЕР", "start": 50, "end": 56}, {"type": "ОСАГО", "start": 89, "end": 103}]}
+{"id": "08-13", "entities": [{"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 48, "end": 68}, {"type": "ОГРН", "start": 109, "end": 122}, {"type": "ИНН_ЮЛ", "start": 128, "end": 138}]}
+{"id": "08-14", "entities": [{"type": "СТРАНА", "start": 95, "end": 100}, {"type": "ГЕОЛОКАЦИЯ", "start": 121, "end": 142}]}
+{"id": "09-00", "entities": [{"type": "ГЕОЛОКАЦИЯ", "start": 17, "end": 37}, {"type": "МЕСТОПОЛОЖЕНИЕ", "start": 77, "end": 92}, {"type": "СТРАНА", "start": 125, "end": 132}]}
+{"id": "09-01", "entities": [{"type": "ЭСП", "start": 61, "end": 75}, {"type": "EMAIL", "start": 109, "end": 141}, {"type": "ТЕЛЕФОН", "start": 146, "end": 161}]}
+{"id": "09-02", "entities": [{"type": "EMAIL", "start": 9, "end": 40}, {"type": "ЭСП", "start": 103, "end": 117}, {"type": "ТЕЛЕФОН", "start": 147, "end": 163}]}
+{"id": "09-03", "entities": [{"type": "ГОСНОМЕР", "start": 37, "end": 46}, {"type": "ПТС", "start": 54, "end": 69}, {"type": "VIN", "start": 80, "end": 97}]}
+{"id": "09-04", "entities": [{"type": "МЕСТОПОЛОЖЕНИЕ", "start": 47, "end": 62}, {"type": "СТРАНА", "start": 71, "end": 78}, {"type": "ГЕОЛОКАЦИЯ", "start": 94, "end": 115}]}
+{"id": "09-05", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 67, "end": 80}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 96, "end": 147}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 160, "end": 167}]}
+{"id": "09-06", "entities": [{"type": "ГОРОД", "start": 39, "end": 49}, {"type": "УЛИЦА", "start": 51, "end": 73}, {"type": "ДОМ_КВАРТИРА", "start": 92, "end": 112}, {"type": "ИНДЕКС", "start": 131, "end": 137}]}
+{"id": "09-07", "entities": [{"type": "IP", "start": 70, "end": 84}, {"type": "MAC", "start": 87, "end": 104}]}
+{"id": "09-08", "entities": [{"type": "URL", "start": 52, "end": 87}, {"type": "ТОКЕН", "start": 102, "end": 137}, {"type": "COOKIE", "start": 154, "end": 184}]}
+{"id": "09-09", "entities": [{"type": "IP", "start": 28, "end": 42}, {"type": "MAC", "start": 55, "end": 72}, {"type": "EMAIL", "start": 91, "end": 124}]}
+{"id": "09-10", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 33, "end": 53}, {"type": "ИНН_ЮЛ", "start": 65, "end": 75}, {"type": "ОГРН", "start": 83, "end": 96}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 124, "end": 144}]}
+{"id": "09-11", "entities": [{"type": "IBAN", "start": 44, "end": 71}, {"type": "SWIFT", "start": 86, "end": 97}]}
+{"id": "09-12", "entities": [{"type": "SWIFT", "start": 43, "end": 54}, {"type": "IBAN", "start": 74, "end": 101}]}
+{"id": "09-13", "entities": [{"type": "COOKIE", "start": 36, "end": 67}, {"type": "URL", "start": 101, "end": 137}, {"type": "ТОКЕН", "start": 166, "end": 201}]}
+{"id": "10-00", "entities": [{"type": "IP", "start": 35, "end": 50}, {"type": "MAC", "start": 74, "end": 91}]}
+{"id": "10-01", "entities": [{"type": "КАРТА_ПAN", "start": 38, "end": 57}, {"type": "КАРТА_СРОК", "start": 82, "end": 89}, {"type": "КАРТА_CVV", "start": 97, "end": 100}]}
+{"id": "10-02", "entities": [{"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 48, "end": 68}, {"type": "ОГРН", "start": 109, "end": 122}, {"type": "ИНН_ЮЛ", "start": 128, "end": 138}]}
+{"id": "10-03", "entities": [{"type": "EMAIL", "start": 9, "end": 40}, {"type": "ЭСП", "start": 103, "end": 117}, {"type": "ТЕЛЕФОН", "start": 147, "end": 163}]}
+{"id": "10-04", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 68, "end": 86}, {"type": "ОТРАСЛЬ", "start": 98, "end": 115}, {"type": "ИМЯ", "start": 126, "end": 132}, {"type": "ФАМИЛИЯ", "start": 133, "end": 145}, {"type": "ДОЛЖНОСТЬ", "start": 157, "end": 171}, {"type": "ЗАРПЛАТА", "start": 189, "end": 205}]}
+{"id": "10-05", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 42, "end": 49}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 87, "end": 135}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 155, "end": 162}]}
+{"id": "10-06", "entities": [{"type": "IP", "start": 43, "end": 57}, {"type": "MAC", "start": 76, "end": 93}]}
+{"id": "10-07", "entities": [{"type": "БАНК", "start": 49, "end": 69}, {"type": "БИК", "start": 76, "end": 85}, {"type": "КОРР_СЧЕТ", "start": 95, "end": 115}]}
+{"id": "10-08", "entities": [{"type": "MAC", "start": 42, "end": 59}, {"type": "IP", "start": 74, "end": 89}, {"type": "URL", "start": 111, "end": 146}]}
+{"id": "10-09", "entities": [{"type": "ОСАГО", "start": 32, "end": 48}, {"type": "ВУ_СЕРИЯ", "start": 81, "end": 86}, {"type": "ВУ_НОМЕР", "start": 94, "end": 100}]}
+{"id": "10-10", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 10, "end": 26}, {"type": "ДОЛЖНОСТЬ", "start": 39, "end": 49}, {"type": "ОТРАСЛЬ", "start": 69, "end": 81}, {"type": "ЗАРПЛАТА", "start": 111, "end": 135}]}
+{"id": "10-11", "entities": [{"type": "БАНК", "start": 23, "end": 45}, {"type": "БИК", "start": 52, "end": 61}, {"type": "КОРР_СЧЕТ", "start": 101, "end": 121}]}
+{"id": "10-12", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 48, "end": 64}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 80, "end": 126}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 162, "end": 169}]}
+{"id": "10-13", "entities": [{"type": "ПАСПОРТ_СЕРИЯ", "start": 54, "end": 59}, {"type": "ПАСПОРТ_НОМЕР", "start": 68, "end": 74}, {"type": "ИМЯ", "start": 82, "end": 89}, {"type": "ОТЧЕСТВО", "start": 90, "end": 101}, {"type": "ФАМИЛИЯ", "start": 102, "end": 115}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 122, "end": 132}]}
+{"id": "11-00", "entities": [{"type": "SWIFT", "start": 43, "end": 51}, {"type": "IBAN", "start": 71, "end": 93}]}
+{"id": "11-01", "entities": [{"type": "URL", "start": 19, "end": 55}, {"type": "COOKIE", "start": 78, "end": 109}, {"type": "ТОКЕН", "start": 118, "end": 153}]}
+{"id": "11-02", "entities": [{"type": "КАРТА_PAN", "start": 40, "end": 56}, {"type": "КАРТА_СРОК", "start": 71, "end": 78}, {"type": "КАРТА_CVV", "start": 97, "end": 100}]}
+{"id": "11-03", "entities": [{"type": "ИМЯ", "start": 52, "end": 55}, {"type": "ОТЧЕСТВО", "start": 56, "end": 65}, {"type": "ФАМИЛИЯ", "start": 66, "end": 76}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 87, "end": 97}, {"type": "ПАСПОРТ_СЕРИЯ", "start": 107, "end": 112}, {"type": "ПАСПОРТ_НОМЕР", "start": 113, "end": 119}]}
+{"id": "11-04", "entities": [{"type": "БАНК", "start": 23, "end": 48}, {"type": "БИК", "start": 55, "end": 64}, {"type": "КОРР_СЧЕТ", "start": 104, "end": 124}]}
+{"id": "11-05", "entities": [{"type": "ОСАГО", "start": 32, "end": 48}, {"type": "ВУ_СЕРИЯ", "start": 81, "end": 86}, {"type": "ВУ_НОМЕР", "start": 94, "end": 100}]}
+{"id": "11-06", "entities": [{"type": "ПАРОЛЬ", "start": 20, "end": 34}, {"type": "ЛОГИН", "start": 53, "end": 67}, {"type": "КАРТА_PIN", "start": 138, "end": 142}]}
+{"id": "11-07", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 67, "end": 75}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 91, "end": 138}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 151, "end": 158}]}
+{"id": "11-08", "entities": [{"type": "ОГРН", "start": 40, "end": 53}, {"type": "ИНН_ЮЛ", "start": 75, "end": 85}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 123, "end": 143}]}
+{"id": "11-09", "entities": [{"type": "ГОСНОМЕР", "start": 47, "end": 56}, {"type": "VIN", "start": 75, "end": 92}, {"type": "ПТС", "start": 122, "end": 137}]}
+{"id": "11-10", "entities": [{"type": "ФАМИЛИЯ", "start": 33, "end": 45}, {"type": "ИМЯ", "start": 46, "end": 54}, {"type": "ОТЧЕСТВО", "start": 55, "end": 68}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 76, "end": 86}, {"type": "ПАСПОРТ_СЕРИЯ", "start": 102, "end": 107}, {"type": "ПАСПОРТ_НОМЕР", "start": 115, "end": 121}]}
+{"id": "11-11", "entities": [{"type": "КАРТА_PAN", "start": 38, "end": 54}, {"type": "КАРТА_СРОК", "start": 67, "end": 72}, {"type": "КАРТА_CVV", "start": 78, "end": 81}, {"type": "EMAIL", "start": 99, "end": 130}]}
+{"id": "11-12", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 48, "end": 59}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 75, "end": 121}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 157, "end": 164}]}
+{"id": "11-13", "entities": [{"type": "ИНН_ФЛ", "start": 35, "end": 47}, {"type": "СНИЛС", "start": 63, "end": 77}, {"type": "СЧЕТ", "start": 131, "end": 151}]}
+{"id": "12-00", "entities": [{"type": "СТРАНА", "start": 25, "end": 32}, {"type": "МЕСТОПОЛОЖЕНИЕ", "start": 40, "end": 57}, {"type": "ГЕОЛОКАЦИЯ", "start": 94, "end": 116}]}
+{"id": "12-01", "entities": [{"type": "ИНН_ЮЛ", "start": 42, "end": 52}, {"type": "ОГРН", "start": 84, "end": 97}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 134, "end": 154}]}
+{"id": "12-02", "entities": [{"type": "КАРТА_СРОК", "start": 49, "end": 56}, {"type": "КАРТА_PAN", "start": 82, "end": 101}, {"type": "КАРТА_CVV", "start": 128, "end": 131}]}
+{"id": "12-03", "entities": [{"type": "MAC", "start": 42, "end": 59}, {"type": "IP", "start": 74, "end": 88}, {"type": "URL", "start": 110, "end": 145}]}
+{"id": "12-04", "entities": [{"type": "БАНК", "start": 49, "end": 67}, {"type": "БИК", "start": 74, "end": 83}, {"type": "КОРР_СЧЕТ", "start": 93, "end": 113}]}
+{"id": "12-05", "entities": [{"type": "ПАСПОРТ_СЕРИЯ", "start": 60, "end": 65}, {"type": "ПАСПОРТ_НОМЕР", "start": 68, "end": 74}, {"type": "ФАМИЛИЯ", "start": 82, "end": 96}, {"type": "ИМЯ", "start": 97, "end": 102}, {"type": "ОТЧЕСТВО", "start": 103, "end": 111}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 127, "end": 141}]}
+{"id": "12-06", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 33, "end": 53}, {"type": "ИНН_ЮЛ", "start": 65, "end": 75}, {"type": "ОГРН", "start": 83, "end": 96}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 124, "end": 144}]}
+{"id": "12-07", "entities": [{"type": "IBAN", "start": 68, "end": 95}, {"type": "SWIFT", "start": 115, "end": 126}]}
+{"id": "12-08", "entities": [{"type": "БАНК", "start": 49, "end": 68}, {"type": "БИК", "start": 75, "end": 84}, {"type": "КОРР_СЧЕТ", "start": 94, "end": 114}]}
+{"id": "12-09", "entities": [{"type": "ВУ_СЕРИЯ", "start": 42, "end": 47}, {"type": "ВУ_НОМЕР", "start": 50, "end": 56}, {"type": "ОСАГО", "start": 89, "end": 103}]}
+{"id": "12-10", "entities": [{"type": "ДОМ_КВАРТИРА", "start": 62, "end": 76}, {"type": "УЛИЦА", "start": 78, "end": 95}, {"type": "ГОРОД", "start": 96, "end": 105}, {"type": "ИНДЕКС", "start": 107, "end": 113}]}
+{"id": "12-11", "entities": [{"type": "ОСАГО", "start": 37, "end": 53}, {"type": "ВУ_НОМЕР", "start": 97, "end": 103}, {"type": "ВУ_СЕРИЯ", "start": 111, "end": 116}]}
+{"id": "12-12", "entities": [{"type": "СТРАНА", "start": 31, "end": 37}, {"type": "МЕСТОПОЛОЖЕНИЕ", "start": 69, "end": 88}, {"type": "ГЕОЛОКАЦИЯ", "start": 121, "end": 141}]}
+{"id": "12-13", "entities": [{"type": "ГЕОЛОКАЦИЯ", "start": 17, "end": 37}, {"type": "МЕСТОПОЛОЖЕНИЕ", "start": 77, "end": 92}, {"type": "СТРАНА", "start": 125, "end": 131}]}
+{"id": "13-00", "entities": [{"type": "ДОМ_КВАРТИРА", "start": 62, "end": 81}, {"type": "УЛИЦА", "start": 83, "end": 97}, {"type": "ГОРОД", "start": 98, "end": 110}, {"type": "ИНДЕКС", "start": 112, "end": 118}]}
+{"id": "13-01", "entities": [{"type": "ОГРН", "start": 40, "end": 53}, {"type": "ИНН_ЮЛ", "start": 75, "end": 85}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 123, "end": 143}]}
+{"id": "13-02", "entities": [{"type": "БАНК", "start": 23, "end": 49}, {"type": "БИК", "start": 56, "end": 65}, {"type": "КОРР_СЧЕТ", "start": 105, "end": 125}]}
+{"id": "13-03", "entities": [{"type": "СТРАНА", "start": 31, "end": 37}, {"type": "МЕСТОПОЛОЖЕНИЕ", "start": 69, "end": 84}]}
+{"id": "13-04", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 48, "end": 65}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 81, "end": 129}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 165, "end": 172}]}
+{"id": "13-05", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 10, "end": 27}, {"type": "ДОЛЖНОСТЬ", "start": 40, "end": 61}, {"type": "ОТРАСЛЬ", "start": 81, "end": 95}, {"type": "ЗАРПЛАТА", "start": 125, "end": 140}]}
+{"id": "13-06", "entities": [{"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 48, "end": 68}, {"type": "ОГРН", "start": 109, "end": 122}, {"type": "ИНН_ЮЛ", "start": 128, "end": 138}]}
+{"id": "13-07", "entities": [{"type": "IP", "start": 70, "end": 85}, {"type": "MAC", "start": 88, "end": 105}]}
+{"id": "13-08", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 57, "end": 68}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 105, "end": 155}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 176, "end": 183}]}
+{"id": "13-09", "entities": [{"type": "ИНН_ФЛ", "start": 35, "end": 47}, {"type": "СНИЛС", "start": 63, "end": 77}, {"type": "СЧЕТ", "start": 131, "end": 151}]}
+{"id": "13-10", "entities": [{"type": "SWIFT", "start": 52, "end": 60}, {"type": "IBAN", "start": 93, "end": 120}]}
+{"id": "13-11", "entities": [{"type": "ИНДЕКС", "start": 47, "end": 53}, {"type": "ГОРОД", "start": 62, "end": 73}, {"type": "УЛИЦА", "start": 75, "end": 87}, {"type": "ДОМ_КВАРТИРА", "start": 89, "end": 112}]}
+{"id": "13-12", "entities": [{"type": "VIN", "start": 16, "end": 33}, {"type": "ПТС", "start": 52, "end": 67}, {"type": "ГОСНОМЕР", "start": 101, "end": 110}]}
+{"id": "13-13", "entities": [{"type": "ГОСНОМЕР", "start": 37, "end": 45}, {"type": "ПТС", "start": 53, "end": 65}, {"type": "VIN", "start": 76, "end": 93}]}
+{"id": "14-00", "entities": [{"type": "ИНДЕКС", "start": 47, "end": 53}, {"type": "ГОРОД", "start": 62, "end": 73}, {"type": "УЛИЦА", "start": 75, "end": 92}, {"type": "ДОМ_КВАРТИРА", "start": 94, "end": 114}]}
+{"id": "14-01", "entities": [{"type": "ГОРОД", "start": 49, "end": 61}, {"type": "УЛИЦА", "start": 63, "end": 79}, {"type": "ДОМ_КВАРТИРА", "start": 81, "end": 95}, {"type": "ИНДЕКС", "start": 104, "end": 110}]}
+{"id": "14-02", "entities": [{"type": "ОГРН", "start": 40, "end": 53}, {"type": "ИНН_ЮЛ", "start": 75, "end": 85}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 123, "end": 143}]}
+{"id": "14-03", "entities": [{"type": "КАРТА_PAN", "start": 40, "end": 59}, {"type": "КАРТА_СРОК", "start": 74, "end": 79}, {"type": "КАРТА_CVV", "start": 98, "end": 101}]}
+{"id": "14-04", "entities": [{"type": "ПТС", "start": 35, "end": 47}, {"type": "VIN", "start": 85, "end": 102}, {"type": "ГОСНОМЕР", "start": 136, "end": 145}]}
+{"id": "14-05", "entities": [{"type": "ОСАГО", "start": 46, "end": 60}, {"type": "ВУ_СЕРИЯ", "start": 111, "end": 116}, {"type": "ВУ_НОМЕР", "start": 117, "end": 123}]}
+{"id": "14-06", "entities": [{"type": "ИНДЕКС", "start": 34, "end": 40}, {"type": "ГОРОД", "start": 42, "end": 53}, {"type": "УЛИЦА", "start": 55, "end": 69}, {"type": "ДОМ_КВАРТИРА", "start": 71, "end": 85}]}
+{"id": "14-07", "entities": [{"type": "ОСАГО", "start": 46, "end": 60}, {"type": "ВУ_СЕРИЯ", "start": 111, "end": 116}, {"type": "ВУ_НОМЕР", "start": 117, "end": 123}]}
+{"id": "14-08", "entities": [{"type": "ПАРОЛЬ", "start": 20, "end": 32}, {"type": "ЛОГИН", "start": 51, "end": 63}, {"type": "КАРТА_PIN", "start": 134, "end": 138}]}
+{"id": "14-09", "entities": [{"type": "URL", "start": 19, "end": 54}, {"type": "COOKIE", "start": 77, "end": 107}, {"type": "ТОКЕН", "start": 116, "end": 151}]}
+{"id": "14-10", "entities": [{"type": "IP", "start": 43, "end": 58}, {"type": "MAC", "start": 77, "end": 94}]}
+{"id": "14-11", "entities": [{"type": "IBAN", "start": 44, "end": 66}, {"type": "SWIFT", "start": 81, "end": 92}]}
+{"id": "14-12", "entities": [{"type": "МЕСТОПОЛОЖЕНИЕ", "start": 47, "end": 62}, {"type": "СТРАНА", "start": 71, "end": 78}, {"type": "ГЕОЛОКАЦИЯ", "start": 94, "end": 114}]}
+{"id": "14-13", "entities": [{"type": "СТРАНА", "start": 25, "end": 32}, {"type": "МЕСТОПОЛОЖЕНИЕ", "start": 40, "end": 53}, {"type": "ГЕОЛОКАЦИЯ", "start": 90, "end": 112}]}
+{"id": "15-00", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 26, "end": 46}, {"type": "ДОЛЖНОСТЬ", "start": 64, "end": 82}, {"type": "ЗАРПЛАТА", "start": 114, "end": 130}, {"type": "ОТРАСЛЬ", "start": 164, "end": 184}]}
+{"id": "15-01", "entities": [{"type": "ОСАГО", "start": 25, "end": 39}, {"type": "ИМЯ", "start": 58, "end": 64}, {"type": "ФАМИЛИЯ", "start": 65, "end": 74}, {"type": "ВУ_СЕРИЯ", "start": 79, "end": 84}, {"type": "ВУ_НОМЕР", "start": 87, "end": 93}]}
+{"id": "15-02", "entities": [{"type": "IBAN", "start": 68, "end": 95}, {"type": "SWIFT", "start": 115, "end": 126}]}
+{"id": "15-03", "entities": [{"type": "КАРТА_PAN", "start": 40, "end": 59}, {"type": "КАРТА_СРОК", "start": 74, "end": 81}, {"type": "КАРТА_CVV", "start": 100, "end": 103}]}
+{"id": "15-04", "entities": [{"type": "EMAIL", "start": 49, "end": 80}, {"type": "ТЕЛЕФОН", "start": 93, "end": 109}, {"type": "ЭСП", "start": 125, "end": 139}]}
+{"id": "15-05", "entities": [{"type": "ИМЯ", "start": 52, "end": 57}, {"type": "ОТЧЕСТВО", "start": 58, "end": 68}, {"type": "ФАМИЛИЯ", "start": 69, "end": 79}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 90, "end": 100}, {"type": "ПАСПОРТ_СЕРИЯ", "start": 110, "end": 115}, {"type": "ПАСПОРТ_НОМЕР", "start": 116, "end": 122}]}
+{"id": "15-06", "entities": [{"type": "URL", "start": 13, "end": 48}, {"type": "ТОКЕН", "start": 72, "end": 107}, {"type": "COOKIE", "start": 146, "end": 176}]}
+{"id": "15-07", "entities": [{"type": "ГОРОД", "start": 49, "end": 58}, {"type": "УЛИЦА", "start": 60, "end": 79}, {"type": "ДОМ_КВАРТИРА", "start": 81, "end": 101}, {"type": "ИНДЕКС", "start": 110, "end": 116}]}
+{"id": "15-08", "entities": [{"type": "ЭСП", "start": 61, "end": 75}, {"type": "EMAIL", "start": 109, "end": 140}, {"type": "ТЕЛЕФОН", "start": 145, "end": 160}]}
+{"id": "15-09", "entities": [{"type": "СТРАНА", "start": 93, "end": 101}, {"type": "ГЕОЛОКАЦИЯ", "start": 122, "end": 143}]}
+{"id": "15-10", "entities": [{"type": "ИНДЕКС", "start": 34, "end": 40}, {"type": "ГОРОД", "start": 42, "end": 58}, {"type": "УЛИЦА", "start": 60, "end": 77}, {"type": "ДОМ_КВАРТИРА", "start": 79, "end": 99}]}
+{"id": "15-11", "entities": [{"type": "ИНН_ФЛ", "start": 34, "end": 46}, {"type": "СЧЕТ", "start": 60, "end": 80}, {"type": "СНИЛС", "start": 157, "end": 171}]}
+{"id": "15-12", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 67, "end": 84}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 100, "end": 147}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 160, "end": 167}]}
+{"id": "15-13", "entities": [{"type": "ИНН_ФЛ", "start": 35, "end": 47}, {"type": "СНИЛС", "start": 63, "end": 77}, {"type": "СЧЕТ", "start": 131, "end": 151}]}
+{"id": "16-00", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 33, "end": 51}, {"type": "ИНН_ЮЛ", "start": 63, "end": 73}, {"type": "ОГРН", "start": 81, "end": 94}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 122, "end": 142}]}
+{"id": "16-01", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 69, "end": 88}, {"type": "ИНН_ЮЛ", "start": 91, "end": 101}, {"type": "ОГРН", "start": 104, "end": 117}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 120, "end": 140}]}
+{"id": "16-02", "entities": [{"type": "COOKIE", "start": 36, "end": 67}, {"type": "URL", "start": 101, "end": 137}, {"type": "ТОКЕН", "start": 166, "end": 201}]}
+{"id": "16-03", "entities": [{"type": "IBAN", "start": 44, "end": 71}, {"type": "SWIFT", "start": 86, "end": 94}]}
+{"id": "16-04", "entities": [{"type": "КАРТА_PAN", "start": 68, "end": 87}, {"type": "КАРТА_СРОК", "start": 92, "end": 97}, {"type": "КАРТА_CVV", "start": 115, "end": 118}]}
+{"id": "16-05", "entities": [{"type": "КАРТА_PAN", "start": 38, "end": 57}, {"type": "КАРТА_СРОК", "start": 70, "end": 77}, {"type": "КАРТА_CVV", "start": 83, "end": 86}, {"type": "EMAIL", "start": 104, "end": 136}]}
+{"id": "16-06", "entities": [{"type": "URL", "start": 52, "end": 86}, {"type": "ТОКЕН", "start": 101, "end": 136}, {"type": "COOKIE", "start": 153, "end": 182}]}
+{"id": "16-07", "entities": [{"type": "ГОРОД", "start": 39, "end": 46}, {"type": "УЛИЦА", "start": 48, "end": 65}, {"type": "ДОМ_КВАРТИРА", "start": 84, "end": 97}, {"type": "ИНДЕКС", "start": 116, "end": 122}]}
+{"id": "16-08", "entities": [{"type": "ГОСНОМЕР", "start": 47, "end": 56}, {"type": "VIN", "start": 75, "end": 92}, {"type": "ПТС", "start": 122, "end": 134}]}
+{"id": "16-09", "entities": [{"type": "URL", "start": 28, "end": 62}, {"type": "ТОКЕН", "start": 88, "end": 123}, {"type": "COOKIE", "start": 143, "end": 172}]}
+{"id": "16-10", "entities": [{"type": "URL", "start": 13, "end": 48}, {"type": "ТОКЕН", "start": 72, "end": 107}, {"type": "COOKIE", "start": 146, "end": 176}]}
+{"id": "16-11", "entities": [{"type": "СЧЕТ", "start": 65, "end": 85}, {"type": "СНИЛС", "start": 110, "end": 124}, {"type": "ИНН_ФЛ", "start": 131, "end": 143}]}
+{"id": "16-12", "entities": [{"type": "ИНН_ФЛ", "start": 34, "end": 46}, {"type": "СЧЕТ", "start": 60, "end": 80}, {"type": "СНИЛС", "start": 157, "end": 171}]}
+{"id": "16-13", "entities": [{"type": "ВУ_СЕРИЯ", "start": 42, "end": 47}, {"type": "ВУ_НОМЕР", "start": 50, "end": 56}, {"type": "ОСАГО", "start": 89, "end": 103}]}
+{"id": "17-00", "entities": [{"type": "ЛОГИН", "start": 21, "end": 32}, {"type": "ПАРОЛЬ", "start": 42, "end": 53}, {"type": "КАРТА_PIN", "start": 110, "end": 114}]}
+{"id": "17-01", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 27, "end": 42}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 74, "end": 121}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 149, "end": 156}]}
+{"id": "17-02", "entities": [{"type": "БИК", "start": 12, "end": 21}, {"type": "БАНК", "start": 28, "end": 52}, {"type": "КОРР_СЧЕТ", "start": 92, "end": 112}]}
+{"id": "17-03", "entities": [{"type": "МЕСТОПОЛОЖЕНИЕ", "start": 40, "end": 55}, {"type": "СТРАНА", "start": 96, "end": 106}, {"type": "ГЕОЛОКАЦИЯ", "start": 127, "end": 147}]}
+{"id": "17-04", "entities": [{"type": "URL", "start": 13, "end": 49}, {"type": "ТОКЕН", "start": 73, "end": 108}, {"type": "COOKIE", "start": 147, "end": 178}]}
+{"id": "17-05", "entities": [{"type": "URL", "start": 13, "end": 50}, {"type": "ТОКЕН", "start": 74, "end": 109}, {"type": "COOKIE", "start": 148, "end": 180}]}
+{"id": "17-06", "entities": [{"type": "ЛОГИН", "start": 75, "end": 89}, {"type": "ПАРОЛЬ", "start": 98, "end": 112}, {"type": "КАРТА_PIN", "start": 157, "end": 161}]}
+{"id": "17-07", "entities": [{"type": "IP", "start": 43, "end": 57}, {"type": "MAC", "start": 76, "end": 93}]}
+{"id": "17-08", "entities": [{"type": "КАРТА_СРОК", "start": 49, "end": 54}, {"type": "КАРТА_PAN", "start": 80, "end": 99}, {"type": "КАРТА_CVV", "start": 126, "end": 129}]}
+{"id": "17-09", "entities": [{"type": "ГОСНОМЕР", "start": 37, "end": 45}, {"type": "ПТС", "start": 53, "end": 68}, {"type": "VIN", "start": 79, "end": 96}]}
+{"id": "17-10", "entities": [{"type": "ОСАГО", "start": 37, "end": 51}, {"type": "ВУ_НОМЕР", "start": 95, "end": 101}, {"type": "ВУ_СЕРИЯ", "start": 109, "end": 114}]}
+{"id": "17-11", "entities": [{"type": "ЛОГИН", "start": 25, "end": 37}, {"type": "ПАРОЛЬ", "start": 56, "end": 68}, {"type": "КАРТА_PIN", "start": 110, "end": 114}]}
+{"id": "17-12", "entities": [{"type": "URL", "start": 52, "end": 87}, {"type": "ТОКЕН", "start": 102, "end": 137}, {"type": "COOKIE", "start": 154, "end": 184}]}
+{"id": "17-13", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 42, "end": 58}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 96, "end": 144}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 164, "end": 171}]}
+{"id": "18-00", "entities": [{"type": "СЧЕТ", "start": 65, "end": 85}, {"type": "СНИЛС", "start": 110, "end": 124}, {"type": "ИНН_ФЛ", "start": 131, "end": 143}]}
+{"id": "18-01", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 67, "end": 83}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 99, "end": 149}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 162, "end": 169}]}
+{"id": "18-02", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 26, "end": 45}, {"type": "ДОЛЖНОСТЬ", "start": 63, "end": 70}, {"type": "ЗАРПЛАТА", "start": 102, "end": 118}, {"type": "ОТРАСЛЬ", "start": 153, "end": 173}]}
+{"id": "18-03", "entities": [{"type": "ГОРОД", "start": 39, "end": 48}, {"type": "УЛИЦА", "start": 50, "end": 66}, {"type": "ДОМ_КВАРТИРА", "start": 85, "end": 105}, {"type": "ИНДЕКС", "start": 124, "end": 130}]}
+{"id": "18-04", "entities": [{"type": "SWIFT", "start": 52, "end": 60}, {"type": "IBAN", "start": 93, "end": 120}]}
+{"id": "18-05", "entities": [{"type": "ВУ_СЕРИЯ", "start": 42, "end": 47}, {"type": "ВУ_НОМЕР", "start": 50, "end": 56}, {"type": "ОСАГО", "start": 89, "end": 103}]}
+{"id": "18-06", "entities": [{"type": "БАНК", "start": 36, "end": 53}, {"type": "БИК", "start": 83, "end": 92}, {"type": "КОРР_СЧЕТ", "start": 117, "end": 137}]}
+{"id": "18-07", "entities": [{"type": "БАНК", "start": 47, "end": 67}, {"type": "КОРР_СЧЕТ", "start": 73, "end": 93}, {"type": "БИК", "start": 99, "end": 108}]}
+{"id": "18-08", "entities": [{"type": "БИК", "start": 12, "end": 21}, {"type": "БАНК", "start": 28, "end": 50}, {"type": "КОРР_СЧЕТ", "start": 90, "end": 110}]}
+{"id": "18-09", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 68, "end": 84}, {"type": "ОТРАСЛЬ", "start": 96, "end": 128}, {"type": "ИМЯ", "start": 139, "end": 146}, {"type": "ФАМИЛИЯ", "start": 147, "end": 159}, {"type": "ДОЛЖНОСТЬ", "start": 171, "end": 186}, {"type": "ЗАРПЛАТА", "start": 204, "end": 219}]}
+{"id": "18-10", "entities": [{"type": "IP", "start": 35, "end": 50}, {"type": "MAC", "start": 74, "end": 91}]}
+{"id": "18-11", "entities": [{"type": "COOKIE", "start": 36, "end": 66}, {"type": "URL", "start": 100, "end": 135}, {"type": "ТОКЕН", "start": 164, "end": 199}]}
+{"id": "18-12", "entities": [{"type": "EMAIL", "start": 49, "end": 80}, {"type": "ТЕЛЕФОН", "start": 93, "end": 108}, {"type": "ЭСП", "start": 124, "end": 138}]}
+{"id": "18-13", "entities": [{"type": "ИНН_ФЛ", "start": 37, "end": 49}, {"type": "СНИЛС", "start": 58, "end": 72}, {"type": "СЧЕТ", "start": 116, "end": 136}]}
+{"id": "19-00", "entities": [{"type": "ДОМ_КВАРТИРА", "start": 62, "end": 75}, {"type": "УЛИЦА", "start": 77, "end": 94}, {"type": "ГОРОД", "start": 95, "end": 111}, {"type": "ИНДЕКС", "start": 113, "end": 119}]}
+{"id": "19-01", "entities": [{"type": "ЛОГИН", "start": 21, "end": 34}, {"type": "ПАРОЛЬ", "start": 44, "end": 57}, {"type": "КАРТА_PIN", "start": 114, "end": 118}]}
+{"id": "19-02", "entities": [{"type": "IBAN", "start": 32, "end": 59}, {"type": "SWIFT", "start": 68, "end": 79}]}
+{"id": "19-03", "entities": [{"type": "ИНДЕКС", "start": 47, "end": 53}, {"type": "ГОРОД", "start": 62, "end": 74}, {"type": "УЛИЦА", "start": 76, "end": 94}, {"type": "ДОМ_КВАРТИРА", "start": 96, "end": 119}]}
+{"id": "19-04", "entities": [{"type": "URL", "start": 52, "end": 87}, {"type": "ТОКЕН", "start": 102, "end": 137}, {"type": "COOKIE", "start": 154, "end": 184}]}
+{"id": "19-05", "entities": [{"type": "ПАСПОРТ_СЕРИЯ", "start": 54, "end": 59}, {"type": "ПАСПОРТ_НОМЕР", "start": 68, "end": 74}, {"type": "ИМЯ", "start": 82, "end": 91}, {"type": "ОТЧЕСТВО", "start": 92, "end": 100}, {"type": "ФАМИЛИЯ", "start": 101, "end": 109}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 116, "end": 126}]}
+{"id": "19-06", "entities": [{"type": "VIN", "start": 16, "end": 33}, {"type": "ПТС", "start": 52, "end": 67}, {"type": "ГОСНОМЕР", "start": 101, "end": 110}]}
+{"id": "19-07", "entities": [{"type": "ИНДЕКС", "start": 34, "end": 40}, {"type": "ГОРОД", "start": 42, "end": 56}, {"type": "УЛИЦА", "start": 58, "end": 72}, {"type": "ДОМ_КВАРТИРА", "start": 74, "end": 94}]}
+{"id": "19-08", "entities": [{"type": "ОСАГО", "start": 25, "end": 39}, {"type": "ИМЯ", "start": 58, "end": 67}, {"type": "ФАМИЛИЯ", "start": 68, "end": 76}, {"type": "ВУ_СЕРИЯ", "start": 81, "end": 86}, {"type": "ВУ_НОМЕР", "start": 89, "end": 95}]}
+{"id": "19-09", "entities": [{"type": "КАРТА_PAN", "start": 38, "end": 57}, {"type": "КАРТА_СРОК", "start": 82, "end": 89}, {"type": "КАРТА_CVV", "start": 97, "end": 100}]}
+{"id": "19-10", "entities": [{"type": "БАНК", "start": 23, "end": 41}, {"type": "БИК", "start": 48, "end": 57}, {"type": "КОРР_СЧЕТ", "start": 97, "end": 117}]}
+{"id": "19-11", "entities": [{"type": "КАРТА_PAN", "start": 38, "end": 57}, {"type": "КАРТА_СРОК", "start": 70, "end": 75}, {"type": "КАРТА_CVV", "start": 81, "end": 84}, {"type": "EMAIL", "start": 102, "end": 135}]}
+{"id": "19-12", "entities": [{"type": "EMAIL", "start": 27, "end": 59}, {"type": "ТЕЛЕФОН", "start": 87, "end": 102}, {"type": "ЭСП", "start": 161, "end": 175}]}
+{"id": "19-13", "entities": [{"type": "ИНН_ЮЛ", "start": 42, "end": 52}, {"type": "ОГРН", "start": 84, "end": 97}, {"type": "РАСЧЕТНЫЙ_СЧЕТ", "start": 134, "end": 154}]}
+{"id": "20-00", "entities": [{"type": "ЛОГИН", "start": 75, "end": 88}, {"type": "ПАРОЛЬ", "start": 97, "end": 110}, {"type": "КАРТА_PIN", "start": 155, "end": 159}]}
+{"id": "20-01", "entities": [{"type": "КАРТА_PAN", "start": 38, "end": 57}, {"type": "КАРТА_СРОК", "start": 82, "end": 89}, {"type": "КАРТА_CVV", "start": 97, "end": 100}]}
+{"id": "20-02", "entities": [{"type": "ПАРОЛЬ", "start": 20, "end": 33}, {"type": "ЛОГИН", "start": 52, "end": 65}, {"type": "КАРТА_PIN", "start": 136, "end": 140}]}
+{"id": "20-03", "entities": [{"type": "СЧЕТ", "start": 65, "end": 85}, {"type": "СНИЛС", "start": 110, "end": 124}, {"type": "ИНН_ФЛ", "start": 131, "end": 143}]}
+{"id": "20-04", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 42, "end": 54}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 92, "end": 139}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 159, "end": 166}]}
+{"id": "20-05", "entities": [{"type": "ГЕОЛОКАЦИЯ", "start": 17, "end": 38}, {"type": "МЕСТОПОЛОЖЕНИЕ", "start": 78, "end": 91}, {"type": "СТРАНА", "start": 124, "end": 129}]}
+{"id": "20-06", "entities": [{"type": "SWIFT", "start": 43, "end": 51}, {"type": "IBAN", "start": 71, "end": 93}]}
+{"id": "20-07", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 48, "end": 58}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 74, "end": 120}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 156, "end": 163}]}
+{"id": "20-08", "entities": [{"type": "ОРГАНИЗАЦИЯ", "start": 3, "end": 24}, {"type": "ОТРАСЛЬ", "start": 46, "end": 57}, {"type": "ДОЛЖНОСТЬ", "start": 80, "end": 95}, {"type": "ЗАРПЛАТА", "start": 127, "end": 143}]}
+{"id": "20-09", "entities": [{"type": "ОСАГО", "start": 37, "end": 51}, {"type": "ВУ_НОМЕР", "start": 95, "end": 101}, {"type": "ВУ_СЕРИЯ", "start": 109, "end": 114}]}
+{"id": "20-10", "entities": [{"type": "MAC", "start": 42, "end": 59}, {"type": "IP", "start": 74, "end": 88}, {"type": "URL", "start": 110, "end": 145}]}
+{"id": "20-11", "entities": [{"type": "ФАМИЛИЯ", "start": 33, "end": 45}, {"type": "ИМЯ", "start": 46, "end": 53}, {"type": "ОТЧЕСТВО", "start": 54, "end": 64}, {"type": "ДАТА_РОЖДЕНИЯ", "start": 72, "end": 82}, {"type": "ПАСПОРТ_СЕРИЯ", "start": 98, "end": 103}, {"type": "ПАСПОРТ_НОМЕР", "start": 111, "end": 117}]}
+{"id": "20-12", "entities": [{"type": "МЕСТО_РОЖДЕНИЯ", "start": 27, "end": 44}, {"type": "ПАСПОРТ_КЕМ_ВЫДАН", "start": 76, "end": 124}, {"type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ", "start": 152, "end": 159}]}
+{"id": "20-13", "entities": [{"type": "ОСАГО", "start": 32, "end": 46}, {"type": "ВУ_СЕРИЯ", "start": 79, "end": 84}, {"type": "ВУ_НОМЕР", "start": 92, "end": 98}]}

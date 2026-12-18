@@ -1,0 +1,78 @@
+{
+  "document": {
+    "arms": {
+      "baseline": {
+        "image": 0.781247975468017,
+        "percentiles_2.5_97.5": [
+          0.8925365809205165,
+          0.9249062149577658
+        ],
+        "score": 0.9124926961858253,
+        "share_at_least_90": 0.8792,
+        "text": 0.9687404336363145
+      },
+      "candidate": {
+        "image": 0.79089724138806,
+        "percentiles_2.5_97.5": [
+          0.8956819481432629,
+          0.9280167842853543
+        ],
+        "score": 0.9153874759618381,
+        "share_at_least_90": 0.9328,
+        "text": 0.9687404336363145
+      }
+    },
+    "delta_percentiles": [
+      0.0007380977498369995,
+      0.0062364543015302355
+    ],
+    "image_groups": 162,
+    "share_better": 0.994,
+    "text_groups": 406,
+    "valid": 10000
+  },
+  "family": {
+    "arms": {
+      "baseline": {
+        "image": 0.7812479754680172,
+        "percentiles_2.5_97.5": [
+          0.8567176059466424,
+          0.9421521037612882
+        ],
+        "score": 0.9124926961858253,
+        "share_at_least_90": 0.5615615615615616,
+        "text": 0.9687404336363145
+      },
+      "candidate": {
+        "image": 0.79089724138806,
+        "percentiles_2.5_97.5": [
+          0.8606548461263418,
+          0.9469913988205849
+        ],
+        "score": 0.9153874759618381,
+        "share_at_least_90": 0.6312312312312313,
+        "text": 0.9687404336363145
+      }
+    },
+    "delta_percentiles": [
+      0.0,
+      0.01157842550621351
+    ],
+    "image_groups": 27,
+    "share_better": 0.8715715715715716,
+    "text_groups": 16,
+    "valid": 9990
+  },
+  "iterations": 10000,
+  "seed": 42,
+  "sha256": {
+    "img_pred.jsonl": [
+      "6f6f6edcadba454c4bf876d862b06e6a7ee98521036bc05479ec3af685f3c474",
+      "643a8141014fe9a2d14608119d2cd1ad2ae62e6cbb2300bdb7cecdcf294fefbc"
+    ],
+    "text_pred.jsonl": [
+      "ad4b2d9df3171d04444d1cb0457d5d3195e1b87ad8d53f540966c77c85b784f7",
+      "ad4b2d9df3171d04444d1cb0457d5d3195e1b87ad8d53f540966c77c85b784f7"
+    ]
+  }
+}

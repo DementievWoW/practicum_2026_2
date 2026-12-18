@@ -1,0 +1,11 @@
+{
+  "corpus_sha256": "34c71c01c5a28e203a5195efa71d62816a6b3c562e074bed830b65f64ebde421",
+  "source_documents": 450,
+  "source_positive_documents": 300,
+  "selected_negatives": 150,
+  "selected_positives": 15,
+  "selected_classes": 51,
+  "blind_documents": 165,
+  "blind_sha256": "8208c5817bdca7119b07d580058e4932790014d910fe83ad72f377309458eb6b",
+  "selection_seed": 631417
+}

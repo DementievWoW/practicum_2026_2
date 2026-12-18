@@ -1,0 +1,324 @@
+{"id": "diverse-1-card-simulation-01", "text_sha256": "0fd38dce280f5f1ee01b0d66900363d1ed1bc89a5f5d4a264f51f63a999db37c", "entities": [{"start": 46, "end": 50, "type": "КАРТА_PIN"}, {"start": 58, "end": 61, "type": "КАРТА_CVV"}, {"start": 71, "end": 76, "type": "КАРТА_СРОК"}, {"start": 83, "end": 99, "type": "КАРТА_PAN"}]}
+{"id": "diverse-1-invoice-01", "text_sha256": "3282fe78cf4ca99ac86ae460f1132c8c15e5dad2e387b240b3a17c153596da8a", "entities": [{"start": 28, "end": 49, "type": "ОРГАНИЗАЦИЯ"}, {"start": 74, "end": 84, "type": "ИНН_ЮЛ"}, {"start": 86, "end": 99, "type": "ОГРН"}, {"start": 121, "end": 141, "type": "РАСЧЕТНЫЙ_СЧЕТ"}]}
+{"id": "diverse-1-training-session-03", "text_sha256": "1a3d221709fc024265576f7cdb5e012c7d7d98fe76fed0cb02057c77bf4b3c30", "entities": [{"start": 30, "end": 45, "type": "ЛОГИН"}, {"start": 59, "end": 77, "type": "ПАРОЛЬ"}, {"start": 99, "end": 131, "type": "ТОКЕН"}, {"start": 135, "end": 163, "type": "COOKIE"}]}
+{"id": "diverse-1-card-simulation-03", "text_sha256": "02a7aac0c84bd7e8faa5c4fe207d9a885676504aba21a6ea92e6619f28eca263", "entities": [{"start": 32, "end": 36, "type": "КАРТА_PIN"}, {"start": 51, "end": 67, "type": "КАРТА_PAN"}, {"start": 90, "end": 95, "type": "КАРТА_СРОК"}, {"start": 109, "end": 112, "type": "КАРТА_CVV"}]}
+{"id": "diverse-1-vacancy-03", "text_sha256": "2533dacf1f2028a5def655a6e6f8af2a13754478f0520d5dcbf59516653641a7", "entities": [{"start": 30, "end": 42, "type": "ОТРАСЛЬ"}, {"start": 79, "end": 84, "type": "ДОЛЖНОСТЬ"}, {"start": 103, "end": 117, "type": "ЗАРПЛАТА"}]}
+{"id": "diverse-1-garage-04", "text_sha256": "21075cc4641000a834a5122827b2aa0a7560c96ca3c8a98fdbd470fbfd3b654d", "entities": [{"start": 12, "end": 29, "type": "VIN"}, {"start": 41, "end": 50, "type": "ГОСНОМЕР"}, {"start": 69, "end": 81, "type": "ПТС"}, {"start": 96, "end": 110, "type": "ОСАГО"}]}
+{"id": "diverse-1-registry-identifiers-04", "text_sha256": "0b8f08bb410051bf011b9d7f19dd7cd8f5a2044de44fe2fc606197b17844869c", "entities": [{"start": 38, "end": 50, "type": "ИНН_ФЛ"}, {"start": 59, "end": 73, "type": "СНИЛС"}]}
+{"id": "diverse-1-invoice-05", "text_sha256": "2cad83964d02f34cbd091674dc507975dbb8536e34529118a23db355cb969ad6", "entities": [{"start": 34, "end": 54, "type": "РАСЧЕТНЫЙ_СЧЕТ"}, {"start": 69, "end": 89, "type": "ОРГАНИЗАЦИЯ"}, {"start": 103, "end": 113, "type": "ИНН_ЮЛ"}, {"start": 121, "end": 134, "type": "ОГРН"}]}
+{"id": "diverse-1-identity-numbers-05", "text_sha256": "0b9e18c97cd57cadb80c9bc0b11d8d358f487441938cbd005eeb325e9a5f5d59", "entities": [{"start": 20, "end": 25, "type": "ПАСПОРТ_СЕРИЯ"}, {"start": 34, "end": 40, "type": "ПАСПОРТ_НОМЕР"}, {"start": 77, "end": 82, "type": "ВУ_СЕРИЯ"}, {"start": 90, "end": 96, "type": "ВУ_НОМЕР"}]}
+{"id": "diverse-1-reply-06", "text_sha256": "15f52054a669921ee883922491c033e3102006b45a4f52b0aac1cf46c1f0083f", "entities": [{"start": 34, "end": 68, "type": "EMAIL"}, {"start": 79, "end": 86, "type": "ИМЯ"}, {"start": 87, "end": 97, "type": "ОТЧЕСТВО"}, {"start": 98, "end": 108, "type": "ФАМИЛИЯ"}, {"start": 118, "end": 133, "type": "ТЕЛЕФОН"}]}
+{"id": "diverse-1-personal-payment-06", "text_sha256": "00e01730c60d5c084b4cb16484a5e2e0989d3d8acbb2122ad2ac245b2677f4a2", "entities": [{"start": 50, "end": 70, "type": "СЧЕТ"}, {"start": 78, "end": 100, "type": "IBAN"}, {"start": 107, "end": 121, "type": "ЭСП"}]}
+{"id": "diverse-1-registry-identifiers-06", "text_sha256": "21074cb8531352cfdbf8dc0c8394803d0bcc23a9269ccb2ef2fe95a12440cdb7", "entities": [{"start": 34, "end": 46, "type": "ИНН_ФЛ"}, {"start": 65, "end": 79, "type": "СНИЛС"}]}
+{"id": "diverse-1-package-08", "text_sha256": "29f67071a287a4866709f1adebccc434bb5659d0165445952025eeb99cc7f152", "entities": [{"start": 34, "end": 53, "type": "ГОРОД"}, {"start": 55, "end": 76, "type": "УЛИЦА"}, {"start": 78, "end": 91, "type": "ДОМ_КВАРТИРА"}, {"start": 100, "end": 117, "type": "МЕСТОПОЛОЖЕНИЕ"}, {"start": 135, "end": 141, "type": "ИНДЕКС"}]}
+{"id": "diverse-1-field-unit-08", "text_sha256": "05ded30a0c2edb562cc9686f4ea8b70d395ad7ed03b400a2739f5bed159fee35", "entities": [{"start": 19, "end": 42, "type": "ГЕОЛОКАЦИЯ"}, {"start": 60, "end": 75, "type": "IP"}, {"start": 77, "end": 94, "type": "MAC"}, {"start": 105, "end": 149, "type": "URL"}]}
+{"id": "diverse-1-training-session-08", "text_sha256": "07936952c94246bd0ea1d9c8cf96c97930628e1afcaf021ed58a01c430ec4e81", "entities": [{"start": 18, "end": 35, "type": "ЛОГИН"}, {"start": 47, "end": 67, "type": "ПАРОЛЬ"}, {"start": 86, "end": 118, "type": "ТОКЕН"}, {"start": 138, "end": 166, "type": "COOKIE"}]}
+{"id": "diverse-1-issuing-office-08", "text_sha256": "13b067e6b66aa9db3eb1fad84b841cd1d6c0f1ae2983736ca958acd243398f97", "entities": [{"start": 46, "end": 84, "type": "ПАСПОРТ_КЕМ_ВЫДАН"}, {"start": 109, "end": 116, "type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"}]}
+{"id": "diverse-1-reply-09", "text_sha256": "15a0546d6e1a8949c47f32bab1d4c854e7b31a07aad23840d6ee8f0c3640b04d", "entities": [{"start": 25, "end": 42, "type": "ТЕЛЕФОН"}, {"start": 51, "end": 85, "type": "EMAIL"}, {"start": 92, "end": 96, "type": "ИМЯ"}, {"start": 108, "end": 118, "type": "ОТЧЕСТВО"}, {"start": 129, "end": 141, "type": "ФАМИЛИЯ"}]}
+{"id": "diverse-1-identity-numbers-10", "text_sha256": "06d579f5eb3b1fa5d096ecbea21ef90365c41ddb5dd85e7615209db3e11f822f", "entities": [{"start": 31, "end": 36, "type": "ПАСПОРТ_СЕРИЯ"}, {"start": 39, "end": 45, "type": "ПАСПОРТ_НОМЕР"}, {"start": 86, "end": 91, "type": "ВУ_СЕРИЯ"}, {"start": 102, "end": 108, "type": "ВУ_НОМЕР"}]}
+{"id": "diverse-1-package-12", "text_sha256": "26b3bbd9a49ed98c6bdd6e760c6259aee85ee3ffddbf32a726e41c0f98de2540", "entities": [{"start": 16, "end": 33, "type": "УЛИЦА"}, {"start": 34, "end": 48, "type": "ДОМ_КВАРТИРА"}, {"start": 49, "end": 64, "type": "ГОРОД"}, {"start": 65, "end": 82, "type": "МЕСТОПОЛОЖЕНИЕ"}, {"start": 96, "end": 102, "type": "ИНДЕКС"}]}
+{"id": "diverse-1-birth-record-13", "text_sha256": "176777cd06c5ce79ea7a1dd69bb2baab4c949f2520d288b1f91359be39435408", "entities": [{"start": 23, "end": 29, "type": "СТРАНА"}, {"start": 45, "end": 55, "type": "ДАТА_РОЖДЕНИЯ"}, {"start": 72, "end": 89, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "diverse-1-intermediary-13", "text_sha256": "0484795eb81ce4119c62a5a8828188b44c83480afa6193cb60991b991b12ab88", "entities": [{"start": 21, "end": 44, "type": "БАНК"}, {"start": 50, "end": 59, "type": "БИК"}, {"start": 67, "end": 78, "type": "SWIFT"}, {"start": 103, "end": 123, "type": "КОРР_СЧЕТ"}]}
+{"id": "diverse-1-garage-14", "text_sha256": "12398bf7d475365ef3c0a12438f5a98543540a63308a53b9a78016a66d07b3ec", "entities": [{"start": 27, "end": 36, "type": "ГОСНОМЕР"}, {"start": 42, "end": 59, "type": "VIN"}, {"start": 81, "end": 93, "type": "ПТС"}, {"start": 108, "end": 122, "type": "ОСАГО"}]}
+{"id": "diverse-1-personal-payment-15", "text_sha256": "1e188237485464e3f42f1892c236fa3a3171a47c34ab53a1df90ba362dbf7e28", "entities": [{"start": 29, "end": 49, "type": "СЧЕТ"}, {"start": 70, "end": 103, "type": "IBAN"}, {"start": 133, "end": 147, "type": "ЭСП"}]}
+{"id": "diverse-1-issuing-office-15", "text_sha256": "18ff29438811e69e49c44860f6aa52836029c8347da947774c6bcdca3d073b43", "entities": [{"start": 42, "end": 49, "type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"}, {"start": 70, "end": 104, "type": "ПАСПОРТ_КЕМ_ВЫДАН"}]}
+{"id": "diverse-1-field-unit-16", "text_sha256": "0e1bcd2c3e3f141b16bdf7d452d7abfa298ff56b924792b1e36d37004c682a61", "entities": [{"start": 46, "end": 69, "type": "ГЕОЛОКАЦИЯ"}, {"start": 75, "end": 90, "type": "IP"}, {"start": 97, "end": 114, "type": "MAC"}, {"start": 121, "end": 163, "type": "URL"}]}
+{"id": "diverse-1-intermediary-16", "text_sha256": "20a5a12caa4f726ba5b9fe92e4600cecd620874c905479d5e3bc5f30bf1257d8", "entities": [{"start": 29, "end": 53, "type": "БАНК"}, {"start": 62, "end": 70, "type": "SWIFT"}, {"start": 77, "end": 86, "type": "БИК"}, {"start": 100, "end": 120, "type": "КОРР_СЧЕТ"}]}
+{"id": "diverse-1-birth-record-18", "text_sha256": "29b67f1a9e9d53073c021ce10296153c9b359e7c3335a24f8879efd32aca4815", "entities": [{"start": 18, "end": 36, "type": "МЕСТО_РОЖДЕНИЯ"}, {"start": 49, "end": 65, "type": "ДАТА_РОЖДЕНИЯ"}, {"start": 84, "end": 91, "type": "СТРАНА"}]}
+{"id": "diverse-1-vacancy-18", "text_sha256": "1fc3f5c2fa2ed7bd1eb36d1185c3d4756fc561441863bf61eefc0c13ea2ece4f", "entities": [{"start": 26, "end": 45, "type": "ОТРАСЛЬ"}, {"start": 58, "end": 66, "type": "ДОЛЖНОСТЬ"}, {"start": 78, "end": 94, "type": "ЗАРПЛАТА"}]}
+{"id": "diverse-2-gateway-audit-20", "text_sha256": "18d401d3e45d8d5032cea189b940bfb5a97017b9cf24b034fd1f187cab555ed4", "entities": [{"start": 29, "end": 44, "type": "IP"}, {"start": 57, "end": 74, "type": "MAC"}, {"start": 91, "end": 123, "type": "ТОКЕН"}, {"start": 133, "end": 161, "type": "COOKIE"}]}
+{"id": "diverse-2-international-reference-20", "text_sha256": "0484e48c697514a10e0e1fcf7c43ed5eec53e41451730cde9c64b19c0675a799", "entities": [{"start": 40, "end": 54, "type": "ЭСП"}, {"start": 93, "end": 115, "type": "IBAN"}]}
+{"id": "diverse-2-gateway-audit-21", "text_sha256": "10a5e70ee4a337a698d41e78ee7ac3b1ad3f28e68606dbb90d43e8bb1174be4a", "entities": [{"start": 10, "end": 23, "type": "IP"}, {"start": 42, "end": 59, "type": "MAC"}, {"start": 74, "end": 106, "type": "ТОКЕН"}, {"start": 116, "end": 144, "type": "COOKIE"}]}
+{"id": "diverse-2-terminal-note-22", "text_sha256": "1894f80edec4997beecff477f4d0fcde5be6772edc0d1a694b39077763e9f1de", "entities": [{"start": 13, "end": 18, "type": "КАРТА_СРОК"}, {"start": 25, "end": 28, "type": "КАРТА_CVV"}, {"start": 43, "end": 58, "type": "КАРТА_PAN"}, {"start": 72, "end": 76, "type": "КАРТА_PIN"}]}
+{"id": "diverse-2-company-register-22", "text_sha256": "2c2df534e7e2c515a712117b1e7d49f212dcf9493ee3fd27a3ba1f897fbc7301", "entities": [{"start": 12, "end": 34, "type": "ОРГАНИЗАЦИЯ"}, {"start": 65, "end": 77, "type": "ОТРАСЛЬ"}, {"start": 96, "end": 106, "type": "ИНН_ЮЛ"}, {"start": 113, "end": 126, "type": "ОГРН"}]}
+{"id": "diverse-2-insurance-copy-23", "text_sha256": "33021d283972d69491532fab03ecfffa50399786199b868ca0bc6b02ab16a31a", "entities": [{"start": 27, "end": 41, "type": "ОСАГО"}, {"start": 78, "end": 90, "type": "ПТС"}, {"start": 96, "end": 113, "type": "VIN"}, {"start": 124, "end": 133, "type": "ГОСНОМЕР"}]}
+{"id": "diverse-2-address-label-24", "text_sha256": "4034e7a8bda58f0ec9c639ea99f3c9d3de2482b6f595264e8a7ca9774e410348", "entities": [{"start": 27, "end": 33, "type": "ИНДЕКС"}, {"start": 35, "end": 51, "type": "ГОРОД"}, {"start": 52, "end": 68, "type": "УЛИЦА"}, {"start": 69, "end": 83, "type": "ДОМ_КВАРТИРА"}]}
+{"id": "diverse-2-insurance-copy-26", "text_sha256": "07711ddd6577beb26ebc7241ccf87ef1508ffff313344cadab7a345d6e77663d", "entities": [{"start": 45, "end": 59, "type": "ОСАГО"}, {"start": 84, "end": 101, "type": "VIN"}, {"start": 126, "end": 135, "type": "ГОСНОМЕР"}, {"start": 160, "end": 172, "type": "ПТС"}]}
+{"id": "diverse-2-location-finder-27", "text_sha256": "3ecb40c1ca34fd8cd59bb9bc6e5e95a256f037d68eb909ff1f2d15aadd29275b", "entities": [{"start": 38, "end": 61, "type": "ГЕОЛОКАЦИЯ"}, {"start": 86, "end": 105, "type": "МЕСТОПОЛОЖЕНИЕ"}, {"start": 130, "end": 137, "type": "СТРАНА"}]}
+{"id": "diverse-2-address-label-27", "text_sha256": "35c6cee33c7f4a77208c6895dfb5d78d2f115b88bb26a45defcd679068962636", "entities": [{"start": 63, "end": 77, "type": "ДОМ_КВАРТИРА"}, {"start": 87, "end": 109, "type": "УЛИЦА"}, {"start": 117, "end": 133, "type": "ГОРОД"}, {"start": 145, "end": 151, "type": "ИНДЕКС"}]}
+{"id": "diverse-2-login-help-27", "text_sha256": "180497628099b55186aed69d005d57044bcc8399e9bcbd73e404994541550e4a", "entities": [{"start": 30, "end": 46, "type": "ЛОГИН"}, {"start": 86, "end": 105, "type": "ПАРОЛЬ"}]}
+{"id": "diverse-2-international-reference-27", "text_sha256": "058eb7a08a25ecd37fa6afd1a7b400491dd771f8a6a02a01a4df3fdfc65cfbcc", "entities": [{"start": 38, "end": 71, "type": "IBAN"}, {"start": 99, "end": 113, "type": "ЭСП"}]}
+{"id": "diverse-2-contact-channel-29", "text_sha256": "144fee94b794d5edf16d04908e258b9d448589ce99dd552994100bc056b5e90b", "entities": [{"start": 46, "end": 86, "type": "URL"}, {"start": 111, "end": 128, "type": "ТЕЛЕФОН"}, {"start": 153, "end": 183, "type": "EMAIL"}]}
+{"id": "diverse-2-clearing-30", "text_sha256": "0db90dda4ff1c314d10099fa587081704ac6e032e9fe4955dbaf4d370689d112", "entities": [{"start": 21, "end": 30, "type": "БИК"}, {"start": 50, "end": 77, "type": "БАНК"}, {"start": 79, "end": 87, "type": "SWIFT"}]}
+{"id": "diverse-2-wage-slip-30", "text_sha256": "1a81b8dbe54aa270894833da58ea213264f1f386338ff6fc66b23eeaa4317f3a", "entities": [{"start": 44, "end": 50, "type": "ДОЛЖНОСТЬ"}, {"start": 60, "end": 76, "type": "ЗАРПЛАТА"}, {"start": 92, "end": 104, "type": "ИНН_ФЛ"}, {"start": 113, "end": 127, "type": "СНИЛС"}]}
+{"id": "diverse-2-location-finder-31", "text_sha256": "00ef422510b6a530fd4b867461c9fbf4f89b0593e24cd781fb2cdfb0688fad4c", "entities": [{"start": 15, "end": 38, "type": "ГЕОЛОКАЦИЯ"}, {"start": 59, "end": 79, "type": "МЕСТОПОЛОЖЕНИЕ"}, {"start": 88, "end": 96, "type": "СТРАНА"}]}
+{"id": "diverse-2-personal-file-33", "text_sha256": "16d15b8cca0d18d1962b66afd34a10efa6eae255d8e317ecf11fb568e509640f", "entities": [{"start": 33, "end": 48, "type": "МЕСТО_РОЖДЕНИЯ"}, {"start": 59, "end": 72, "type": "ФАМИЛИЯ"}, {"start": 79, "end": 83, "type": "ИМЯ"}, {"start": 95, "end": 106, "type": "ОТЧЕСТВО"}, {"start": 123, "end": 133, "type": "ДАТА_РОЖДЕНИЯ"}]}
+{"id": "diverse-2-contact-channel-33", "text_sha256": "0d7ab5f154aa652e35962ef0d13cd200aef895456519d3f4f700a508a8fb506c", "entities": [{"start": 39, "end": 56, "type": "ТЕЛЕФОН"}, {"start": 68, "end": 101, "type": "EMAIL"}, {"start": 134, "end": 177, "type": "URL"}]}
+{"id": "diverse-2-wage-slip-33", "text_sha256": "25a6fd73fd555ae9f64724a3a22826b9a31059758e946f8ba46e7cd4cad0a27f", "entities": [{"start": 32, "end": 53, "type": "ДОЛЖНОСТЬ"}, {"start": 62, "end": 80, "type": "ЗАРПЛАТА"}, {"start": 98, "end": 110, "type": "ИНН_ФЛ"}, {"start": 131, "end": 145, "type": "СНИЛС"}]}
+{"id": "diverse-2-clearing-35", "text_sha256": "3717cac95ce22fbbbfd72d5eece62a90c6f24d486d973592ca64570885d7a48d", "entities": [{"start": 15, "end": 42, "type": "БАНК"}, {"start": 62, "end": 71, "type": "БИК"}, {"start": 79, "end": 90, "type": "SWIFT"}]}
+{"id": "diverse-2-three-accounts-35", "text_sha256": "0c72193b972ec6a6028566663becb00c7d6a927fb018ef04102d60ef97c00145", "entities": [{"start": 27, "end": 47, "type": "КОРР_СЧЕТ"}, {"start": 62, "end": 82, "type": "СЧЕТ"}, {"start": 100, "end": 120, "type": "РАСЧЕТНЫЙ_СЧЕТ"}]}
+{"id": "diverse-2-personal-file-36", "text_sha256": "0605f579d6d7afa78dcc0a57864271deb19708043265777ee0b200a2ad98b9ec", "entities": [{"start": 24, "end": 35, "type": "ФАМИЛИЯ"}, {"start": 36, "end": 42, "type": "ИМЯ"}, {"start": 43, "end": 51, "type": "ОТЧЕСТВО"}, {"start": 67, "end": 77, "type": "ДАТА_РОЖДЕНИЯ"}, {"start": 94, "end": 111, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "diverse-2-terminal-note-36", "text_sha256": "436070d80e9b42f117520d3c72da385bdff24f29a7548796d5ff4d60829d533f", "entities": [{"start": 11, "end": 14, "type": "КАРТА_CVV"}, {"start": 26, "end": 30, "type": "КАРТА_PIN"}, {"start": 44, "end": 63, "type": "КАРТА_PAN"}, {"start": 78, "end": 83, "type": "КАРТА_СРОК"}]}
+{"id": "diverse-2-company-register-36", "text_sha256": "14941ed356bed729d4fe5276d80eb99cc662ec27cfb1e2d8f0b57dac583f1101", "entities": [{"start": 38, "end": 64, "type": "ОРГАНИЗАЦИЯ"}, {"start": 89, "end": 110, "type": "ОТРАСЛЬ"}, {"start": 135, "end": 145, "type": "ИНН_ЮЛ"}, {"start": 170, "end": 183, "type": "ОГРН"}]}
+{"id": "diverse-2-login-help-37", "text_sha256": "183da13bf5258eea79915e60d920580d0299d4c5a8106dabf776dfe557e13933", "entities": [{"start": 24, "end": 44, "type": "ПАРОЛЬ"}, {"start": 53, "end": 70, "type": "ЛОГИН"}]}
+{"id": "diverse-2-three-accounts-37", "text_sha256": "0ee3f44b14a290d84e0eec3cdee92de4cc700490b8d92dac585213f17f57b8f8", "entities": [{"start": 26, "end": 46, "type": "СЧЕТ"}, {"start": 107, "end": 127, "type": "РАСЧЕТНЫЙ_СЧЕТ"}, {"start": 137, "end": 157, "type": "КОРР_СЧЕТ"}]}
+{"id": "diverse-2-identity-dossier-37", "text_sha256": "1a54249c3f886d894a14ec58b8cff51083095b5ce3a4b1a5d9f9970583064a27", "entities": [{"start": 20, "end": 25, "type": "ПАСПОРТ_СЕРИЯ"}, {"start": 28, "end": 34, "type": "ПАСПОРТ_НОМЕР"}, {"start": 50, "end": 89, "type": "ПАСПОРТ_КЕМ_ВЫДАН"}, {"start": 109, "end": 116, "type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"}, {"start": 129, "end": 134, "type": "ВУ_СЕРИЯ"}, {"start": 142, "end": 148, "type": "ВУ_НОМЕР"}]}
+{"id": "diverse-2-identity-dossier-39", "text_sha256": "19c3f790d24e3bf715bd7cc534e260f48c2de7b543b2586d91917488a2315286", "entities": [{"start": 56, "end": 61, "type": "ВУ_СЕРИЯ"}, {"start": 87, "end": 93, "type": "ВУ_НОМЕР"}, {"start": 122, "end": 129, "type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"}, {"start": 154, "end": 190, "type": "ПАСПОРТ_КЕМ_ВЫДАН"}, {"start": 215, "end": 221, "type": "ПАСПОРТ_НОМЕР"}, {"start": 246, "end": 251, "type": "ПАСПОРТ_СЕРИЯ"}]}
+{"id": "diverse-3-birth-declaration-40", "text_sha256": "03243abaf213ebe4113e4c9efd84af33fabb25a1453a0942cb64923db33263be", "entities": [{"start": 39, "end": 56, "type": "МЕСТО_РОЖДЕНИЯ"}, {"start": 73, "end": 83, "type": "ДАТА_РОЖДЕНИЯ"}, {"start": 93, "end": 98, "type": "СТРАНА"}]}
+{"id": "diverse-3-correspondence-41", "text_sha256": "26bb9da4d88fb7fdda87237ad8e4cc2b3361c9b6803137e20fc351b4fdf6459d", "entities": [{"start": 44, "end": 50, "type": "ИНДЕКС"}, {"start": 75, "end": 90, "type": "ДОМ_КВАРТИРА"}, {"start": 115, "end": 132, "type": "УЛИЦА"}, {"start": 157, "end": 175, "type": "ГОРОД"}, {"start": 200, "end": 213, "type": "МЕСТОПОЛОЖЕНИЕ"}]}
+{"id": "diverse-3-staff-contact-44", "text_sha256": "10691cfd291f9d3067425fe524c3c525d88b3dc347fd862ea678e1c9c890c1c0", "entities": [{"start": 10, "end": 34, "type": "ДОЛЖНОСТЬ"}, {"start": 43, "end": 65, "type": "ЗАРПЛАТА"}, {"start": 86, "end": 101, "type": "ТЕЛЕФОН"}, {"start": 111, "end": 144, "type": "EMAIL"}]}
+{"id": "diverse-3-identity-cover-45", "text_sha256": "0b97df99a268b57f003885e1652a1f001caecf1c3fe96c3a2f2ef83a9bd7f2c7", "entities": [{"start": 46, "end": 52, "type": "ПАСПОРТ_НОМЕР"}, {"start": 63, "end": 78, "type": "ФАМИЛИЯ"}, {"start": 85, "end": 91, "type": "ИМЯ"}, {"start": 103, "end": 111, "type": "ОТЧЕСТВО"}, {"start": 132, "end": 137, "type": "ПАСПОРТ_СЕРИЯ"}]}
+{"id": "diverse-3-birth-declaration-45", "text_sha256": "082696be50d64c681ef2e76293735ba7f271eb27efbc8a15b14f4cf8c57cefab", "entities": [{"start": 46, "end": 51, "type": "СТРАНА"}, {"start": 76, "end": 86, "type": "ДАТА_РОЖДЕНИЯ"}, {"start": 111, "end": 127, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"id": "diverse-3-device-location-45", "text_sha256": "1856f48d84112296903111b922f643ec2995f571e944403e6bb6194a970ad620", "entities": [{"start": 28, "end": 56, "type": "COOKIE"}, {"start": 70, "end": 93, "type": "ГЕОЛОКАЦИЯ"}, {"start": 105, "end": 119, "type": "IP"}, {"start": 132, "end": 149, "type": "MAC"}]}
+{"id": "diverse-3-driver-ticket-45", "text_sha256": "0e777cd9f459ecc06efe1c557316c5c869639a93582874ba754bf0dfd37d2719", "entities": [{"start": 29, "end": 35, "type": "ВУ_НОМЕР"}, {"start": 47, "end": 52, "type": "ВУ_СЕРИЯ"}]}
+{"id": "diverse-3-person-tax-insurance-45", "text_sha256": "077f1477cc8fbe1c903684111ddf8e91e28f352787a80cc0f8c56c9ee6eece8e", "entities": [{"start": 46, "end": 60, "type": "СНИЛС"}, {"start": 85, "end": 97, "type": "ИНН_ФЛ"}]}
+{"id": "diverse-3-authority-check-46", "text_sha256": "106dd9873781415479d834678c9bd43bb75dbf3c00cab6693b39bd4b7a5f8109", "entities": [{"start": 41, "end": 77, "type": "ПАСПОРТ_КЕМ_ВЫДАН"}, {"start": 102, "end": 109, "type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"}]}
+{"id": "diverse-3-staff-contact-47", "text_sha256": "0a9b6a816c531096d486f7f6299cc72a8cca32d4f695733184648ba69f3fbc93", "entities": [{"start": 46, "end": 63, "type": "ТЕЛЕФОН"}, {"start": 72, "end": 102, "type": "EMAIL"}, {"start": 112, "end": 126, "type": "ЗАРПЛАТА"}, {"start": 138, "end": 156, "type": "ДОЛЖНОСТЬ"}]}
+{"id": "diverse-3-card-receipt-47", "text_sha256": "18f8b5bb490e112bcbe66ae4df1c6638feb2ca21df666c93fcc60ae9a255faa5", "entities": [{"start": 48, "end": 52, "type": "КАРТА_PIN"}, {"start": 60, "end": 63, "type": "КАРТА_CVV"}, {"start": 73, "end": 78, "type": "КАРТА_СРОК"}, {"start": 85, "end": 104, "type": "КАРТА_PAN"}]}
+{"id": "diverse-3-vehicle-registration-48", "text_sha256": "0bd5c57bbd972ee2b93754e2c51526692cb6a4668f1c03a9f69b017cfece34c1", "entities": [{"start": 56, "end": 73, "type": "VIN"}, {"start": 90, "end": 99, "type": "ГОСНОМЕР"}, {"start": 106, "end": 121, "type": "ПТС"}, {"start": 130, "end": 144, "type": "ОСАГО"}]}
+{"id": "diverse-3-access-mail-49", "text_sha256": "010ad3a1da7efdb290109d05b784812f387aeaabcff339aecf83becb78da3c36", "entities": [{"start": 40, "end": 72, "type": "ТОКЕН"}, {"start": 97, "end": 117, "type": "ПАРОЛЬ"}, {"start": 142, "end": 158, "type": "ЛОГИН"}, {"start": 183, "end": 226, "type": "URL"}]}
+{"id": "diverse-3-personal-bank-route-52", "text_sha256": "1f7b1f64e17a5e421f01edd022c959f2723c8ab1e9674f5b5717878dc23b9478", "entities": [{"start": 36, "end": 56, "type": "СЧЕТ"}, {"start": 64, "end": 87, "type": "БАНК"}, {"start": 94, "end": 103, "type": "БИК"}, {"start": 117, "end": 137, "type": "КОРР_СЧЕТ"}]}
+{"id": "diverse-3-supplier-dossier-52", "text_sha256": "0774c5178c40655652212cc6d1efc821cdd8d10122cd217643b3f65ba45f7afe", "entities": [{"start": 45, "end": 66, "type": "ОРГАНИЗАЦИЯ"}, {"start": 91, "end": 125, "type": "ОТРАСЛЬ"}, {"start": 150, "end": 160, "type": "ИНН_ЮЛ"}, {"start": 185, "end": 198, "type": "ОГРН"}, {"start": 223, "end": 243, "type": "РАСЧЕТНЫЙ_СЧЕТ"}]}
+{"id": "diverse-3-international-routing-53", "text_sha256": "01138ea0b6ef78b752be750d03c29fc8b5513ad007f6246cf65ad1417afefcc6", "entities": [{"start": 61, "end": 75, "type": "ЭСП"}, {"start": 100, "end": 122, "type": "IBAN"}, {"start": 147, "end": 158, "type": "SWIFT"}]}
+{"id": "diverse-3-identity-cover-54", "text_sha256": "0cde7a42e0eaeac8531dbb98a5a2f97b3bc364c5f2ef8b8b0819ce1b906b389b", "entities": [{"start": 11, "end": 23, "type": "ФАМИЛИЯ"}, {"start": 24, "end": 29, "type": "ИМЯ"}, {"start": 30, "end": 40, "type": "ОТЧЕСТВО"}, {"start": 59, "end": 64, "type": "ПАСПОРТ_СЕРИЯ"}, {"start": 67, "end": 73, "type": "ПАСПОРТ_НОМЕР"}]}
+{"id": "diverse-3-correspondence-54", "text_sha256": "1a4a5947b2c81909c8a7ef809fea1c6823a9cec4ec0b14129bdf4511e345c176", "entities": [{"start": 28, "end": 47, "type": "ГОРОД"}, {"start": 56, "end": 77, "type": "УЛИЦА"}, {"start": 95, "end": 110, "type": "ДОМ_КВАРТИРА"}, {"start": 120, "end": 126, "type": "ИНДЕКС"}, {"start": 136, "end": 150, "type": "МЕСТОПОЛОЖЕНИЕ"}]}
+{"id": "diverse-3-supplier-dossier-54", "text_sha256": "4d31eaf87025dbbd03c507bf80ee8b7a44fed53db3ee488aa9677d379fe7b341", "entities": [{"start": 9, "end": 28, "type": "ОРГАНИЗАЦИЯ"}, {"start": 40, "end": 62, "type": "ОТРАСЛЬ"}, {"start": 79, "end": 89, "type": "ИНН_ЮЛ"}, {"start": 96, "end": 109, "type": "ОГРН"}, {"start": 130, "end": 150, "type": "РАСЧЕТНЫЙ_СЧЕТ"}]}
+{"id": "diverse-3-card-receipt-55", "text_sha256": "0890a60e77bfd3144c42fc072b3abf540f70cf0a8427aa1808d616b580d53f76", "entities": [{"start": 34, "end": 38, "type": "КАРТА_PIN"}, {"start": 53, "end": 69, "type": "КАРТА_PAN"}, {"start": 92, "end": 97, "type": "КАРТА_СРОК"}, {"start": 111, "end": 114, "type": "КАРТА_CVV"}]}
+{"id": "diverse-3-vehicle-registration-55", "text_sha256": "2520183ac1db7c460836eeb28327ab938526d7c7768d3ba6afe53a2c38ece088", "entities": [{"start": 59, "end": 73, "type": "ОСАГО"}, {"start": 98, "end": 110, "type": "ПТС"}, {"start": 135, "end": 152, "type": "VIN"}, {"start": 177, "end": 186, "type": "ГОСНОМЕР"}]}
+{"id": "diverse-3-authority-check-56", "text_sha256": "0d5847e63a66c2626ec0d69f9ee7cb53265e219b0f25d38500f89ddf154d2473", "entities": [{"start": 32, "end": 71, "type": "ПАСПОРТ_КЕМ_ВЫДАН"}, {"start": 91, "end": 98, "type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"}]}
+{"id": "diverse-3-access-mail-56", "text_sha256": "0c84439ffbed501cf8cef3066bbdfa2ba2833950fc29e9205c093754377040ef", "entities": [{"start": 22, "end": 67, "type": "URL"}, {"start": 76, "end": 94, "type": "ЛОГИН"}, {"start": 104, "end": 126, "type": "ПАРОЛЬ"}, {"start": 143, "end": 175, "type": "ТОКЕН"}]}
+{"id": "diverse-3-international-routing-56", "text_sha256": "0a7abeebe44fbd49861c95f36f4bbde2edcf413887cf43dd025780db1472f211", "entities": [{"start": 17, "end": 25, "type": "SWIFT"}, {"start": 49, "end": 71, "type": "IBAN"}, {"start": 73, "end": 87, "type": "ЭСП"}]}
+{"id": "diverse-3-driver-ticket-58", "text_sha256": "0b2461bba77be7f068a725502ac4e25a7ea40b6c73de0f4fa61a91dbc274c4d9", "entities": [{"start": 23, "end": 28, "type": "ВУ_СЕРИЯ"}, {"start": 37, "end": 43, "type": "ВУ_НОМЕР"}]}
+{"id": "diverse-3-device-location-59", "text_sha256": "11ad863f36361537ab6f70aab8367282250b1d946a2c91c391648f9c50179e5d", "entities": [{"start": 34, "end": 57, "type": "ГЕОЛОКАЦИЯ"}, {"start": 73, "end": 87, "type": "IP"}, {"start": 89, "end": 106, "type": "MAC"}, {"start": 120, "end": 148, "type": "COOKIE"}]}
+{"id": "diverse-3-personal-bank-route-59", "text_sha256": "0852fcae529d0d752d5d7c34c747a26735b9858480dec60f52759020119cb3f2", "entities": [{"start": 17, "end": 37, "type": "СЧЕТ"}, {"start": 41, "end": 65, "type": "БАНК"}, {"start": 83, "end": 92, "type": "БИК"}, {"start": 116, "end": 136, "type": "КОРР_СЧЕТ"}]}
+{"id": "diverse-3-person-tax-insurance-59", "text_sha256": "0051885d2045bdad47e936af194f8c6aba24f171c6396c965e71746636aeeec5", "entities": [{"start": 31, "end": 43, "type": "ИНН_ФЛ"}, {"start": 68, "end": 82, "type": "СНИЛС"}]}
+{"id": "diverse-negative-contacts-00", "text_sha256": "183e79cbe6678e36d91c2d63b628ecd8eea165f654bafb2ed9ac94fdaf1ab6c9", "entities": []}
+{"id": "diverse-negative-contacts-01", "text_sha256": "2382ce3c429e51e16662709d1ea76d877699b2933d6a3d23e30ba2012598bdb8", "entities": []}
+{"id": "diverse-negative-contacts-02", "text_sha256": "b4ea4e55ef750664680e6c775484744889c4af3abd6c88d188161c2672e34489", "entities": []}
+{"id": "diverse-negative-contacts-03", "text_sha256": "0ee7fcf3f3c4eb0ff9df1e93d4b5e7993b01fc6993ed2d22d6c5e964728f6b14", "entities": []}
+{"id": "diverse-negative-contacts-04", "text_sha256": "bec80ffdd12f7ee6cd2f4f9050a89f859093f31fee3ccf5a9b6772a9d9e3f8e5", "entities": []}
+{"id": "diverse-negative-contacts-05", "text_sha256": "c7a27f4592a18c01708b223b403538efa43408fef7e24acb2edbdea0d6a01ac2", "entities": []}
+{"id": "diverse-negative-contacts-06", "text_sha256": "74e9ffc680ffaa56985b2ecaa9358692f4329486c4634f57f860706e1b561461", "entities": []}
+{"id": "diverse-negative-contacts-07", "text_sha256": "5e4d5b30e89160e73c3c8c1e0dd8ec5e545bc6fa80fb65c7bc73bab4a55c0a9b", "entities": []}
+{"id": "diverse-negative-contacts-08", "text_sha256": "4ae064fc8d90d4adee8dd802a5eb6fff854ef6c2747b4e55cf7b5e59255a38a6", "entities": []}
+{"id": "diverse-negative-contacts-09", "text_sha256": "2db2d6d57b23929798cde0299a9f7f1d6a2fec02ba1dee15a1abd47180150486", "entities": []}
+{"id": "diverse-negative-contacts-10", "text_sha256": "6a0c6b7b3159eb292fe5b57f18060d188adf264dd8607aeeee5703f26bb87b2a", "entities": []}
+{"id": "diverse-negative-contacts-11", "text_sha256": "2ca14823af5143d82a0e78b1307b0e4bb3ce1a09d319b2f4e06fe840141761ba", "entities": []}
+{"id": "diverse-negative-contacts-12", "text_sha256": "36a221b24224d2610e97e4bc5172d7922c4bfd05bba2e87597e91abd4f870543", "entities": []}
+{"id": "diverse-negative-contacts-13", "text_sha256": "ad97fb1f73f76bc42cf7a47322ea9a27bb7c675763493ca37034e910ce279091", "entities": []}
+{"id": "diverse-negative-contacts-14", "text_sha256": "d785281ad00666017271ea410199fc8398dc6301c2dbc51209fbdd65df9454ed", "entities": []}
+{"id": "diverse-negative-contacts-15", "text_sha256": "2e3fc60348b6cbb99e61368c0a8320c4c52e874f591a78e00a03ad51d220047f", "entities": []}
+{"id": "diverse-negative-contacts-16", "text_sha256": "dd6e694b2cf6129422cb951b871233213519a57970939bd40883dedc54a558c5", "entities": []}
+{"id": "diverse-negative-contacts-17", "text_sha256": "9ae4c45596d51ae495117552b19c030ecca190c1e1b38bcd1e3e34d9027865c4", "entities": []}
+{"id": "diverse-negative-contacts-18", "text_sha256": "b8f79c5150b01c20eabeb6d0f21fb057471f3022a57ffc4820c9f9cba217a186", "entities": []}
+{"id": "diverse-negative-contacts-19", "text_sha256": "1eafd4c9b6f0053c0fbd07ccc57a6dd0c7a32f9b8b5157bc1d792b6def5850b0", "entities": []}
+{"id": "diverse-negative-personal-00", "text_sha256": "81b0425204c5bfd44af9ab9e793328aaccd9198d4cf175bc2dd4a1adbf59319d", "entities": []}
+{"id": "diverse-negative-personal-01", "text_sha256": "caa84655cafb2dab75418d0d1e73b8e9625793d5ae107d35319979d51adec271", "entities": []}
+{"id": "diverse-negative-personal-02", "text_sha256": "9b9ad87d476bd68c19fd6b4a79b11f61fa75134084f51a7e4e4130f37ff161f3", "entities": []}
+{"id": "diverse-negative-personal-03", "text_sha256": "8dc36244cbe2541d8cc8523c23f34f3a25fe19f74571804528f3836651f3e67e", "entities": []}
+{"id": "diverse-negative-personal-04", "text_sha256": "5e352ea2b59ccffc5458c0a0f690837651b743890784901d8c3dff59d41a26f7", "entities": []}
+{"id": "diverse-negative-personal-05", "text_sha256": "accca92542f0eb5af506d133579918caf4415cdfa88fc2f57c007ed4e9b5dbe9", "entities": []}
+{"id": "diverse-negative-personal-06", "text_sha256": "a1ff6830e79654a8fb42e9bc8bed2bbaae671731fa975a37bb8c452a0df437f1", "entities": []}
+{"id": "diverse-negative-personal-07", "text_sha256": "364217793089bcdd0fee378b9c84afc663260d7f3cb7ee3f3f0112feaf91cac6", "entities": []}
+{"id": "diverse-negative-personal-08", "text_sha256": "c187f1b68cf48b34ecdc3cab54bb8a34de4dcaa9281962d26631816ac35e4687", "entities": []}
+{"id": "diverse-negative-personal-09", "text_sha256": "c4e58c6cc0ce3043fa7ef4a7d426ad847add95d66477dd169467e298a62d72f2", "entities": []}
+{"id": "diverse-negative-personal-10", "text_sha256": "c48b9ee16bcb2ce7e3de4f63de615338d7c994e02b6f164eb8082312f9cc5be8", "entities": []}
+{"id": "diverse-negative-personal-11", "text_sha256": "b760b91901448af486003cc8e949caa5258e52100ddf8337ee5b58f72157649c", "entities": []}
+{"id": "diverse-negative-personal-12", "text_sha256": "a20575f344d6b57a5a97987d3a57155c7122af620093ebb67f21a33b809564d4", "entities": []}
+{"id": "diverse-negative-personal-13", "text_sha256": "b084704f5b96f31f80ce13bb6ad039702727909ea45556e5a3c118bca99a33b9", "entities": []}
+{"id": "diverse-negative-personal-14", "text_sha256": "7b57f85f376a7626e32839ee1cc3c68477948e45fad54a2810247b6e20eea048", "entities": []}
+{"id": "diverse-negative-personal-15", "text_sha256": "445ccd17083b8a3efb6a55f2ebf2216a4bc6fbc86123ac3b26645b5c442c837b", "entities": []}
+{"id": "diverse-negative-personal-16", "text_sha256": "d3c6bd83e8bfebfd8e6dacd692034dd02dc7891f78cc38141fab144e545c70b7", "entities": []}
+{"id": "diverse-negative-personal-17", "text_sha256": "ae46650905aaeca7dce78e8811c84182f6040d51f8a1f5058020009492c6699e", "entities": []}
+{"id": "diverse-negative-personal-18", "text_sha256": "0e6f718eaee8ad259854690b3e76302b6631edf4ec058f2951710629a797f4e8", "entities": []}
+{"id": "diverse-negative-personal-19", "text_sha256": "25455c2571b4d91fea307842fb675230373c9999632b91517a88febcb3f77a8d", "entities": []}
+{"id": "diverse-negative-address-00", "text_sha256": "154692a41b70b7ac95739094f48ae9f96832e5e942170bfc016524f2f8f12bc0", "entities": []}
+{"id": "diverse-negative-address-01", "text_sha256": "628223b17f0bc783aaee0fbe7715737819c647f5ba74be02b6ccbd550458537e", "entities": []}
+{"id": "diverse-negative-address-02", "text_sha256": "993149562f928f02ef8aca56227aefde47c8036300239136517d5b5f68cc5a03", "entities": []}
+{"id": "diverse-negative-address-03", "text_sha256": "39e60e95f450ad65ee4e98d12580e94e76931a502871f38ca355945ef74a4e47", "entities": []}
+{"id": "diverse-negative-address-04", "text_sha256": "ecd6ee862b1d7e0b25ba4d7d592e86160f65cc29145a3d707093780a149aefa1", "entities": []}
+{"id": "diverse-negative-address-05", "text_sha256": "02803b9ebb28dfa95d0bb4356fbf5cb234fc368f26ff60ea906bfc6ab293d430", "entities": []}
+{"id": "diverse-negative-address-06", "text_sha256": "064488e4bb869121bee0fe159399ac9f5571722d4038f915b1fc3c12d8570a9c", "entities": []}
+{"id": "diverse-negative-address-07", "text_sha256": "603275e9fa66c1441f50551fcfe2cc2787b7c7e31976b062dd5dc55ff71ff602", "entities": []}
+{"id": "diverse-negative-address-08", "text_sha256": "3b6912e08f7d3c4e5d6f4ace8a66b4a36af489cbba17da87c43d0dd95f2308f3", "entities": []}
+{"id": "diverse-negative-address-09", "text_sha256": "093bb1e4f3943c63429e4e3d360f64bb3a47916c1035aeff99f5820db26afac9", "entities": []}
+{"id": "diverse-negative-address-10", "text_sha256": "aec7b54ef37c5a94b7b3b33b1278007c32911b1bcb4b18a23ac380e351d0b9c2", "entities": []}
+{"id": "diverse-negative-address-11", "text_sha256": "bda03f554dd73d1afb86b6b726b6a4625f850003c0c0ffd4511ea46e0cdb8b88", "entities": []}
+{"id": "diverse-negative-address-12", "text_sha256": "ca6249fd1c568dff6928ac30692e7f5f270bc30639909a209b56ef8dcfc09616", "entities": []}
+{"id": "diverse-negative-address-13", "text_sha256": "d22145ee89204d82933185982d9b93c4a072bb714cd00be627fb6d8d59ac31f5", "entities": []}
+{"id": "diverse-negative-address-14", "text_sha256": "f128e9151b21c24d8bbba46004e1b0db4b52c66795a54276f749cc6ae5ef1715", "entities": []}
+{"id": "diverse-negative-address-15", "text_sha256": "194b8ab511776f011c13f398de6c1dcf2a4bfb71cf28351a833c84b200b854a0", "entities": []}
+{"id": "diverse-negative-address-16", "text_sha256": "21000b5e729a6b9aa51c6258ee6cec60595690b86d0ecf07c24c859afc3cd937", "entities": []}
+{"id": "diverse-negative-address-17", "text_sha256": "27b06d6e69fecc43cd9e98a591b3d14b3ea1bddc3d0fd206eac097319268e68e", "entities": []}
+{"id": "diverse-negative-address-18", "text_sha256": "f6b2128040098e4151f305e56d57260586b9c2de031c94a21bec6ed3fe7a9fb4", "entities": []}
+{"id": "diverse-negative-address-19", "text_sha256": "51ccac94a6e87b9fbdfb79282b23b1fbf22da54e05f06aa0c57d13a0d9aa7e33", "entities": []}
+{"id": "diverse-negative-network-00", "text_sha256": "3944278cf91a2dcec07b8c4cf0976c6b05406435e6d1afef7c5f5948b25d133e", "entities": []}
+{"id": "diverse-negative-network-01", "text_sha256": "58f8b592ff8ff5e38fd42c81c8c228c230ecbaa285144a56513603555e1bb4f7", "entities": []}
+{"id": "diverse-negative-network-02", "text_sha256": "3857127675eefef5992686294052c4675ff6300d083741f55edb3300c1cec081", "entities": []}
+{"id": "diverse-negative-network-03", "text_sha256": "eb575572c00ba85c0a02c385ebec6817e751f561089b2fabd51031e333cd23f9", "entities": []}
+{"id": "diverse-negative-network-04", "text_sha256": "b82c66c339038f4e95c786785072ea1f871f353b6c1c7429379e7e456679526e", "entities": []}
+{"id": "diverse-negative-network-05", "text_sha256": "3d6953ad0b6e38a72c20fb9f5d34886189e584f0adec104b4aceeefbbfc60b86", "entities": []}
+{"id": "diverse-negative-network-06", "text_sha256": "00d03037be388096dc9592c730e9f06ad080767bb0a4f0ca1971b8b5db5c4b2d", "entities": []}
+{"id": "diverse-negative-network-07", "text_sha256": "520b136e2c69aab8412a03c0ed859be4a174790218f03299c811f6215981a54e", "entities": []}
+{"id": "diverse-negative-network-08", "text_sha256": "7323c65360c1df465ecbc1883869ad75ae9fbd37b11261e888789cf272ff04c2", "entities": []}
+{"id": "diverse-negative-network-09", "text_sha256": "dcd8fa8751dfef250d4eb3790d186a95cc5e477b5a964e5a3079e5b49fc8a89b", "entities": []}
+{"id": "diverse-negative-network-10", "text_sha256": "23400e907656980f2acd5b2752f7850f28434d2521c3893b1c049b4fbf27936c", "entities": []}
+{"id": "diverse-negative-network-11", "text_sha256": "fee84d127a9c630aa22bccfc5e3b0f22af84c23698a6248d48bd5e6bae1056e2", "entities": []}
+{"id": "diverse-negative-network-12", "text_sha256": "666c2f459073d1205d72ca6640bbd27bd85ec1d60813aaa742c2b9847178fb9f", "entities": []}
+{"id": "diverse-negative-network-13", "text_sha256": "73d11fe9119963165446841135884d56524294564b4a34e3c44ad3eda247e7c5", "entities": []}
+{"id": "diverse-negative-network-14", "text_sha256": "199850159713febdd013d9beefb2a07577ed745c0a163bd40a09e3f7d47a68a3", "entities": []}
+{"id": "diverse-negative-network-15", "text_sha256": "0775991880d5871463e19a1444a532ad222949458bf95b295150ecdc6902bcb6", "entities": []}
+{"id": "diverse-negative-network-16", "text_sha256": "8fbff6e6885edc5a7934365e524ce3a580b15ef8c4147fa9fc349d7c198dc829", "entities": []}
+{"id": "diverse-negative-network-17", "text_sha256": "95bb328ced5ac38e719926847d603b67d4e57a505194b56280e06f162616ad9b", "entities": []}
+{"id": "diverse-negative-network-18", "text_sha256": "ec2fea90ba5fd34e409371677da87629ff3dffbe1b348e3627cc2b0f38bee0f5", "entities": []}
+{"id": "diverse-negative-network-19", "text_sha256": "5b2c505b4ddc2254936349e97e2e8b4c328a87f2c8c9ef2ddd367968861a0eda", "entities": []}
+{"id": "diverse-negative-auth-00", "text_sha256": "d0e401a357b826fe54e19a2b0301bee1f54f670a137cfe38a8d9990fea725d2a", "entities": []}
+{"id": "diverse-negative-auth-01", "text_sha256": "8b5920ecce967a24940af54ecae3057e1753cac019ffa92eb990955b6a303e5c", "entities": []}
+{"id": "diverse-negative-auth-02", "text_sha256": "1093b0e701cb5406ec95ee7f1d1480d962f7be788991a86d8f3cff988182612a", "entities": []}
+{"id": "diverse-negative-auth-03", "text_sha256": "9475e2e61063f1ac17f2d09275254af35276d025fef25fd543a4a14299892107", "entities": []}
+{"id": "diverse-negative-auth-04", "text_sha256": "09dc722833aa2827eb75a64ed9bf16f5cd35bc73208a75df01e4b2d377c9eaec", "entities": []}
+{"id": "diverse-negative-auth-05", "text_sha256": "8f28e00fb05030f90026a66d4186596b04f0e1e39c64e276003efd4cb3b761b5", "entities": []}
+{"id": "diverse-negative-auth-06", "text_sha256": "5f9b11215082b1ab9e3efd436ccbec38cbf18ebd76b3956e3d12621f8e61478e", "entities": []}
+{"id": "diverse-negative-auth-07", "text_sha256": "83ba3f91c18781954c5e01f6ddd5b1413679fb44d23a76b79ea681ff8a96553a", "entities": []}
+{"id": "diverse-negative-auth-08", "text_sha256": "47d08fdc58361a2fb12d255b531df903e8a852ea3efa3fe7c022e141f3e2b263", "entities": []}
+{"id": "diverse-negative-auth-09", "text_sha256": "4eb4e84549ae3d1a3298c8e897bc5a921d0c3d6e6742ca40d1c0f1e02204b179", "entities": []}
+{"id": "diverse-negative-auth-10", "text_sha256": "65a2be7fe98a1319cd45cf3628779e60856e2035db5afcf4888c5cdd4ed0c956", "entities": []}
+{"id": "diverse-negative-auth-11", "text_sha256": "a7727a327e70d6ea8f27ae798daa838956a553712505b78b1cf6c00b9f3cb702", "entities": []}
+{"id": "diverse-negative-auth-12", "text_sha256": "ec51bb073c72e6725c287cc862cce3181924f6840434db807ed43f65a9e414b7", "entities": []}
+{"id": "diverse-negative-auth-13", "text_sha256": "453b875e036efef986b1d8034f40b52c4ff4ed76614d079272cbe1093c82de6c", "entities": []}
+{"id": "diverse-negative-auth-14", "text_sha256": "df5c0396da5d5c31c69a7aff07e9a74a05bf5302588030f10a8e95693f890088", "entities": []}
+{"id": "diverse-negative-auth-15", "text_sha256": "8c26460bcf52313e3109e47484d38955a3fe36c22f9acae371075b0bbc6de129", "entities": []}
+{"id": "diverse-negative-auth-16", "text_sha256": "986bf2376fadb902a4387dc370dd57781900a2b06ccbb6f283abd7ee67ea7ae6", "entities": []}
+{"id": "diverse-negative-auth-17", "text_sha256": "4811e9e72b9f229f4b673ef42d4ce2331ff2a9395d65ab8b94f2aa9e553dc852", "entities": []}
+{"id": "diverse-negative-auth-18", "text_sha256": "fea33e3a5d5268c5b3d8145c9ee57deea603cd2cb3e23b457b305dd8419d9e20", "entities": []}
+{"id": "diverse-negative-auth-19", "text_sha256": "bad73756832daf5c29f4904b3f9dd782577e87fbfbb70e20b607ccc51cbbd10f", "entities": []}
+{"id": "diverse-negative-payments-00", "text_sha256": "6610e46e3e12fe6127fcba4fb3c44bc5ec4a4b28c2a3eba345f247db1debeb72", "entities": []}
+{"id": "diverse-negative-payments-01", "text_sha256": "c6b289ed4afa5d63320fb65cc3a0255fc0bf09a213edb066182408c109cd32fd", "entities": []}
+{"id": "diverse-negative-payments-02", "text_sha256": "11e2a8d895996cbdb8125244f26938a6d6a7fc0a22f03f9c5d7d0734448c7189", "entities": []}
+{"id": "diverse-negative-payments-03", "text_sha256": "b6069de6ffd15c7e9c5869bba779b6b01b4914f9d54081f4126a5315d2bc9036", "entities": []}
+{"id": "diverse-negative-payments-04", "text_sha256": "d61eefe194f7a35ac2e60332ee76c16a3a5f245414f27937bd6922695fe9fde3", "entities": []}
+{"id": "diverse-negative-payments-05", "text_sha256": "06c981dfe3a32f2b49fca07b8f58f65b371afcc2ab5e04d97e88f342bed00d3f", "entities": []}
+{"id": "diverse-negative-payments-06", "text_sha256": "da2826f6b1068ef20168779820d00c4c66ca1d7e799913281314c100bb49e7f6", "entities": []}
+{"id": "diverse-negative-payments-07", "text_sha256": "41f6737806c77d182c8d638d4513ba0f4ccdab27105e4b5cd27ea094a604d852", "entities": []}
+{"id": "diverse-negative-payments-08", "text_sha256": "4f692fb746cc672a1bf9a7d0f5b657064d7191009b45fafdc31b3b7766b3521f", "entities": []}
+{"id": "diverse-negative-payments-09", "text_sha256": "1fc9a06dfabe34a55dd5cf7ab6980af2d4d725a9532e5cc205f00712393d9232", "entities": []}
+{"id": "diverse-negative-payments-10", "text_sha256": "0b3715cac1cd7abad77faf952aeb6d0a5fed25c0f0d9aefc72d4dbc2ada88315", "entities": []}
+{"id": "diverse-negative-payments-11", "text_sha256": "15f2d9eb2ac230d62cf810433f1014f3b126d0d845fe5740a72ab9c4623181c0", "entities": []}
+{"id": "diverse-negative-payments-12", "text_sha256": "cd313f3e0a2bb17f441674521bbfbcd0deb4bc6759b6409054763ee2c41ce46c", "entities": []}
+{"id": "diverse-negative-payments-13", "text_sha256": "551bafa140b05825ba93ac8cf9622020d015c18d5616dcb052537ca19bafbff4", "entities": []}
+{"id": "diverse-negative-payments-14", "text_sha256": "f9e3c063fe5353940feb2390bbae2956a55c9f9ad25473c50161d4ba35200da8", "entities": []}
+{"id": "diverse-negative-payments-15", "text_sha256": "0aa164095e54af1827591d2477b0fc626f301e0401ca2baff1ae8d73efe06e2e", "entities": []}
+{"id": "diverse-negative-payments-16", "text_sha256": "d9ea9cc1f49cd1824d950e6e270185a05a82ef0b7c5ef02e222aa9147cc189c4", "entities": []}
+{"id": "diverse-negative-payments-17", "text_sha256": "581b6a855f9885a5cd272444cc5fde53084d9911aac0481b93d37ea7ec6349e6", "entities": []}
+{"id": "diverse-negative-payments-18", "text_sha256": "4655f4623c1038094bc2dab9a0cc3cb14ec3145cf28e662f2699e849f533dcfd", "entities": []}
+{"id": "diverse-negative-payments-19", "text_sha256": "5ecde1f87f923bdccbb5fa74bace9d585f28af839e1ea0f3ecf0955fab6db23a", "entities": []}
+{"id": "diverse-negative-cards-00", "text_sha256": "5bc45556aa4850bfc298d04232743bb0b29eb104aababccdf1ab1b433e6c7877", "entities": []}
+{"id": "diverse-negative-cards-01", "text_sha256": "d27da8a8fcad259f2ec67a1d82350b63ba1378c55ff4bc894d6c5fc14cd5db71", "entities": []}
+{"id": "diverse-negative-cards-02", "text_sha256": "aaa7f0ed7d4c77ce75399bfd8ece7cfc6f2cf9988d6b07b1373b9b1d422e41e0", "entities": []}
+{"id": "diverse-negative-cards-03", "text_sha256": "ba2e792dcbc6b2c3572c8326b7c54eb7352b40262198bcbbe6f24a56932c351a", "entities": []}
+{"id": "diverse-negative-cards-04", "text_sha256": "4b2e8348debd88a20cff37efa37d518ecd340bf3e5b37d5bf40c68582b2c3b55", "entities": []}
+{"id": "diverse-negative-cards-05", "text_sha256": "67911ce3e8a156b7e1fb516e8d47a762c0fcd01ab3d779a74beaec58865922eb", "entities": []}
+{"id": "diverse-negative-cards-06", "text_sha256": "14c9318dc4fd56ff036cfb65ea4a4671318eb9a03162593e5494f4f1975bc3b0", "entities": []}
+{"id": "diverse-negative-cards-07", "text_sha256": "4152b3d1ae28c2f41bd66878c77d2857da4592f652c3cad9cb714813e8229d0e", "entities": []}
+{"id": "diverse-negative-cards-08", "text_sha256": "8c2cddcb8bab64551db039c21124a7535aa8884eb18a35033551358c3debd839", "entities": []}
+{"id": "diverse-negative-cards-09", "text_sha256": "0f4b0bee5e9af23d429af352ef45916a68e809ffd1e21dc2b75a2191a7e4c505", "entities": []}
+{"id": "diverse-negative-cards-10", "text_sha256": "779b4adb1a5e75b636faacc92f472adb52ae5a871f214ed713c51b9b1c87f5ee", "entities": []}
+{"id": "diverse-negative-cards-11", "text_sha256": "a75311c919dae771c6af71c2ae87c13dad2b20942ced81e1ac4a2ffee74c1da4", "entities": []}
+{"id": "diverse-negative-cards-12", "text_sha256": "44bed0dade21faed07c0b7f962afb9a7cc4eedfc16d5989b7fb7c92757a1833e", "entities": []}
+{"id": "diverse-negative-cards-13", "text_sha256": "7e24d7476b8d108099d886cad0a83cf660f3c99fd6d9c1b2c4b52c0bc815c62e", "entities": []}
+{"id": "diverse-negative-cards-14", "text_sha256": "9785060f6b9cc8b89da1a9b818503f1853e89c094627549dc57f7170aff5102e", "entities": []}
+{"id": "diverse-negative-cards-15", "text_sha256": "b9ba145f351dccf2cbbd0683b9eff3e338daa9370563386e661a9cde8811867c", "entities": []}
+{"id": "diverse-negative-cards-16", "text_sha256": "5c1d6d959bf3774e0eddd67d42ebf1bef42fe691c96b34d639416762a72a04d0", "entities": []}
+{"id": "diverse-negative-cards-17", "text_sha256": "55a5b6380a4f98f98cccf1a951f722b1c17cb4f240d5bbe020bd912bf8edaa95", "entities": []}
+{"id": "diverse-negative-cards-18", "text_sha256": "29b8590ed8d6f180630a6d3373ec5aaa7ae2e8ccc2ba1ec5e52317ecd0bf8527", "entities": []}
+{"id": "diverse-negative-cards-19", "text_sha256": "a3d57b133c167005c807f5bf5b157955aaf8e2fd1751fe6d1addb198c978cf5a", "entities": []}
+{"id": "diverse-negative-bank-00", "text_sha256": "40ecd957ae32b3da00a3e84e886ecaf71f157eecb5e9acff6969b5b1084a169c", "entities": []}
+{"id": "diverse-negative-bank-01", "text_sha256": "80b163b175f4c03439f32bca23a6443921d41920a441e33d9307d2c1de6a7b1d", "entities": []}
+{"id": "diverse-negative-bank-02", "text_sha256": "b7d1caf0fa97a35a6f6298cecd91c15675b20ef3a7e61d559d6957be6cb90da8", "entities": []}
+{"id": "diverse-negative-bank-03", "text_sha256": "f5e6af51c7131c414533b02ec200bb9de1899e28e11ebe96ac78253f82feefca", "entities": []}
+{"id": "diverse-negative-bank-04", "text_sha256": "eb615b1aa7044a05ebb83471e7e185147ad892f9e17e586dfeaa189b513f6040", "entities": []}
+{"id": "diverse-negative-bank-05", "text_sha256": "cae920d75e213415ffe311c9d0fff2ad7ca3fc60b4b77e6f25de13faf0c02a38", "entities": []}
+{"id": "diverse-negative-bank-06", "text_sha256": "5a52316900134276fddb7c463ff72263155c4a3cd625a0b597e5fea200d65401", "entities": []}
+{"id": "diverse-negative-bank-07", "text_sha256": "819d6212c94af36f5d725ff430ef5b7bd22172958e80085c9eaebf338258a943", "entities": []}
+{"id": "diverse-negative-bank-08", "text_sha256": "86fea2ae01578bc54d8b3b3941064014e7411dba14a549d0847c91ef0a3f6867", "entities": []}
+{"id": "diverse-negative-bank-09", "text_sha256": "b02d52c591107161f0e959d27dc7e53cc8329d3755cc10cf47737b4bb5c3c723", "entities": []}
+{"id": "diverse-negative-bank-10", "text_sha256": "44ea078801a9c3ee7cbb7c48f9ed9dbf13a34cd74c51bf19fd66f9adb90df137", "entities": []}
+{"id": "diverse-negative-bank-11", "text_sha256": "06b176f3520010803cd0978bd72968f1eb50d43002b3dc765a05d8e665d080d7", "entities": []}
+{"id": "diverse-negative-bank-12", "text_sha256": "18998c33abaeb1e4436e94fa96491edf8c32d3b7954accef83207f636fd632c4", "entities": []}
+{"id": "diverse-negative-bank-13", "text_sha256": "63ca78810a1677a6528b659ff185eeaac78a8c9931fc227b2eca1acd05c46484", "entities": []}
+{"id": "diverse-negative-bank-14", "text_sha256": "ffafdcdd27887df8e7cd99b5936f5a1fd4dc5133f531b8d820ea8127f28108a7", "entities": []}
+{"id": "diverse-negative-bank-15", "text_sha256": "4be2e1d7743f2b97b2adbded8779fc3f8a1c9502e288df0cb59e6f30f7f2fb26", "entities": []}
+{"id": "diverse-negative-bank-16", "text_sha256": "becb3e4ecab231caf04d8a3b2540f6c08daf2dbf6ed0bd5f5e9590a9e08065a3", "entities": []}
+{"id": "diverse-negative-bank-17", "text_sha256": "0c04e14e06e31dbce9cea06cca4d47d6a65c78edb1c63a1be043f35f4a68ead3", "entities": []}
+{"id": "diverse-negative-bank-18", "text_sha256": "f6c46d3cc30865e20dc82ba2bb2c3e768feec0672cc61060d4b7ecb40d816c68", "entities": []}
+{"id": "diverse-negative-bank-19", "text_sha256": "6934806c7633cf4903cf81c92088d818d476c6097dd92825d3aa16e8c74cc939", "entities": []}
+{"id": "diverse-negative-corporate-00", "text_sha256": "be6558579986a3255e988ce44d7f34e5b994f424ca35f3e115fdc9adb8e121a4", "entities": []}
+{"id": "diverse-negative-corporate-01", "text_sha256": "94e93ae74468604cf35b5216a5a237072b0e47c07eb8e4f7e30909b61fc6c58b", "entities": []}
+{"id": "diverse-negative-corporate-02", "text_sha256": "a795509a9c18274d4d808774953eef7c27c44dbaadd13de07a3eb0e412955c79", "entities": []}
+{"id": "diverse-negative-corporate-03", "text_sha256": "b7bbc7206e1ad0155c0b280f37a339c8682953f47e38c9cfb1ba4a0987d81b26", "entities": []}
+{"id": "diverse-negative-corporate-04", "text_sha256": "e82c12f6e8e97e2cb5706d09c9795745bcb71e1942326eca173c2916b43ff853", "entities": []}
+{"id": "diverse-negative-corporate-05", "text_sha256": "3fea16e75b919b3c95951c40dbcc5faa8cb3cb1ada4ce92daab91ed648cc4fe8", "entities": []}
+{"id": "diverse-negative-corporate-06", "text_sha256": "9520206d266e70f9fda9bbfba02d53b47dc83a34ab38024834a47cd4c15be5c5", "entities": []}
+{"id": "diverse-negative-corporate-07", "text_sha256": "86a358531dc42d5400e4de18721950ef893095af2234af23d18175b56b624539", "entities": []}
+{"id": "diverse-negative-corporate-08", "text_sha256": "f021c407acd5ca0d1d1ed0b14ad56bd5dcd00aaf68fb10e8503b5ae8f3354c61", "entities": []}
+{"id": "diverse-negative-corporate-09", "text_sha256": "25451aa6a87a003627e1cc3e5a701d63b326f12da660fb63701adb5c422749e5", "entities": []}
+{"id": "diverse-negative-corporate-10", "text_sha256": "9b440b8e02d07d15891911c91cf9f1468c8d77e7940b8273eca91861912560ba", "entities": []}
+{"id": "diverse-negative-corporate-11", "text_sha256": "b92ae1c8def3b6bbdd968a23d765bff7e620443fa644e8ab3c701951873d3f7e", "entities": []}
+{"id": "diverse-negative-corporate-12", "text_sha256": "5e64c9662950634fa868603256addb9f72a690114e829352a31d474e137d20b8", "entities": []}
+{"id": "diverse-negative-corporate-13", "text_sha256": "4e7bcd959769225a916721b5e546538c396c596ba59ac1d29198a6b723ba7619", "entities": []}
+{"id": "diverse-negative-corporate-14", "text_sha256": "f54174bb68462af9064916d93d592776ed983087c6c84bff6102d78c6e06dc0b", "entities": []}
+{"id": "diverse-negative-corporate-15", "text_sha256": "e790d248f5d586dcef19e7c2654dcf60fb6514a82084392ff9ca6d93f2c98d05", "entities": []}
+{"id": "diverse-negative-corporate-16", "text_sha256": "d559ad4530d042e55b2774e12942b65294c267ec94f93a3b7d2859ba820ab81f", "entities": []}
+{"id": "diverse-negative-corporate-17", "text_sha256": "23191dfd45748135aff4b1004647f9b116b01147178b38368073685a731d1323", "entities": []}
+{"id": "diverse-negative-corporate-18", "text_sha256": "af4fb49dea6eb46a5d98036ab3500adbb51391b2728d9ed6d50c8460a3fa8ad4", "entities": []}
+{"id": "diverse-negative-corporate-19", "text_sha256": "8f9acf7fbc97382f622b85a39efacec06621ac5108c1642a0135b61b0e04d976", "entities": []}
+{"id": "diverse-negative-employment-00", "text_sha256": "df0c9a16def74b1cc5e6d0201791c1536b98810dda21ab2b0a4b2ef05fce47ef", "entities": []}
+{"id": "diverse-negative-employment-01", "text_sha256": "0dc02aea0098ee23f221a6242d5375c64a3bf0053f02c0ee3a541413a1a7bfe7", "entities": []}
+{"id": "diverse-negative-employment-02", "text_sha256": "444b8ce2ecefa9c54e8299bea42986bdae54d30f8331fb9bfd6aae7a02e54103", "entities": []}
+{"id": "diverse-negative-employment-03", "text_sha256": "6adba6fb68e430826893e079465a13c232b9925e225a750b42bb4ead88b5a6f2", "entities": []}
+{"id": "diverse-negative-employment-04", "text_sha256": "e08035c1b89579f85ccd5d036fdaa64f98b8131cf6d7af9bfa66fbda7ef78435", "entities": []}
+{"id": "diverse-negative-employment-05", "text_sha256": "9a62228b0b88dc5e1d5f05a6ace43fe67d82844a61550ce071c6f378287ae351", "entities": []}
+{"id": "diverse-negative-employment-06", "text_sha256": "c853adce2bb29cda9ad599a4178741d33ae8bcaa44934b932d67b3e685f56809", "entities": []}
+{"id": "diverse-negative-employment-07", "text_sha256": "66b913b153ee2b553ae87dfe53adc0a7aa9da3d30a8a9273937d874c2c6342f5", "entities": []}
+{"id": "diverse-negative-employment-08", "text_sha256": "bff70b5e8f7875ebbfe894468b08303063f22a18826edf5bf3583149619ff8aa", "entities": []}
+{"id": "diverse-negative-employment-09", "text_sha256": "7b6335a81ed658cdbc869e84e4ba644aa169a49079b64e2e7a8177d249e2ead9", "entities": []}
+{"id": "diverse-negative-employment-10", "text_sha256": "e714e6149576eb8a65583d4154ef857789dd44740f07eb2d5fecb446f122fd3e", "entities": []}
+{"id": "diverse-negative-employment-11", "text_sha256": "b6fcd4bd1e6b933402c4dc87b738603fba27d98a3baef7050ef1a2bdda2b98cb", "entities": []}
+{"id": "diverse-negative-employment-12", "text_sha256": "5fc0328da59ea9a54cfc314df784da6b55b4a61e41a4ae0828c2b1a148021f36", "entities": []}
+{"id": "diverse-negative-employment-13", "text_sha256": "7c6f28b1b536d9c8572b3734c56fd18ba2e4f208e601cc9cb95530a9acf2512a", "entities": []}
+{"id": "diverse-negative-employment-14", "text_sha256": "08b3c5869346f23bdec1ae4c0a39cca61201e792a1813ece79428a75e69df810", "entities": []}
+{"id": "diverse-negative-employment-15", "text_sha256": "39b3fec3222475c30a727c2377badcb7e26b6cfce541802735b1d94ab8e4e7ab", "entities": []}
+{"id": "diverse-negative-employment-16", "text_sha256": "e69938d9e7634f68967a16271e41ea78036b6398c25c107c6afcdfb4848bd9e6", "entities": []}
+{"id": "diverse-negative-employment-17", "text_sha256": "0042a8bd60872f4240e0c5d73282fb405aec58fea7d51a357c306557e892b1c3", "entities": []}
+{"id": "diverse-negative-employment-18", "text_sha256": "2728f3dfec3969cecc7478c1685f5a46a5f5b7554316902008f0bc017ceb9205", "entities": []}
+{"id": "diverse-negative-employment-19", "text_sha256": "420e85c3201dba7f0e86ff15c50af1bc6a7e373e01814426df9bf66c9d51cff1", "entities": []}
+{"id": "diverse-negative-vehicle-00", "text_sha256": "1042a8822bcf6f05bf50e98be9c24773cf023224d4a3cb026158f69faffc2f0c", "entities": []}
+{"id": "diverse-negative-vehicle-01", "text_sha256": "ec835d2a22d2722077c964d803e4234af1835acb6347a0360ba118d53f287c14", "entities": []}
+{"id": "diverse-negative-vehicle-02", "text_sha256": "720bf6c973cf0c1ff223ecae1d865bafdfec2393b10ed08f441aaf6bc8713ab7", "entities": []}
+{"id": "diverse-negative-vehicle-03", "text_sha256": "1d89d6543660441ff2539bcad121079d68b6e6b77965f6c5a993a82260587ab0", "entities": []}
+{"id": "diverse-negative-vehicle-04", "text_sha256": "3a674ad98e06b633735021d6b205c0cb84392336062d439dd74331024457500a", "entities": []}
+{"id": "diverse-negative-vehicle-05", "text_sha256": "ebfe774fc81593c8e731530c7974da326f9131a0fb0c710917644a1ba33454f5", "entities": []}
+{"id": "diverse-negative-vehicle-06", "text_sha256": "5e245c414ada67d11dd4ca72d77c552cb4fcc48751f49901fbeb6c41c8a12b9d", "entities": []}
+{"id": "diverse-negative-vehicle-07", "text_sha256": "3b09efaf21519789938e8d98588849b18cdfdc0f351420176d492d24178aa5a4", "entities": []}
+{"id": "diverse-negative-vehicle-08", "text_sha256": "b27f39a5c1468c3c8f99d48b88d1aa5cf316cd44eab70dfe0ea321bd70f744ac", "entities": []}
+{"id": "diverse-negative-vehicle-09", "text_sha256": "bfea9e93a3fcae0b0d469d3545819849a9e19fa7130972dfc7e5105306d14cdf", "entities": []}
+{"id": "diverse-negative-vehicle-10", "text_sha256": "56a01658a114fe6a5b42f835e7785e18f96567dae284295d1c61f3d3456f7a28", "entities": []}
+{"id": "diverse-negative-vehicle-11", "text_sha256": "7ca56302aae7a2bcbc8d8e8b6dd037b580207978b082fa8ecce5d51c683babc5", "entities": []}
+{"id": "diverse-negative-vehicle-12", "text_sha256": "fd6e4d8bedc492a895bfe38bbb52f0d02443259b3f9c27f404ed61374d927e11", "entities": []}
+{"id": "diverse-negative-vehicle-13", "text_sha256": "a64a4cea8fd29d38916b244e9dd16f6f84dadc5ddcd8e5adbcff3b7e0748603b", "entities": []}
+{"id": "diverse-negative-vehicle-14", "text_sha256": "2f42e58fbf4f1907abbffbb048a150c2cb8ce77657ae53327e31719cb4021322", "entities": []}
+{"id": "diverse-negative-vehicle-15", "text_sha256": "aeec7ecacb87b68ab3561357552a72e1ce44ee411c83af173ede1102592455ad", "entities": []}
+{"id": "diverse-negative-vehicle-16", "text_sha256": "2571e1005e022154472334196c6a9c375573dc9bf27ed6bdda8cb402c7d73bb7", "entities": []}
+{"id": "diverse-negative-vehicle-17", "text_sha256": "f8f64a091f2d249f482184412055818426f8f4d1e0ac1f44a14ef744c14eb057", "entities": []}
+{"id": "diverse-negative-vehicle-18", "text_sha256": "7fa6307b01c944d01b0694c6e23dc13b6649c377770e18b9eabe90274b51e8a2", "entities": []}
+{"id": "diverse-negative-vehicle-19", "text_sha256": "586f49dcd5db0ad2c5e7ae71da3a4097b39ab12f1cd78c0ea362662355bc33c4", "entities": []}
+{"id": "diverse-negative-identity-00", "text_sha256": "55e6593e47530f36f15a7cf47bc32ab064479ac1d2e964291a8083bf92a11ed5", "entities": []}
+{"id": "diverse-negative-identity-01", "text_sha256": "82f78e1d989b20812124328d6f511144e1e9ba03c731bada5032b874faeaa5b3", "entities": []}
+{"id": "diverse-negative-identity-02", "text_sha256": "720e459906d1042214d46bed31914567aea301ab47f7a2a60465fb03be976fc0", "entities": []}
+{"id": "diverse-negative-identity-03", "text_sha256": "62150682b2bfda9542de6a064f1bbfae782f8d8a086e46ea68382dea25008d1c", "entities": []}
+{"id": "diverse-negative-identity-04", "text_sha256": "d69df447b735bd319794887f1210d3d3aa32c4f27e3ff73249e167430c06599c", "entities": []}
+{"id": "diverse-negative-identity-05", "text_sha256": "8bddc42cad60125365da3a02b0bd97e73ce69be307b4ecbbdefe4221acbd1cd5", "entities": []}
+{"id": "diverse-negative-identity-06", "text_sha256": "33966d03a10eaf0ccbc3809f0fc3a890dba90235ef3e35f15e81982cc89d8a56", "entities": []}
+{"id": "diverse-negative-identity-07", "text_sha256": "0f65d46ded96b25e1d8b8dfe46d12cc3fe58a8552bf70a288157659d9fe8cf19", "entities": []}
+{"id": "diverse-negative-identity-08", "text_sha256": "e0b65d7079ac8ca0954ab747b3befa063fd7559e2696aa7593150ed42bdca1e0", "entities": []}
+{"id": "diverse-negative-identity-09", "text_sha256": "48f3b774a4a0e488d30dbfcf020f5c08ed69a053fa66cc55e032361cc1d1edaf", "entities": []}
+{"id": "diverse-negative-identity-10", "text_sha256": "a764e7c3c980064542934a95e8b4281a42d7c62428295dd8f5d03c9e861c8a0c", "entities": []}
+{"id": "diverse-negative-identity-11", "text_sha256": "77e2491299de9c21e7f7d5a0a61e8dff848a243734cbf7e4ce05f0341d9be503", "entities": []}
+{"id": "diverse-negative-identity-12", "text_sha256": "90d5c07bec1e60950ce5b381f07b1a37ba2cf5b6ead5a217a0197afea1d0788d", "entities": []}
+{"id": "diverse-negative-identity-13", "text_sha256": "89663e419b2d1f166c325ca1aced601024e859155929a102d881e7faf622bf84", "entities": []}
+{"id": "diverse-negative-identity-14", "text_sha256": "634bfe0e1faa2ebfa25d54430b2d708ed5792d948e3ebf79133bdc910bce7cd5", "entities": []}
+{"id": "diverse-negative-identity-15", "text_sha256": "11a360152879e69f1aa990c498caffc6337981ccc876b61e79b85d56801ad1f5", "entities": []}
+{"id": "diverse-negative-identity-16", "text_sha256": "ce9e063c16bc59130263ad388a6f7be08d69a3e8b8fa05048b7fb69db925c951", "entities": []}
+{"id": "diverse-negative-identity-17", "text_sha256": "1f411f7d7369ccb1926890f29229273ebbdf9d60d61c1e4a02ba3732fb61058c", "entities": []}
+{"id": "diverse-negative-identity-18", "text_sha256": "4ed039e0fc630ef3ce3263d8bce6b82a5043d32f593674910ac9606ebd6cb758", "entities": []}
+{"id": "diverse-negative-identity-19", "text_sha256": "30f43f5103f0daba10e42f0329e5da959baf7f39250563892378c92b49dd6463", "entities": []}

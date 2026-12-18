@@ -1,0 +1,19 @@
+{
+  "code": "3acd5655dfbb2221500dd3938ce24cf12ff2fb6462fea43ef46b1d47264567e3",
+  "files": {
+    "rewrite_swap": {
+      "changed_positive_texts": 320,
+      "entities": 1068,
+      "fixed_negatives": 120,
+      "rows": 440,
+      "sha256": "17428a3c5afda38d909936151341b665263a7fb6fb03c871477bf68d3c54121f"
+    },
+    "swap": {
+      "changed_positive_texts": 320,
+      "entities": 1068,
+      "fixed_negatives": 120,
+      "rows": 440,
+      "sha256": "1cbddc05c1f31b19423ddad97031b5d7a28c25fe59f4b61e938508c9c3846834"
+    }
+  }
+}

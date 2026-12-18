@@ -1,0 +1,37 @@
+--- scripts/ner/cpu90_typography.py
++++ scripts/ner/cpu90_typography.py
+@@ -18,7 +18,7 @@
+ 
+ 
+ def signed(caption, shape):
+-    return re.compile(rf"""(?<![\w-])(?:{caption})[»"']?(?: (?:is|was|use|равен|указан|внесли|записали))?"""
++    return re.compile(rf"(?<![\w-])(?:{caption})(?: (?:is|was|use|равен|указан|внесли|записали))?"
+                       rf"{GAP}(?P<value>{shape}){END}", re.I)
+ 
+ 
+@@ -41,13 +41,13 @@
+ AMOUNT = re.compile(rf"(?<![\w.,])(?:{CURRENCY} *{NUM}|{NUM} *{CURRENCY}) *{PERIOD}{END}", re.I)
+ PAY = re.compile(r"\b(?:оклад\w*|заработ\w*|зарплат\w*|з/п|оплат[аеуы] труда|получа[ею]т|"
+                  r"сотрудник\w*|зарабатыва\w*|salary|pay(?:roll|check)?|wages?|compensation|earn[s]?)\b", re.I)
+-NOT_PAY = re.compile(r"\b(?:лимит|аренда|расход\w*|стоимость|тариф\w*|цена|подписк\w*|"
+-                     r"rent|subscription|cost|budget|price|fee)\b", re.I)
++NOT_PAY = re.compile(r"\b(?:лимит|аренда|расход\w*|стоимость|тариф\w*|подписк\w*|"
++                     r"rent|subscription|cost|budget|fee)\b", re.I)
+ 
+ 
+ def pay(t):
+     for m in AMOUNT.finditer(t):
+-        clause = re.split(r"[\r\n;!?|]|\.(?=\s)", t[max(0,m.start()-88):m.start()])[-1]
++        clause = re.split(r"[\n;!?|]", t[max(0,m.start()-88):m.start()])[-1]
+         if PAY.search(clause) and not NOT_PAY.search(clause) and eligible(t,m):
+             yield *m.span(), "ЗАРПЛАТА"
+ 
+@@ -59,7 +59,7 @@
+ VALID = re.compile(r"\b(?:год(?:на|ен) до|истекает|срок|до|действ\w*|exp(?:ires?|iry|iration)?|"
+                    r"valid(?: thru| until| through)?)\b", re.I)
+ CARD_DATA = (
+-    ("КАРТА_PAN", signed(r"номер (?:банковской )?карты|"
++    ("КАРТА_PAN", signed(r"(?:номер )?(?:банковской )?карты|номер карты|"
+                          r"(?:credit |payment |debit )?card (?:number|no\.?|slip)|pan", r"\d(?:[- ]?\d){12,18}")),
+     ("КАРТА_CVV", signed(r"(?:cvc2?|cvv2?)(?: code)?|card security code|код безопасности карты", r"\d{3,4}")),
+     ("КАРТА_PIN", signed(r"(?:card pin|пин(?:-код)? (?:карты|к карте)|pin (?:карты|for (?:the )?card))",r"\d{4}")),

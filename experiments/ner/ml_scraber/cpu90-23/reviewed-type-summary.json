@@ -1,0 +1,105 @@
+{
+  "panel": "reviewed",
+  "prediction_hash": "1a3fc761f19c26738b429bc6a405a0352742335299dc33b7c621044e246787db",
+  "stats": {
+    "final": {
+      "ablation": {
+        "empty": 2
+      },
+      "cause": {
+        "other_type_only": 2
+      },
+      "flips": {
+        "right": 1,
+        "shape": 2,
+        "value": 1
+      },
+      "gap": {
+        "no_correct_type": 2
+      },
+      "geometry": {
+        "inner": 2
+      },
+      "group": {
+        "geographic_role": 2
+      },
+      "origin": {
+        "passed_lex": 2
+      },
+      "pair": {
+        "МЕСТО_РОЖДЕНИЯ → ФАМИЛИЯ": 1,
+        "МЕСТОПОЛОЖЕНИЕ → ФАМИЛИЯ": 1
+      },
+      "top_positive": {
+        "shape": 2
+      }
+    },
+    "proposal": {
+      "cause": {
+        "other_type_only": 27
+      },
+      "flips": {
+        "route": 19
+      },
+      "gap": {
+        "no_correct_type": 27
+      },
+      "geometry": {
+        "inner": 14,
+        "partial": 1,
+        "same": 12
+      },
+      "group": {
+        "geographic_role": 14,
+        "mixed_identifier": 1,
+        "numeric_fragment": 3,
+        "numeric_role": 8,
+        "text_role": 1
+      },
+      "origin": {
+        "below_threshold": 20,
+        "context_not_applied": 4,
+        "unpublished_rule": 3
+      },
+      "pair": {
+        "IBAN → СЧЕТ": 1,
+        "ГЕОЛОКАЦИЯ → ДОМ_КВАРТИРА": 1,
+        "ГОРОД → SWIFT": 1,
+        "ГОРОД → ДОМ_КВАРТИРА": 2,
+        "ГОРОД → ОРГАНИЗАЦИЯ": 2,
+        "КАРТА_CVV → ДОМ_КВАРТИРА": 3,
+        "КАРТА_CVV → ЗАРПЛАТА": 1,
+        "КАРТА_CVV → МЕСТОПОЛОЖЕНИЕ": 1,
+        "КАРТА_CVV → ОРГАНИЗАЦИЯ": 1,
+        "КАРТА_CVV → ТЕЛЕФОН": 1,
+        "КАРТА_PIN → ИНДЕКС": 1,
+        "КАРТА_СРОК → ВОЗРАСТ": 1,
+        "КАРТА_СРОК → ДАТА_РОЖДЕНИЯ": 1,
+        "КАРТА_СРОК → ЗАГРАНПАСПОРТ": 1,
+        "МЕСТО_РОЖДЕНИЯ → ГОРОД": 1,
+        "МЕСТО_РОЖДЕНИЯ → МЕСТОПОЛОЖЕНИЕ": 1,
+        "МЕСТО_РОЖДЕНИЯ → ОРГАНИЗАЦИЯ": 1,
+        "МЕСТО_РОЖДЕНИЯ → РЕЛИГИОЗНЫЕ_УБЕЖДЕНИЯ": 1,
+        "МЕСТОПОЛОЖЕНИЕ → ГОРОД": 1,
+        "МЕСТОПОЛОЖЕНИЕ → ДАТА_РОЖДЕНИЯ": 1,
+        "МЕСТОПОЛОЖЕНИЕ → ОРГАНИЗАЦИЯ": 1,
+        "МЕСТОПОЛОЖЕНИЕ → ПОЛИТИЧЕСКИЕ_ВЗГЛЯДЫ": 1,
+        "МЕСТОПОЛОЖЕНИЕ → УЛИЦА": 1
+      },
+      "rules": {},
+      "top_positive": {
+        "right": 1,
+        "shape": 19
+      }
+    }
+  },
+  "thresholds": {
+    "e8": 0.4,
+    "lex": 0.7
+  },
+  "totals": {
+    "final": 2,
+    "proposal": 27
+  },
+  "trace_sha256": "21d6b3c4d6610d4b46c4a1e24c5510af2d177d813bcdee0e4d69bdfcfad09dbc"
+}

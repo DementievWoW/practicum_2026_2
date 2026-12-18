@@ -1,0 +1,25 @@
+........................................................................ [ 13%]
+........................................................................ [ 27%]
+.......................................F................................ [ 41%]
+........................................................................ [ 54%]
+........................................................................ [ 68%]
+........................................................................ [ 82%]
+........................................................................ [ 96%]
+....................                                                     [100%]
+=================================== FAILURES ===================================
+____________ test_coarse_merging_order_separator_and_repeated_type _____________
+
+    def test_coarse_merging_order_separator_and_repeated_type():
+        items = [ent("ФАМИЛИЯ", 2, 3), ent("ИМЯ"), ent("ИМЯ", 4, 5)]
+        assert score.predicted("X Y Z", items, {"PERSON"}, True) == [
+            ("PERSON", (0, 3)), ("PERSON", (4, 5))]
+>       assert len(score.predicted("X,Y Z", items, {"PERSON"}, True)) == 3
+E       AssertionError: assert 2 == 3
+E        +  where 2 = len([('PERSON', (0, 1)), ('PERSON', (2, 5))])
+E        +    where [('PERSON', (0, 1)), ('PERSON', (2, 5))] = <function predicted at 0x7366c0f3cc20>('X,Y Z', [{'start': 2, 'end': 3, 'type': 'ФАМИЛИЯ'}, {'start': 0, 'end': 1, 'type': 'ИМЯ'}, {'start': 4, 'end': 5, 'type': 'ИМЯ'}], {'PERSON'}, True)
+E        +      where <function predicted at 0x7366c0f3cc20> = score.predicted
+
+scripts/ner/test_cpu90_external.py:49: AssertionError
+=========================== short test summary info ============================
+FAILED scripts/ner/test_cpu90_external.py::test_coarse_merging_order_separator_and_repeated_type
+1 failed, 523 passed in 15.84s

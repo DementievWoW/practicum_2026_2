@@ -1,0 +1,736 @@
+{
+  "arms": {
+    "baseline": {
+      "Q_active": 0.807031352485898,
+      "classes": 33,
+      "empty_fp": 9,
+      "exact": {
+        "fn": 9,
+        "fp": 10,
+        "tp": 67
+      },
+      "false_alarm_types": {
+        "IP": 3,
+        "ДАТА_РОЖДЕНИЯ": 3,
+        "ДОЛЖНОСТЬ": 3
+      },
+      "image_id": "sha256:ec902cd1e60e46cc967a24afe00d272acf84f8b4b0d967246fe1a5dd23957a12",
+      "micro": {
+        "f1": 0.8758169934640523,
+        "gold": 76,
+        "matched": 67,
+        "mean_matched_iou": 1.0,
+        "precision": 0.8701298701298701,
+        "predicted": 77,
+        "q": 0.8758169934640523,
+        "recall": 0.881578947368421
+      },
+      "negative_pages": 108,
+      "per_class": {
+        "COOKIE": {
+          "f1": 0.0,
+          "gold": 2,
+          "matched": 0,
+          "mean_matched_iou": 0.0,
+          "precision": 0.0,
+          "predicted": 0,
+          "q": 0.0,
+          "recall": 0.0
+        },
+        "EMAIL": {
+          "f1": 1.0,
+          "gold": 6,
+          "matched": 6,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 6,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "IBAN": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "IP": {
+          "f1": 0.7272727272727273,
+          "gold": 4,
+          "matched": 4,
+          "mean_matched_iou": 1.0,
+          "precision": 0.5714285714285714,
+          "predicted": 7,
+          "q": 0.7272727272727273,
+          "recall": 1.0
+        },
+        "MAC": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "URL": {
+          "f1": 1.0,
+          "gold": 6,
+          "matched": 6,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 6,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "VIN": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ВУ_НОМЕР": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ГЕОЛОКАЦИЯ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ГОРОД": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ГОСНОМЕР": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ДАТА_РОЖДЕНИЯ": {
+          "f1": 0.3333333333333333,
+          "gold": 2,
+          "matched": 1,
+          "mean_matched_iou": 1.0,
+          "precision": 0.25,
+          "predicted": 4,
+          "q": 0.3333333333333333,
+          "recall": 0.5
+        },
+        "ДОЛЖНОСТЬ": {
+          "f1": 0.5714285714285714,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 0.4,
+          "predicted": 5,
+          "q": 0.5714285714285714,
+          "recall": 1.0
+        },
+        "ДОМ_КВАРТИРА": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ЗАРПЛАТА": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ИНДЕКС": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ИНН_ЮЛ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "КАРТА_PIN": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "КАРТА_СРОК": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "КОРР_СЧЕТ": {
+          "f1": 0.0,
+          "gold": 0,
+          "matched": 0,
+          "mean_matched_iou": 0.0,
+          "precision": 0.0,
+          "predicted": 1,
+          "q": 0.0,
+          "recall": 0.0
+        },
+        "ЛОГИН": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "МЕСТО_РОЖДЕНИЯ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ОГРН": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ПАРОЛЬ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ПАСПОРТ_НОМЕР": {
+          "f1": 0.0,
+          "gold": 2,
+          "matched": 0,
+          "mean_matched_iou": 0.0,
+          "precision": 0.0,
+          "predicted": 0,
+          "q": 0.0,
+          "recall": 0.0
+        },
+        "ПАСПОРТ_СЕРИЯ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ПТС": {
+          "f1": 0.0,
+          "gold": 2,
+          "matched": 0,
+          "mean_matched_iou": 0.0,
+          "precision": 0.0,
+          "predicted": 0,
+          "q": 0.0,
+          "recall": 0.0
+        },
+        "РАСЧЕТНЫЙ_СЧЕТ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "СНИЛС": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "СЧЕТ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ТЕЛЕФОН": {
+          "f1": 1.0,
+          "gold": 4,
+          "matched": 4,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 4,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ТОКЕН": {
+          "f1": 0.0,
+          "gold": 2,
+          "matched": 0,
+          "mean_matched_iou": 0.0,
+          "precision": 0.0,
+          "predicted": 0,
+          "q": 0.0,
+          "recall": 0.0
+        },
+        "УЛИЦА": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        }
+      },
+      "positive_documents": 72,
+      "positive_exact_documents": 63,
+      "sha256": "a15e782451bd4d0b3d7c471a1f2f03b03fef01895dee4a462e9b5bbc9af80448"
+    },
+    "candidate": {
+      "Q_active": 0.807031352485898,
+      "classes": 33,
+      "empty_fp": 9,
+      "exact": {
+        "fn": 9,
+        "fp": 10,
+        "tp": 67
+      },
+      "false_alarm_types": {
+        "IP": 3,
+        "ДАТА_РОЖДЕНИЯ": 3,
+        "ДОЛЖНОСТЬ": 3
+      },
+      "image_id": "sha256:6e58ccd33fbb9572c985876f15cc3e66335903afa634fb93e1cad726d0deca23",
+      "micro": {
+        "f1": 0.8758169934640523,
+        "gold": 76,
+        "matched": 67,
+        "mean_matched_iou": 1.0,
+        "precision": 0.8701298701298701,
+        "predicted": 77,
+        "q": 0.8758169934640523,
+        "recall": 0.881578947368421
+      },
+      "negative_pages": 108,
+      "per_class": {
+        "COOKIE": {
+          "f1": 0.0,
+          "gold": 2,
+          "matched": 0,
+          "mean_matched_iou": 0.0,
+          "precision": 0.0,
+          "predicted": 0,
+          "q": 0.0,
+          "recall": 0.0
+        },
+        "EMAIL": {
+          "f1": 1.0,
+          "gold": 6,
+          "matched": 6,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 6,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "IBAN": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "IP": {
+          "f1": 0.7272727272727273,
+          "gold": 4,
+          "matched": 4,
+          "mean_matched_iou": 1.0,
+          "precision": 0.5714285714285714,
+          "predicted": 7,
+          "q": 0.7272727272727273,
+          "recall": 1.0
+        },
+        "MAC": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "URL": {
+          "f1": 1.0,
+          "gold": 6,
+          "matched": 6,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 6,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "VIN": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ВУ_НОМЕР": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ГЕОЛОКАЦИЯ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ГОРОД": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ГОСНОМЕР": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ДАТА_РОЖДЕНИЯ": {
+          "f1": 0.3333333333333333,
+          "gold": 2,
+          "matched": 1,
+          "mean_matched_iou": 1.0,
+          "precision": 0.25,
+          "predicted": 4,
+          "q": 0.3333333333333333,
+          "recall": 0.5
+        },
+        "ДОЛЖНОСТЬ": {
+          "f1": 0.5714285714285714,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 0.4,
+          "predicted": 5,
+          "q": 0.5714285714285714,
+          "recall": 1.0
+        },
+        "ДОМ_КВАРТИРА": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ЗАРПЛАТА": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ИНДЕКС": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ИНН_ЮЛ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "КАРТА_PIN": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "КАРТА_СРОК": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "КОРР_СЧЕТ": {
+          "f1": 0.0,
+          "gold": 0,
+          "matched": 0,
+          "mean_matched_iou": 0.0,
+          "precision": 0.0,
+          "predicted": 1,
+          "q": 0.0,
+          "recall": 0.0
+        },
+        "ЛОГИН": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "МЕСТО_РОЖДЕНИЯ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ОГРН": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ПАРОЛЬ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ПАСПОРТ_НОМЕР": {
+          "f1": 0.0,
+          "gold": 2,
+          "matched": 0,
+          "mean_matched_iou": 0.0,
+          "precision": 0.0,
+          "predicted": 0,
+          "q": 0.0,
+          "recall": 0.0
+        },
+        "ПАСПОРТ_СЕРИЯ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ПТС": {
+          "f1": 0.0,
+          "gold": 2,
+          "matched": 0,
+          "mean_matched_iou": 0.0,
+          "precision": 0.0,
+          "predicted": 0,
+          "q": 0.0,
+          "recall": 0.0
+        },
+        "РАСЧЕТНЫЙ_СЧЕТ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "СНИЛС": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "СЧЕТ": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ТЕЛЕФОН": {
+          "f1": 1.0,
+          "gold": 4,
+          "matched": 4,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 4,
+          "q": 1.0,
+          "recall": 1.0
+        },
+        "ТОКЕН": {
+          "f1": 0.0,
+          "gold": 2,
+          "matched": 0,
+          "mean_matched_iou": 0.0,
+          "precision": 0.0,
+          "predicted": 0,
+          "q": 0.0,
+          "recall": 0.0
+        },
+        "УЛИЦА": {
+          "f1": 1.0,
+          "gold": 2,
+          "matched": 2,
+          "mean_matched_iou": 1.0,
+          "precision": 1.0,
+          "predicted": 2,
+          "q": 1.0,
+          "recall": 1.0
+        }
+      },
+      "positive_documents": 72,
+      "positive_exact_documents": 63,
+      "sha256": "a15e782451bd4d0b3d7c471a1f2f03b03fef01895dee4a462e9b5bbc9af80448"
+    }
+  },
+  "exact_changes": {
+    "fp_gain": 0,
+    "fp_loss": 0,
+    "tp_gain": 0,
+    "tp_loss": 0
+  },
+  "gold_sha256": "7fb83c55e0c2fd4917c4a99707bafa291bb0376df4c446a3e00b4b99c063adc6",
+  "source_sha256": "1142909831b638149765e0c2b5c789b721f5ef94d360c93f4fca83ddeb43009c"
+}

@@ -1,0 +1,281 @@
+{
+  "train_sha256": "4142836cb3db509e06a98f04153fed2b0df15611205652a63aedfdbd67b3e43c",
+  "documents": 210200,
+  "labels": 70,
+  "spans": 478371,
+  "official_spans": 418400,
+  "syn56_documents": 33945,
+  "per_type": {
+    "ОТРАСЛЬ": 14811,
+    "ГОРОД": 13948,
+    "ДОМ_КВАРТИРА": 12713,
+    "МЕСТО_РОЖДЕНИЯ": 15876,
+    "ДАТА_РОЖДЕНИЯ": 14682,
+    "ПАСПОРТ_КЕМ_ВЫДАН": 6230,
+    "ДОЛЖНОСТЬ": 39051,
+    "ОТЧЕСТВО": 7482,
+    "ОРГАНИЗАЦИЯ": 37856,
+    "ИМЯ": 42259,
+    "ФАМИЛИЯ": 33469,
+    "ЗАРПЛАТА": 27711,
+    "СТРАНА": 6777,
+    "МЕСТОПОЛОЖЕНИЕ": 9145,
+    "УЛИЦА": 11897,
+    "MIDDLE_NAME": 4358,
+    "MAC": 5572,
+    "IP": 5780,
+    "ИНДЕКС": 1781,
+    "ВОЗРАСТ": 4597,
+    "ЛОГИН": 7065,
+    "EMAIL": 16647,
+    "ID_КЛИЕНТА": 4896,
+    "URL": 5105,
+    "ИНН_ФЛ": 2574,
+    "СНИЛС": 1665,
+    "ПАСПОРТ_СЕРИЯ": 1724,
+    "ПАСПОРТ_НОМЕР": 1799,
+    "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 1857,
+    "ПТС": 3064,
+    "VIN": 4509,
+    "ГОСНОМЕР": 3014,
+    "ОСАГО": 3210,
+    "ТЕЛЕФОН": 5109,
+    "COOKIE": 246,
+    "ИНН_ЮЛ": 2276,
+    "ОГРН": 2301,
+    "IBAN": 2346,
+    "SWIFT": 2346,
+    "ЭСП": 1663,
+    "ВУ_СЕРИЯ": 1667,
+    "ВУ_НОМЕР": 1717,
+    "ГЕОЛОКАЦИЯ": 4431,
+    "БАНК": 9820,
+    "РАСЧЕТНЫЙ_СЧЕТ": 5148,
+    "КОРР_СЧЕТ": 2334,
+    "БИК": 3697,
+    "ПАРОЛЬ": 295,
+    "ТОКЕН": 320,
+    "КАРТА_PAN": 2288,
+    "КАРТА_СРОК": 2488,
+    "КАРТА_CVV": 2452,
+    "КАРТА_PIN": 1705,
+    "СЧЕТ": 4478,
+    "ИНОСТРАННЫЙ_НАЛОГОВЫЙ_ID": 4367,
+    "СВИДЕТЕЛЬСТВО_О_РОЖДЕНИИ": 4500,
+    "ПОЛИС_ОМС": 4524,
+    "ЗАГРАНПАСПОРТ": 4339,
+    "СТС": 4519,
+    "ОГРНИП": 3060,
+    "ИНОСТРАННЫЙ_ПАСПОРТ": 4312,
+    "КПП_ЮЛ": 2756,
+    "БИОМЕТРИЧЕСКИЙ_ОБРАЗЕЦ": 1969,
+    "ПОЛИТИЧЕСКИЕ_ВЗГЛЯДЫ": 1703,
+    "ИНТИМНАЯ_ЖИЗНЬ": 1628,
+    "ЭТНИЧЕСКАЯ_ПРИНАДЛЕЖНОСТЬ": 1617,
+    "ЗДОРОВЬЕ": 1731,
+    "РАСОВАЯ_ПРИНАДЛЕЖНОСТЬ": 1605,
+    "РЕЛИГИОЗНЫЕ_УБЕЖДЕНИЯ": 1746,
+    "ФИЛОСОФСКИЕ_УБЕЖДЕНИЯ": 1744
+  },
+  "flags": {
+    "c1_location_scope_review": 4365,
+    "invoice_included": 81,
+    "invoice_short": 125,
+    "expiry_zero_month": 2125,
+    "КАРТА_CVV_constant": 2125,
+    "КАРТА_PIN_constant": 1417,
+    "SWIFT_constant": 2125,
+    "underspecified_beneficiary": 708
+  },
+  "original_panels": {
+    "panel_documents": 56000,
+    "verified_train": 33945,
+    "slots": {
+      "invoice_city": {
+        "mentions": 2042,
+        "luna": 211,
+        "sol": 1689,
+        "both_match": 184,
+        "both_miss": 326,
+        "kept": 206,
+        "kept_miss": 125
+      },
+      "mail": {
+        "mentions": 8354,
+        "luna": 8320,
+        "sol": 8354,
+        "both_match": 8320,
+        "both_miss": 0,
+        "kept": 5782,
+        "kept_miss": 0
+      },
+      "employment_en": {
+        "mentions": 1183,
+        "luna": 1165,
+        "sol": 1183,
+        "both_match": 1165,
+        "both_miss": 0,
+        "kept": 660,
+        "kept_miss": 0
+      },
+      "coordinates": {
+        "mentions": 4990,
+        "luna": 4934,
+        "sol": 4990,
+        "both_match": 4934,
+        "both_miss": 0,
+        "kept": 4124,
+        "kept_miss": 0
+      },
+      "account_name": {
+        "mentions": 4991,
+        "luna": 4645,
+        "sol": 4991,
+        "both_match": 4645,
+        "both_miss": 0,
+        "kept": 3964,
+        "kept_miss": 0
+      },
+      "network": {
+        "mentions": 4922,
+        "luna": 4906,
+        "sol": 4922,
+        "both_match": 4906,
+        "both_miss": 0,
+        "kept": 4694,
+        "kept_miss": 0
+      },
+      "hardware": {
+        "mentions": 4922,
+        "luna": 4892,
+        "sol": 4922,
+        "both_match": 4892,
+        "both_miss": 0,
+        "kept": 4694,
+        "kept_miss": 0
+      },
+      "birthplace_en": {
+        "mentions": 1259,
+        "luna": 1195,
+        "sol": 1259,
+        "both_match": 1195,
+        "both_miss": 0,
+        "kept": 568,
+        "kept_miss": 0
+      },
+      "employment_ru": {
+        "mentions": 2075,
+        "luna": 2071,
+        "sol": 2075,
+        "both_match": 2071,
+        "both_miss": 0,
+        "kept": 872,
+        "kept_miss": 0
+      },
+      "birthplace_ru": {
+        "mentions": 2184,
+        "luna": 2058,
+        "sol": 2184,
+        "both_match": 2058,
+        "both_miss": 0,
+        "kept": 1015,
+        "kept_miss": 0
+      },
+      "move_city": {
+        "mentions": 2069,
+        "luna": 389,
+        "sol": 2069,
+        "both_match": 389,
+        "both_miss": 0,
+        "kept": 172,
+        "kept_miss": 0
+      },
+      "move_street": {
+        "mentions": 2069,
+        "luna": 1196,
+        "sol": 2069,
+        "both_match": 1196,
+        "both_miss": 0,
+        "kept": 172,
+        "kept_miss": 0
+      },
+      "move_house": {
+        "mentions": 2069,
+        "luna": 2040,
+        "sol": 2069,
+        "both_match": 2040,
+        "both_miss": 0,
+        "kept": 172,
+        "kept_miss": 0
+      },
+      "salary_ru": {
+        "mentions": 2089,
+        "luna": 2049,
+        "sol": 2089,
+        "both_match": 2049,
+        "both_miss": 0,
+        "kept": 819,
+        "kept_miss": 0
+      },
+      "salary_en": {
+        "mentions": 1193,
+        "luna": 1182,
+        "sol": 1193,
+        "both_match": 1182,
+        "both_miss": 0,
+        "kept": 660,
+        "kept_miss": 0
+      }
+    },
+    "totals": {
+      "mentions": 46411,
+      "luna": 41253,
+      "sol": 46058,
+      "both_match": 41226,
+      "both_miss": 326,
+      "kept": 28574,
+      "kept_miss": 125
+    },
+    "only_prefix_omitted": {
+      "invoice_city": {
+        "luna": 1783,
+        "sol": 353
+      },
+      "move_city": {
+        "luna": 1566,
+        "sol": 0
+      },
+      "move_street": {
+        "luna": 872,
+        "sol": 0
+      }
+    }
+  },
+  "public": {
+    "word_city_included": 2,
+    "offset_confirmed": 2
+  },
+  "dual_v2": {
+    "luna": 44000,
+    "sol": 44000,
+    "consensus": 40019,
+    "disagreement": 3776,
+    "review": 205
+  },
+  "dual_v3": {
+    "luna": 60422,
+    "sol": 60422,
+    "disagreement": 13486,
+    "consensus": 46932,
+    "review": 4
+  },
+  "third": {
+    "sol": 3182,
+    "review": 290,
+    "luna": 317,
+    "no_match": 192,
+    "resolved": 3499,
+    "remaining": 482,
+    "combined": 43518
+  }
+}

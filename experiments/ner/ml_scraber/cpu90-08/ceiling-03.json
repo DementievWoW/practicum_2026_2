@@ -1,0 +1,29 @@
+{
+  "c200-dev": {
+    "classes": 51,
+    "observed": 0.9949266419854655,
+    "room_pp": 0.44508868038279914,
+    "rows": 406,
+    "upper_bound": 0.9993775287892935,
+    "without_exact": 1,
+    "without_match": 0
+  },
+  "mixed": {
+    "classes": 51,
+    "observed": 0.5344964497719915,
+    "room_pp": 10.033967723596216,
+    "rows": 368,
+    "upper_bound": 0.6348361270079537,
+    "without_exact": 132,
+    "without_match": 115
+  },
+  "roadmap-dev": {
+    "classes": 51,
+    "observed": 0.5694821346524133,
+    "room_pp": 25.377282367766796,
+    "rows": 455,
+    "upper_bound": 0.8232549583300812,
+    "without_exact": 49,
+    "without_match": 40
+  }
+}

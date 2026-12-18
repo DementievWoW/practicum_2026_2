@@ -1,0 +1,67 @@
+{
+  "corpus_sha256": "5817f260ac8081c1e31a7f48222bfd87f9631b6a47905fa76c64aa7949c3c97b",
+  "source_documents": 440,
+  "source_positive_documents": 320,
+  "selected_negatives": 120,
+  "selected_positives": 32,
+  "selected_classes": 51,
+  "minimum_selected_docs_per_class": 2,
+  "blind_documents": 152,
+  "blind_sha256": "0c429b9119d262ea2e5d99c8f9128dac9cf1eeb5de7bc338bad62a6bbbdcfc3f",
+  "selection_seed": 631421,
+  "structure": {
+    "errors": {},
+    "classes": 51,
+    "documents": 440,
+    "entities": 1068,
+    "maximum_line_width": 104,
+    "maximum_lines": 5
+  },
+  "overlap": {
+    "cross": {
+      "prior_docs": 450,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "balanced": {
+      "prior_docs": 384,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "contrast": {
+      "prior_docs": 180,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "diverse": {
+      "prior_docs": 1080,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "fresh": {
+      "prior_docs": 15,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "hold": {
+      "prior_docs": 49,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "reserve": {
+      "prior_docs": 280,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "transfer": {
+      "prior_docs": 312,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "generalization": {
+      "prior_docs": 312,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    }
+  }
+}

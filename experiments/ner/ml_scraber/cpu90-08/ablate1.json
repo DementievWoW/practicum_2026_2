@@ -1,0 +1,1600 @@
+{
+  "results": {
+    "c200-blind": {
+      "results": {
+        "add_only": {
+          "FN": 11,
+          "FP": 10,
+          "Q51": 0.9744445334580614,
+          "Q_active": 0.9744445334580614,
+          "TP": 295,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9729064039408867,
+          "exact_documents": 395,
+          "exact_f1": 0.9656301145662848,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "FN": 11,
+          "FP": 10,
+          "Q51": 0.9744673864220907,
+          "Q_active": 0.9744673864220907,
+          "TP": 295,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9729064039408867,
+          "exact_documents": 395,
+          "exact_f1": 0.9656301145662848,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            4,
+            1,
+            1,
+            1
+          ]
+        },
+        "v03": {
+          "FN": 14,
+          "FP": 10,
+          "Q51": 0.9687404336363145,
+          "Q_active": 0.9687404336363145,
+          "TP": 292,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9655172413793104,
+          "exact_documents": 392,
+          "exact_f1": 0.9605263157894737,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_account": {
+          "FN": 11,
+          "FP": 10,
+          "Q51": 0.9744673864220907,
+          "Q_active": 0.9744673864220907,
+          "TP": 295,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9729064039408867,
+          "exact_documents": 395,
+          "exact_f1": 0.9656301145662848,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            4,
+            1,
+            1,
+            1
+          ]
+        },
+        "without_address": {
+          "FN": 12,
+          "FP": 10,
+          "Q51": 0.9726620022637654,
+          "Q_active": 0.9726620022637654,
+          "TP": 294,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9704433497536946,
+          "exact_documents": 394,
+          "exact_f1": 0.9639344262295082,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_identity": {
+          "FN": 11,
+          "FP": 10,
+          "Q51": 0.9744673864220907,
+          "Q_active": 0.9744673864220907,
+          "TP": 295,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9729064039408867,
+          "exact_documents": 395,
+          "exact_f1": 0.9656301145662848,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            4,
+            1,
+            1,
+            1
+          ]
+        },
+        "without_work": {
+          "FN": 13,
+          "FP": 10,
+          "Q51": 0.9705458177946398,
+          "Q_active": 0.9705458177946398,
+          "TP": 293,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9679802955665024,
+          "exact_documents": 393,
+          "exact_f1": 0.9622331691297209,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            2,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "seconds": 2.6130576279829256
+    },
+    "c200-cal": {
+      "results": {
+        "add_only": {
+          "FN": 1,
+          "FP": 2,
+          "Q51": 0.9952008775538187,
+          "Q_active": 0.9952008775538187,
+          "TP": 305,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9950738916256158,
+          "exact_documents": 404,
+          "exact_f1": 0.9951060358890701,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "FN": 1,
+          "FP": 2,
+          "Q51": 0.9952008775538187,
+          "Q_active": 0.9952008775538187,
+          "TP": 305,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9950738916256158,
+          "exact_documents": 404,
+          "exact_f1": 0.9951060358890701,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "v03": {
+          "FN": 1,
+          "FP": 2,
+          "Q51": 0.9952008775538187,
+          "Q_active": 0.9952008775538187,
+          "TP": 305,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9950738916256158,
+          "exact_documents": 404,
+          "exact_f1": 0.9951060358890701,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_account": {
+          "FN": 1,
+          "FP": 2,
+          "Q51": 0.9952008775538187,
+          "Q_active": 0.9952008775538187,
+          "TP": 305,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9950738916256158,
+          "exact_documents": 404,
+          "exact_f1": 0.9951060358890701,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_address": {
+          "FN": 1,
+          "FP": 2,
+          "Q51": 0.9952008775538187,
+          "Q_active": 0.9952008775538187,
+          "TP": 305,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9950738916256158,
+          "exact_documents": 404,
+          "exact_f1": 0.9951060358890701,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_identity": {
+          "FN": 1,
+          "FP": 2,
+          "Q51": 0.9952008775538187,
+          "Q_active": 0.9952008775538187,
+          "TP": 305,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9950738916256158,
+          "exact_documents": 404,
+          "exact_f1": 0.9951060358890701,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_work": {
+          "FN": 1,
+          "FP": 2,
+          "Q51": 0.9952008775538187,
+          "Q_active": 0.9952008775538187,
+          "TP": 305,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9950738916256158,
+          "exact_documents": 404,
+          "exact_f1": 0.9951060358890701,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "seconds": 2.731516350992024
+    },
+    "c200-dev": {
+      "results": {
+        "add_only": {
+          "FN": 1,
+          "FP": 1,
+          "Q51": 0.9967091731797614,
+          "Q_active": 0.9967091731797614,
+          "TP": 305,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9975369458128078,
+          "exact_documents": 405,
+          "exact_f1": 0.9967320261437909,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "FN": 1,
+          "FP": 1,
+          "Q51": 0.9967091731797614,
+          "Q_active": 0.9967091731797614,
+          "TP": 305,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9975369458128078,
+          "exact_documents": 405,
+          "exact_f1": 0.9967320261437909,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "v03": {
+          "FN": 2,
+          "FP": 1,
+          "Q51": 0.9949266419854655,
+          "Q_active": 0.9949266419854655,
+          "TP": 304,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9950738916256158,
+          "exact_documents": 404,
+          "exact_f1": 0.9950900163666121,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_account": {
+          "FN": 1,
+          "FP": 1,
+          "Q51": 0.9967091731797614,
+          "Q_active": 0.9967091731797614,
+          "TP": 305,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9975369458128078,
+          "exact_documents": 405,
+          "exact_f1": 0.9967320261437909,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_address": {
+          "FN": 1,
+          "FP": 1,
+          "Q51": 0.9967091731797614,
+          "Q_active": 0.9967091731797614,
+          "TP": 305,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9975369458128078,
+          "exact_documents": 405,
+          "exact_f1": 0.9967320261437909,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_identity": {
+          "FN": 1,
+          "FP": 1,
+          "Q51": 0.9967091731797614,
+          "Q_active": 0.9967091731797614,
+          "TP": 305,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9975369458128078,
+          "exact_documents": 405,
+          "exact_f1": 0.9967320261437909,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_work": {
+          "FN": 2,
+          "FP": 1,
+          "Q51": 0.9949266419854655,
+          "Q_active": 0.9949266419854655,
+          "TP": 304,
+          "documents": 406,
+          "empty": 100,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9950738916256158,
+          "exact_documents": 404,
+          "exact_f1": 0.9950900163666121,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "seconds": 2.8616326810151804
+    },
+    "cycle-dev": {
+      "results": {
+        "add_only": {
+          "FN": 3138,
+          "FP": 1387,
+          "Q51": 0.6309251942501861,
+          "Q_active": 0.6995040197121629,
+          "TP": 13360,
+          "documents": 8520,
+          "empty": 2669,
+          "empty_fp": 682,
+          "exact_document_rate": 0.6421361502347418,
+          "exact_documents": 5471,
+          "exact_f1": 0.8551768282925268,
+          "n_active": 46,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "FN": 3138,
+          "FP": 1387,
+          "Q51": 0.6309251942501861,
+          "Q_active": 0.6995040197121629,
+          "TP": 13360,
+          "documents": 8520,
+          "empty": 2669,
+          "empty_fp": 682,
+          "exact_document_rate": 0.6421361502347418,
+          "exact_documents": 5471,
+          "exact_f1": 0.8551768282925268,
+          "n_active": 46,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "v03": {
+          "FN": 3139,
+          "FP": 1387,
+          "Q51": 0.6309055284980158,
+          "Q_active": 0.6994822163782349,
+          "TP": 13359,
+          "documents": 8520,
+          "empty": 2669,
+          "empty_fp": 682,
+          "exact_document_rate": 0.6421361502347418,
+          "exact_documents": 5471,
+          "exact_f1": 0.8551401869158879,
+          "n_active": 46,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_account": {
+          "FN": 3138,
+          "FP": 1387,
+          "Q51": 0.6309251942501861,
+          "Q_active": 0.6995040197121629,
+          "TP": 13360,
+          "documents": 8520,
+          "empty": 2669,
+          "empty_fp": 682,
+          "exact_document_rate": 0.6421361502347418,
+          "exact_documents": 5471,
+          "exact_f1": 0.8551768282925268,
+          "n_active": 46,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_address": {
+          "FN": 3138,
+          "FP": 1387,
+          "Q51": 0.6309251942501861,
+          "Q_active": 0.6995040197121629,
+          "TP": 13360,
+          "documents": 8520,
+          "empty": 2669,
+          "empty_fp": 682,
+          "exact_document_rate": 0.6421361502347418,
+          "exact_documents": 5471,
+          "exact_f1": 0.8551768282925268,
+          "n_active": 46,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_identity": {
+          "FN": 3138,
+          "FP": 1387,
+          "Q51": 0.6309251942501861,
+          "Q_active": 0.6995040197121629,
+          "TP": 13360,
+          "documents": 8520,
+          "empty": 2669,
+          "empty_fp": 682,
+          "exact_document_rate": 0.6421361502347418,
+          "exact_documents": 5471,
+          "exact_f1": 0.8551768282925268,
+          "n_active": 46,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_work": {
+          "FN": 3139,
+          "FP": 1387,
+          "Q51": 0.6309055284980158,
+          "Q_active": 0.6994822163782349,
+          "TP": 13359,
+          "documents": 8520,
+          "empty": 2669,
+          "empty_fp": 682,
+          "exact_document_rate": 0.6421361502347418,
+          "exact_documents": 5471,
+          "exact_f1": 0.8551401869158879,
+          "n_active": 46,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "seconds": 52.410750367998844
+    },
+    "fresh": {
+      "results": {
+        "add_only": {
+          "FN": 0,
+          "FP": 0,
+          "Q51": 1.0,
+          "Q_active": 1.0,
+          "TP": 55,
+          "documents": 15,
+          "empty": 3,
+          "empty_fp": 0,
+          "exact_document_rate": 1.0,
+          "exact_documents": 15,
+          "exact_f1": 1.0,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "FN": 0,
+          "FP": 0,
+          "Q51": 1.0,
+          "Q_active": 1.0,
+          "TP": 55,
+          "documents": 15,
+          "empty": 3,
+          "empty_fp": 0,
+          "exact_document_rate": 1.0,
+          "exact_documents": 15,
+          "exact_f1": 1.0,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "v03": {
+          "FN": 0,
+          "FP": 0,
+          "Q51": 1.0,
+          "Q_active": 1.0,
+          "TP": 55,
+          "documents": 15,
+          "empty": 3,
+          "empty_fp": 0,
+          "exact_document_rate": 1.0,
+          "exact_documents": 15,
+          "exact_f1": 1.0,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_account": {
+          "FN": 0,
+          "FP": 0,
+          "Q51": 1.0,
+          "Q_active": 1.0,
+          "TP": 55,
+          "documents": 15,
+          "empty": 3,
+          "empty_fp": 0,
+          "exact_document_rate": 1.0,
+          "exact_documents": 15,
+          "exact_f1": 1.0,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_address": {
+          "FN": 0,
+          "FP": 0,
+          "Q51": 1.0,
+          "Q_active": 1.0,
+          "TP": 55,
+          "documents": 15,
+          "empty": 3,
+          "empty_fp": 0,
+          "exact_document_rate": 1.0,
+          "exact_documents": 15,
+          "exact_f1": 1.0,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_identity": {
+          "FN": 0,
+          "FP": 0,
+          "Q51": 1.0,
+          "Q_active": 1.0,
+          "TP": 55,
+          "documents": 15,
+          "empty": 3,
+          "empty_fp": 0,
+          "exact_document_rate": 1.0,
+          "exact_documents": 15,
+          "exact_f1": 1.0,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_work": {
+          "FN": 0,
+          "FP": 0,
+          "Q51": 1.0,
+          "Q_active": 1.0,
+          "TP": 55,
+          "documents": 15,
+          "empty": 3,
+          "empty_fp": 0,
+          "exact_document_rate": 1.0,
+          "exact_documents": 15,
+          "exact_f1": 1.0,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "seconds": 0.33047624898608774
+    },
+    "hard": {
+      "results": {
+        "add_only": {
+          "FN": 776,
+          "FP": 336,
+          "Q51": 0.13098993125622138,
+          "Q_active": 0.27835360391947045,
+          "TP": 314,
+          "documents": 2000,
+          "empty": 930,
+          "empty_fp": 222,
+          "exact_document_rate": 0.5055,
+          "exact_documents": 1011,
+          "exact_f1": 0.36091954022988504,
+          "n_active": 24,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "FN": 776,
+          "FP": 336,
+          "Q51": 0.13098993125622138,
+          "Q_active": 0.27835360391947045,
+          "TP": 314,
+          "documents": 2000,
+          "empty": 930,
+          "empty_fp": 222,
+          "exact_document_rate": 0.5055,
+          "exact_documents": 1011,
+          "exact_f1": 0.36091954022988504,
+          "n_active": 24,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "v03": {
+          "FN": 776,
+          "FP": 336,
+          "Q51": 0.13098993125622138,
+          "Q_active": 0.27835360391947045,
+          "TP": 314,
+          "documents": 2000,
+          "empty": 930,
+          "empty_fp": 222,
+          "exact_document_rate": 0.5055,
+          "exact_documents": 1011,
+          "exact_f1": 0.36091954022988504,
+          "n_active": 24,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_account": {
+          "FN": 776,
+          "FP": 336,
+          "Q51": 0.13098993125622138,
+          "Q_active": 0.27835360391947045,
+          "TP": 314,
+          "documents": 2000,
+          "empty": 930,
+          "empty_fp": 222,
+          "exact_document_rate": 0.5055,
+          "exact_documents": 1011,
+          "exact_f1": 0.36091954022988504,
+          "n_active": 24,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_address": {
+          "FN": 776,
+          "FP": 336,
+          "Q51": 0.13098993125622138,
+          "Q_active": 0.27835360391947045,
+          "TP": 314,
+          "documents": 2000,
+          "empty": 930,
+          "empty_fp": 222,
+          "exact_document_rate": 0.5055,
+          "exact_documents": 1011,
+          "exact_f1": 0.36091954022988504,
+          "n_active": 24,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_identity": {
+          "FN": 776,
+          "FP": 336,
+          "Q51": 0.13098993125622138,
+          "Q_active": 0.27835360391947045,
+          "TP": 314,
+          "documents": 2000,
+          "empty": 930,
+          "empty_fp": 222,
+          "exact_document_rate": 0.5055,
+          "exact_documents": 1011,
+          "exact_f1": 0.36091954022988504,
+          "n_active": 24,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_work": {
+          "FN": 776,
+          "FP": 336,
+          "Q51": 0.13098993125622138,
+          "Q_active": 0.27835360391947045,
+          "TP": 314,
+          "documents": 2000,
+          "empty": 930,
+          "empty_fp": 222,
+          "exact_document_rate": 0.5055,
+          "exact_documents": 1011,
+          "exact_f1": 0.36091954022988504,
+          "n_active": 24,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "seconds": 15.802711714000907
+    },
+    "hold": {
+      "results": {
+        "add_only": {
+          "FN": 9,
+          "FP": 13,
+          "Q51": 0.9483384262796027,
+          "Q_active": 0.9483384262796027,
+          "TP": 144,
+          "documents": 49,
+          "empty": 10,
+          "empty_fp": 0,
+          "exact_document_rate": 0.7959183673469388,
+          "exact_documents": 39,
+          "exact_f1": 0.9290322580645162,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            32,
+            0,
+            0,
+            2
+          ]
+        },
+        "full": {
+          "FN": 0,
+          "FP": 1,
+          "Q51": 0.9971988795518207,
+          "Q_active": 0.9971988795518207,
+          "TP": 153,
+          "documents": 49,
+          "empty": 10,
+          "empty_fp": 0,
+          "exact_document_rate": 0.9795918367346939,
+          "exact_documents": 48,
+          "exact_f1": 0.996742671009772,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            41,
+            0,
+            0,
+            14
+          ]
+        },
+        "v03": {
+          "FN": 41,
+          "FP": 15,
+          "Q51": 0.798341194185184,
+          "Q_active": 0.798341194185184,
+          "TP": 112,
+          "documents": 49,
+          "empty": 10,
+          "empty_fp": 0,
+          "exact_document_rate": 0.5306122448979592,
+          "exact_documents": 26,
+          "exact_f1": 0.8,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_account": {
+          "FN": 9,
+          "FP": 4,
+          "Q51": 0.9572220192424796,
+          "Q_active": 0.9572220192424796,
+          "TP": 144,
+          "documents": 49,
+          "empty": 10,
+          "empty_fp": 0,
+          "exact_document_rate": 0.8775510204081632,
+          "exact_documents": 43,
+          "exact_f1": 0.9568106312292359,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            32,
+            0,
+            0,
+            11
+          ]
+        },
+        "without_address": {
+          "FN": 12,
+          "FP": 5,
+          "Q51": 0.9321810542398777,
+          "Q_active": 0.9321810542398777,
+          "TP": 141,
+          "documents": 49,
+          "empty": 10,
+          "empty_fp": 0,
+          "exact_document_rate": 0.8979591836734694,
+          "exact_documents": 44,
+          "exact_f1": 0.9431438127090301,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            29,
+            0,
+            0,
+            10
+          ]
+        },
+        "without_identity": {
+          "FN": 9,
+          "FP": 3,
+          "Q51": 0.961624649859944,
+          "Q_active": 0.961624649859944,
+          "TP": 144,
+          "documents": 49,
+          "empty": 10,
+          "empty_fp": 0,
+          "exact_document_rate": 0.8571428571428571,
+          "exact_documents": 42,
+          "exact_f1": 0.96,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            32,
+            0,
+            0,
+            12
+          ]
+        },
+        "without_work": {
+          "FN": 11,
+          "FP": 6,
+          "Q51": 0.934780578898226,
+          "Q_active": 0.934780578898226,
+          "TP": 142,
+          "documents": 49,
+          "empty": 10,
+          "empty_fp": 0,
+          "exact_document_rate": 0.8163265306122449,
+          "exact_documents": 40,
+          "exact_f1": 0.9435215946843853,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            30,
+            0,
+            0,
+            9
+          ]
+        }
+      },
+      "seconds": 0.7188510289997794
+    },
+    "mixed": {
+      "results": {
+        "add_only": {
+          "FN": 146,
+          "FP": 32,
+          "Q51": 0.5391649838522904,
+          "Q_active": 0.5391649838522904,
+          "TP": 111,
+          "documents": 368,
+          "empty": 138,
+          "empty_fp": 9,
+          "exact_document_rate": 0.5842391304347826,
+          "exact_documents": 215,
+          "exact_f1": 0.555,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "FN": 146,
+          "FP": 32,
+          "Q51": 0.5391649838522904,
+          "Q_active": 0.5391649838522904,
+          "TP": 111,
+          "documents": 368,
+          "empty": 138,
+          "empty_fp": 9,
+          "exact_document_rate": 0.5842391304347826,
+          "exact_documents": 215,
+          "exact_f1": 0.555,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "v03": {
+          "FN": 147,
+          "FP": 32,
+          "Q51": 0.5344964497719915,
+          "Q_active": 0.5344964497719915,
+          "TP": 110,
+          "documents": 368,
+          "empty": 138,
+          "empty_fp": 9,
+          "exact_document_rate": 0.5815217391304348,
+          "exact_documents": 214,
+          "exact_f1": 0.5513784461152882,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_account": {
+          "FN": 146,
+          "FP": 32,
+          "Q51": 0.5391649838522904,
+          "Q_active": 0.5391649838522904,
+          "TP": 111,
+          "documents": 368,
+          "empty": 138,
+          "empty_fp": 9,
+          "exact_document_rate": 0.5842391304347826,
+          "exact_documents": 215,
+          "exact_f1": 0.555,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_address": {
+          "FN": 146,
+          "FP": 32,
+          "Q51": 0.5391649838522904,
+          "Q_active": 0.5391649838522904,
+          "TP": 111,
+          "documents": 368,
+          "empty": 138,
+          "empty_fp": 9,
+          "exact_document_rate": 0.5842391304347826,
+          "exact_documents": 215,
+          "exact_f1": 0.555,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_identity": {
+          "FN": 146,
+          "FP": 32,
+          "Q51": 0.5391649838522904,
+          "Q_active": 0.5391649838522904,
+          "TP": 111,
+          "documents": 368,
+          "empty": 138,
+          "empty_fp": 9,
+          "exact_document_rate": 0.5842391304347826,
+          "exact_documents": 215,
+          "exact_f1": 0.555,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_work": {
+          "FN": 147,
+          "FP": 32,
+          "Q51": 0.5344964497719915,
+          "Q_active": 0.5344964497719915,
+          "TP": 110,
+          "documents": 368,
+          "empty": 138,
+          "empty_fp": 9,
+          "exact_document_rate": 0.5815217391304348,
+          "exact_documents": 214,
+          "exact_f1": 0.5513784461152882,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "seconds": 2.3301490830199327
+    },
+    "public": {
+      "results": {
+        "add_only": {
+          "FN": 40,
+          "FP": 70,
+          "Q51": 0.9133528602866996,
+          "Q_active": 0.9133528602866996,
+          "TP": 337,
+          "documents": 100,
+          "empty": 52,
+          "empty_fp": 11,
+          "exact_document_rate": 0.72,
+          "exact_documents": 72,
+          "exact_f1": 0.8596938775510204,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "FN": 40,
+          "FP": 70,
+          "Q51": 0.9133528602866996,
+          "Q_active": 0.9133528602866996,
+          "TP": 337,
+          "documents": 100,
+          "empty": 52,
+          "empty_fp": 11,
+          "exact_document_rate": 0.72,
+          "exact_documents": 72,
+          "exact_f1": 0.8596938775510204,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "v03": {
+          "FN": 40,
+          "FP": 70,
+          "Q51": 0.9133528602866996,
+          "Q_active": 0.9133528602866996,
+          "TP": 337,
+          "documents": 100,
+          "empty": 52,
+          "empty_fp": 11,
+          "exact_document_rate": 0.72,
+          "exact_documents": 72,
+          "exact_f1": 0.8596938775510204,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_account": {
+          "FN": 40,
+          "FP": 70,
+          "Q51": 0.9133528602866996,
+          "Q_active": 0.9133528602866996,
+          "TP": 337,
+          "documents": 100,
+          "empty": 52,
+          "empty_fp": 11,
+          "exact_document_rate": 0.72,
+          "exact_documents": 72,
+          "exact_f1": 0.8596938775510204,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_address": {
+          "FN": 40,
+          "FP": 70,
+          "Q51": 0.9133528602866996,
+          "Q_active": 0.9133528602866996,
+          "TP": 337,
+          "documents": 100,
+          "empty": 52,
+          "empty_fp": 11,
+          "exact_document_rate": 0.72,
+          "exact_documents": 72,
+          "exact_f1": 0.8596938775510204,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_identity": {
+          "FN": 40,
+          "FP": 70,
+          "Q51": 0.9133528602866996,
+          "Q_active": 0.9133528602866996,
+          "TP": 337,
+          "documents": 100,
+          "empty": 52,
+          "empty_fp": 11,
+          "exact_document_rate": 0.72,
+          "exact_documents": 72,
+          "exact_f1": 0.8596938775510204,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_work": {
+          "FN": 40,
+          "FP": 70,
+          "Q51": 0.9133528602866996,
+          "Q_active": 0.9133528602866996,
+          "TP": 337,
+          "documents": 100,
+          "empty": 52,
+          "empty_fp": 11,
+          "exact_document_rate": 0.72,
+          "exact_documents": 72,
+          "exact_f1": 0.8596938775510204,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "seconds": 5.489254371001152
+    },
+    "roadmap-dev": {
+      "results": {
+        "add_only": {
+          "FN": 86,
+          "FP": 44,
+          "Q51": 0.5825540300772499,
+          "Q_active": 0.5825540300772499,
+          "TP": 118,
+          "documents": 455,
+          "empty": 267,
+          "empty_fp": 34,
+          "exact_document_rate": 0.7428571428571429,
+          "exact_documents": 338,
+          "exact_f1": 0.644808743169399,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "FN": 86,
+          "FP": 44,
+          "Q51": 0.5825540300772499,
+          "Q_active": 0.5825540300772499,
+          "TP": 118,
+          "documents": 455,
+          "empty": 267,
+          "empty_fp": 34,
+          "exact_document_rate": 0.7428571428571429,
+          "exact_documents": 338,
+          "exact_f1": 0.644808743169399,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        "v03": {
+          "FN": 88,
+          "FP": 44,
+          "Q51": 0.5694821346524133,
+          "Q_active": 0.5694821346524133,
+          "TP": 116,
+          "documents": 455,
+          "empty": 267,
+          "empty_fp": 34,
+          "exact_document_rate": 0.7406593406593407,
+          "exact_documents": 337,
+          "exact_f1": 0.6373626373626373,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_account": {
+          "FN": 86,
+          "FP": 44,
+          "Q51": 0.5825540300772499,
+          "Q_active": 0.5825540300772499,
+          "TP": 118,
+          "documents": 455,
+          "empty": 267,
+          "empty_fp": 34,
+          "exact_document_rate": 0.7428571428571429,
+          "exact_documents": 338,
+          "exact_f1": 0.644808743169399,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_address": {
+          "FN": 86,
+          "FP": 44,
+          "Q51": 0.5825540300772499,
+          "Q_active": 0.5825540300772499,
+          "TP": 118,
+          "documents": 455,
+          "empty": 267,
+          "empty_fp": 34,
+          "exact_document_rate": 0.7428571428571429,
+          "exact_documents": 338,
+          "exact_f1": 0.644808743169399,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_identity": {
+          "FN": 86,
+          "FP": 44,
+          "Q51": 0.5825540300772499,
+          "Q_active": 0.5825540300772499,
+          "TP": 118,
+          "documents": 455,
+          "empty": 267,
+          "empty_fp": 34,
+          "exact_document_rate": 0.7428571428571429,
+          "exact_documents": 338,
+          "exact_f1": 0.644808743169399,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_work": {
+          "FN": 88,
+          "FP": 44,
+          "Q51": 0.5694821346524133,
+          "Q_active": 0.5694821346524133,
+          "TP": 116,
+          "documents": 455,
+          "empty": 267,
+          "empty_fp": 34,
+          "exact_document_rate": 0.7406593406593407,
+          "exact_documents": 337,
+          "exact_f1": 0.6373626373626373,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "seconds": 3.06643557199277
+    },
+    "shift": {
+      "results": {
+        "add_only": {
+          "FN": 20,
+          "FP": 10,
+          "Q51": 0.9482784709843534,
+          "Q_active": 0.9482784709843534,
+          "TP": 235,
+          "documents": 110,
+          "empty": 25,
+          "empty_fp": 0,
+          "exact_document_rate": 0.8454545454545455,
+          "exact_documents": 93,
+          "exact_f1": 0.94,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        "full": {
+          "FN": 17,
+          "FP": 6,
+          "Q51": 0.95604238463062,
+          "Q_active": 0.95604238463062,
+          "TP": 238,
+          "documents": 110,
+          "empty": 25,
+          "empty_fp": 0,
+          "exact_document_rate": 0.8727272727272727,
+          "exact_documents": 96,
+          "exact_f1": 0.9539078156312625,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            5,
+            0,
+            0,
+            4
+          ]
+        },
+        "v03": {
+          "FN": 22,
+          "FP": 10,
+          "Q51": 0.9433765102000397,
+          "Q_active": 0.9433765102000397,
+          "TP": 233,
+          "documents": 110,
+          "empty": 25,
+          "empty_fp": 0,
+          "exact_document_rate": 0.8272727272727273,
+          "exact_documents": 91,
+          "exact_f1": 0.9357429718875502,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_account": {
+          "FN": 19,
+          "FP": 6,
+          "Q51": 0.9511404238463061,
+          "Q_active": 0.9511404238463061,
+          "TP": 236,
+          "documents": 110,
+          "empty": 25,
+          "empty_fp": 0,
+          "exact_document_rate": 0.8545454545454545,
+          "exact_documents": 94,
+          "exact_f1": 0.9496981891348089,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            3,
+            0,
+            0,
+            4
+          ]
+        },
+        "without_address": {
+          "FN": 20,
+          "FP": 10,
+          "Q51": 0.9482784709843534,
+          "Q_active": 0.9482784709843534,
+          "TP": 235,
+          "documents": 110,
+          "empty": 25,
+          "empty_fp": 0,
+          "exact_document_rate": 0.8454545454545455,
+          "exact_documents": 93,
+          "exact_f1": 0.94,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        "without_identity": {
+          "FN": 17,
+          "FP": 6,
+          "Q51": 0.95604238463062,
+          "Q_active": 0.95604238463062,
+          "TP": 238,
+          "documents": 110,
+          "empty": 25,
+          "empty_fp": 0,
+          "exact_document_rate": 0.8727272727272727,
+          "exact_documents": 96,
+          "exact_f1": 0.9539078156312625,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            5,
+            0,
+            0,
+            4
+          ]
+        },
+        "without_work": {
+          "FN": 17,
+          "FP": 6,
+          "Q51": 0.95604238463062,
+          "Q_active": 0.95604238463062,
+          "TP": 238,
+          "documents": 110,
+          "empty": 25,
+          "empty_fp": 0,
+          "exact_document_rate": 0.8727272727272727,
+          "exact_documents": 96,
+          "exact_f1": 0.9539078156312625,
+          "n_active": 51,
+          "tp_added_lost_fp_added_lost": [
+            5,
+            0,
+            0,
+            4
+          ]
+        }
+      },
+      "seconds": 1.2285913380037528
+    }
+  },
+  "sha256": "470c7e14d59592c3fe1ffb61653aeabba95eb6882a667b8129ff3d9c8575d3dd"
+}

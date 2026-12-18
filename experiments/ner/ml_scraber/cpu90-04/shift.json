@@ -1,0 +1,721 @@
+{
+  "all": {
+    "guarded": {
+      "image": {
+        "Q_active": 0.6573404600701667,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.6898148148148148,
+          "gold": 255,
+          "matched": 149,
+          "mean_matched_iou": 0.9818901446985852,
+          "precision": 0.8418079096045198,
+          "predicted": 177,
+          "q": 0.6773223683337461,
+          "recall": 0.5843137254901961
+        },
+        "negative_pages": 25
+      },
+      "local_mix": 0.7000632194233078,
+      "text": {
+        "FN": 95,
+        "FP": 33,
+        "Q51": 0.718372973431797,
+        "Q_active": 0.718372973431797,
+        "TP": 160,
+        "changes": {
+          "gained_tp": 23,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 110,
+        "empty": 25,
+        "empty_fp": 0,
+        "exact_document_rate": 0.5272727272727272,
+        "exact_documents": 58,
+        "exact_f1": 0.7142857142857143,
+        "n_active": 51
+      }
+    },
+    "linked": {
+      "image": {
+        "Q_active": 0.839249143238776,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.8611670020120724,
+          "gold": 255,
+          "matched": 214,
+          "mean_matched_iou": 0.9831511778257108,
+          "precision": 0.8842975206611571,
+          "predicted": 242,
+          "q": 0.8466573523328053,
+          "recall": 0.8392156862745098
+        },
+        "negative_pages": 25
+      },
+      "local_mix": 0.8905606102783925,
+      "text": {
+        "FN": 27,
+        "FP": 32,
+        "Q51": 0.9125512390096568,
+        "Q_active": 0.9125512390096568,
+        "TP": 228,
+        "changes": {
+          "gained_tp": 91,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 1
+        },
+        "documents": 110,
+        "empty": 25,
+        "empty_fp": 0,
+        "exact_document_rate": 0.6909090909090909,
+        "exact_documents": 76,
+        "exact_f1": 0.8854368932038835,
+        "n_active": 51
+      }
+    },
+    "v6": {
+      "image": {
+        "Q_active": 0.5676425331569073,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.6225490196078431,
+          "gold": 255,
+          "matched": 127,
+          "mean_matched_iou": 0.9802661357699571,
+          "precision": 0.8300653594771242,
+          "predicted": 153,
+          "q": 0.6102637217783556,
+          "recall": 0.4980392156862745
+        },
+        "negative_pages": 25
+      },
+      "local_mix": 0.6056454238409126,
+      "text": {
+        "FN": 118,
+        "FP": 33,
+        "Q51": 0.6219323769912005,
+        "Q_active": 0.6219323769912005,
+        "TP": 137,
+        "changes": {
+          "gained_tp": 0,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 110,
+        "empty": 25,
+        "empty_fp": 0,
+        "exact_document_rate": 0.4090909090909091,
+        "exact_documents": 45,
+        "exact_f1": 0.6447058823529411,
+        "n_active": 51
+      }
+    }
+  },
+  "backward": {
+    "guarded": {
+      "image": {
+        "Q_active": 0.2522503640754171,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.40625,
+          "gold": 51,
+          "matched": 13,
+          "mean_matched_iou": 0.9895975821420208,
+          "precision": 1.0,
+          "predicted": 13,
+          "q": 0.4020240177451959,
+          "recall": 0.2549019607843137
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.28100844255595847,
+      "text": {
+        "FN": 37,
+        "FP": 1,
+        "Q51": 0.29333333333333333,
+        "Q_active": 0.29333333333333333,
+        "TP": 14,
+        "changes": {
+          "gained_tp": 0,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.22727272727272727,
+        "exact_documents": 5,
+        "exact_f1": 0.42424242424242425,
+        "n_active": 51
+      }
+    },
+    "linked": {
+      "image": {
+        "Q_active": 0.912571906797654,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.9591836734693877,
+          "gold": 51,
+          "matched": 47,
+          "mean_matched_iou": 0.9902376009931995,
+          "precision": 1.0,
+          "predicted": 47,
+          "q": 0.9498197397281709,
+          "recall": 0.9215686274509803
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.9732225524314531,
+      "text": {
+        "FN": 1,
+        "FP": 1,
+        "Q51": 0.9992156862745099,
+        "Q_active": 0.9992156862745099,
+        "TP": 50,
+        "changes": {
+          "gained_tp": 36,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.9545454545454546,
+        "exact_documents": 21,
+        "exact_f1": 0.9803921568627451,
+        "n_active": 51
+      }
+    },
+    "v6": {
+      "image": {
+        "Q_active": 0.2522503640754171,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.40625,
+          "gold": 51,
+          "matched": 13,
+          "mean_matched_iou": 0.9895975821420208,
+          "precision": 1.0,
+          "predicted": 13,
+          "q": 0.4020240177451959,
+          "recall": 0.2549019607843137
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.28100844255595847,
+      "text": {
+        "FN": 37,
+        "FP": 1,
+        "Q51": 0.29333333333333333,
+        "Q_active": 0.29333333333333333,
+        "TP": 14,
+        "changes": {
+          "gained_tp": 0,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.22727272727272727,
+        "exact_documents": 5,
+        "exact_f1": 0.42424242424242425,
+        "n_active": 51
+      }
+    }
+  },
+  "dialogue": {
+    "guarded": {
+      "image": {
+        "Q_active": 0.2555456286585296,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.33707865168539325,
+          "gold": 51,
+          "matched": 15,
+          "mean_matched_iou": 0.9690773101557916,
+          "precision": 0.39473684210526316,
+          "predicted": 38,
+          "q": 0.3266552730862219,
+          "recall": 0.29411764705882354
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.2885659933791206,
+      "text": {
+        "FN": 34,
+        "FP": 24,
+        "Q51": 0.3027175782593739,
+        "Q_active": 0.3027175782593739,
+        "TP": 17,
+        "changes": {
+          "gained_tp": 0,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.22727272727272727,
+        "exact_documents": 5,
+        "exact_f1": 0.3695652173913043,
+        "n_active": 51
+      }
+    },
+    "linked": {
+      "image": {
+        "Q_active": 0.7559558469715352,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.7241379310344828,
+          "gold": 51,
+          "matched": 42,
+          "mean_matched_iou": 0.9755768850617011,
+          "precision": 0.6461538461538462,
+          "predicted": 65,
+          "q": 0.7064522271136456,
+          "recall": 0.8235294117647058
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.8284929804416498,
+      "text": {
+        "FN": 5,
+        "FP": 23,
+        "Q51": 0.8595803233574132,
+        "Q_active": 0.8595803233574132,
+        "TP": 46,
+        "changes": {
+          "gained_tp": 29,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 1
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.2727272727272727,
+        "exact_documents": 6,
+        "exact_f1": 0.7666666666666667,
+        "n_active": 51
+      }
+    },
+    "v6": {
+      "image": {
+        "Q_active": 0.2555456286585296,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.33707865168539325,
+          "gold": 51,
+          "matched": 15,
+          "mean_matched_iou": 0.9690773101557916,
+          "precision": 0.39473684210526316,
+          "predicted": 38,
+          "q": 0.3266552730862219,
+          "recall": 0.29411764705882354
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.2885659933791206,
+      "text": {
+        "FN": 34,
+        "FP": 24,
+        "Q51": 0.3027175782593739,
+        "Q_active": 0.3027175782593739,
+        "TP": 17,
+        "changes": {
+          "gained_tp": 0,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.22727272727272727,
+        "exact_documents": 5,
+        "exact_f1": 0.3695652173913043,
+        "n_active": 51
+      }
+    }
+  },
+  "en": {
+    "guarded": {
+      "image": {
+        "Q_active": 0.7579765522098115,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.851063829787234,
+          "gold": 51,
+          "matched": 40,
+          "mean_matched_iou": 0.9830070434712107,
+          "precision": 0.9302325581395349,
+          "predicted": 43,
+          "q": 0.8366017391244347,
+          "recall": 0.7843137254901961
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.7809877369047734,
+      "text": {
+        "FN": 10,
+        "FP": 5,
+        "Q51": 0.7908496732026143,
+        "Q_active": 0.7908496732026143,
+        "TP": 41,
+        "changes": {
+          "gained_tp": 8,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.6363636363636364,
+        "exact_documents": 14,
+        "exact_f1": 0.845360824742268,
+        "n_active": 51
+      }
+    },
+    "linked": {
+      "image": {
+        "Q_active": 0.7579765522098115,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.851063829787234,
+          "gold": 51,
+          "matched": 40,
+          "mean_matched_iou": 0.9830070434712107,
+          "precision": 0.9302325581395349,
+          "predicted": 43,
+          "q": 0.8366017391244347,
+          "recall": 0.7843137254901961
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.7809877369047734,
+      "text": {
+        "FN": 10,
+        "FP": 5,
+        "Q51": 0.7908496732026143,
+        "Q_active": 0.7908496732026143,
+        "TP": 41,
+        "changes": {
+          "gained_tp": 8,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.6363636363636364,
+        "exact_documents": 14,
+        "exact_f1": 0.845360824742268,
+        "n_active": 51
+      }
+    },
+    "v6": {
+      "image": {
+        "Q_active": 0.602148405561964,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.7529411764705882,
+          "gold": 51,
+          "matched": 32,
+          "mean_matched_iou": 0.9804076956190062,
+          "precision": 0.9411764705882353,
+          "predicted": 34,
+          "q": 0.7381893237601929,
+          "recall": 0.6274509803921569
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.6244353713417917,
+      "text": {
+        "FN": 18,
+        "FP": 5,
+        "Q51": 0.6339869281045751,
+        "Q_active": 0.6339869281045751,
+        "TP": 33,
+        "changes": {
+          "gained_tp": 0,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.4090909090909091,
+        "exact_documents": 9,
+        "exact_f1": 0.7415730337078652,
+        "n_active": 51
+      }
+    }
+  },
+  "hashes": {
+    "cpu90_links.py": "f4b1e777f25154bf3f275fb16ce9345c1a5da71abba4fc3d3a99c2870714c4bf",
+    "cpu90_links_eval.py": "39f96056ca816dae0dde14be3a354476d2fe27abe7faa3ede755d3a2308a6c5f",
+    "cpu90_shift.py": "88297a3565bf16e1ff0aa9e77d47b3308db1bf1ebed11305a6b3c85bbc3a0e6f"
+  },
+  "log": {
+    "guarded": {
+      "image": {
+        "Q_active": 0.6539218723034851,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.8,
+          "gold": 51,
+          "matched": 34,
+          "mean_matched_iou": 0.9808828084552275,
+          "precision": 1.0,
+          "predicted": 34,
+          "q": 0.784706246764182,
+          "recall": 0.6666666666666666
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.7223203525407187,
+      "text": {
+        "FN": 13,
+        "FP": 2,
+        "Q51": 0.7516339869281046,
+        "Q_active": 0.7516339869281046,
+        "TP": 38,
+        "changes": {
+          "gained_tp": 12,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.5909090909090909,
+        "exact_documents": 13,
+        "exact_f1": 0.8351648351648352,
+        "n_active": 51
+      }
+    },
+    "linked": {
+      "image": {
+        "Q_active": 0.7319268192745494,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.8539325842696629,
+          "gold": 51,
+          "matched": 38,
+          "mean_matched_iou": 0.9823228363947901,
+          "precision": 1.0,
+          "predicted": 38,
+          "q": 0.8388374782697084,
+          "recall": 0.7450980392156863
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.7868983072202733,
+      "text": {
+        "FN": 10,
+        "FP": 2,
+        "Q51": 0.8104575163398693,
+        "Q_active": 0.8104575163398693,
+        "TP": 41,
+        "changes": {
+          "gained_tp": 15,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.6363636363636364,
+        "exact_documents": 14,
+        "exact_f1": 0.8723404255319149,
+        "n_active": 51
+      }
+    },
+    "v6": {
+      "image": {
+        "Q_active": 0.44050133448364204,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.6216216216216216,
+          "gold": 51,
+          "matched": 23,
+          "mean_matched_iou": 0.9767638286376408,
+          "precision": 1.0,
+          "predicted": 23,
+          "q": 0.607177515099074,
+          "recall": 0.45098039215686275
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.4935883088418246,
+      "text": {
+        "FN": 25,
+        "FP": 2,
+        "Q51": 0.5163398692810457,
+        "Q_active": 0.5163398692810457,
+        "TP": 26,
+        "changes": {
+          "gained_tp": 0,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.36363636363636365,
+        "exact_documents": 8,
+        "exact_f1": 0.6582278481012658,
+        "n_active": 51
+      }
+    }
+  },
+  "ru": {
+    "guarded": {
+      "image": {
+        "Q_active": 0.8999764685483005,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.94,
+          "gold": 51,
+          "matched": 47,
+          "mean_matched_iou": 0.9836256619910619,
+          "precision": 0.9591836734693877,
+          "predicted": 49,
+          "q": 0.9246081222715982,
+          "recall": 0.9215686274509803
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.9654177771657972,
+      "text": {
+        "FN": 1,
+        "FP": 1,
+        "Q51": 0.9934640522875817,
+        "Q_active": 0.9934640522875817,
+        "TP": 50,
+        "changes": {
+          "gained_tp": 3,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.9545454545454546,
+        "exact_documents": 21,
+        "exact_f1": 0.9803921568627451,
+        "n_active": 51
+      }
+    },
+    "linked": {
+      "image": {
+        "Q_active": 0.8999764685483005,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.94,
+          "gold": 51,
+          "matched": 47,
+          "mean_matched_iou": 0.9836256619910619,
+          "precision": 0.9591836734693877,
+          "predicted": 49,
+          "q": 0.9246081222715982,
+          "recall": 0.9215686274509803
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.9654177771657972,
+      "text": {
+        "FN": 1,
+        "FP": 1,
+        "Q51": 0.9934640522875817,
+        "Q_active": 0.9934640522875817,
+        "TP": 50,
+        "changes": {
+          "gained_tp": 3,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.9545454545454546,
+        "exact_documents": 21,
+        "exact_f1": 0.9803921568627451,
+        "n_active": 51
+      }
+    },
+    "v6": {
+      "image": {
+        "Q_active": 0.8416205977747233,
+        "classes": 51,
+        "empty_fp": 0,
+        "micro": {
+          "f1": 0.9166666666666666,
+          "gold": 51,
+          "matched": 44,
+          "mean_matched_iou": 0.9830512887301698,
+          "precision": 0.9777777777777777,
+          "predicted": 45,
+          "q": 0.9011303480026556,
+          "recall": 0.8627450980392157
+        },
+        "negative_pages": 5
+      },
+      "local_mix": 0.9067345453454889,
+      "text": {
+        "FN": 4,
+        "FP": 1,
+        "Q51": 0.934640522875817,
+        "Q_active": 0.934640522875817,
+        "TP": 47,
+        "changes": {
+          "gained_tp": 0,
+          "lost_tp": 0,
+          "new_fp": 0,
+          "removed_fp": 0
+        },
+        "documents": 22,
+        "empty": 5,
+        "empty_fp": 0,
+        "exact_document_rate": 0.8181818181818182,
+        "exact_documents": 18,
+        "exact_f1": 0.9494949494949495,
+        "n_active": 51
+      }
+    }
+  }
+}

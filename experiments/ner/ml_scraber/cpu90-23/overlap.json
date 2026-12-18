@@ -1,0 +1,63 @@
+{
+  "cross": {
+    "dev-test": {
+      "texts": 0,
+      "typed_values": 0
+    },
+    "train-dev": {
+      "texts": 0,
+      "typed_values": 0
+    },
+    "train-test": {
+      "texts": 0,
+      "typed_values": 0
+    }
+  },
+  "references": {
+    "c200/train": {
+      "overlaps": {
+        "dev": 0,
+        "test": 0,
+        "train": 0
+      },
+      "sha256": "4142836cb3db509e06a98f04153fed2b0df15611205652a63aedfdbd67b3e43c"
+    },
+    "cpu90-15/cross": {
+      "overlaps": {
+        "dev": 0,
+        "test": 0,
+        "train": 0
+      },
+      "sha256": "34c71c01c5a28e203a5195efa71d62816a6b3c562e074bed830b65f64ebde421"
+    },
+    "cpu90-16/unseen": {
+      "overlaps": {
+        "dev": 0,
+        "test": 0,
+        "train": 0
+      },
+      "sha256": "9a91b51a9ead2d6ba6e5241ea63effcc247e05711582fa371ea3444d87e717c0"
+    },
+    "cpu90-20/reviewed": {
+      "overlaps": {
+        "dev": 0,
+        "test": 0,
+        "train": 0
+      },
+      "sha256": "c452ab05437942334f86aa454b210faacbf20f7eb79e840dd918ae7f74c2b21c"
+    },
+    "cpu90-22/rewrite": {
+      "overlaps": {
+        "dev": 0,
+        "test": 0,
+        "train": 0
+      },
+      "sha256": "5a4c0356f9905d0194f066ebf15503ec3f1d4b1ae832c6a49a2558b7ae736660"
+    }
+  },
+  "template_trigram_jaccard_ge_085": {
+    "dev-test": 0,
+    "train-dev": 0,
+    "train-test": 0
+  }
+}

@@ -1,0 +1,6292 @@
+{
+  "panel": "dev",
+  "gold_sha256": "067844a5979ba29ddc9861089543e06dda3a70dfc51a4f3fbf8e2d39e9053818",
+  "trace_sha256": "7ae0a265b73cacc35bf836ff549d8c5243b4710a2978c4e165bb576e791e1881",
+  "documents": 4800,
+  "affected": 2706,
+  "summary": {
+    "compatible_sources": {
+      "rules": 264,
+      "lexicon": 99,
+      "lex": 429,
+      "eligible_lex": 401,
+      "e8": 182,
+      "eligible_e8": 182,
+      "typography": 2,
+      "context": 10,
+      "scope": 9,
+      "records": 3,
+      "relations": 2
+    },
+    "fn_reasons": {
+      "other_type_only": 1543,
+      "other_not_selected": 282,
+      "poor_boundaries": 529,
+      "no_overlap": 1005,
+      "ml_not_selected": 520,
+      "candidate_with_conflict": 54,
+      "stage_removed": 2
+    },
+    "counts": {
+      "FN": 3935,
+      "FP": 435,
+      "PARTIAL": 127
+    },
+    "fp_reasons": {
+      "negative": 41,
+      "wrong_type": 233,
+      "extra": 151,
+      "bad_boundary": 10
+    },
+    "fp_stages": {
+      "v6": 273,
+      "relations": 25,
+      "rules3": 128,
+      "publish": 7,
+      "pairs": 2
+    },
+    "fn_overlap": {
+      "COOKIE → ЛОГИН": 27,
+      "МЕСТОПОЛОЖЕНИЕ → ОРГАНИЗАЦИЯ": 7,
+      "ПАРОЛЬ → ОРГАНИЗАЦИЯ": 7,
+      "СТРАНА → ИМЯ": 9,
+      "ПАСПОРТ_НОМЕР → ИМЯ": 3,
+      "ЭСП → КАРТА_PAN": 11,
+      "МЕСТО_РОЖДЕНИЯ → ГОРОД": 5,
+      "ОСАГО → ИНН_ЮЛ": 23,
+      "ФАМИЛИЯ → ГОРОД": 6,
+      "ОТЧЕСТВО → ФАМИЛИЯ": 4,
+      "ЭСП → ИНН_ЮЛ": 12,
+      "УЛИЦА → УЛИЦА": 10,
+      "ТОКЕН → ЛОГИН": 26,
+      "ФАМИЛИЯ → МЕСТО_РОЖДЕНИЯ": 1,
+      "КАРТА_PIN → КАРТА_CVV": 4,
+      "МЕСТОПОЛОЖЕНИЕ → МЕСТО_РОЖДЕНИЯ": 11,
+      "ОТЧЕСТВО → МЕСТО_РОЖДЕНИЯ": 4,
+      "ГОРОД → МЕСТО_РОЖДЕНИЯ": 2,
+      "ТОКЕН → VIN": 3,
+      "КАРТА_PAN → СЧЕТ": 1,
+      "МЕСТОПОЛОЖЕНИЕ → ГОРОД": 1,
+      "КАРТА_PAN → КОРР_СЧЕТ": 1,
+      "КАРТА_PAN → ДАТА_РОЖДЕНИЯ": 3,
+      "ПАСПОРТ_КЕМ_ВЫДАН → ОРГАНИЗАЦИЯ": 13,
+      "УЛИЦА → ИМЯ": 4,
+      "БАНК → ОРГАНИЗАЦИЯ": 5,
+      "МЕСТО_РОЖДЕНИЯ → СТРАНА": 3,
+      "IBAN → КАРТА_PAN": 1,
+      "КОРР_СЧЕТ → РАСЧЕТНЫЙ_СЧЕТ": 6,
+      "УЛИЦА → ФАМИЛИЯ": 1,
+      "ФАМИЛИЯ → ОТЧЕСТВО": 3,
+      "ОТЧЕСТВО → ГОРОД": 1,
+      "УЛИЦА → ГОРОД": 1,
+      "ОТЧЕСТВО → УЛИЦА": 2,
+      "СТРАНА → ФАМИЛИЯ": 1,
+      "СТРАНА → МЕСТО_РОЖДЕНИЯ": 3,
+      "ТОКЕН → ИНН_ЮЛ": 1,
+      "ГОРОД → СТРАНА": 3,
+      "УЛИЦА → ОРГАНИЗАЦИЯ": 1,
+      "МЕСТОПОЛОЖЕНИЕ → УЛИЦА": 1,
+      "МЕСТОПОЛОЖЕНИЕ → ИМЯ": 2,
+      "БАНК → ИМЯ": 1,
+      "ФАМИЛИЯ → ДОЛЖНОСТЬ": 1,
+      "МЕСТО_РОЖДЕНИЯ → ФАМИЛИЯ": 1,
+      "ДОМ_КВАРТИРА → УЛИЦА": 1,
+      "ПАСПОРТ_КЕМ_ВЫДАН → ГОРОД": 1,
+      "МЕСТО_РОЖДЕНИЯ → ОТЧЕСТВО": 1,
+      "МЕСТОПОЛОЖЕНИЕ → ФАМИЛИЯ": 2,
+      "КАРТА_PAN → ПАСПОРТ_НОМЕР": 1,
+      "МЕСТО_РОЖДЕНИЯ → ИМЯ": 1
+    },
+    "last_loss": {
+      "precision": 2
+    }
+  },
+  "by_class": {
+    "ОТРАСЛЬ": {
+      "gold": 224,
+      "matched": 71,
+      "PARTIAL": 12,
+      "other_type_only": 20,
+      "FN": 153,
+      "no_overlap": 67,
+      "ml_not_selected": 39,
+      "poor_boundaries": 18,
+      "FP": 12,
+      "other_not_selected": 9,
+      "q": 0.44410636184505375,
+      "pool_upper": 0.6285974188030032
+    },
+    "ОРГАНИЗАЦИЯ": {
+      "gold": 224,
+      "matched": 224,
+      "FP": 33,
+      "q": 0.9313929313929314,
+      "pool_upper": 1.0
+    },
+    "ОГРН": {
+      "gold": 224,
+      "matched": 224,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "ИНН_ЮЛ": {
+      "gold": 224,
+      "matched": 224,
+      "FP": 52,
+      "q": 0.896,
+      "pool_upper": 1.0
+    },
+    "COOKIE": {
+      "gold": 224,
+      "matched": 60,
+      "other_type_only": 137,
+      "FN": 164,
+      "poor_boundaries": 12,
+      "no_overlap": 15,
+      "q": 0.4225352112676056,
+      "pool_upper": 0.4225352112676056
+    },
+    "ТОКЕН": {
+      "gold": 224,
+      "matched": 88,
+      "other_type_only": 91,
+      "FN": 136,
+      "no_overlap": 29,
+      "ml_not_selected": 7,
+      "poor_boundaries": 7,
+      "candidate_with_conflict": 2,
+      "q": 0.5641025641025641,
+      "pool_upper": 0.601737989834399
+    },
+    "IP": {
+      "gold": 224,
+      "matched": 224,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "MAC": {
+      "gold": 224,
+      "matched": 224,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "ВУ_СЕРИЯ": {
+      "gold": 224,
+      "matched": 96,
+      "other_type_only": 81,
+      "FN": 128,
+      "no_overlap": 44,
+      "poor_boundaries": 3,
+      "q": 0.6,
+      "pool_upper": 0.6
+    },
+    "ВУ_НОМЕР": {
+      "gold": 224,
+      "matched": 84,
+      "other_type_only": 24,
+      "FN": 140,
+      "no_overlap": 110,
+      "ml_not_selected": 6,
+      "q": 0.5454545454545454,
+      "pool_upper": 0.5732484076433121
+    },
+    "SWIFT": {
+      "gold": 224,
+      "matched": 88,
+      "other_not_selected": 136,
+      "FN": 136,
+      "q": 0.5641025641025641,
+      "pool_upper": 1.0
+    },
+    "БАНК": {
+      "gold": 224,
+      "matched": 181,
+      "poor_boundaries": 10,
+      "FN": 43,
+      "other_type_only": 31,
+      "PARTIAL": 3,
+      "no_overlap": 2,
+      "q": 0.8930969398805656,
+      "pool_upper": 0.893332095671277
+    },
+    "БИК": {
+      "gold": 224,
+      "matched": 224,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "КОРР_СЧЕТ": {
+      "gold": 224,
+      "matched": 215,
+      "FP": 2,
+      "no_overlap": 3,
+      "FN": 9,
+      "candidate_with_conflict": 6,
+      "q": 0.9750566893424036,
+      "pool_upper": 0.9932584269662922
+    },
+    "ДОМ_КВАРТИРА": {
+      "gold": 224,
+      "matched": 182,
+      "ml_not_selected": 12,
+      "FN": 42,
+      "poor_boundaries": 29,
+      "no_overlap": 1,
+      "q": 0.896551724137931,
+      "pool_upper": 0.9207083987947916
+    },
+    "УЛИЦА": {
+      "gold": 224,
+      "matched": 176,
+      "candidate_with_conflict": 11,
+      "FN": 48,
+      "FP": 15,
+      "other_type_only": 15,
+      "PARTIAL": 7,
+      "poor_boundaries": 19,
+      "ml_not_selected": 3,
+      "q": 0.8365560325246023,
+      "pool_upper": 0.9070157481436621
+    },
+    "ГОРОД": {
+      "gold": 224,
+      "matched": 180,
+      "FP": 20,
+      "no_overlap": 14,
+      "FN": 44,
+      "other_type_only": 17,
+      "poor_boundaries": 3,
+      "ml_not_selected": 10,
+      "q": 0.8490566037735849,
+      "pool_upper": 0.9154819415688982
+    },
+    "ИНДЕКС": {
+      "gold": 224,
+      "matched": 72,
+      "no_overlap": 89,
+      "FN": 152,
+      "other_type_only": 46,
+      "ml_not_selected": 17,
+      "q": 0.4864864864864865,
+      "pool_upper": 0.5686900958466453
+    },
+    "РАСЧЕТНЫЙ_СЧЕТ": {
+      "FP": 7,
+      "gold": 224,
+      "matched": 224,
+      "q": 0.9846153846153847,
+      "pool_upper": 1.0
+    },
+    "ОСАГО": {
+      "gold": 224,
+      "matched": 59,
+      "other_type_only": 117,
+      "FN": 165,
+      "poor_boundaries": 33,
+      "ml_not_selected": 12,
+      "PARTIAL": 1,
+      "candidate_with_conflict": 3,
+      "q": 0.41494194851085314,
+      "pool_upper": 0.4755512943432403
+    },
+    "VIN": {
+      "gold": 224,
+      "matched": 224,
+      "FP": 3,
+      "q": 0.9933481152993349,
+      "pool_upper": 1.0
+    },
+    "ГОСНОМЕР": {
+      "gold": 224,
+      "matched": 224,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "ПТС": {
+      "gold": 224,
+      "matched": 64,
+      "other_type_only": 111,
+      "FN": 160,
+      "ml_not_selected": 35,
+      "poor_boundaries": 8,
+      "no_overlap": 6,
+      "q": 0.4444444444444444,
+      "pool_upper": 0.5526315789473685
+    },
+    "EMAIL": {
+      "gold": 224,
+      "matched": 224,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "URL": {
+      "gold": 224,
+      "matched": 224,
+      "PARTIAL": 62,
+      "q": 0.9928809776820617,
+      "pool_upper": 0.992880977682062
+    },
+    "ТЕЛЕФОН": {
+      "gold": 224,
+      "matched": 224,
+      "FP": 2,
+      "q": 0.9955555555555555,
+      "pool_upper": 1.0
+    },
+    "МЕСТОПОЛОЖЕНИЕ": {
+      "gold": 224,
+      "matched": 0,
+      "other_type_only": 146,
+      "FN": 224,
+      "FP": 27,
+      "ml_not_selected": 18,
+      "no_overlap": 58,
+      "poor_boundaries": 2,
+      "q": 0.0,
+      "pool_upper": 0.09490168282190056
+    },
+    "ГЕОЛОКАЦИЯ": {
+      "gold": 224,
+      "matched": 224,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "ПАСПОРТ_НОМЕР": {
+      "gold": 224,
+      "matched": 90,
+      "no_overlap": 101,
+      "FN": 134,
+      "candidate_with_conflict": 2,
+      "other_type_only": 28,
+      "FP": 3,
+      "ml_not_selected": 3,
+      "q": 0.5678233438485805,
+      "pool_upper": 0.5956112852664577
+    },
+    "ПАСПОРТ_КЕМ_ВЫДАН": {
+      "gold": 224,
+      "matched": 68,
+      "poor_boundaries": 122,
+      "FN": 156,
+      "other_type_only": 24,
+      "ml_not_selected": 9,
+      "PARTIAL": 16,
+      "candidate_with_conflict": 1,
+      "q": 0.4493655734885115,
+      "pool_upper": 0.4734003652654785
+    },
+    "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": {
+      "gold": 224,
+      "matched": 66,
+      "poor_boundaries": 52,
+      "FN": 158,
+      "other_type_only": 58,
+      "ml_not_selected": 22,
+      "no_overlap": 26,
+      "q": 0.45517241379310347,
+      "pool_upper": 0.5036630036630034
+    },
+    "ПАСПОРТ_СЕРИЯ": {
+      "gold": 224,
+      "matched": 98,
+      "other_type_only": 56,
+      "FN": 126,
+      "poor_boundaries": 51,
+      "no_overlap": 13,
+      "ml_not_selected": 6,
+      "q": 0.6086956521739131,
+      "pool_upper": 0.6341463414634146
+    },
+    "ИМЯ": {
+      "FP": 88,
+      "gold": 224,
+      "matched": 182,
+      "other_type_only": 14,
+      "FN": 42,
+      "no_overlap": 27,
+      "ml_not_selected": 1,
+      "q": 0.7368421052631579,
+      "pool_upper": 0.8992628992628993
+    },
+    "ДАТА_РОЖДЕНИЯ": {
+      "gold": 224,
+      "matched": 130,
+      "ml_not_selected": 83,
+      "FN": 94,
+      "no_overlap": 2,
+      "poor_boundaries": 8,
+      "FP": 3,
+      "other_type_only": 1,
+      "PARTIAL": 1,
+      "q": 0.726890756302521,
+      "pool_upper": 0.9587528604118993
+    },
+    "МЕСТО_РОЖДЕНИЯ": {
+      "gold": 224,
+      "matched": 88,
+      "other_type_only": 74,
+      "FN": 136,
+      "no_overlap": 47,
+      "FP": 21,
+      "ml_not_selected": 15,
+      "q": 0.5285285285285285,
+      "pool_upper": 0.6299694189602446
+    },
+    "СТРАНА": {
+      "gold": 224,
+      "matched": 87,
+      "no_overlap": 39,
+      "FN": 137,
+      "ml_not_selected": 27,
+      "other_type_only": 14,
+      "other_not_selected": 53,
+      "FP": 6,
+      "candidate_with_conflict": 4,
+      "q": 0.5488958990536278,
+      "pool_upper": 0.8658227848101265
+    },
+    "СНИЛС": {
+      "gold": 224,
+      "matched": 224,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "ИНН_ФЛ": {
+      "gold": 224,
+      "matched": 224,
+      "q": 1.0,
+      "pool_upper": 1.0
+    },
+    "ЗАРПЛАТА": {
+      "gold": 224,
+      "matched": 162,
+      "ml_not_selected": 41,
+      "FN": 62,
+      "poor_boundaries": 12,
+      "other_type_only": 3,
+      "no_overlap": 6,
+      "q": 0.8393782383419689,
+      "pool_upper": 0.8812949442071911
+    },
+    "КАРТА_СРОК": {
+      "gold": 224,
+      "matched": 174,
+      "other_type_only": 16,
+      "FN": 50,
+      "poor_boundaries": 10,
+      "no_overlap": 21,
+      "ml_not_selected": 3,
+      "q": 0.8743718592964824,
+      "pool_upper": 0.8763804773779837
+    },
+    "КАРТА_PAN": {
+      "gold": 224,
+      "matched": 75,
+      "other_not_selected": 78,
+      "FN": 149,
+      "poor_boundaries": 22,
+      "ml_not_selected": 42,
+      "FP": 19,
+      "candidate_with_conflict": 6,
+      "no_overlap": 1,
+      "q": 0.4716981132075472,
+      "pool_upper": 0.9282605024535295
+    },
+    "КАРТА_CVV": {
+      "gold": 224,
+      "matched": 90,
+      "no_overlap": 72,
+      "FN": 134,
+      "other_type_only": 43,
+      "ml_not_selected": 19,
+      "FP": 4,
+      "q": 0.5660377358490566,
+      "pool_upper": 0.6546546546546547
+    },
+    "КАРТА_PIN": {
+      "gold": 224,
+      "matched": 76,
+      "other_type_only": 40,
+      "FN": 148,
+      "no_overlap": 94,
+      "ml_not_selected": 14,
+      "q": 0.5066666666666667,
+      "pool_upper": 0.5732484076433121
+    },
+    "ЛОГИН": {
+      "gold": 224,
+      "matched": 114,
+      "FP": 55,
+      "poor_boundaries": 60,
+      "FN": 110,
+      "ml_not_selected": 37,
+      "other_type_only": 9,
+      "stage_removed": 2,
+      "no_overlap": 2,
+      "PARTIAL": 4,
+      "q": 0.5774597116200169,
+      "pool_upper": 0.7508109484195745
+    },
+    "ПАРОЛЬ": {
+      "gold": 224,
+      "matched": 71,
+      "other_type_only": 144,
+      "FN": 153,
+      "PARTIAL": 4,
+      "FP": 2,
+      "no_overlap": 6,
+      "poor_boundaries": 2,
+      "candidate_with_conflict": 1,
+      "q": 0.47631874298540955,
+      "pool_upper": 0.4864864864864865
+    },
+    "ОТЧЕСТВО": {
+      "gold": 224,
+      "matched": 170,
+      "no_overlap": 14,
+      "FN": 54,
+      "other_type_only": 36,
+      "ml_not_selected": 3,
+      "FP": 4,
+      "candidate_with_conflict": 1,
+      "q": 0.8542713567839196,
+      "pool_upper": 0.8743718592964824
+    },
+    "ДОЛЖНОСТЬ": {
+      "gold": 224,
+      "matched": 133,
+      "ml_not_selected": 16,
+      "FN": 91,
+      "poor_boundaries": 21,
+      "PARTIAL": 17,
+      "FP": 33,
+      "no_overlap": 43,
+      "other_not_selected": 6,
+      "other_type_only": 5,
+      "q": 0.6727626312580545,
+      "pool_upper": 0.7853989619505273
+    },
+    "ФАМИЛИЯ": {
+      "gold": 224,
+      "matched": 122,
+      "other_type_only": 41,
+      "FN": 102,
+      "no_overlap": 51,
+      "FP": 23,
+      "candidate_with_conflict": 8,
+      "ml_not_selected": 2,
+      "q": 0.6612466124661247,
+      "pool_upper": 0.7415730337078652
+    },
+    "СЧЕТ": {
+      "gold": 224,
+      "matched": 224,
+      "FP": 1,
+      "q": 0.9977728285077951,
+      "pool_upper": 1.0
+    },
+    "IBAN": {
+      "gold": 224,
+      "matched": 202,
+      "other_type_only": 18,
+      "FN": 22,
+      "poor_boundaries": 2,
+      "no_overlap": 2,
+      "q": 0.9483568075117371,
+      "pool_upper": 0.9483568075117371
+    },
+    "ЭСП": {
+      "gold": 224,
+      "matched": 91,
+      "poor_boundaries": 23,
+      "FN": 133,
+      "other_type_only": 83,
+      "candidate_with_conflict": 9,
+      "ml_not_selected": 18,
+      "q": 0.5777777777777777,
+      "pool_upper": 0.6524644945697577
+    }
+  },
+  "by_family": {
+    "protocols/vendor/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 94,
+      "FN": 18,
+      "FP": 6,
+      "PARTIAL": 2
+    },
+    "protocols/vendor/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 92,
+      "FN": 20
+    },
+    "protocols/session/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 68,
+      "FN": 44,
+      "FP": 6
+    },
+    "protocols/driver/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 24,
+      "FN": 32
+    },
+    "protocols/bank/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 82,
+      "FN": 30,
+      "FP": 3
+    },
+    "protocols/driver/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 22,
+      "FN": 34
+    },
+    "protocols/bank/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 82,
+      "FN": 30,
+      "PARTIAL": 1,
+      "FP": 1
+    },
+    "protocols/card/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 70,
+      "FN": 42,
+      "FP": 2
+    },
+    "protocols/driver/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 24,
+      "FN": 32
+    },
+    "protocols/mailing/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 100,
+      "FN": 12,
+      "FP": 4
+    },
+    "protocols/refund/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "FP": 3,
+      "gold": 112,
+      "matched": 98,
+      "FN": 14
+    },
+    "protocols/vendor/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 88,
+      "FN": 24,
+      "PARTIAL": 4
+    },
+    "protocols/vendor/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 94,
+      "PARTIAL": 2,
+      "FN": 18
+    },
+    "protocols/vehicle/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 2,
+      "gold": 112,
+      "matched": 76,
+      "FN": 36,
+      "FP": 4
+    },
+    "protocols/vendor/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 96,
+      "FN": 16
+    },
+    "protocols/reply/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 84,
+      "matched": 84,
+      "FP": 1
+    },
+    "protocols/origin/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 27,
+      "FN": 57,
+      "FP": 5,
+      "PARTIAL": 1
+    },
+    "protocols/fieldwork/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 28,
+      "FN": 28,
+      "FP": 5
+    },
+    "protocols/passport/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 2,
+      "gold": 112,
+      "matched": 38,
+      "FN": 74,
+      "FP": 3,
+      "PARTIAL": 4
+    },
+    "protocols/origin/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 84,
+      "matched": 55,
+      "FN": 29,
+      "FP": 2
+    },
+    "protocols/session/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 77,
+      "FN": 35,
+      "FP": 6
+    },
+    "protocols/origin/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 12,
+      "FP": 44,
+      "gold": 84,
+      "matched": 36,
+      "FN": 48
+    },
+    "protocols/reply/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 84
+    },
+    "protocols/origin/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 45,
+      "FN": 39,
+      "FP": 7
+    },
+    "protocols/card/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 48,
+      "FN": 64,
+      "FP": 2
+    },
+    "protocols/session/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 66,
+      "FN": 46,
+      "FP": 12
+    },
+    "protocols/card/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 49,
+      "FN": 63,
+      "FP": 2
+    },
+    "protocols/bank/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 2,
+      "gold": 112,
+      "matched": 92,
+      "FN": 20,
+      "FP": 2
+    },
+    "protocols/vehicle/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 78,
+      "FN": 34,
+      "FP": 3
+    },
+    "protocols/reply/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 84
+    },
+    "protocols/vehicle/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 74,
+      "FN": 38,
+      "FP": 6,
+      "PARTIAL": 1
+    },
+    "protocols/vehicle/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 58,
+      "FN": 54,
+      "FP": 4
+    },
+    "protocols/payroll/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 79,
+      "FN": 5
+    },
+    "protocols/origin/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 36,
+      "FN": 48,
+      "FP": 5
+    },
+    "protocols/card/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 50,
+      "FN": 62,
+      "FP": 2
+    },
+    "protocols/mailing/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 86,
+      "FN": 26,
+      "FP": 6,
+      "PARTIAL": 2
+    },
+    "protocols/passport/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 24,
+      "FN": 88,
+      "FP": 2,
+      "PARTIAL": 6
+    },
+    "protocols/vehicle/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 75,
+      "FN": 37,
+      "FP": 1
+    },
+    "protocols/card/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 50,
+      "FN": 62,
+      "FP": 2
+    },
+    "protocols/login/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 33,
+      "FN": 23
+    },
+    "protocols/reply/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 84,
+      "PARTIAL": 14
+    },
+    "protocols/fieldwork/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 28,
+      "FN": 28,
+      "FP": 6
+    },
+    "protocols/passport/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 38,
+      "FN": 74,
+      "FP": 4
+    },
+    "protocols/reply/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 84,
+      "PARTIAL": 20
+    },
+    "protocols/vendor/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 94,
+      "FN": 18,
+      "PARTIAL": 2
+    },
+    "protocols/staff/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 31,
+      "FN": 81,
+      "FP": 9,
+      "PARTIAL": 1
+    },
+    "protocols/staff/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 88,
+      "FN": 24,
+      "FP": 1
+    },
+    "protocols/session/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 76,
+      "FN": 36,
+      "FP": 9
+    },
+    "protocols/fieldwork/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 28,
+      "FN": 28,
+      "FP": 9
+    },
+    "protocols/session/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 84,
+      "FN": 28,
+      "FP": 7
+    },
+    "protocols/vendor/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 93,
+      "FN": 19,
+      "FP": 1
+    },
+    "protocols/driver/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 12,
+      "FN": 44,
+      "FP": 13
+    },
+    "protocols/refund/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 94,
+      "FN": 18,
+      "FP": 1
+    },
+    "protocols/payroll/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 70,
+      "FN": 14
+    },
+    "protocols/staff/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 45,
+      "FN": 67,
+      "FP": 9,
+      "PARTIAL": 1
+    },
+    "protocols/reply/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 84,
+      "matched": 84,
+      "PARTIAL": 8,
+      "FP": 1
+    },
+    "protocols/payroll/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 79,
+      "FN": 5
+    },
+    "protocols/session/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 75,
+      "FN": 37,
+      "FP": 11
+    },
+    "protocols/vendor/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 92,
+      "FN": 20,
+      "PARTIAL": 2
+    },
+    "protocols/refund/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 92,
+      "FN": 20,
+      "FP": 2
+    },
+    "protocols/passport/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 42,
+      "FN": 70,
+      "PARTIAL": 2,
+      "FP": 3
+    },
+    "protocols/login/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 25,
+      "FN": 31
+    },
+    "protocols/origin/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 41,
+      "FN": 43,
+      "FP": 1
+    },
+    "protocols/vehicle/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 62,
+      "FN": 50,
+      "FP": 4
+    },
+    "protocols/mailing/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 76,
+      "PARTIAL": 4,
+      "FN": 36,
+      "FP": 4
+    },
+    "protocols/payroll/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 76,
+      "FN": 8
+    },
+    "protocols/card/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 30,
+      "FN": 82
+    },
+    "protocols/payroll/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 76,
+      "FN": 8
+    },
+    "protocols/vehicle/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 62,
+      "FN": 50,
+      "FP": 2
+    },
+    "protocols/driver/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 26,
+      "FN": 30
+    },
+    "protocols/login/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 15,
+      "FN": 41,
+      "FP": 7
+    },
+    "protocols/fieldwork/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 28,
+      "FN": 28
+    },
+    "protocols/card/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 52,
+      "FN": 60
+    },
+    "protocols/staff/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 94,
+      "FN": 18,
+      "FP": 3
+    },
+    "protocols/passport/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 48,
+      "FN": 64,
+      "FP": 1,
+      "PARTIAL": 2
+    },
+    "protocols/reply/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 84,
+      "PARTIAL": 8
+    },
+    "protocols/refund/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 87,
+      "FN": 25,
+      "FP": 6
+    },
+    "protocols/mailing/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 90,
+      "FN": 22
+    },
+    "protocols/staff/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 91,
+      "FN": 21,
+      "PARTIAL": 8,
+      "FP": 15
+    },
+    "protocols/origin/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 84,
+      "matched": 26,
+      "FN": 58,
+      "FP": 2
+    },
+    "protocols/refund/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 105,
+      "FN": 7,
+      "FP": 2
+    },
+    "protocols/mailing/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 92,
+      "FN": 20,
+      "FP": 27
+    },
+    "protocols/staff/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 86,
+      "FN": 26,
+      "FP": 22,
+      "PARTIAL": 7
+    },
+    "protocols/staff/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 84,
+      "FN": 28,
+      "FP": 2
+    },
+    "protocols/fieldwork/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 28,
+      "FN": 28,
+      "FP": 4
+    },
+    "protocols/bank/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 100,
+      "FN": 12
+    },
+    "protocols/driver/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 14,
+      "FN": 42
+    },
+    "protocols/passport/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 56,
+      "FN": 56,
+      "FP": 3
+    },
+    "protocols/session/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 75,
+      "FN": 37,
+      "FP": 4
+    },
+    "protocols/fieldwork/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 28,
+      "FN": 28,
+      "FP": 11
+    },
+    "protocols/login/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 29,
+      "FN": 27,
+      "PARTIAL": 2
+    },
+    "protocols/payroll/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 84
+    },
+    "protocols/origin/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 39,
+      "FN": 45,
+      "FP": 3
+    },
+    "protocols/bank/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 95,
+      "FN": 17,
+      "FP": 2,
+      "PARTIAL": 2
+    },
+    "protocols/refund/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 92,
+      "FN": 20,
+      "FP": 20
+    },
+    "protocols/bank/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 85,
+      "FN": 27,
+      "FP": 1
+    },
+    "protocols/login/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 16,
+      "FN": 40,
+      "PARTIAL": 3
+    },
+    "protocols/session/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 75,
+      "FN": 37,
+      "FP": 8
+    },
+    "protocols/login/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 22,
+      "FN": 34
+    },
+    "protocols/login/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 56,
+      "matched": 24,
+      "FN": 32,
+      "FP": 3
+    },
+    "protocols/payroll/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 70,
+      "FN": 14,
+      "FP": 2
+    },
+    "protocols/fieldwork/5": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 28,
+      "FN": 28
+    },
+    "protocols/mailing/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 48,
+      "FN": 64,
+      "FP": 4,
+      "PARTIAL": 1
+    },
+    "protocols/card/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 66,
+      "FN": 46
+    },
+    "protocols/vehicle/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 86,
+      "FN": 26,
+      "FP": 1
+    },
+    "protocols/refund/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 93,
+      "FN": 19,
+      "FP": 1
+    },
+    "protocols/payroll/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 76,
+      "FN": 8
+    },
+    "protocols/staff/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 88,
+      "FN": 24
+    },
+    "protocols/passport/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 112,
+      "matched": 38,
+      "FN": 74,
+      "FP": 3
+    },
+    "protocols/driver/4": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 30,
+      "FN": 26
+    },
+    "protocols/bank/7": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 85,
+      "FN": 27,
+      "FP": 4
+    },
+    "protocols/fieldwork/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 28,
+      "FN": 28,
+      "FP": 1
+    },
+    "protocols/refund/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 80,
+      "FN": 32,
+      "FP": 6
+    },
+    "protocols/mailing/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 30,
+      "FN": 82,
+      "FP": 9
+    },
+    "protocols/mailing/2": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 88,
+      "FN": 24
+    },
+    "protocols/login/8": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 1,
+      "gold": 56,
+      "matched": 21,
+      "FN": 35,
+      "FP": 6,
+      "PARTIAL": 3
+    },
+    "protocols/reply/3": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 84,
+      "matched": 84,
+      "PARTIAL": 12
+    },
+    "protocols/bank/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 87,
+      "FN": 25,
+      "FP": 1
+    },
+    "protocols/passport/6": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 112,
+      "matched": 38,
+      "FN": 74,
+      "PARTIAL": 2,
+      "FP": 3
+    },
+    "protocols/driver/1": {
+      "documents": 40,
+      "negative": 12,
+      "negative_fp": 0,
+      "gold": 56,
+      "matched": 28,
+      "FN": 28
+    }
+  },
+  "by_language": {
+    "ru": {
+      "documents": 3600,
+      "negative": 1080,
+      "negative_fp": 31,
+      "gold": 8568,
+      "matched": 5809,
+      "FN": 2759,
+      "FP": 323,
+      "PARTIAL": 115
+    },
+    "en": {
+      "documents": 1200,
+      "negative": 360,
+      "negative_fp": 8,
+      "gold": 2856,
+      "matched": 1680,
+      "FN": 1176,
+      "FP": 112,
+      "PARTIAL": 12
+    }
+  },
+  "stages": {
+    "rules3": {
+      "matched": 5405,
+      "fp": 141,
+      "gained": 5405,
+      "lost": 0
+    },
+    "v6": {
+      "matched": 6061,
+      "fp": 612,
+      "gained": 656,
+      "lost": 0
+    },
+    "precision": {
+      "matched": 6056,
+      "fp": 474,
+      "gained": 0,
+      "lost": 5
+    },
+    "context": {
+      "matched": 6468,
+      "fp": 461,
+      "gained": 412,
+      "lost": 0
+    },
+    "publish": {
+      "matched": 6468,
+      "fp": 468,
+      "gained": 0,
+      "lost": 0
+    },
+    "prose": {
+      "matched": 6519,
+      "fp": 468,
+      "gained": 51,
+      "lost": 0
+    },
+    "relations": {
+      "matched": 6596,
+      "fp": 490,
+      "gained": 77,
+      "lost": 0
+    },
+    "answers": {
+      "matched": 6700,
+      "fp": 472,
+      "gained": 104,
+      "lost": 0
+    },
+    "records": {
+      "matched": 6824,
+      "fp": 472,
+      "gained": 124,
+      "lost": 0
+    },
+    "typography": {
+      "matched": 7096,
+      "fp": 472,
+      "gained": 272,
+      "lost": 0
+    },
+    "scope": {
+      "matched": 7200,
+      "fp": 471,
+      "gained": 104,
+      "lost": 0
+    },
+    "evidence": {
+      "matched": 7218,
+      "fp": 463,
+      "gained": 18,
+      "lost": 0
+    },
+    "places": {
+      "matched": 7269,
+      "fp": 455,
+      "gained": 51,
+      "lost": 0
+    },
+    "pairs": {
+      "matched": 7381,
+      "fp": 456,
+      "gained": 112,
+      "lost": 0
+    },
+    "semantics": {
+      "matched": 7474,
+      "fp": 441,
+      "gained": 93,
+      "lost": 0
+    },
+    "geography": {
+      "matched": 7474,
+      "fp": 441,
+      "gained": 0,
+      "lost": 0
+    },
+    "issuance": {
+      "matched": 7489,
+      "fp": 440,
+      "gained": 15,
+      "lost": 0
+    },
+    "employment": {
+      "matched": 7489,
+      "fp": 440,
+      "gained": 0,
+      "lost": 0
+    },
+    "references": {
+      "matched": 7489,
+      "fp": 435,
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "q": 0.7328748712773132,
+  "upper_fixed_classes": {
+    "perfect_selection": 0.8010686628571977,
+    "filter_only": 0.7478529215031692
+  },
+  "lexical": {
+    "n_documents": 2706,
+    "k": 120,
+    "silhouette_cosine": {
+      "12": 0.115452,
+      "24": 0.155871,
+      "36": 0.181174,
+      "48": 0.213835,
+      "60": 0.245847,
+      "72": 0.290121,
+      "96": 0.353359,
+      "120": 0.369862,
+      "144": 0.329975,
+      "180": 0.288588
+    },
+    "zero_vectors": 0,
+    "clusters": {
+      "C01": {
+        "documents": 34,
+        "keywords": [
+          "компании",
+          "юридического лица",
+          "юридического",
+          "сведения",
+          "сведения компании",
+          "внесении изменений",
+          "изменений сведения",
+          "изменений"
+        ],
+        "ids": [
+          "03eb170598b402fd7fe7",
+          "0c44d695fe11a54a67f4",
+          "101190185b8b96861730"
+        ],
+        "families": {
+          "protocols/vendor/5": 22,
+          "protocols/vendor/1": 12
+        },
+        "errors": {
+          "FN": 32,
+          "PARTIAL": 2
+        },
+        "causes": {
+          "no_overlap": 17,
+          "ml_not_selected": 11,
+          "other_not_selected": 4,
+          "boundary_iou_ge_05": 2
+        },
+        "types": {
+          "ОТРАСЛЬ": 34
+        }
+      },
+      "C02": {
+        "documents": 32,
+        "keywords": [
+          "счёт",
+          "iban",
+          "счетов электронных",
+          "счетов",
+          "проверки счетов",
+          "средств платежа",
+          "электронных средств",
+          "платежа"
+        ],
+        "ids": [
+          "123a3fe604fae91bee19",
+          "248372e5f81ab60d90e1",
+          "3d9d01ccff53c17c0f57"
+        ],
+        "families": {
+          "protocols/refund/6": 20,
+          "protocols/refund/2": 12
+        },
+        "errors": {
+          "FN": 31,
+          "FP": 2
+        },
+        "causes": {
+          "other_type_only": 23,
+          "ml_not_selected": 5,
+          "negative": 1,
+          "poor_boundaries": 3,
+          "wrong_type": 1
+        },
+        "types": {
+          "ЭСП": 30,
+          "КАРТА_PAN": 2,
+          "IBAN": 1
+        }
+      },
+      "C03": {
+        "documents": 30,
+        "keywords": [
+          "passport",
+          "internal passport",
+          "internal",
+          "for passport",
+          "record internal",
+          "passport verification",
+          "the",
+          "record"
+        ],
+        "ids": [
+          "00e34b642334f1d50896",
+          "0403efb77dc68f0d8b37",
+          "0db2329fd0c1d09a7fad"
+        ],
+        "families": {
+          "protocols/passport/8": 30
+        },
+        "errors": {
+          "FN": 74,
+          "FP": 3,
+          "PARTIAL": 4
+        },
+        "causes": {
+          "no_overlap": 16,
+          "poor_boundaries": 19,
+          "other_type_only": 33,
+          "ml_not_selected": 6,
+          "negative": 2,
+          "boundary_iou_ge_05": 4,
+          "wrong_type": 1
+        },
+        "types": {
+          "ПАСПОРТ_НОМЕР": 18,
+          "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 24,
+          "ПАСПОРТ_КЕМ_ВЫДАН": 22,
+          "ПАСПОРТ_СЕРИЯ": 16,
+          "ИМЯ": 1
+        }
+      },
+      "C04": {
+        "documents": 30,
+        "keywords": [
+          "автомобиля",
+          "сопроводительных",
+          "акт приёмки",
+          "сопроводительных документов",
+          "приёмки",
+          "автомобиля сопроводительных",
+          "приёмки автомобиля",
+          "документов"
+        ],
+        "ids": [
+          "00b4246fd2222c5ac36b",
+          "04ccc0a243532f071aad",
+          "0a1e5745b8355fd483eb"
+        ],
+        "families": {
+          "protocols/vehicle/6": 30
+        },
+        "errors": {
+          "FN": 36,
+          "FP": 4
+        },
+        "causes": {
+          "other_type_only": 25,
+          "negative": 2,
+          "ml_not_selected": 7,
+          "poor_boundaries": 4,
+          "wrong_type": 2
+        },
+        "types": {
+          "ОСАГО": 16,
+          "ПТС": 20,
+          "ИНН_ЮЛ": 3,
+          "КАРТА_PAN": 1
+        }
+      },
+      "C05": {
+        "documents": 29,
+        "keywords": [
+          "access",
+          "address",
+          "unauthorized",
+          "access investigation",
+          "unauthorized access",
+          "annex unauthorized",
+          "annex",
+          "sealed annex"
+        ],
+        "ids": [
+          "02dab1f016520a85718c",
+          "04646128290a6aed377b",
+          "1143b44b07533119e2ba"
+        ],
+        "families": {
+          "protocols/session/7": 29
+        },
+        "errors": {
+          "FN": 36,
+          "FP": 9
+        },
+        "causes": {
+          "other_type_only": 32,
+          "wrong_type": 8,
+          "negative": 1,
+          "no_overlap": 3,
+          "ml_not_selected": 1
+        },
+        "types": {
+          "COOKIE": 26,
+          "ЛОГИН": 8,
+          "ТОКЕН": 10,
+          "КАРТА_PAN": 1
+        }
+      },
+      "C06": {
+        "documents": 29,
+        "keywords": [
+          "устройства",
+          "клиентского устройства",
+          "журналов",
+          "журналов клиентского",
+          "клиентского",
+          "осмотра журналов",
+          "протокол осмотра",
+          "осмотра"
+        ],
+        "ids": [
+          "01406e2b6082a0db499e",
+          "03bf262ae58fa23b7526",
+          "0b63e1c8f8f82483d43c"
+        ],
+        "families": {
+          "protocols/session/3": 29
+        },
+        "errors": {
+          "FN": 46,
+          "FP": 12
+        },
+        "causes": {
+          "no_overlap": 8,
+          "other_type_only": 35,
+          "wrong_type": 11,
+          "negative": 1,
+          "poor_boundaries": 3
+        },
+        "types": {
+          "ТОКЕН": 20,
+          "COOKIE": 26,
+          "ЛОГИН": 11,
+          "КАРТА_PAN": 1
+        }
+      },
+      "C07": {
+        "documents": 29,
+        "keywords": [
+          "record disclosed",
+          "incident",
+          "incident evidence",
+          "credentials",
+          "disclosed",
+          "disclosed credentials",
+          "evidence record",
+          "password"
+        ],
+        "ids": [
+          "159872fd20bec7203c32",
+          "17d875cc1b1317e0672d",
+          "18dc652c60f728688a8e"
+        ],
+        "families": {
+          "protocols/login/8": 29
+        },
+        "errors": {
+          "FN": 35,
+          "FP": 6,
+          "PARTIAL": 3
+        },
+        "causes": {
+          "other_type_only": 17,
+          "poor_boundaries": 9,
+          "extra": 5,
+          "ml_not_selected": 5,
+          "no_overlap": 4,
+          "boundary_iou_ge_05": 3,
+          "negative": 1
+        },
+        "types": {
+          "ПАРОЛЬ": 16,
+          "ЛОГИН": 24,
+          "ИМЯ": 3,
+          "ИНН_ЮЛ": 1
+        }
+      },
+      "C08": {
+        "documents": 29,
+        "keywords": [
+          "passport",
+          "the authorization",
+          "authorization instrument",
+          "identity schedule",
+          "for passport",
+          "schedule",
+          "instrument",
+          "authorization"
+        ],
+        "ids": [
+          "11f93cbacf0e5d26ce9f",
+          "17b2072ac51d7d705123",
+          "28d12e4ea4de6897290c"
+        ],
+        "families": {
+          "protocols/passport/7": 29
+        },
+        "errors": {
+          "FN": 74,
+          "FP": 3
+        },
+        "causes": {
+          "other_type_only": 21,
+          "no_overlap": 22,
+          "poor_boundaries": 25,
+          "ml_not_selected": 6,
+          "wrong_type": 2,
+          "negative": 1
+        },
+        "types": {
+          "ПАСПОРТ_КЕМ_ВЫДАН": 20,
+          "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 24,
+          "ПАСПОРТ_СЕРИЯ": 14,
+          "ПАСПОРТ_НОМЕР": 16,
+          "ОРГАНИЗАЦИЯ": 2,
+          "ИНН_ЮЛ": 1
+        }
+      },
+      "C09": {
+        "documents": 29,
+        "keywords": [
+          "name",
+          "agreement personnel",
+          "employment",
+          "employment agreement",
+          "personnel",
+          "personnel particulars",
+          "agreement",
+          "employee"
+        ],
+        "ids": [
+          "0bbc25a48de7d7b68224",
+          "0d368632746b778b885c",
+          "1598ed12cd7befacdd5c"
+        ],
+        "families": {
+          "protocols/staff/7": 29
+        },
+        "errors": {
+          "FN": 67,
+          "FP": 9,
+          "PARTIAL": 1
+        },
+        "causes": {
+          "other_type_only": 27,
+          "candidate_with_conflict": 6,
+          "no_overlap": 30,
+          "wrong_type": 8,
+          "boundary_iou_ge_05": 1,
+          "poor_boundaries": 3,
+          "ml_not_selected": 1,
+          "negative": 1
+        },
+        "types": {
+          "ОТЧЕСТВО": 23,
+          "ФАМИЛИЯ": 17,
+          "ИМЯ": 16,
+          "ГОРОД": 6,
+          "ДОЛЖНОСТЬ": 12,
+          "УЛИЦА": 2,
+          "ИНН_ЮЛ": 1
+        }
+      },
+      "C10": {
+        "documents": 29,
+        "keywords": [
+          "декларация",
+          "заявителя своём",
+          "декларация заявителя",
+          "своём происхождении",
+          "своём",
+          "происхождении",
+          "рождения",
+          "заявителя"
+        ],
+        "ids": [
+          "061e2d57a8e4140674c6",
+          "25c219bd1ac9c071a9cd",
+          "31287b4c279fc10925fc"
+        ],
+        "families": {
+          "protocols/origin/3": 29
+        },
+        "errors": {
+          "FN": 58,
+          "FP": 2
+        },
+        "causes": {
+          "other_type_only": 7,
+          "wrong_type": 1,
+          "other_not_selected": 13,
+          "no_overlap": 12,
+          "ml_not_selected": 25,
+          "negative": 1,
+          "poor_boundaries": 1
+        },
+        "types": {
+          "МЕСТО_РОЖДЕНИЯ": 21,
+          "СТРАНА": 20,
+          "ИМЯ": 1,
+          "ДАТА_РОЖДЕНИЯ": 17,
+          "ИНН_ЮЛ": 1
+        }
+      },
+      "C11": {
+        "documents": 28,
+        "keywords": [
+          "данных доверенности",
+          "лист паспортных",
+          "паспортных",
+          "паспортных данных",
+          "доверенности",
+          "паспорта",
+          "данных",
+          "подразделения"
+        ],
+        "ids": [
+          "04210ac2f2404fa63c14",
+          "07833d4409f430957590",
+          "08e18d67dbf173f376e4"
+        ],
+        "families": {
+          "protocols/passport/2": 28
+        },
+        "errors": {
+          "FN": 70,
+          "PARTIAL": 2,
+          "FP": 3
+        },
+        "causes": {
+          "poor_boundaries": 30,
+          "other_type_only": 15,
+          "no_overlap": 23,
+          "boundary_iou_ge_05": 2,
+          "wrong_type": 3,
+          "ml_not_selected": 2
+        },
+        "types": {
+          "ПАСПОРТ_СЕРИЯ": 18,
+          "ПАСПОРТ_КЕМ_ВЫДАН": 20,
+          "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 14,
+          "ПАСПОРТ_НОМЕР": 20,
+          "ОРГАНИЗАЦИЯ": 3
+        }
+      },
+      "C12": {
+        "documents": 28,
+        "keywords": [
+          "account",
+          "available reimbursement",
+          "destinations",
+          "reimbursement destinations",
+          "record available",
+          "available",
+          "record",
+          "reimbursement"
+        ],
+        "ids": [
+          "0f3ade17d201f565f720",
+          "11fd5e2171edac9d0fd4",
+          "14fd27e2cd66444e28e0"
+        ],
+        "families": {
+          "protocols/refund/8": 28
+        },
+        "errors": {
+          "FN": 32,
+          "FP": 6
+        },
+        "causes": {
+          "other_type_only": 24,
+          "wrong_type": 6,
+          "poor_boundaries": 2,
+          "ml_not_selected": 2,
+          "no_overlap": 2,
+          "candidate_with_conflict": 2
+        },
+        "types": {
+          "ЭСП": 20,
+          "КАРТА_PAN": 3,
+          "IBAN": 12,
+          "ИНН_ЮЛ": 3
+        }
+      },
+      "C13": {
+        "documents": 28,
+        "keywords": [
+          "карты",
+          "хищении данных",
+          "хищении",
+          "данных карты",
+          "дела хищении",
+          "дела",
+          "материалам дела",
+          "приложение материалам"
+        ],
+        "ids": [
+          "061441e26d67c039a493",
+          "1113b5429d0aba7b7058",
+          "1617f4ccf9e461f74c21"
+        ],
+        "families": {
+          "protocols/card/1": 28
+        },
+        "errors": {
+          "FN": 63,
+          "FP": 2
+        },
+        "causes": {
+          "ml_not_selected": 18,
+          "poor_boundaries": 4,
+          "no_overlap": 13,
+          "other_not_selected": 13,
+          "candidate_with_conflict": 2,
+          "wrong_type": 2,
+          "other_type_only": 13
+        },
+        "types": {
+          "КАРТА_CVV": 16,
+          "КАРТА_PIN": 20,
+          "КАРТА_PAN": 21,
+          "КАРТА_СРОК": 6,
+          "СЧЕТ": 1,
+          "ДАТА_РОЖДЕНИЯ": 1
+        }
+      },
+      "C14": {
+        "documents": 28,
+        "keywords": [
+          "birth",
+          "citizenship",
+          "birth particulars",
+          "and birth",
+          "record citizenship",
+          "citizenship and",
+          "record",
+          "and"
+        ],
+        "ids": [
+          "012e6bebd4abfc14a477",
+          "0177d6cad5090190942a",
+          "0a2d1171700518ec4bf1"
+        ],
+        "families": {
+          "protocols/origin/8": 28
+        },
+        "errors": {
+          "FN": 39,
+          "FP": 7
+        },
+        "causes": {
+          "other_type_only": 18,
+          "no_overlap": 17,
+          "wrong_type": 6,
+          "extra": 1,
+          "ml_not_selected": 3,
+          "candidate_with_conflict": 1
+        },
+        "types": {
+          "МЕСТО_РОЖДЕНИЯ": 17,
+          "СТРАНА": 17,
+          "ДАТА_РОЖДЕНИЯ": 6,
+          "ГОРОД": 1,
+          "ИМЯ": 5
+        }
+      },
+      "C15": {
+        "documents": 28,
+        "keywords": [
+          "осмотра водительских",
+          "акт осмотра",
+          "водительских документов",
+          "водительских",
+          "документов",
+          "осмотра",
+          "акт",
+          "удостоверения"
+        ],
+        "ids": [
+          "032deb08514a65db1cf0",
+          "206cb8535c38b7caabb9",
+          "227f63e05cd2812ce0f1"
+        ],
+        "families": {
+          "protocols/driver/6": 28
+        },
+        "errors": {
+          "FN": 44,
+          "FP": 13
+        },
+        "causes": {
+          "no_overlap": 24,
+          "other_type_only": 20,
+          "extra": 13
+        },
+        "types": {
+          "ВУ_НОМЕР": 22,
+          "ВУ_СЕРИЯ": 22,
+          "ОТРАСЛЬ": 11,
+          "МЕСТОПОЛОЖЕНИЕ": 2
+        }
+      },
+      "C16": {
+        "documents": 28,
+        "keywords": [
+          "рождения",
+          "проживание",
+          "разрешению проживание",
+          "сведений разрешению",
+          "разрешению",
+          "лист сведений",
+          "лист",
+          "сведений"
+        ],
+        "ids": [
+          "01e807431e5718f84306",
+          "09870e8da90996bdfd02",
+          "0ebb62eb485eedfeacc3"
+        ],
+        "families": {
+          "protocols/origin/2": 28
+        },
+        "errors": {
+          "FN": 57,
+          "FP": 5,
+          "PARTIAL": 1
+        },
+        "causes": {
+          "ml_not_selected": 22,
+          "other_not_selected": 7,
+          "no_overlap": 9,
+          "other_type_only": 16,
+          "wrong_type": 5,
+          "poor_boundaries": 2,
+          "boundary_iou_ge_05": 1,
+          "candidate_with_conflict": 1
+        },
+        "types": {
+          "ДАТА_РОЖДЕНИЯ": 20,
+          "СТРАНА": 19,
+          "МЕСТО_РОЖДЕНИЯ": 22,
+          "ГОРОД": 2
+        }
+      },
+      "C17": {
+        "documents": 28,
+        "keywords": [
+          "vehicle",
+          "the transfer",
+          "transfer agreement",
+          "vehicle particulars",
+          "schedule",
+          "transfer",
+          "policy",
+          "particulars schedule"
+        ],
+        "ids": [
+          "0df48ea486ee70fe28f3",
+          "20a4a8a9fc5abfaf57e3",
+          "2903f4c9ce117d3793fc"
+        ],
+        "families": {
+          "protocols/vehicle/7": 28
+        },
+        "errors": {
+          "FN": 54,
+          "FP": 4
+        },
+        "causes": {
+          "other_type_only": 36,
+          "poor_boundaries": 11,
+          "ml_not_selected": 5,
+          "candidate_with_conflict": 1,
+          "no_overlap": 1,
+          "wrong_type": 4
+        },
+        "types": {
+          "ОСАГО": 28,
+          "ПТС": 26,
+          "ИНН_ЮЛ": 4
+        }
+      },
+      "C18": {
+        "documents": 28,
+        "keywords": [
+          "изысканий",
+          "договору полевых",
+          "полевых изысканий",
+          "полевых",
+          "приложение договору",
+          "договору",
+          "приложение",
+          "координаты"
+        ],
+        "ids": [
+          "0455f8ad5985a0863d1a",
+          "0ef102a1d8113d6857e7",
+          "1106708f2625023b223e"
+        ],
+        "families": {
+          "protocols/fieldwork/1": 28
+        },
+        "errors": {
+          "FN": 28,
+          "FP": 6
+        },
+        "causes": {
+          "other_type_only": 18,
+          "wrong_type": 6,
+          "ml_not_selected": 4,
+          "no_overlap": 6
+        },
+        "types": {
+          "МЕСТОПОЛОЖЕНИЕ": 28,
+          "ОРГАНИЗАЦИЯ": 1,
+          "ГОРОД": 1,
+          "МЕСТО_РОЖДЕНИЯ": 3,
+          "УЛИЦА": 1
+        }
+      },
+      "C19": {
+        "documents": 28,
+        "keywords": [
+          "карты",
+          "доступом",
+          "данных под",
+          "ограниченным доступом",
+          "ограниченным",
+          "исследования платёжных",
+          "под ограниченным",
+          "под"
+        ],
+        "ids": [
+          "01f4c1eba08f24275bff",
+          "07c91bab2018484dc097",
+          "0dadacb3b0c621926875"
+        ],
+        "families": {
+          "protocols/card/6": 28
+        },
+        "errors": {
+          "FN": 62,
+          "FP": 2
+        },
+        "causes": {
+          "other_not_selected": 15,
+          "no_overlap": 20,
+          "other_type_only": 16,
+          "wrong_type": 2,
+          "ml_not_selected": 10,
+          "poor_boundaries": 1
+        },
+        "types": {
+          "КАРТА_PAN": 22,
+          "КАРТА_CVV": 20,
+          "КАРТА_PIN": 22
+        }
+      },
+      "C20": {
+        "documents": 28,
+        "keywords": [
+          "разрешению обследование",
+          "обследование",
+          "сведения разрешению",
+          "обследование местности",
+          "местности",
+          "разрешению",
+          "сведения",
+          "местности реквизиту"
+        ],
+        "ids": [
+          "13eca55425914cea2ca3",
+          "148188aae4fc4d8a2d1e",
+          "161843cb9f9d3e031d37"
+        ],
+        "families": {
+          "protocols/fieldwork/2": 28
+        },
+        "errors": {
+          "FN": 28,
+          "FP": 1
+        },
+        "causes": {
+          "no_overlap": 11,
+          "other_type_only": 16,
+          "wrong_type": 1,
+          "ml_not_selected": 1
+        },
+        "types": {
+          "МЕСТОПОЛОЖЕНИЕ": 28,
+          "МЕСТО_РОЖДЕНИЯ": 1
+        }
+      },
+      "C21": {
+        "documents": 28,
+        "keywords": [
+          "point",
+          "geographical",
+          "record geographical",
+          "geographical reference",
+          "reference point",
+          "reference",
+          "record",
+          "point the"
+        ],
+        "ids": [
+          "0f1d5740c71f23ea7871",
+          "1d57983bbb87aa4a6907",
+          "350c44572b6b9be53806"
+        ],
+        "families": {
+          "protocols/fieldwork/8": 28
+        },
+        "errors": {
+          "FN": 28,
+          "FP": 11
+        },
+        "causes": {
+          "other_type_only": 26,
+          "no_overlap": 1,
+          "wrong_type": 10,
+          "extra": 1,
+          "poor_boundaries": 1
+        },
+        "types": {
+          "МЕСТОПОЛОЖЕНИЕ": 28,
+          "ОРГАНИЗАЦИЯ": 5,
+          "ИМЯ": 2,
+          "МЕСТО_РОЖДЕНИЯ": 2,
+          "ДОЛЖНОСТЬ": 1,
+          "ФАМИЛИЯ": 1
+        }
+      },
+      "C22": {
+        "documents": 28,
+        "keywords": [
+          "автомобиля",
+          "распоряжение передаче",
+          "передаче",
+          "передаче автомобиля",
+          "распоряжение",
+          "перенести",
+          "перенести строку",
+          "указать"
+        ],
+        "ids": [
+          "1239d551c71ba07d4046",
+          "1ce4c15f46b5a6a947bf",
+          "2365e48fb52871dc4af1"
+        ],
+        "families": {
+          "protocols/vehicle/3": 28
+        },
+        "errors": {
+          "FN": 50,
+          "FP": 4
+        },
+        "causes": {
+          "other_type_only": 37,
+          "poor_boundaries": 7,
+          "ml_not_selected": 4,
+          "wrong_type": 4,
+          "candidate_with_conflict": 1,
+          "no_overlap": 1
+        },
+        "types": {
+          "ПТС": 26,
+          "ОСАГО": 24,
+          "ИНН_ЮЛ": 4
+        }
+      },
+      "C23": {
+        "documents": 28,
+        "keywords": [
+          "выписка приказа",
+          "допуске работе",
+          "приказа допуске",
+          "приказа",
+          "работе",
+          "допуске",
+          "выписка",
+          "отчество"
+        ],
+        "ids": [
+          "06ae5c7cb64dcfb34d94",
+          "06d82eb2506b2b1c97a8",
+          "0f7b0f8d2b5a4e08eaf4"
+        ],
+        "families": {
+          "protocols/staff/3": 28
+        },
+        "errors": {
+          "FN": 26,
+          "FP": 22,
+          "PARTIAL": 7
+        },
+        "causes": {
+          "poor_boundaries": 4,
+          "extra": 22,
+          "boundary_iou_ge_05": 7,
+          "no_overlap": 20,
+          "ml_not_selected": 1,
+          "other_type_only": 1
+        },
+        "types": {
+          "ДОЛЖНОСТЬ": 21,
+          "ИМЯ": 15,
+          "ФАМИЛИЯ": 19
+        }
+      },
+      "C24": {
+        "documents": 28,
+        "keywords": [
+          "card",
+          "for card",
+          "details note",
+          "note",
+          "card details",
+          "recovered",
+          "record recovered",
+          "recovered card"
+        ],
+        "ids": [
+          "0c8298c4fcfed488f990",
+          "1d9860111a157090ee0a",
+          "36c4583aa372fe2b2b03"
+        ],
+        "families": {
+          "protocols/card/8": 28
+        },
+        "errors": {
+          "FN": 60
+        },
+        "causes": {
+          "no_overlap": 30,
+          "poor_boundaries": 5,
+          "other_type_only": 16,
+          "other_not_selected": 8,
+          "ml_not_selected": 1
+        },
+        "types": {
+          "КАРТА_PIN": 16,
+          "КАРТА_PAN": 14,
+          "КАРТА_CVV": 16,
+          "КАРТА_СРОК": 14
+        }
+      },
+      "C25": {
+        "documents": 28,
+        "keywords": [
+          "предъявителе",
+          "выписка листа",
+          "листа сведений",
+          "сведений предъявителе",
+          "листа",
+          "паспорта",
+          "выписка",
+          "подразделения"
+        ],
+        "ids": [
+          "0ca7b6a0cb466821f4e9",
+          "2eb10ac636b567436e06",
+          "3375f729f7e8d356db93"
+        ],
+        "families": {
+          "protocols/passport/3": 28
+        },
+        "errors": {
+          "FN": 88,
+          "FP": 2,
+          "PARTIAL": 6
+        },
+        "causes": {
+          "poor_boundaries": 36,
+          "no_overlap": 22,
+          "other_type_only": 25,
+          "ml_not_selected": 5,
+          "wrong_type": 2,
+          "boundary_iou_ge_05": 6
+        },
+        "types": {
+          "ПАСПОРТ_СЕРИЯ": 20,
+          "ПАСПОРТ_НОМЕР": 22,
+          "ПАСПОРТ_КЕМ_ВЫДАН": 28,
+          "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 24,
+          "ОРГАНИЗАЦИЯ": 2
+        }
+      },
+      "C26": {
+        "documents": 28,
+        "keywords": [
+          "договору гражданином",
+          "удостоверения личности",
+          "раздел",
+          "личности",
+          "личности договору",
+          "раздел удостоверения",
+          "паспорта",
+          "гражданином"
+        ],
+        "ids": [
+          "0250c8f1ca16f4db8abb",
+          "08c17ccf06b472cd204e",
+          "0fa89c689d57fd4a0dac"
+        ],
+        "families": {
+          "protocols/passport/1": 28
+        },
+        "errors": {
+          "FN": 74,
+          "FP": 4
+        },
+        "causes": {
+          "poor_boundaries": 28,
+          "candidate_with_conflict": 2,
+          "ml_not_selected": 9,
+          "wrong_type": 4,
+          "other_type_only": 25,
+          "no_overlap": 10
+        },
+        "types": {
+          "ПАСПОРТ_КЕМ_ВЫДАН": 22,
+          "ПАСПОРТ_НОМЕР": 16,
+          "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 20,
+          "ПАСПОРТ_СЕРИЯ": 16,
+          "ИМЯ": 2,
+          "ОРГАНИЗАЦИЯ": 2
+        }
+      },
+      "C27": {
+        "documents": 28,
+        "keywords": [
+          "обследования",
+          "распоряжение выезде",
+          "выезде объект",
+          "объект обследования",
+          "выезде",
+          "объект",
+          "распоряжение",
+          "координаты"
+        ],
+        "ids": [
+          "055a2266180a9fd8c046",
+          "0f9cd849ace999264e3c",
+          "1680890f9b4fb293f934"
+        ],
+        "families": {
+          "protocols/fieldwork/3": 28
+        },
+        "errors": {
+          "FN": 28
+        },
+        "causes": {
+          "other_type_only": 16,
+          "no_overlap": 10,
+          "ml_not_selected": 2
+        },
+        "types": {
+          "МЕСТОПОЛОЖЕНИЕ": 28
+        }
+      },
+      "C28": {
+        "documents": 28,
+        "keywords": [
+          "survey",
+          "survey contract",
+          "contract location",
+          "location",
+          "location schedule",
+          "contract",
+          "schedule",
+          "coordinates"
+        ],
+        "ids": [
+          "00d1bc4120d3c230c4f0",
+          "01770c7649c8ec061e7f",
+          "091f376113ee756818d8"
+        ],
+        "families": {
+          "protocols/fieldwork/7": 28
+        },
+        "errors": {
+          "FN": 28,
+          "FP": 5
+        },
+        "causes": {
+          "other_type_only": 24,
+          "no_overlap": 3,
+          "wrong_type": 4,
+          "poor_boundaries": 1,
+          "extra": 1
+        },
+        "types": {
+          "МЕСТОПОЛОЖЕНИЕ": 28,
+          "МЕСТО_РОЖДЕНИЯ": 2,
+          "ОРГАНИЗАЦИЯ": 1,
+          "ДОЛЖНОСТЬ": 1,
+          "ФАМИЛИЯ": 1
+        }
+      },
+      "C29": {
+        "documents": 28,
+        "keywords": [
+          "пункта",
+          "размещении геодезического",
+          "размещении",
+          "геодезического",
+          "геодезического пункта",
+          "ходатайство размещении",
+          "ходатайство",
+          "пункта подтверждаю"
+        ],
+        "ids": [
+          "0a98c16d6144ea2cf4eb",
+          "12d4e5c6f8fbbe3640cd",
+          "149eb24b6c7a72a55d6a"
+        ],
+        "families": {
+          "protocols/fieldwork/5": 28
+        },
+        "errors": {
+          "FN": 28
+        },
+        "causes": {
+          "no_overlap": 7,
+          "ml_not_selected": 4,
+          "other_type_only": 17
+        },
+        "types": {
+          "МЕСТОПОЛОЖЕНИЕ": 28
+        }
+      },
+      "C30": {
+        "documents": 28,
+        "keywords": [
+          "карты",
+          "обнаруженных платёжных",
+          "обнаруженных",
+          "сведений обнаруженных",
+          "платёжных данных",
+          "платёжных",
+          "лист сведений",
+          "карты записано"
+        ],
+        "ids": [
+          "05e63f93a3a90abd6a70",
+          "0e51b5583f0edc2cf4dc",
+          "256c26b9aba9804b2ff2"
+        ],
+        "families": {
+          "protocols/card/2": 28
+        },
+        "errors": {
+          "FN": 64,
+          "FP": 2
+        },
+        "causes": {
+          "other_not_selected": 10,
+          "no_overlap": 23,
+          "other_type_only": 16,
+          "poor_boundaries": 4,
+          "ml_not_selected": 11,
+          "wrong_type": 2
+        },
+        "types": {
+          "КАРТА_PAN": 22,
+          "КАРТА_CVV": 20,
+          "КАРТА_PIN": 20,
+          "КАРТА_СРОК": 4
+        }
+      },
+      "C31": {
+        "documents": 28,
+        "keywords": [
+          "расшифровка",
+          "расшифровка материалов",
+          "расследования",
+          "материалов технического",
+          "технического расследования",
+          "технического",
+          "материалов",
+          "адрес"
+        ],
+        "ids": [
+          "0b3e2c4ad2854acabb64",
+          "1025ee0934013267162f",
+          "150499b221005ad9c225"
+        ],
+        "families": {
+          "protocols/session/5": 28
+        },
+        "errors": {
+          "FN": 37,
+          "FP": 8
+        },
+        "causes": {
+          "no_overlap": 5,
+          "other_type_only": 26,
+          "wrong_type": 7,
+          "candidate_with_conflict": 1,
+          "poor_boundaries": 1,
+          "ml_not_selected": 4,
+          "extra": 1
+        },
+        "types": {
+          "ТОКЕН": 19,
+          "COOKIE": 18,
+          "ЛОГИН": 6,
+          "ОТРАСЛЬ": 1,
+          "VIN": 1
+        }
+      },
+      "C32": {
+        "documents": 28,
+        "keywords": [
+          "вручения письменной",
+          "для вручения",
+          "корреспонденции",
+          "письменной корреспонденции",
+          "письменной",
+          "вручения",
+          "адрес для",
+          "адрес"
+        ],
+        "ids": [
+          "0686ecd827212731f058",
+          "1188463c9878d43eb313",
+          "133aeb23d8629e30ba4e"
+        ],
+        "families": {
+          "protocols/mailing/1": 28
+        },
+        "errors": {
+          "FN": 20,
+          "FP": 27
+        },
+        "causes": {
+          "no_overlap": 12,
+          "extra": 27,
+          "other_type_only": 7,
+          "ml_not_selected": 1
+        },
+        "types": {
+          "ИНДЕКС": 20,
+          "МЕСТОПОЛОЖЕНИЕ": 25,
+          "ГОРОД": 2
+        }
+      },
+      "C33": {
+        "documents": 28,
+        "keywords": [
+          "заказного",
+          "распоряжение направлении",
+          "направлении заказного",
+          "направлении",
+          "заказного письма",
+          "письма",
+          "индекс",
+          "распоряжение"
+        ],
+        "ids": [
+          "1a6f8e3d384d87183342",
+          "1cb9a11b9173effbdd5d",
+          "2d517264d5be49ff3b87"
+        ],
+        "families": {
+          "protocols/mailing/3": 28
+        },
+        "errors": {
+          "PARTIAL": 4,
+          "FN": 36,
+          "FP": 4
+        },
+        "causes": {
+          "boundary_iou_ge_05": 4,
+          "no_overlap": 16,
+          "other_type_only": 9,
+          "candidate_with_conflict": 4,
+          "bad_boundary": 4,
+          "ml_not_selected": 4,
+          "poor_boundaries": 3
+        },
+        "types": {
+          "УЛИЦА": 12,
+          "ИНДЕКС": 24,
+          "ГОРОД": 8
+        }
+      },
+      "C34": {
+        "documents": 28,
+        "keywords": [
+          "postal",
+          "redirection",
+          "redirection declaration",
+          "postal redirection",
+          "for",
+          "the",
+          "declaration",
+          "entry for"
+        ],
+        "ids": [
+          "195cf513d27c04940085",
+          "1bb68d8b629dfc86c6d5",
+          "22b3a0e56967b747757a"
+        ],
+        "families": {
+          "protocols/mailing/8": 28
+        },
+        "errors": {
+          "FN": 82,
+          "FP": 9
+        },
+        "causes": {
+          "other_type_only": 27,
+          "wrong_type": 9,
+          "poor_boundaries": 26,
+          "ml_not_selected": 10,
+          "no_overlap": 18,
+          "candidate_with_conflict": 1
+        },
+        "types": {
+          "УЛИЦА": 20,
+          "ГОРОД": 20,
+          "ИНДЕКС": 18,
+          "МЕСТО_РОЖДЕНИЯ": 2,
+          "ДОМ_КВАРТИРА": 24,
+          "ИМЯ": 4,
+          "СТРАНА": 2,
+          "ОРГАНИЗАЦИЯ": 1
+        }
+      },
+      "C35": {
+        "documents": 28,
+        "keywords": [
+          "паспорта",
+          "внутреннего",
+          "внутреннего паспорта",
+          "сведений внутреннего",
+          "сверки сведений",
+          "акт сверки",
+          "сверки",
+          "подразделения"
+        ],
+        "ids": [
+          "1bff0fa6820ab7142ceb",
+          "2cfb928d9e2414e6d892",
+          "36f545aea3077a7f9f66"
+        ],
+        "families": {
+          "protocols/passport/6": 28
+        },
+        "errors": {
+          "FN": 74,
+          "PARTIAL": 2,
+          "FP": 3
+        },
+        "causes": {
+          "other_type_only": 30,
+          "poor_boundaries": 28,
+          "no_overlap": 15,
+          "boundary_iou_ge_05": 2,
+          "ml_not_selected": 1,
+          "wrong_type": 3
+        },
+        "types": {
+          "ПАСПОРТ_НОМЕР": 18,
+          "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 18,
+          "ПАСПОРТ_КЕМ_ВЫДАН": 22,
+          "ПАСПОРТ_СЕРИЯ": 18,
+          "ОРГАНИЗАЦИЯ": 3
+        }
+      },
+      "C36": {
+        "documents": 28,
+        "keywords": [
+          "карты",
+          "компрометации всех",
+          "заявление компрометации",
+          "реквизитов карты",
+          "всех",
+          "всех реквизитов",
+          "компрометации",
+          "карты вношу"
+        ],
+        "ids": [
+          "031021b5a0998da4051e",
+          "03637cce70cde9d651ac",
+          "0cd36c0388ab4c5a7712"
+        ],
+        "families": {
+          "protocols/card/5": 28
+        },
+        "errors": {
+          "FN": 62,
+          "FP": 2
+        },
+        "causes": {
+          "no_overlap": 14,
+          "poor_boundaries": 4,
+          "other_type_only": 15,
+          "other_not_selected": 4,
+          "ml_not_selected": 23,
+          "candidate_with_conflict": 2,
+          "wrong_type": 2
+        },
+        "types": {
+          "КАРТА_CVV": 18,
+          "КАРТА_PAN": 20,
+          "КАРТА_PIN": 18,
+          "КАРТА_СРОК": 6,
+          "ДАТА_РОЖДЕНИЯ": 1,
+          "ПАСПОРТ_НОМЕР": 1
+        }
+      },
+      "C37": {
+        "documents": 28,
+        "keywords": [
+          "точки",
+          "привязки контрольной",
+          "протокол привязки",
+          "контрольной точки",
+          "привязки",
+          "контрольной",
+          "протокол",
+          "координаты"
+        ],
+        "ids": [
+          "06fd962f7e4b4ca97d9a",
+          "081f8e7f816b1d103459",
+          "16ad1b229e681f7575fd"
+        ],
+        "families": {
+          "protocols/fieldwork/4": 28
+        },
+        "errors": {
+          "FN": 28,
+          "FP": 4
+        },
+        "causes": {
+          "ml_not_selected": 5,
+          "other_type_only": 13,
+          "no_overlap": 10,
+          "wrong_type": 2,
+          "extra": 2
+        },
+        "types": {
+          "МЕСТОПОЛОЖЕНИЕ": 28,
+          "МЕСТО_РОЖДЕНИЯ": 2,
+          "ДОЛЖНОСТЬ": 2
+        }
+      },
+      "C38": {
+        "documents": 28,
+        "keywords": [
+          "организации",
+          "сведений организации",
+          "регистрационных",
+          "сверки регистрационных",
+          "регистрационных сведений",
+          "поле",
+          "огрн",
+          "номер компании"
+        ],
+        "ids": [
+          "0235437a9646b8f8ec47",
+          "0b406298efbe8aa3f6c2",
+          "0c29fdfa1568f20036a5"
+        ],
+        "families": {
+          "protocols/vendor/6": 20,
+          "protocols/vendor/1": 8
+        },
+        "errors": {
+          "PARTIAL": 2,
+          "FN": 26
+        },
+        "causes": {
+          "boundary_iou_ge_05": 2,
+          "ml_not_selected": 8,
+          "poor_boundaries": 8,
+          "no_overlap": 8,
+          "other_not_selected": 1,
+          "other_type_only": 1
+        },
+        "types": {
+          "ОТРАСЛЬ": 28
+        }
+      },
+      "C39": {
+        "documents": 28,
+        "keywords": [
+          "атрибутов",
+          "атрибутов исследуемого",
+          "исследуемого соединения",
+          "исследуемого",
+          "сверки атрибутов",
+          "соединения",
+          "адрес",
+          "акт сверки"
+        ],
+        "ids": [
+          "0ae45b88f3750c649f3b",
+          "10ca9739ce3181a4782a",
+          "12b4a64a9e478e7b7ba0"
+        ],
+        "families": {
+          "protocols/session/6": 28
+        },
+        "errors": {
+          "FN": 37,
+          "FP": 4
+        },
+        "causes": {
+          "poor_boundaries": 6,
+          "no_overlap": 5,
+          "other_type_only": 25,
+          "wrong_type": 4,
+          "candidate_with_conflict": 1
+        },
+        "types": {
+          "COOKIE": 20,
+          "ТОКЕН": 17,
+          "ЛОГИН": 4
+        }
+      },
+      "C40": {
+        "documents": 28,
+        "keywords": [
+          "карты",
+          "выписка отчёта",
+          "изъятой записи",
+          "отчёта изъятой",
+          "изъятой",
+          "отчёта",
+          "выписка",
+          "записи"
+        ],
+        "ids": [
+          "04ac6fe9304a75a23489",
+          "069546b36b850b0ceb05",
+          "15bf66d997028d1bb7b0"
+        ],
+        "families": {
+          "protocols/card/3": 28
+        },
+        "errors": {
+          "FN": 82
+        },
+        "causes": {
+          "no_overlap": 47,
+          "ml_not_selected": 9,
+          "other_type_only": 8,
+          "poor_boundaries": 4,
+          "other_not_selected": 14
+        },
+        "types": {
+          "КАРТА_PIN": 24,
+          "КАРТА_CVV": 24,
+          "КАРТА_PAN": 24,
+          "КАРТА_СРОК": 10
+        }
+      },
+      "C41": {
+        "documents": 28,
+        "keywords": [
+          "driving",
+          "licence",
+          "entitlement verification",
+          "entitlement",
+          "verification record",
+          "driving entitlement",
+          "verification",
+          "series"
+        ],
+        "ids": [
+          "2c83d5f0de9915d5a07c",
+          "31d0215adf08ba9fbd7f",
+          "364b61e11b7abc46b166"
+        ],
+        "families": {
+          "protocols/driver/8": 28
+        },
+        "errors": {
+          "FN": 32
+        },
+        "causes": {
+          "no_overlap": 15,
+          "other_type_only": 13,
+          "ml_not_selected": 2,
+          "poor_boundaries": 2
+        },
+        "types": {
+          "ВУ_НОМЕР": 18,
+          "ВУ_СЕРИЯ": 14
+        }
+      },
+      "C42": {
+        "documents": 28,
+        "keywords": [
+          "объекта",
+          "проверки положения",
+          "положения объекта",
+          "положения",
+          "объекта местности",
+          "местности",
+          "акт проверки",
+          "акт"
+        ],
+        "ids": [
+          "17b38c5364f2918dd163",
+          "33b6f5122aeb92bcd8b6",
+          "4c11c2d0bc8a184a26ab"
+        ],
+        "families": {
+          "protocols/fieldwork/6": 28
+        },
+        "errors": {
+          "FN": 28,
+          "FP": 9
+        },
+        "causes": {
+          "other_type_only": 16,
+          "no_overlap": 10,
+          "extra": 8,
+          "ml_not_selected": 2,
+          "wrong_type": 1
+        },
+        "types": {
+          "МЕСТОПОЛОЖЕНИЕ": 28,
+          "ДОЛЖНОСТЬ": 8,
+          "МЕСТО_РОЖДЕНИЯ": 1
+        }
+      },
+      "C43": {
+        "documents": 28,
+        "keywords": [
+          "поставщика",
+          "поставщика реестр",
+          "внесении поставщика",
+          "распоряжение внесении",
+          "внесении",
+          "реестр",
+          "организации",
+          "распоряжение"
+        ],
+        "ids": [
+          "074f58cdd92fecb1ca35",
+          "144c8e958716799fc7a3",
+          "17cad41e2f49c1df16aa"
+        ],
+        "families": {
+          "protocols/vendor/3": 28
+        },
+        "errors": {
+          "FN": 24,
+          "PARTIAL": 4
+        },
+        "causes": {
+          "no_overlap": 10,
+          "poor_boundaries": 5,
+          "boundary_iou_ge_05": 4,
+          "other_type_only": 2,
+          "ml_not_selected": 5,
+          "other_not_selected": 2
+        },
+        "types": {
+          "ОТРАСЛЬ": 28
+        }
+      },
+      "C44": {
+        "documents": 28,
+        "keywords": [
+          "vehicle",
+          "and papers",
+          "vehicle identity",
+          "record vehicle",
+          "identity and",
+          "papers",
+          "for vehicle",
+          "record"
+        ],
+        "ids": [
+          "0804e663cca37c9fa12b",
+          "0ce549344c5102ce8426",
+          "0f0ac33e33bbc806c384"
+        ],
+        "families": {
+          "protocols/vehicle/8": 28
+        },
+        "errors": {
+          "FN": 50,
+          "FP": 2
+        },
+        "causes": {
+          "other_type_only": 39,
+          "no_overlap": 2,
+          "ml_not_selected": 1,
+          "poor_boundaries": 8,
+          "wrong_type": 2
+        },
+        "types": {
+          "ОСАГО": 28,
+          "ПТС": 22,
+          "ИНН_ЮЛ": 2
+        }
+      },
+      "C45": {
+        "documents": 28,
+        "keywords": [
+          "birth",
+          "applicant",
+          "residence",
+          "residence application",
+          "application",
+          "applicant particulars",
+          "application applicant",
+          "particulars"
+        ],
+        "ids": [
+          "01c088d9bb65d6575ace",
+          "0a1f2bcffddb10441f0e",
+          "141307252bf220a0b583"
+        ],
+        "families": {
+          "protocols/origin/7": 28
+        },
+        "errors": {
+          "FN": 48,
+          "FP": 5
+        },
+        "causes": {
+          "no_overlap": 16,
+          "other_type_only": 17,
+          "ml_not_selected": 13,
+          "wrong_type": 5,
+          "poor_boundaries": 2
+        },
+        "types": {
+          "СТРАНА": 17,
+          "МЕСТО_РОЖДЕНИЯ": 20,
+          "ДАТА_РОЖДЕНИЯ": 12,
+          "ИМЯ": 4
+        }
+      },
+      "C46": {
+        "documents": 28,
+        "keywords": [
+          "рождения",
+          "биографических",
+          "биографических сведений",
+          "сверки биографических",
+          "акт сверки",
+          "сверки",
+          "сведений",
+          "акт"
+        ],
+        "ids": [
+          "043b272ed844b382c05a",
+          "0808b08ff37ba6833612",
+          "21e45752ba9577981197"
+        ],
+        "families": {
+          "protocols/origin/6": 28
+        },
+        "errors": {
+          "FN": 43,
+          "FP": 1
+        },
+        "causes": {
+          "no_overlap": 12,
+          "ml_not_selected": 15,
+          "other_not_selected": 7,
+          "other_type_only": 8,
+          "candidate_with_conflict": 1,
+          "wrong_type": 1
+        },
+        "types": {
+          "МЕСТО_РОЖДЕНИЯ": 17,
+          "ДАТА_РОЖДЕНИЯ": 10,
+          "СТРАНА": 16,
+          "ИМЯ": 1
+        }
+      },
+      "C47": {
+        "documents": 28,
+        "keywords": [
+          "уточнении паспортных",
+          "уточнении",
+          "заявление уточнении",
+          "паспорта",
+          "паспортных",
+          "паспортных данных",
+          "данных",
+          "подразделения"
+        ],
+        "ids": [
+          "08c4f827544cf3cefe3f",
+          "10d7e4ba7dd1f94ce529",
+          "20b8f2f8d49a0c658d9f"
+        ],
+        "families": {
+          "protocols/passport/5": 28
+        },
+        "errors": {
+          "FN": 64,
+          "PARTIAL": 2
+        },
+        "causes": {
+          "poor_boundaries": 32,
+          "no_overlap": 15,
+          "ml_not_selected": 8,
+          "other_type_only": 9,
+          "boundary_iou_ge_05": 2
+        },
+        "types": {
+          "ПАСПОРТ_КЕМ_ВЫДАН": 22,
+          "ПАСПОРТ_НОМЕР": 14,
+          "ПАСПОРТ_СЕРИЯ": 14,
+          "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 16
+        }
+      },
+      "C48": {
+        "documents": 28,
+        "keywords": [
+          "управлению",
+          "допуске управлению",
+          "распоряжение допуске",
+          "допуске",
+          "распоряжение",
+          "удостоверения",
+          "документа право",
+          "право"
+        ],
+        "ids": [
+          "07945b6fa928199c26c0",
+          "07d0b8c2e72547d57b2a",
+          "0a49c0dd9eeefb05ce3a"
+        ],
+        "families": {
+          "protocols/driver/3": 28
+        },
+        "errors": {
+          "FN": 42
+        },
+        "causes": {
+          "other_type_only": 11,
+          "no_overlap": 31
+        },
+        "types": {
+          "ВУ_СЕРИЯ": 20,
+          "ВУ_НОМЕР": 22
+        }
+      },
+      "C49": {
+        "documents": 27,
+        "keywords": [
+          "заявлению несанкционированном",
+          "несанкционированном входе",
+          "несанкционированном",
+          "приложение заявлению",
+          "заявлению",
+          "входе",
+          "адрес",
+          "cookie"
+        ],
+        "ids": [
+          "010e0ed6585d2c00573e",
+          "12041f8e4d07545aae69",
+          "17068913d64e1beebcfb"
+        ],
+        "families": {
+          "protocols/session/2": 27
+        },
+        "errors": {
+          "FN": 35,
+          "FP": 5
+        },
+        "causes": {
+          "other_type_only": 29,
+          "poor_boundaries": 2,
+          "wrong_type": 5,
+          "no_overlap": 4
+        },
+        "types": {
+          "ТОКЕН": 17,
+          "COOKIE": 18,
+          "ЛОГИН": 3,
+          "VIN": 2
+        }
+      },
+      "C50": {
+        "documents": 27,
+        "keywords": [
+          "входа",
+          "исследования хранимых",
+          "хранимых",
+          "хранимых реквизитов",
+          "реквизитов входа",
+          "исследования",
+          "акт исследования",
+          "пароль"
+        ],
+        "ids": [
+          "0bf5b6a5266e28102831",
+          "1028e02aebfd5a1146f1",
+          "123c704072f047a958f5"
+        ],
+        "families": {
+          "protocols/login/6": 27
+        },
+        "errors": {
+          "FN": 34
+        },
+        "causes": {
+          "other_type_only": 20,
+          "ml_not_selected": 8,
+          "poor_boundaries": 6
+        },
+        "types": {
+          "ПАРОЛЬ": 22,
+          "ЛОГИН": 12
+        }
+      },
+      "C51": {
+        "documents": 26,
+        "keywords": [
+          "для входа",
+          "входа",
+          "изъятие",
+          "изъятие листа",
+          "данными для",
+          "данными",
+          "листа данными",
+          "листа"
+        ],
+        "ids": [
+          "18d27312b8ece1216cc6",
+          "1c5eef69b85b24ee4bda",
+          "1fe4f7f16ccbfeb1b82f"
+        ],
+        "families": {
+          "protocols/login/3": 26
+        },
+        "errors": {
+          "FN": 40,
+          "PARTIAL": 3
+        },
+        "causes": {
+          "other_type_only": 25,
+          "ml_not_selected": 4,
+          "poor_boundaries": 11,
+          "boundary_iou_ge_05": 3
+        },
+        "types": {
+          "ПАРОЛЬ": 24,
+          "ЛОГИН": 19
+        }
+      },
+      "C52": {
+        "documents": 26,
+        "keywords": [
+          "рождения",
+          "приёме гражданство",
+          "заявление приёме",
+          "приёме",
+          "гражданство",
+          "заявление",
+          "место",
+          "дата рождения"
+        ],
+        "ids": [
+          "182239fcf3914b3ec995",
+          "1873937a0b5fcc7581c3",
+          "1e4ebd0587da0d35663f"
+        ],
+        "families": {
+          "protocols/origin/1": 26
+        },
+        "errors": {
+          "FN": 45,
+          "FP": 3
+        },
+        "causes": {
+          "other_type_only": 10,
+          "other_not_selected": 9,
+          "ml_not_selected": 17,
+          "wrong_type": 3,
+          "no_overlap": 8,
+          "poor_boundaries": 1
+        },
+        "types": {
+          "МЕСТО_РОЖДЕНИЯ": 16,
+          "СТРАНА": 17,
+          "ДАТА_РОЖДЕНИЯ": 13,
+          "ГОРОД": 2
+        }
+      },
+      "C53": {
+        "documents": 26,
+        "keywords": [
+          "счёт",
+          "распоряжение распределении",
+          "распределении",
+          "распределении возмещений",
+          "возмещений",
+          "электронного",
+          "номер",
+          "электронного средства"
+        ],
+        "ids": [
+          "07a579f6f1a663bc1f55",
+          "2b3eb7081e59e8a0d61a",
+          "3bc1f5b6d4ba416be529"
+        ],
+        "families": {
+          "protocols/refund/3": 17,
+          "protocols/refund/4": 7,
+          "protocols/refund/2": 2
+        },
+        "errors": {
+          "FN": 29,
+          "FP": 5
+        },
+        "causes": {
+          "other_type_only": 24,
+          "poor_boundaries": 4,
+          "negative": 1,
+          "wrong_type": 4,
+          "candidate_with_conflict": 1
+        },
+        "types": {
+          "ЭСП": 25,
+          "IBAN": 4,
+          "КАРТА_PAN": 4,
+          "ИНН_ЮЛ": 1
+        }
+      },
+      "C54": {
+        "documents": 26,
+        "keywords": [
+          "card",
+          "data",
+          "data investigation",
+          "annex stolen",
+          "card data",
+          "stolen",
+          "stolen card",
+          "sealed annex"
+        ],
+        "ids": [
+          "0b0611498f5b7b0a3d5e",
+          "0ba4f9a53ce86e6c44a1",
+          "0dabdba2398e398bdd1b"
+        ],
+        "families": {
+          "protocols/card/7": 26
+        },
+        "errors": {
+          "FN": 46
+        },
+        "causes": {
+          "poor_boundaries": 6,
+          "ml_not_selected": 4,
+          "no_overlap": 26,
+          "other_not_selected": 5,
+          "other_type_only": 5
+        },
+        "types": {
+          "КАРТА_СРОК": 6,
+          "КАРТА_PIN": 16,
+          "КАРТА_CVV": 14,
+          "КАРТА_PAN": 10
+        }
+      },
+      "C55": {
+        "documents": 26,
+        "keywords": [
+          "рождения",
+          "проверки анкеты",
+          "анкеты",
+          "проверки",
+          "протокол проверки",
+          "протокол",
+          "анкеты подтверждена",
+          "подтверждена"
+        ],
+        "ids": [
+          "01a36c89fb39a28d1c0b",
+          "06bd98df1ee74f1b7b89",
+          "07e8669ef4287b6e9a5e"
+        ],
+        "families": {
+          "protocols/origin/4": 26
+        },
+        "errors": {
+          "FN": 29,
+          "FP": 2
+        },
+        "causes": {
+          "ml_not_selected": 9,
+          "no_overlap": 7,
+          "negative": 1,
+          "other_not_selected": 8,
+          "candidate_with_conflict": 1,
+          "wrong_type": 1,
+          "other_type_only": 3,
+          "poor_boundaries": 1
+        },
+        "types": {
+          "СТРАНА": 14,
+          "МЕСТО_РОЖДЕНИЯ": 9,
+          "ИНН_ЮЛ": 1,
+          "ДАТА_РОЖДЕНИЯ": 6,
+          "ФАМИЛИЯ": 1
+        }
+      },
+      "C56": {
+        "documents": 25,
+        "keywords": [
+          "автомобиля",
+          "отчуждения",
+          "отчуждения автомобиля",
+          "договору отчуждения",
+          "приложение договору",
+          "договору",
+          "осаго",
+          "заполненное поле"
+        ],
+        "ids": [
+          "01e5bf9a5346c23bdeed",
+          "0429b0303fb2ff259169",
+          "0f78ca5b9dd6b591f821"
+        ],
+        "families": {
+          "protocols/vehicle/1": 25
+        },
+        "errors": {
+          "FN": 37,
+          "FP": 1
+        },
+        "causes": {
+          "ml_not_selected": 13,
+          "poor_boundaries": 4,
+          "other_type_only": 20,
+          "wrong_type": 1
+        },
+        "types": {
+          "ПТС": 18,
+          "ОСАГО": 19,
+          "ИНН_ЮЛ": 1
+        }
+      },
+      "C57": {
+        "documents": 24,
+        "keywords": [
+          "заявление переадресации",
+          "отправлений",
+          "переадресации отправлений",
+          "переадресации",
+          "индекс",
+          "указываю",
+          "доставки",
+          "заявление"
+        ],
+        "ids": [
+          "01c8e0bf667a057b5f3e",
+          "08d80cc813ad379b864b",
+          "09354bf94773eac65436"
+        ],
+        "families": {
+          "protocols/mailing/5": 24
+        },
+        "errors": {
+          "FN": 26,
+          "FP": 6,
+          "PARTIAL": 2
+        },
+        "causes": {
+          "no_overlap": 13,
+          "other_type_only": 6,
+          "candidate_with_conflict": 6,
+          "bad_boundary": 6,
+          "ml_not_selected": 1,
+          "boundary_iou_ge_05": 2
+        },
+        "types": {
+          "ИНДЕКС": 20,
+          "УЛИЦА": 14
+        }
+      },
+      "C58": {
+        "documents": 24,
+        "keywords": [
+          "акт контрольной",
+          "банковских кодов",
+          "контрольной сверки",
+          "сверки банковских",
+          "кодов",
+          "банка",
+          "контрольной",
+          "банковских"
+        ],
+        "ids": [
+          "0d345b45f1ae5f4344d1",
+          "22228e92a706b5d60921",
+          "2b4f23c4b067be28f121"
+        ],
+        "families": {
+          "protocols/bank/6": 24
+        },
+        "errors": {
+          "FN": 27,
+          "FP": 1
+        },
+        "causes": {
+          "poor_boundaries": 2,
+          "other_not_selected": 16,
+          "other_type_only": 9,
+          "wrong_type": 1
+        },
+        "types": {
+          "БАНК": 11,
+          "SWIFT": 16,
+          "ОРГАНИЗАЦИЯ": 1
+        }
+      },
+      "C59": {
+        "documents": 24,
+        "keywords": [
+          "карты",
+          "осмотра записки",
+          "реквизитами",
+          "реквизитами карты",
+          "записки реквизитами",
+          "записки",
+          "карты сведения",
+          "протокол осмотра"
+        ],
+        "ids": [
+          "0a26d951fc9b9e139744",
+          "0e0908a231a4c30cac7a",
+          "174301ffd27a0211fbe9"
+        ],
+        "families": {
+          "protocols/card/4": 24
+        },
+        "errors": {
+          "FN": 42,
+          "FP": 2
+        },
+        "causes": {
+          "no_overlap": 15,
+          "other_type_only": 10,
+          "poor_boundaries": 4,
+          "other_not_selected": 9,
+          "candidate_with_conflict": 2,
+          "wrong_type": 2,
+          "ml_not_selected": 2
+        },
+        "types": {
+          "КАРТА_PIN": 12,
+          "КАРТА_CVV": 10,
+          "КАРТА_PAN": 16,
+          "КОРР_СЧЕТ": 1,
+          "КАРТА_СРОК": 4,
+          "ДАТА_РОЖДЕНИЯ": 1
+        }
+      },
+      "C60": {
+        "documents": 24,
+        "keywords": [
+          "банка",
+          "смене обслуживающего",
+          "смене",
+          "обслуживающего",
+          "обслуживающего банка",
+          "распоряжение смене",
+          "распоряжение",
+          "банка указать"
+        ],
+        "ids": [
+          "006c9f259785b68e8154",
+          "00b5b9a7e8b2763fb192",
+          "04dafbc52cbe30639d38"
+        ],
+        "families": {
+          "protocols/bank/3": 24
+        },
+        "errors": {
+          "FN": 30,
+          "PARTIAL": 1,
+          "FP": 1
+        },
+        "causes": {
+          "other_not_selected": 24,
+          "poor_boundaries": 3,
+          "other_type_only": 3,
+          "boundary_iou_ge_05": 1,
+          "wrong_type": 1
+        },
+        "types": {
+          "SWIFT": 24,
+          "БАНК": 7,
+          "ОРГАНИЗАЦИЯ": 1
+        }
+      },
+      "C61": {
+        "documents": 24,
+        "keywords": [
+          "bank",
+          "beneficiary bank",
+          "beneficiary",
+          "declaration beneficiary",
+          "bank details",
+          "for bank",
+          "correspondent",
+          "details"
+        ],
+        "ids": [
+          "0a1ecbab93d7c7e1ee18",
+          "10f36614f08f3028b033",
+          "1428bcbe3ec0b9c959d2"
+        ],
+        "families": {
+          "protocols/bank/8": 24
+        },
+        "errors": {
+          "FN": 30,
+          "FP": 3
+        },
+        "causes": {
+          "other_not_selected": 24,
+          "other_type_only": 2,
+          "candidate_with_conflict": 2,
+          "wrong_type": 3,
+          "poor_boundaries": 1,
+          "no_overlap": 1
+        },
+        "types": {
+          "SWIFT": 24,
+          "БАНК": 4,
+          "КОРР_СЧЕТ": 2,
+          "РАСЧЕТНЫЙ_СЧЕТ": 2,
+          "ИМЯ": 1
+        }
+      },
+      "C62": {
+        "documents": 24,
+        "keywords": [
+          "заявке включение",
+          "реестр поставщиков",
+          "включение реестр",
+          "включение",
+          "заявке",
+          "поставщиков",
+          "приложение заявке",
+          "реестр"
+        ],
+        "ids": [
+          "107fb258f4adc790a1f6",
+          "171615d062dacbeea86a",
+          "1ad0c763a148e246dd19"
+        ],
+        "families": {
+          "protocols/vendor/2": 24
+        },
+        "errors": {
+          "FN": 18,
+          "FP": 5,
+          "PARTIAL": 2
+        },
+        "causes": {
+          "poor_boundaries": 3,
+          "ml_not_selected": 5,
+          "extra": 5,
+          "no_overlap": 9,
+          "boundary_iou_ge_05": 2,
+          "other_not_selected": 1
+        },
+        "types": {
+          "ОТРАСЛЬ": 20,
+          "ДОЛЖНОСТЬ": 5
+        }
+      },
+      "C63": {
+        "documents": 24,
+        "keywords": [
+          "account",
+          "for multiple",
+          "payees",
+          "multiple",
+          "multiple payees",
+          "reimbursement schedule",
+          "schedule",
+          "schedule for"
+        ],
+        "ids": [
+          "0b4034a71e09f6aad274",
+          "0cd83b17c8c034cd8c11",
+          "192a8ff4ce21f31fd7ff"
+        ],
+        "families": {
+          "protocols/refund/7": 24
+        },
+        "errors": {
+          "FN": 25,
+          "FP": 6
+        },
+        "causes": {
+          "other_type_only": 10,
+          "ml_not_selected": 7,
+          "wrong_type": 6,
+          "candidate_with_conflict": 3,
+          "poor_boundaries": 5
+        },
+        "types": {
+          "ЭСП": 24,
+          "IBAN": 1,
+          "КАРТА_PAN": 2,
+          "ИНН_ЮЛ": 4
+        }
+      },
+      "C64": {
+        "documents": 24,
+        "keywords": [
+          "заявление разглашении",
+          "разглашении",
+          "учётных",
+          "разглашении учётных",
+          "учётных данных",
+          "пароль",
+          "данных",
+          "заявление"
+        ],
+        "ids": [
+          "086b4e5457da4a5f90ef",
+          "13e0799a0ddcb823ab34",
+          "161fa46d257b8618e770"
+        ],
+        "families": {
+          "protocols/login/5": 24
+        },
+        "errors": {
+          "FN": 27,
+          "PARTIAL": 2
+        },
+        "causes": {
+          "ml_not_selected": 2,
+          "other_type_only": 17,
+          "boundary_iou_ge_05": 2,
+          "stage_removed": 1,
+          "poor_boundaries": 6,
+          "no_overlap": 1
+        },
+        "types": {
+          "ЛОГИН": 9,
+          "ПАРОЛЬ": 20
+        }
+      },
+      "C65": {
+        "documents": 24,
+        "keywords": [
+          "сведений доверенности",
+          "доверенности автомобиль",
+          "автомобиль",
+          "автомобиля",
+          "доверенности",
+          "лист сведений",
+          "лист",
+          "осаго"
+        ],
+        "ids": [
+          "01affdb5d38a59c70786",
+          "065e9b6c6cd2b5780970",
+          "16f49775b06b95a2c20d"
+        ],
+        "families": {
+          "protocols/vehicle/2": 24
+        },
+        "errors": {
+          "FN": 38,
+          "FP": 6,
+          "PARTIAL": 1
+        },
+        "causes": {
+          "other_type_only": 26,
+          "poor_boundaries": 4,
+          "ml_not_selected": 7,
+          "wrong_type": 6,
+          "boundary_iou_ge_05": 1,
+          "candidate_with_conflict": 1
+        },
+        "types": {
+          "ПТС": 18,
+          "ОСАГО": 21,
+          "ИНН_ЮЛ": 6
+        }
+      },
+      "C66": {
+        "documents": 23,
+        "keywords": [
+          "приложение акту",
+          "передачи доступа",
+          "передачи",
+          "акту передачи",
+          "акту",
+          "закрытое приложение",
+          "закрытое",
+          "доступа"
+        ],
+        "ids": [
+          "181a83462a23e37071e1",
+          "2bda990aadead279a658",
+          "2d930ed2ec8f174ad12d"
+        ],
+        "families": {
+          "protocols/login/1": 23
+        },
+        "errors": {
+          "FN": 32,
+          "FP": 3
+        },
+        "causes": {
+          "other_type_only": 18,
+          "poor_boundaries": 8,
+          "ml_not_selected": 4,
+          "extra": 2,
+          "negative": 1,
+          "stage_removed": 1,
+          "no_overlap": 1
+        },
+        "types": {
+          "ПАРОЛЬ": 20,
+          "ЛОГИН": 14,
+          "ИНН_ЮЛ": 1
+        }
+      },
+      "C67": {
+        "documents": 23,
+        "keywords": [
+          "transfer schedule",
+          "credential",
+          "credential transfer",
+          "sealed credential",
+          "transfer",
+          "password",
+          "sealed",
+          "schedule"
+        ],
+        "ids": [
+          "047af213dbf7a373bb54",
+          "0aa8195f284bdb078215",
+          "229f79f7435275881416"
+        ],
+        "families": {
+          "protocols/login/7": 23
+        },
+        "errors": {
+          "FN": 31
+        },
+        "causes": {
+          "poor_boundaries": 6,
+          "other_type_only": 16,
+          "ml_not_selected": 7,
+          "no_overlap": 2
+        },
+        "types": {
+          "ЛОГИН": 15,
+          "ПАРОЛЬ": 16
+        }
+      },
+      "C68": {
+        "documents": 23,
+        "keywords": [
+          "работу",
+          "переводе",
+          "заявление переводе",
+          "переводе другую",
+          "другую работу",
+          "другую",
+          "фамилия",
+          "отчество"
+        ],
+        "ids": [
+          "06635792e657d640ce40",
+          "08be1da9544c58961d2a",
+          "106ea8c96a14a2b49f9f"
+        ],
+        "families": {
+          "protocols/staff/5": 23
+        },
+        "errors": {
+          "FN": 21,
+          "PARTIAL": 8,
+          "FP": 14
+        },
+        "causes": {
+          "ml_not_selected": 5,
+          "boundary_iou_ge_05": 8,
+          "extra": 14,
+          "other_type_only": 6,
+          "other_not_selected": 2,
+          "no_overlap": 8
+        },
+        "types": {
+          "ДОЛЖНОСТЬ": 18,
+          "ИМЯ": 10,
+          "ФАМИЛИЯ": 15
+        }
+      },
+      "C69": {
+        "documents": 23,
+        "keywords": [
+          "автомобиля",
+          "эксплуатации",
+          "допуске автомобиля",
+          "заявление допуске",
+          "автомобиля эксплуатации",
+          "допуске",
+          "указываю",
+          "заявление"
+        ],
+        "ids": [
+          "1217b01791b10102fe05",
+          "27cf870742c991fc9e5b",
+          "2f569c08be68cfd2df88"
+        ],
+        "families": {
+          "protocols/vehicle/5": 23
+        },
+        "errors": {
+          "FN": 34,
+          "FP": 3
+        },
+        "causes": {
+          "other_type_only": 26,
+          "wrong_type": 3,
+          "ml_not_selected": 7,
+          "poor_boundaries": 1
+        },
+        "types": {
+          "ПТС": 18,
+          "ОСАГО": 16,
+          "ИНН_ЮЛ": 3
+        }
+      },
+      "C70": {
+        "documents": 22,
+        "keywords": [
+          "лист технических",
+          "закрытый лист",
+          "доказательств",
+          "технических",
+          "технических доказательств",
+          "закрытый",
+          "адрес",
+          "лист"
+        ],
+        "ids": [
+          "0ecee898956997eb070f",
+          "111a090c39787d7936cf",
+          "1850a0b52158c578d08c"
+        ],
+        "families": {
+          "protocols/session/1": 22
+        },
+        "errors": {
+          "FN": 37,
+          "FP": 11
+        },
+        "causes": {
+          "other_type_only": 29,
+          "wrong_type": 11,
+          "ml_not_selected": 2,
+          "poor_boundaries": 2,
+          "no_overlap": 4
+        },
+        "types": {
+          "COOKIE": 18,
+          "ТОКЕН": 19,
+          "ЛОГИН": 10,
+          "ИНН_ЮЛ": 1
+        }
+      },
+      "C71": {
+        "documents": 22,
+        "keywords": [
+          "licence",
+          "vehicle use",
+          "use",
+          "use agreement",
+          "the vehicle",
+          "driving",
+          "vehicle",
+          "schedule the"
+        ],
+        "ids": [
+          "0512e613759d674fd55b",
+          "13caa3686da0b07a048d",
+          "1929080e2ffc6d0f75b3"
+        ],
+        "families": {
+          "protocols/driver/7": 22
+        },
+        "errors": {
+          "FN": 30
+        },
+        "causes": {
+          "no_overlap": 10,
+          "other_type_only": 16,
+          "ml_not_selected": 3,
+          "poor_boundaries": 1
+        },
+        "types": {
+          "ВУ_НОМЕР": 18,
+          "ВУ_СЕРИЯ": 12
+        }
+      },
+      "C72": {
+        "documents": 22,
+        "keywords": [
+          "фиксации",
+          "фиксации сетевой",
+          "протокол фиксации",
+          "сетевой сессии",
+          "сетевой",
+          "сессии",
+          "адрес",
+          "сведения оглашены"
+        ],
+        "ids": [
+          "03085e7bc0d7f726a8c7",
+          "1198bcdb1139204461c8",
+          "249ae3e9ed1033a40c15"
+        ],
+        "families": {
+          "protocols/session/4": 22
+        },
+        "errors": {
+          "FN": 28,
+          "FP": 7
+        },
+        "causes": {
+          "other_type_only": 20,
+          "wrong_type": 6,
+          "no_overlap": 5,
+          "poor_boundaries": 3,
+          "extra": 1
+        },
+        "types": {
+          "COOKIE": 12,
+          "ТОКЕН": 16,
+          "ЛОГИН": 6,
+          "ГОРОД": 1
+        }
+      },
+      "C73": {
+        "documents": 22,
+        "keywords": [
+          "управление транспортом",
+          "управление",
+          "транспортом",
+          "данные",
+          "данные доверенности",
+          "доверенности управление",
+          "доверенности",
+          "документа право"
+        ],
+        "ids": [
+          "01cd271df0f6564e7913",
+          "1a67523258816e47354a",
+          "362278ef4484f5b384f2"
+        ],
+        "families": {
+          "protocols/driver/2": 22
+        },
+        "errors": {
+          "FN": 34
+        },
+        "causes": {
+          "no_overlap": 18,
+          "other_type_only": 16
+        },
+        "types": {
+          "ВУ_НОМЕР": 18,
+          "ВУ_СЕРИЯ": 16
+        }
+      },
+      "C74": {
+        "documents": 22,
+        "keywords": [
+          "реестр возвратов",
+          "внесении реквизитов",
+          "реквизитов реестр",
+          "возвратов",
+          "счёт",
+          "заявление внесении",
+          "внесении",
+          "реестр"
+        ],
+        "ids": [
+          "0982dde6ea942e9e5830",
+          "0d2a2768266b4d5b8d4e",
+          "15bbdf79ad1e5edac2b7"
+        ],
+        "families": {
+          "protocols/refund/5": 22
+        },
+        "errors": {
+          "FN": 20,
+          "FP": 20
+        },
+        "causes": {
+          "candidate_with_conflict": 2,
+          "extra": 14,
+          "wrong_type": 6,
+          "other_type_only": 9,
+          "poor_boundaries": 6,
+          "ml_not_selected": 3
+        },
+        "types": {
+          "ЭСП": 18,
+          "ДОЛЖНОСТЬ": 14,
+          "КАРТА_PAN": 3,
+          "IBAN": 2,
+          "ИНН_ЮЛ": 3
+        }
+      },
+      "C75": {
+        "documents": 22,
+        "keywords": [
+          "паспорта",
+          "предъявленного",
+          "предъявленного паспорта",
+          "проверки предъявленного",
+          "проверки",
+          "протокол проверки",
+          "паспорта установлено",
+          "паспорта результат"
+        ],
+        "ids": [
+          "07d869d0f7f7d8db34e3",
+          "209de3114ca374e6b650",
+          "2a2f00a34bdeb4182628"
+        ],
+        "families": {
+          "protocols/passport/4": 22
+        },
+        "errors": {
+          "FN": 48,
+          "FP": 3
+        },
+        "causes": {
+          "no_overlap": 15,
+          "poor_boundaries": 21,
+          "ml_not_selected": 3,
+          "other_type_only": 8,
+          "extra": 1,
+          "wrong_type": 2,
+          "candidate_with_conflict": 1
+        },
+        "types": {
+          "ПАСПОРТ_НОМЕР": 10,
+          "ПАСПОРТ_СЕРИЯ": 10,
+          "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 16,
+          "ПАСПОРТ_КЕМ_ВЫДАН": 12,
+          "ДОЛЖНОСТЬ": 1,
+          "ОРГАНИЗАЦИЯ": 1,
+          "ГОРОД": 1
+        }
+      },
+      "C76": {
+        "documents": 22,
+        "keywords": [
+          "доставки",
+          "сверки реквизитов",
+          "реквизитов доставки",
+          "акт сверки",
+          "индекс",
+          "сверки",
+          "реквизитов",
+          "поле"
+        ],
+        "ids": [
+          "178a76b92c2ea0a40613",
+          "21bacd72fd9c2753c34a",
+          "2a81176bb5c8bddd9379"
+        ],
+        "families": {
+          "protocols/mailing/6": 22
+        },
+        "errors": {
+          "FN": 22
+        },
+        "causes": {
+          "no_overlap": 8,
+          "other_type_only": 6,
+          "ml_not_selected": 8
+        },
+        "types": {
+          "ИНДЕКС": 22
+        }
+      },
+      "C77": {
+        "documents": 22,
+        "keywords": [
+          "the",
+          "record appointment",
+          "representative",
+          "appointment the",
+          "appointment",
+          "the representative",
+          "name",
+          "record"
+        ],
+        "ids": [
+          "02a9650e10bf0c5f0b4e",
+          "0c5e39e91bdd7edaf715",
+          "141b5f6947db8efe3294"
+        ],
+        "families": {
+          "protocols/staff/8": 22
+        },
+        "errors": {
+          "FN": 62,
+          "FP": 6,
+          "PARTIAL": 1
+        },
+        "causes": {
+          "no_overlap": 26,
+          "other_type_only": 33,
+          "wrong_type": 6,
+          "ml_not_selected": 1,
+          "poor_boundaries": 2,
+          "boundary_iou_ge_05": 1
+        },
+        "types": {
+          "ОТЧЕСТВО": 20,
+          "ФАМИЛИЯ": 22,
+          "ИМЯ": 15,
+          "ДОЛЖНОСТЬ": 10,
+          "МЕСТО_РОЖДЕНИЯ": 2
+        }
+      },
+      "C78": {
+        "documents": 21,
+        "keywords": [
+          "bank",
+          "schedule payment",
+          "instruction",
+          "banking particulars",
+          "banking",
+          "payment instruction",
+          "identifier",
+          "schedule"
+        ],
+        "ids": [
+          "29d369cb329d98d3968e",
+          "5127dde8470db2ae73ca",
+          "60f22273ab476ac565e4"
+        ],
+        "families": {
+          "protocols/bank/7": 21
+        },
+        "errors": {
+          "FN": 27,
+          "FP": 4
+        },
+        "causes": {
+          "other_not_selected": 20,
+          "candidate_with_conflict": 4,
+          "poor_boundaries": 1,
+          "wrong_type": 4,
+          "other_type_only": 1,
+          "no_overlap": 1
+        },
+        "types": {
+          "SWIFT": 20,
+          "КОРР_СЧЕТ": 5,
+          "БАНК": 2,
+          "РАСЧЕТНЫЙ_СЧЕТ": 4
+        }
+      },
+      "C79": {
+        "documents": 20,
+        "keywords": [
+          "представителя",
+          "протокол выбора",
+          "выбора представителя",
+          "выбора",
+          "фамилия",
+          "отчество",
+          "имя",
+          "сведения оглашены"
+        ],
+        "ids": [
+          "0c65fda4f11c3d44d44d",
+          "18493a578f76f9aece21",
+          "194e3dfd782fdd833e92"
+        ],
+        "families": {
+          "protocols/staff/4": 20
+        },
+        "errors": {
+          "FN": 24
+        },
+        "causes": {
+          "ml_not_selected": 3,
+          "no_overlap": 16,
+          "other_type_only": 3,
+          "poor_boundaries": 2
+        },
+        "types": {
+          "ДОЛЖНОСТЬ": 13,
+          "ФАМИЛИЯ": 10,
+          "ИМЯ": 1
+        }
+      },
+      "C80": {
+        "documents": 20,
+        "keywords": [
+          "проверки права",
+          "права",
+          "права управления",
+          "управления",
+          "протокол проверки",
+          "проверки",
+          "протокол",
+          "удостоверения"
+        ],
+        "ids": [
+          "0c9f6591f705083f846f",
+          "1068a477950026a2269a",
+          "23ab56552c7061ae982b"
+        ],
+        "families": {
+          "protocols/driver/4": 20
+        },
+        "errors": {
+          "FN": 26
+        },
+        "causes": {
+          "no_overlap": 20,
+          "other_type_only": 6
+        },
+        "types": {
+          "ВУ_НОМЕР": 12,
+          "ВУ_СЕРИЯ": 14
+        }
+      },
+      "C81": {
+        "documents": 20,
+        "keywords": [
+          "supplier",
+          "procurement contract",
+          "procurement",
+          "identification schedule",
+          "supplier identification",
+          "schedule procurement",
+          "schedule",
+          "identification"
+        ],
+        "ids": [
+          "32cc4897cd38f8b39685",
+          "335fefc3fbf182149f81",
+          "3429c1d5e3693f84f5e2"
+        ],
+        "families": {
+          "protocols/vendor/7": 20
+        },
+        "errors": {
+          "FN": 19,
+          "FP": 1
+        },
+        "causes": {
+          "poor_boundaries": 2,
+          "ml_not_selected": 4,
+          "other_type_only": 10,
+          "no_overlap": 3,
+          "negative": 1
+        },
+        "types": {
+          "ОТРАСЛЬ": 19,
+          "ИНН_ЮЛ": 1
+        }
+      },
+      "C82": {
+        "documents": 20,
+        "keywords": [
+          "приложение трудовому",
+          "трудовому договору",
+          "трудовому",
+          "фамилия",
+          "отчество",
+          "договору",
+          "имя",
+          "заполненное"
+        ],
+        "ids": [
+          "06fc395d2661e330c2df",
+          "103522f67fba8e8048be",
+          "1795c609629e9abbf3fb"
+        ],
+        "families": {
+          "protocols/staff/1": 20
+        },
+        "errors": {
+          "FN": 28,
+          "FP": 2
+        },
+        "causes": {
+          "no_overlap": 13,
+          "other_type_only": 4,
+          "wrong_type": 2,
+          "ml_not_selected": 5,
+          "other_not_selected": 2,
+          "poor_boundaries": 3,
+          "candidate_with_conflict": 1
+        },
+        "types": {
+          "ФАМИЛИЯ": 12,
+          "ОТЧЕСТВО": 5,
+          "МЕСТО_РОЖДЕНИЯ": 1,
+          "ДОЛЖНОСТЬ": 11,
+          "ИМЯ": 1
+        }
+      },
+      "C83": {
+        "documents": 20,
+        "keywords": [
+          "entity",
+          "legal entity",
+          "legal",
+          "registration",
+          "particulars declaration",
+          "registration particulars",
+          "entity registration",
+          "for"
+        ],
+        "ids": [
+          "029ec7facb210996aeec",
+          "0cf2a70ab726afa51b4a",
+          "0f8d23c6c9b7fa3fc528"
+        ],
+        "families": {
+          "protocols/vendor/8": 20
+        },
+        "errors": {
+          "FN": 18,
+          "PARTIAL": 2
+        },
+        "causes": {
+          "other_type_only": 7,
+          "no_overlap": 10,
+          "boundary_iou_ge_05": 2,
+          "ml_not_selected": 1
+        },
+        "types": {
+          "ОТРАСЛЬ": 20
+        }
+      },
+      "C84": {
+        "documents": 20,
+        "keywords": [
+          "связи",
+          "ссылка",
+          "ящик для",
+          "уведомлений",
+          "почтовый ящик",
+          "ящик",
+          "для уведомлений",
+          "для"
+        ],
+        "ids": [
+          "0f2496b5f1f67075a00c",
+          "1a2e09fd89f75562995d",
+          "26d9d625278e7ee26fdf"
+        ],
+        "families": {
+          "protocols/reply/5": 2,
+          "protocols/reply/3": 10,
+          "protocols/reply/2": 4,
+          "protocols/reply/6": 2,
+          "protocols/reply/4": 2
+        },
+        "errors": {
+          "PARTIAL": 20
+        },
+        "causes": {
+          "boundary_iou_ge_05": 20
+        },
+        "types": {
+          "URL": 20
+        }
+      },
+      "C85": {
+        "documents": 20,
+        "keywords": [
+          "осмотра обнаруженной",
+          "обнаруженной",
+          "обнаруженной записки",
+          "записки",
+          "протокол осмотра",
+          "осмотра",
+          "пароль",
+          "протокол"
+        ],
+        "ids": [
+          "0219d02fa9dc1f6acb51",
+          "53090ff1ee9a70d4dfbe",
+          "674b4b4964e4c80b140f"
+        ],
+        "families": {
+          "protocols/login/4": 20
+        },
+        "errors": {
+          "FN": 23
+        },
+        "causes": {
+          "other_type_only": 18,
+          "poor_boundaries": 4,
+          "ml_not_selected": 1
+        },
+        "types": {
+          "ПАРОЛЬ": 18,
+          "ЛОГИН": 5
+        }
+      },
+      "C86": {
+        "documents": 20,
+        "keywords": [
+          "договору управления",
+          "управления автомобилем",
+          "автомобилем",
+          "управления",
+          "приложение договору",
+          "автомобилем номер",
+          "договору",
+          "приложение"
+        ],
+        "ids": [
+          "2213c93493998b5886c3",
+          "5a8c4b99c586159e119d",
+          "644de2fb620742a9c703"
+        ],
+        "families": {
+          "protocols/driver/1": 20
+        },
+        "errors": {
+          "FN": 28
+        },
+        "causes": {
+          "no_overlap": 18,
+          "other_type_only": 10
+        },
+        "types": {
+          "ВУ_НОМЕР": 14,
+          "ВУ_СЕРИЯ": 14
+        }
+      },
+      "C87": {
+        "documents": 20,
+        "keywords": [
+          "банка",
+          "обслуживания",
+          "расчётного",
+          "договору расчётного",
+          "расчётного обслуживания",
+          "приложение договору",
+          "договору",
+          "заполненное поле"
+        ],
+        "ids": [
+          "18e62f590c0d35c40720",
+          "2cb5d028f034637b8770",
+          "32de33d17739d6544bd8"
+        ],
+        "families": {
+          "protocols/bank/1": 20
+        },
+        "errors": {
+          "FN": 25,
+          "FP": 1
+        },
+        "causes": {
+          "other_not_selected": 16,
+          "no_overlap": 3,
+          "other_type_only": 6,
+          "wrong_type": 1
+        },
+        "types": {
+          "SWIFT": 16,
+          "КОРР_СЧЕТ": 2,
+          "БАНК": 7,
+          "ОРГАНИЗАЦИЯ": 1
+        }
+      },
+      "C88": {
+        "documents": 18,
+        "keywords": [
+          "поручению перевод",
+          "перевод",
+          "лист банковских",
+          "поручению",
+          "реквизитов поручению",
+          "банковских реквизитов",
+          "банка",
+          "банковских"
+        ],
+        "ids": [
+          "03399c424808ca9bbd37",
+          "1e3c79526b6e3dad3b1a",
+          "24a4f1fb6f6fb90cec87"
+        ],
+        "families": {
+          "protocols/bank/2": 18
+        },
+        "errors": {
+          "FN": 20
+        },
+        "causes": {
+          "other_type_only": 3,
+          "other_not_selected": 14,
+          "poor_boundaries": 3
+        },
+        "types": {
+          "БАНК": 6,
+          "SWIFT": 14
+        }
+      },
+      "C89": {
+        "documents": 18,
+        "keywords": [
+          "транспортного средства",
+          "транспортного",
+          "протокол идентификации",
+          "идентификации транспортного",
+          "идентификации",
+          "средства",
+          "автомобиля",
+          "сведения оглашены"
+        ],
+        "ids": [
+          "0b0c956c321e98b2824a",
+          "5086da2ff6cb8a021c0b",
+          "5809b68ff0e726ebdbf2"
+        ],
+        "families": {
+          "protocols/vehicle/4": 18
+        },
+        "errors": {
+          "FN": 26,
+          "FP": 1
+        },
+        "causes": {
+          "other_type_only": 19,
+          "wrong_type": 1,
+          "ml_not_selected": 3,
+          "no_overlap": 2,
+          "poor_boundaries": 2
+        },
+        "types": {
+          "ОСАГО": 14,
+          "ИНН_ЮЛ": 1,
+          "ПТС": 12
+        }
+      },
+      "C90": {
+        "documents": 18,
+        "keywords": [
+          "работника",
+          "заработной платы",
+          "заработной",
+          "платы",
+          "страховой",
+          "страховой номер",
+          "сведений для",
+          "начисления"
+        ],
+        "ids": [
+          "03c972f9b6b6ffab4280",
+          "04cd74fbfc26f51e8b34",
+          "15af30b1c16e4dcc5b9e"
+        ],
+        "families": {
+          "protocols/payroll/2": 5,
+          "protocols/payroll/1": 2,
+          "protocols/payroll/4": 6,
+          "protocols/payroll/5": 5
+        },
+        "errors": {
+          "FN": 18
+        },
+        "causes": {
+          "ml_not_selected": 14,
+          "poor_boundaries": 3,
+          "no_overlap": 1
+        },
+        "types": {
+          "ЗАРПЛАТА": 18
+        }
+      },
+      "C91": {
+        "documents": 18,
+        "keywords": [
+          "счёт",
+          "возврата средств",
+          "возврата",
+          "получателям",
+          "разным получателям",
+          "разным",
+          "способах",
+          "способах возврата"
+        ],
+        "ids": [
+          "034b8319d10e2db3d305",
+          "0d53a3f0f65c3998926b",
+          "1f4d3fa5c80fbf5315d9"
+        ],
+        "families": {
+          "protocols/refund/1": 18
+        },
+        "errors": {
+          "FN": 18,
+          "FP": 1
+        },
+        "causes": {
+          "poor_boundaries": 5,
+          "candidate_with_conflict": 1,
+          "wrong_type": 1,
+          "other_type_only": 11,
+          "ml_not_selected": 1
+        },
+        "types": {
+          "ЭСП": 16,
+          "ИНН_ЮЛ": 1,
+          "IBAN": 2
+        }
+      },
+      "C92": {
+        "documents": 16,
+        "keywords": [
+          "согласования адреса",
+          "адреса вручения",
+          "адреса",
+          "вручения",
+          "протокол согласования",
+          "согласования",
+          "индекс",
+          "протокол"
+        ],
+        "ids": [
+          "08394c0e0f53be19e4da",
+          "1ec9f3fb5547e5990789",
+          "36c11c18577ab4ccaf7c"
+        ],
+        "families": {
+          "protocols/mailing/4": 16
+        },
+        "errors": {
+          "FN": 12,
+          "FP": 4
+        },
+        "causes": {
+          "no_overlap": 7,
+          "ml_not_selected": 5,
+          "extra": 3,
+          "negative": 1
+        },
+        "types": {
+          "ИНДЕКС": 12,
+          "ГОРОД": 2,
+          "УЛИЦА": 1,
+          "ИНН_ЮЛ": 1
+        }
+      },
+      "C93": {
+        "documents": 16,
+        "keywords": [
+          "адрес",
+          "писем",
+          "электронных писем",
+          "для электронных",
+          "электронных",
+          "адрес для",
+          "ответов",
+          "заявлению получении"
+        ],
+        "ids": [
+          "0d8d5b35b70624911264",
+          "15d5a55d3ec09cc2628a",
+          "190102099c6b035cf453"
+        ],
+        "families": {
+          "protocols/reply/6": 2,
+          "protocols/reply/2": 10,
+          "protocols/reply/5": 4
+        },
+        "errors": {
+          "PARTIAL": 16
+        },
+        "causes": {
+          "boundary_iou_ge_05": 16
+        },
+        "types": {
+          "URL": 16
+        }
+      },
+      "C94": {
+        "documents": 16,
+        "keywords": [
+          "правоспособности",
+          "правоспособности поставщика",
+          "проверки правоспособности",
+          "поставщика",
+          "проверки",
+          "протокол проверки",
+          "организации сведения",
+          "оглашены"
+        ],
+        "ids": [
+          "06e6fa8e23a97fc2b35c",
+          "5e470ef0cbd7e9f1e1dd",
+          "677456e2e61b5acf4a65"
+        ],
+        "families": {
+          "protocols/vendor/4": 16
+        },
+        "errors": {
+          "FN": 16
+        },
+        "causes": {
+          "no_overlap": 10,
+          "ml_not_selected": 5,
+          "other_not_selected": 1
+        },
+        "types": {
+          "ОТРАСЛЬ": 16
+        }
+      },
+      "C95": {
+        "documents": 16,
+        "keywords": [
+          "доверенность",
+          "имущества",
+          "получение имущества",
+          "доверенность получение",
+          "получение",
+          "отчество",
+          "фамилия",
+          "представителя"
+        ],
+        "ids": [
+          "02d0c80be1c410581ade",
+          "1208c8b3a2a03859f68a",
+          "151791b9996b24d5358a"
+        ],
+        "families": {
+          "protocols/staff/2": 16
+        },
+        "errors": {
+          "FN": 24
+        },
+        "causes": {
+          "no_overlap": 10,
+          "poor_boundaries": 4,
+          "other_type_only": 6,
+          "ml_not_selected": 3,
+          "other_not_selected": 1
+        },
+        "types": {
+          "ФАМИЛИЯ": 12,
+          "ДОЛЖНОСТЬ": 10,
+          "ИМЯ": 1,
+          "ОТЧЕСТВО": 1
+        }
+      },
+      "C96": {
+        "documents": 16,
+        "keywords": [
+          "кадрового реестра",
+          "кадрового",
+          "сверки кадрового",
+          "реестра",
+          "отчество",
+          "фамилия",
+          "акт сверки",
+          "сверки"
+        ],
+        "ids": [
+          "1580f73f4b0d9d7a9c8d",
+          "33906d1f032efd1be8f2",
+          "4e44c0cc8098d93c6eb9"
+        ],
+        "families": {
+          "protocols/staff/6": 16
+        },
+        "errors": {
+          "FN": 18,
+          "FP": 3
+        },
+        "causes": {
+          "other_type_only": 5,
+          "no_overlap": 6,
+          "poor_boundaries": 3,
+          "ml_not_selected": 2,
+          "wrong_type": 3,
+          "candidate_with_conflict": 1,
+          "other_not_selected": 1
+        },
+        "types": {
+          "ФАМИЛИЯ": 9,
+          "ДОЛЖНОСТЬ": 10,
+          "ОТЧЕСТВО": 2
+        }
+      },
+      "C97": {
+        "documents": 16,
+        "keywords": [
+          "электронная почта",
+          "электронная",
+          "почта",
+          "url веб",
+          "url",
+          "ресурса",
+          "веб ресурса",
+          "телефон"
+        ],
+        "ids": [
+          "06d91f24d689f08fa347",
+          "1429bc60db9a23522ed1",
+          "272edcbadff9dbef0df1"
+        ],
+        "families": {
+          "protocols/reply/4": 2,
+          "protocols/reply/2": 6,
+          "protocols/reply/6": 2,
+          "protocols/reply/5": 4,
+          "protocols/reply/3": 2
+        },
+        "errors": {
+          "PARTIAL": 16
+        },
+        "causes": {
+          "boundary_iou_ge_05": 16
+        },
+        "types": {
+          "URL": 16
+        }
+      },
+      "C98": {
+        "documents": 16,
+        "keywords": [
+          "выплаты",
+          "назначении",
+          "ежемесячной выплаты",
+          "назначении ежемесячной",
+          "ежемесячной",
+          "приказ",
+          "приказ назначении",
+          "зафиксировать"
+        ],
+        "ids": [
+          "19c9f144c28b60b33362",
+          "2a92d220ad5a45015f41",
+          "375caff18842881ad44a"
+        ],
+        "families": {
+          "protocols/payroll/3": 16
+        },
+        "errors": {
+          "FN": 14,
+          "FP": 2
+        },
+        "causes": {
+          "ml_not_selected": 13,
+          "extra": 2,
+          "poor_boundaries": 1
+        },
+        "types": {
+          "ЗАРПЛАТА": 14,
+          "ИМЯ": 2
+        }
+      },
+      "C99": {
+        "documents": 16,
+        "keywords": [
+          "банка",
+          "реквизитов банка",
+          "уточнении реквизитов",
+          "заявление уточнении",
+          "уточнении",
+          "банка подтверждаю",
+          "реквизитов",
+          "код банка"
+        ],
+        "ids": [
+          "0bb6260c40bbdab9d7ae",
+          "132ba41cac2fd6a0ec4a",
+          "13b68f152b5973d6ab42"
+        ],
+        "families": {
+          "protocols/bank/5": 16
+        },
+        "errors": {
+          "FN": 17,
+          "FP": 2,
+          "PARTIAL": 2
+        },
+        "causes": {
+          "other_not_selected": 14,
+          "other_type_only": 3,
+          "wrong_type": 2,
+          "boundary_iou_ge_05": 2
+        },
+        "types": {
+          "SWIFT": 14,
+          "БАНК": 5,
+          "ОРГАНИЗАЦИЯ": 2
+        }
+      },
+      "C100": {
+        "documents": 16,
+        "keywords": [
+          "delivery",
+          "address",
+          "address schedule",
+          "delivery address",
+          "schedule",
+          "postal code",
+          "recipient",
+          "postal"
+        ],
+        "ids": [
+          "5124a3ce6922d50940dd",
+          "5d23f5e1f8baf32263ea",
+          "61f276aec58c9504b708"
+        ],
+        "families": {
+          "protocols/mailing/7": 16
+        },
+        "errors": {
+          "FN": 40,
+          "FP": 3
+        },
+        "causes": {
+          "poor_boundaries": 16,
+          "no_overlap": 8,
+          "other_type_only": 5,
+          "wrong_type": 3,
+          "ml_not_selected": 11
+        },
+        "types": {
+          "ДОМ_КВАРТИРА": 14,
+          "УЛИЦА": 13,
+          "ГОРОД": 9,
+          "ИНДЕКС": 6,
+          "СТРАНА": 1
+        }
+      },
+      "C101": {
+        "documents": 15,
+        "keywords": [
+          "session",
+          "session evidence",
+          "capture",
+          "evidence capture",
+          "record session",
+          "record",
+          "the",
+          "capture the"
+        ],
+        "ids": [
+          "015c7478abc0da4fb3ab",
+          "0408c0622d2eca22660c",
+          "265edb409e6f45e86bbd"
+        ],
+        "families": {
+          "protocols/session/8": 15
+        },
+        "errors": {
+          "FN": 22,
+          "FP": 5
+        },
+        "causes": {
+          "poor_boundaries": 2,
+          "other_type_only": 15,
+          "no_overlap": 5,
+          "wrong_type": 4,
+          "negative": 1
+        },
+        "types": {
+          "COOKIE": 14,
+          "ТОКЕН": 8,
+          "ЛОГИН": 4,
+          "КАРТА_PAN": 1
+        }
+      },
+      "C102": {
+        "documents": 14,
+        "keywords": [
+          "рождения",
+          "вида жительство",
+          "вида",
+          "жительство",
+          "ходатайство выдаче",
+          "выдаче",
+          "выдаче вида",
+          "ходатайство"
+        ],
+        "ids": [
+          "0a09eabfd6dd2e6bbacb",
+          "0ac8e0560a182cd3229a",
+          "1459450706b78c4aa1cd"
+        ],
+        "families": {
+          "protocols/origin/5": 14
+        },
+        "errors": {
+          "FN": 21,
+          "FP": 15
+        },
+        "causes": {
+          "ml_not_selected": 13,
+          "extra": 14,
+          "no_overlap": 1,
+          "other_not_selected": 4,
+          "other_type_only": 3,
+          "wrong_type": 1
+        },
+        "types": {
+          "СТРАНА": 9,
+          "ИМЯ": 14,
+          "МЕСТО_РОЖДЕНИЯ": 8,
+          "ДАТА_РОЖДЕНИЯ": 4,
+          "ФАМИЛИЯ": 1
+        }
+      },
+      "C103": {
+        "documents": 14,
+        "keywords": [
+          "individual",
+          "insurance",
+          "and insurance",
+          "compensation and",
+          "insurance record",
+          "individual compensation",
+          "compensation",
+          "record"
+        ],
+        "ids": [
+          "0369bd6808a4472a98f5",
+          "0aef2328e40e43697e79",
+          "2f0572f6d9f319cad0f5"
+        ],
+        "families": {
+          "protocols/payroll/8": 14
+        },
+        "errors": {
+          "FN": 14
+        },
+        "causes": {
+          "ml_not_selected": 6,
+          "poor_boundaries": 4,
+          "other_type_only": 2,
+          "no_overlap": 2
+        },
+        "types": {
+          "ЗАРПЛАТА": 14
+        }
+      },
+      "C104": {
+        "documents": 14,
+        "keywords": [
+          "документ отметкой",
+          "приобщить заявлению",
+          "прошу",
+          "приобщить",
+          "заявлению документ",
+          "прошу приобщить",
+          "отметкой",
+          "документ"
+        ],
+        "ids": [
+          "0117829fa54bdd2c89e9",
+          "0baa6136066497d51e5b",
+          "185f43de548ad0e1e73d"
+        ],
+        "families": {
+          "protocols/origin/5": 12,
+          "protocols/passport/5": 1,
+          "protocols/staff/5": 1
+        },
+        "errors": {
+          "FP": 16
+        },
+        "causes": {
+          "negative": 16
+        },
+        "types": {
+          "ИМЯ": 12,
+          "ИНН_ЮЛ": 4
+        }
+      },
+      "C105": {
+        "documents": 14,
+        "keywords": [
+          "рождения",
+          "выдаче вида",
+          "вида",
+          "жительство",
+          "вида жительство",
+          "ходатайство выдаче",
+          "выдаче",
+          "ходатайство"
+        ],
+        "ids": [
+          "07388c8a68cdf86d3100",
+          "27b57f93788e365658bc",
+          "346831b2d5d8ee2fbbdb"
+        ],
+        "families": {
+          "protocols/origin/5": 14
+        },
+        "errors": {
+          "FN": 27,
+          "FP": 15
+        },
+        "causes": {
+          "other_not_selected": 5,
+          "no_overlap": 6,
+          "extra": 14,
+          "other_type_only": 7,
+          "poor_boundaries": 1,
+          "ml_not_selected": 8,
+          "wrong_type": 1
+        },
+        "types": {
+          "СТРАНА": 11,
+          "МЕСТО_РОЖДЕНИЯ": 9,
+          "ИМЯ": 14,
+          "ДАТА_РОЖДЕНИЯ": 7,
+          "ОТЧЕСТВО": 1
+        }
+      },
+      "C106": {
+        "documents": 14,
+        "keywords": [
+          "доставки",
+          "договору почтовой",
+          "почтовой доставки",
+          "почтовой",
+          "приложение договору",
+          "индекс",
+          "получателя внесено",
+          "договору"
+        ],
+        "ids": [
+          "1c2cd8f327dfd97a5780",
+          "28e4018939cf3dea6abd",
+          "3886dadda2a2e3d61d67"
+        ],
+        "families": {
+          "protocols/mailing/2": 14
+        },
+        "errors": {
+          "FN": 14
+        },
+        "causes": {
+          "other_type_only": 6,
+          "no_overlap": 8
+        },
+        "types": {
+          "ИНДЕКС": 14
+        }
+      },
+      "C107": {
+        "documents": 14,
+        "keywords": [
+          "входа",
+          "получении реквизитов",
+          "расписка получении",
+          "расписка",
+          "получении",
+          "реквизитов входа",
+          "для входа",
+          "пароль"
+        ],
+        "ids": [
+          "052b44334c80f6d62aa4",
+          "16e626bc5abca3b4f503",
+          "292464082d59a4a22f79"
+        ],
+        "families": {
+          "protocols/login/2": 14
+        },
+        "errors": {
+          "FN": 23,
+          "FP": 3
+        },
+        "causes": {
+          "other_type_only": 14,
+          "poor_boundaries": 6,
+          "wrong_type": 3,
+          "ml_not_selected": 3
+        },
+        "types": {
+          "ПАРОЛЬ": 14,
+          "ЛОГИН": 9,
+          "ОРГАНИЗАЦИЯ": 3
+        }
+      },
+      "C108": {
+        "documents": 14,
+        "keywords": [
+          "address",
+          "session",
+          "session evidence",
+          "capture",
+          "record session",
+          "evidence capture",
+          "address the",
+          "record"
+        ],
+        "ids": [
+          "001779b79abbcf2c61b0",
+          "088f625be6cb9c2d98c0",
+          "2b85267fb41574d69e5c"
+        ],
+        "families": {
+          "protocols/session/8": 14
+        },
+        "errors": {
+          "FN": 22,
+          "FP": 1
+        },
+        "causes": {
+          "other_type_only": 17,
+          "wrong_type": 1,
+          "no_overlap": 5
+        },
+        "types": {
+          "COOKIE": 12,
+          "ТОКЕН": 10,
+          "ЛОГИН": 1
+        }
+      },
+      "C109": {
+        "documents": 14,
+        "keywords": [
+          "удостоверения",
+          "водителя",
+          "удостоверения водителя",
+          "заявление замене",
+          "замене",
+          "замене удостоверения",
+          "водительского удостоверения",
+          "водительского"
+        ],
+        "ids": [
+          "19d91ebc59d45d0546b8",
+          "2362fc4bd7a7ae3ad656",
+          "3e5faf064085f0693631"
+        ],
+        "families": {
+          "protocols/driver/5": 14
+        },
+        "errors": {
+          "FN": 14
+        },
+        "causes": {
+          "no_overlap": 6,
+          "other_type_only": 7,
+          "ml_not_selected": 1
+        },
+        "types": {
+          "ВУ_НОМЕР": 6,
+          "ВУ_СЕРИЯ": 8
+        }
+      },
+      "C110": {
+        "documents": 13,
+        "keywords": [
+          "расписка",
+          "расписка получении",
+          "получении реквизитов",
+          "входа",
+          "получении",
+          "реквизитов входа",
+          "пароль",
+          "реквизитов"
+        ],
+        "ids": [
+          "18ff6db2901539dab091",
+          "2ee28d427cb8664a0477",
+          "52cd70a553f72380f282"
+        ],
+        "families": {
+          "protocols/login/2": 13
+        },
+        "errors": {
+          "FN": 18,
+          "FP": 4
+        },
+        "causes": {
+          "other_type_only": 8,
+          "poor_boundaries": 6,
+          "wrong_type": 4,
+          "ml_not_selected": 3,
+          "candidate_with_conflict": 1
+        },
+        "types": {
+          "ПАРОЛЬ": 9,
+          "ЛОГИН": 9,
+          "ОРГАНИЗАЦИЯ": 4
+        }
+      },
+      "C111": {
+        "documents": 12,
+        "keywords": [
+          "delivery",
+          "and unit",
+          "building",
+          "building and",
+          "postcode",
+          "delivery address",
+          "address schedule",
+          "unit"
+        ],
+        "ids": [
+          "0afba6f0b530c49a65fe",
+          "2cdb50640184d69c855b",
+          "58e53de3c6f442281394"
+        ],
+        "families": {
+          "protocols/mailing/7": 12
+        },
+        "errors": {
+          "FN": 24,
+          "FP": 1,
+          "PARTIAL": 1
+        },
+        "causes": {
+          "other_type_only": 7,
+          "no_overlap": 9,
+          "poor_boundaries": 6,
+          "wrong_type": 1,
+          "boundary_iou_ge_05": 1,
+          "ml_not_selected": 2
+        },
+        "types": {
+          "ИНДЕКС": 6,
+          "ГОРОД": 8,
+          "ДОМ_КВАРТИРА": 4,
+          "УЛИЦА": 7,
+          "ФАМИЛИЯ": 1
+        }
+      },
+      "C112": {
+        "documents": 12,
+        "keywords": [
+          "замене",
+          "замене удостоверения",
+          "заявление замене",
+          "водителя",
+          "удостоверения водителя",
+          "удостоверения",
+          "документа право",
+          "право"
+        ],
+        "ids": [
+          "0077b4e22968e1c97aa5",
+          "217cb9fde21101e167bd",
+          "271595cb91fc47a62389"
+        ],
+        "families": {
+          "protocols/driver/5": 12
+        },
+        "errors": {
+          "FN": 18
+        },
+        "causes": {
+          "other_type_only": 6,
+          "no_overlap": 12
+        },
+        "types": {
+          "ВУ_СЕРИЯ": 8,
+          "ВУ_НОМЕР": 10
+        }
+      },
+      "C113": {
+        "documents": 12,
+        "keywords": [
+          "способов",
+          "адрес",
+          "электронный",
+          "электронный адрес",
+          "адрес заявителя",
+          "веб страницы",
+          "страницы",
+          "адрес веб"
+        ],
+        "ids": [
+          "022275769405157023ea",
+          "03c8734595db1c66e89e",
+          "1c73da32688b0869e869"
+        ],
+        "families": {
+          "protocols/reply/5": 4,
+          "protocols/reply/4": 5,
+          "protocols/reply/6": 2,
+          "protocols/reply/1": 1
+        },
+        "errors": {
+          "PARTIAL": 10,
+          "FP": 2
+        },
+        "causes": {
+          "boundary_iou_ge_05": 10,
+          "negative": 2
+        },
+        "types": {
+          "URL": 10,
+          "ТЕЛЕФОН": 2
+        }
+      },
+      "C114": {
+        "documents": 12,
+        "keywords": [
+          "согласования банковских",
+          "банка",
+          "банковских реквизитов",
+          "протокол согласования",
+          "согласования",
+          "банковских",
+          "реквизитов",
+          "оглашены"
+        ],
+        "ids": [
+          "0728ecbaf6ef70144554",
+          "08f0a6e849ecb32e346c",
+          "0d9462c4fa07bc8867a1"
+        ],
+        "families": {
+          "protocols/bank/4": 12
+        },
+        "errors": {
+          "FN": 12
+        },
+        "causes": {
+          "other_type_only": 4,
+          "other_not_selected": 8
+        },
+        "types": {
+          "БАНК": 4,
+          "SWIFT": 8
+        }
+      },
+      "C115": {
+        "documents": 10,
+        "keywords": [
+          "почтовой",
+          "договору почтовой",
+          "почтовой доставки",
+          "доставки",
+          "приложение договору",
+          "индекс",
+          "доставки строку",
+          "договору"
+        ],
+        "ids": [
+          "12558ba6102a74dbc61b",
+          "3616a619f952c6545f68",
+          "43ab022570b2855e109b"
+        ],
+        "families": {
+          "protocols/mailing/2": 10
+        },
+        "errors": {
+          "FN": 10
+        },
+        "causes": {
+          "no_overlap": 5,
+          "other_type_only": 5
+        },
+        "types": {
+          "ИНДЕКС": 10
+        }
+      },
+      "C116": {
+        "documents": 8,
+        "keywords": [
+          "труда",
+          "оплате",
+          "оплате труда",
+          "труда трудовому",
+          "приложение оплате",
+          "оплата",
+          "оплата труда",
+          "труда работника"
+        ],
+        "ids": [
+          "3879773efad885791337",
+          "5f59dc0fedf78fe0f81b",
+          "6d7edd0e81bb85ec478c"
+        ],
+        "families": {
+          "protocols/payroll/1": 6,
+          "protocols/payroll/4": 2
+        },
+        "errors": {
+          "FN": 8
+        },
+        "causes": {
+          "ml_not_selected": 4,
+          "poor_boundaries": 3,
+          "no_overlap": 1
+        },
+        "types": {
+          "ЗАРПЛАТА": 8
+        }
+      },
+      "C117": {
+        "documents": 8,
+        "keywords": [
+          "employee payroll",
+          "payroll",
+          "payroll particulars",
+          "employee",
+          "number enter",
+          "salary",
+          "particulars schedule",
+          "particulars"
+        ],
+        "ids": [
+          "319689da6e1087d5340b",
+          "5409e517f53e228caf54",
+          "540d8c9bdd2e4b686463"
+        ],
+        "families": {
+          "protocols/payroll/7": 8
+        },
+        "errors": {
+          "FN": 8
+        },
+        "causes": {
+          "ml_not_selected": 4,
+          "no_overlap": 2,
+          "poor_boundaries": 1,
+          "other_type_only": 1
+        },
+        "types": {
+          "ЗАРПЛАТА": 8
+        }
+      },
+      "C118": {
+        "documents": 6,
+        "keywords": [
+          "name",
+          "the",
+          "representative the",
+          "employee",
+          "record appointment",
+          "appointment the",
+          "appointment",
+          "the representative"
+        ],
+        "ids": [
+          "4f2064b2a93b91fba0ce",
+          "5520db69488ab1f811fb",
+          "a428167cdc822102d304"
+        ],
+        "families": {
+          "protocols/staff/8": 6
+        },
+        "errors": {
+          "FN": 19,
+          "FP": 3
+        },
+        "causes": {
+          "other_type_only": 11,
+          "no_overlap": 6,
+          "ml_not_selected": 1,
+          "candidate_with_conflict": 1,
+          "wrong_type": 3
+        },
+        "types": {
+          "ИМЯ": 5,
+          "ОТЧЕСТВО": 6,
+          "ФАМИЛИЯ": 4,
+          "ДОЛЖНОСТЬ": 4,
+          "ГОРОД": 1,
+          "МЕСТО_РОЖДЕНИЯ": 2
+        }
+      },
+      "C119": {
+        "documents": 6,
+        "keywords": [
+          "паспорта",
+          "предъявленного паспорта",
+          "проверки предъявленного",
+          "предъявленного",
+          "проверки",
+          "подразделения установлено",
+          "паспорта сведения",
+          "орган"
+        ],
+        "ids": [
+          "087a1d47f42eb4c1e820",
+          "0d86de1fb2d25b2a1dae",
+          "23fccc51d35677b23c9d"
+        ],
+        "families": {
+          "protocols/passport/4": 6
+        },
+        "errors": {
+          "FN": 8
+        },
+        "causes": {
+          "no_overlap": 2,
+          "poor_boundaries": 6
+        },
+        "types": {
+          "ПАСПОРТ_НОМЕР": 2,
+          "ПАСПОРТ_КЕМ_ВЫДАН": 4,
+          "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ": 2
+        }
+      },
+      "C120": {
+        "documents": 6,
+        "keywords": [
+          "имеется запись",
+          "листе",
+          "листе приложений",
+          "имеется",
+          "приложений имеется",
+          "приложений",
+          "запись номер",
+          "заявки"
+        ],
+        "ids": [
+          "0083340afe83282eb9c4",
+          "5c5fc6aa2d40c8232493",
+          "84ba1fb747cba2be5049"
+        ],
+        "families": {
+          "protocols/refund/2": 1,
+          "protocols/bank/2": 2,
+          "protocols/staff/2": 1,
+          "protocols/session/2": 1,
+          "protocols/vendor/2": 1
+        },
+        "errors": {
+          "FP": 6
+        },
+        "causes": {
+          "negative": 6
+        },
+        "types": {
+          "РАСЧЕТНЫЙ_СЧЕТ": 1,
+          "ИНН_ЮЛ": 3,
+          "КАРТА_PAN": 1,
+          "КОРР_СЧЕТ": 1
+        }
+      }
+    }
+  }
+}

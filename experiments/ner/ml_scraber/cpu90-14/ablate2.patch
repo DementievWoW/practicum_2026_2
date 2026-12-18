@@ -1,0 +1,20 @@
+--- scripts/ner/cpu90_scope.py
++++ scripts/ner/cpu90_scope.py
+@@ -12,7 +12,7 @@
+ 
+ NEGATIVE = {
+     "ДАТА_РОЖДЕНИЯ": re.compile(
+-        r"\b(?:дат[аыу] (?:поверки|проверки|выпуска|пуска|поставки|доставки|начала|окончания|выдачи|отгрузки|оплаты|заказа)"
++        r"\b(?:дат[аыу] (?:поверки|проверки|выпуска|пу[сз]ка|доставки|начала|окончания|выдачи|отгрузки|оплаты|заказа)"
+         r"|срок (?:годности|выполнения)|(?:delivery|issue|start|end|release|order|inspection) date)"
+         r"(?: +[а-яa-z-]+){0,2}[\s:=—-]{1,6}$",re.I),
+     "IP": re.compile(
+@@ -147,7 +147,7 @@
+     for p,k in ((STREET,"УЛИЦА"),(CITY,"ГОРОД")):
+         for m in p.finditer(t):
+             area = t[max(0,m.start()-82):m.end()+75]
+-            if (answers.ADDR.search(area) or re.search(r"\b(?:улица|street|city|д\. *\d|кв\.)",area,re.I)):
++            if (answers.ADDR.search(area) or re.search(r"\b(?:street|city|д\. *\d|кв\.)",area,re.I)):
+                 if not re.search(r"(?:родил\w*|рождени\w*|урожен\w*)[ \t:=в-]*$",t[max(0,m.start()-32):m.start()],re.I):
+                     yield *m.span(),k
+     for m in BIRTH.finditer(cues):

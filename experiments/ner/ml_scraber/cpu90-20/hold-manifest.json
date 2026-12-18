@@ -1,0 +1,69 @@
+{
+  "generated_jsonl_sha256": "0a60323ff49378f8ad5e492599fc203febdfb5f679703d5d18ca69529e2530ad",
+  "generator_sha256": "1397121f2f3b10edeeb8dff98944b5b0d6be96095b55ba83684f4769c2c9d629",
+  "seed": 2090,
+  "families": 48,
+  "overlap": {
+    "experiments/ner/ml_scraber/c200/train.jsonl": 0,
+    "experiments/ner/ml_scraber/c200/cal.jsonl": 0,
+    "experiments/ner/ml_scraber/c200/dev.jsonl": 0,
+    "experiments/ner/ml_scraber/c200/blind.jsonl": 0,
+    "experiments/ner/lex-data/train.jsonl": 0,
+    "experiments/ner/cycle/data/dev.jsonl": 0,
+    "experiments/ner/cycle/data/holdout.jsonl": 0,
+    "experiments/ner/hard-c4/experiment/held.jsonl": 0,
+    "experiments/ner/ml_scraber/roadmap/controls/calibration.jsonl": 0,
+    "experiments/ner/ml_scraber/roadmap/controls/dev.jsonl": 0,
+    "experiments/ner/ml_scraber/roadmap/controls/final.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-16/sol-unseen-blind.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-15/sol-cross-blind.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-15/sol-cross-extra-blind.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-12/balanced.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-12/contrast.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-12/diverse.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-15/cross.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-16/unseen.jsonl": 0,
+    "extracted/example_dataset/public/input/text_input.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-19/pilot.jsonl": 0,
+    "experiments/ner/ml_scraber/cpu90-20/additional.jsonl": 0
+  },
+  "new_training_positive_template_hits": 0,
+  "blind_counts": {
+    "inferred": 0,
+    "documents": 240,
+    "exact_documents": 238,
+    "gold": 230,
+    "returned": 230,
+    "exact_spans": 229,
+    "empty": 90,
+    "empty_fires": 0
+  },
+  "exact_f1": 0.9956521739130435,
+  "difference_count": 2,
+  "differences": [
+    {
+      "id": "hold20-0008",
+      "key": "096",
+      "only_gold": [],
+      "only_blind": [
+        [
+          0,
+          3,
+          "ИМЯ"
+        ]
+      ]
+    },
+    {
+      "id": "hold20-0076",
+      "key": "129",
+      "only_gold": [
+        [
+          22,
+          39,
+          "МЕСТОПОЛОЖЕНИЕ"
+        ]
+      ],
+      "only_blind": []
+    }
+  ]
+}

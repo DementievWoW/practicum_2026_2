@@ -1,0 +1,264 @@
+{"row_1based": 1079, "entities": []}
+{"row_1based": 1006, "entities": []}
+{"row_1based": 1028, "entities": []}
+{"row_1based": 1011, "entities": []}
+{"row_1based": 1037, "entities": []}
+{"row_1based": 1005, "entities": []}
+{"row_1based": 161, "entities": [{"start": 17, "end": 36, "type": "КАРТА_PAN"}, {"start": 55, "end": 60, "type": "КАРТА_СРОК"}, {"start": 63, "end": 66, "type": "КАРТА_CVV"}, {"start": 83, "end": 87, "type": "КАРТА_PIN"}]}
+{"row_1based": 1012, "entities": []}
+{"row_1based": 582, "entities": [{"start": 17, "end": 37, "type": "СЧЕТ"}, {"start": 41, "end": 65, "type": "БАНК"}, {"start": 83, "end": 92, "type": "БИК"}, {"start": 116, "end": 136, "type": "КОРР_СЧЕТ"}]}
+{"row_1based": 921, "entities": []}
+{"row_1based": 919, "entities": []}
+{"row_1based": 943, "entities": []}
+{"row_1based": 1008, "entities": []}
+{"row_1based": 1065, "entities": []}
+{"row_1based": 1047, "entities": []}
+{"row_1based": 889, "entities": []}
+{"row_1based": 886, "entities": []}
+{"row_1based": 488, "entities": [{"start": 37, "end": 56, "type": "ДОЛЖНОСТЬ"}, {"start": 58, "end": 74, "type": "ЗАРПЛАТА"}, {"start": 100, "end": 112, "type": "ИНН_ФЛ"}, {"start": 114, "end": 128, "type": "СНИЛС"}]}
+{"row_1based": 852, "entities": []}
+{"row_1based": 765, "entities": [{"start": 9, "end": 28, "type": "ОРГАНИЗАЦИЯ"}, {"start": 40, "end": 62, "type": "ОТРАСЛЬ"}, {"start": 79, "end": 89, "type": "ИНН_ЮЛ"}, {"start": 96, "end": 109, "type": "ОГРН"}, {"start": 130, "end": 150, "type": "РАСЧЕТНЫЙ_СЧЕТ"}]}
+{"row_1based": 935, "entities": []}
+{"row_1based": 963, "entities": [], "ambiguity": "sms_application_confirmation"}
+{"row_1based": 17, "entities": [{"start": 36, "end": 42, "type": "ИНДЕКС"}, {"start": 51, "end": 73, "type": "МЕСТОПОЛОЖЕНИЕ"}, {"start": 97, "end": 118, "type": "ГОРОД"}, {"start": 120, "end": 139, "type": "УЛИЦА"}, {"start": 141, "end": 154, "type": "ДОМ_КВАРТИРА"}]}
+{"row_1based": 905, "entities": []}
+{"row_1based": 1070, "entities": []}
+{"row_1based": 932, "entities": []}
+{"row_1based": 948, "entities": []}
+{"row_1based": 1014, "entities": []}
+{"row_1based": 908, "entities": []}
+{"row_1based": 917, "entities": []}
+{"row_1based": 997, "entities": []}
+{"row_1based": 844, "entities": []}
+{"row_1based": 864, "entities": []}
+{"row_1based": 954, "entities": []}
+{"row_1based": 868, "entities": []}
+{"row_1based": 975, "entities": [], "ambiguity": "sms_application_confirmation"}
+{"row_1based": 860, "entities": []}
+{"row_1based": 968, "entities": []}
+{"row_1based": 1043, "entities": []}
+{"row_1based": 794, "entities": [{"start": 17, "end": 25, "type": "SWIFT"}, {"start": 49, "end": 71, "type": "IBAN"}, {"start": 73, "end": 87, "type": "ЭСП"}]}
+{"row_1based": 1020, "entities": []}
+{"row_1based": 1019, "entities": []}
+{"row_1based": 5, "entities": [{"start": 41, "end": 56, "type": "ЛОГИН"}, {"start": 81, "end": 99, "type": "ПАРОЛЬ"}, {"start": 124, "end": 156, "type": "ТОКЕН"}, {"start": 181, "end": 209, "type": "COOKIE"}]}
+{"row_1based": 899, "entities": []}
+{"row_1based": 901, "entities": []}
+{"row_1based": 1050, "entities": []}
+{"row_1based": 952, "entities": []}
+{"row_1based": 999, "entities": []}
+{"row_1based": 1074, "entities": []}
+{"row_1based": 845, "entities": []}
+{"row_1based": 916, "entities": []}
+{"row_1based": 1051, "entities": []}
+{"row_1based": 959, "entities": []}
+{"row_1based": 950, "entities": []}
+{"row_1based": 1064, "entities": []}
+{"row_1based": 964, "entities": []}
+{"row_1based": 992, "entities": []}
+{"row_1based": 937, "entities": []}
+{"row_1based": 1075, "entities": []}
+{"row_1based": 980, "entities": []}
+{"row_1based": 984, "entities": []}
+{"row_1based": 907, "entities": []}
+{"row_1based": 1009, "entities": []}
+{"row_1based": 1022, "entities": []}
+{"row_1based": 1030, "entities": []}
+{"row_1based": 961, "entities": []}
+{"row_1based": 199, "entities": [{"start": 34, "end": 50, "type": "ГОРОД"}, {"start": 52, "end": 74, "type": "УЛИЦА"}, {"start": 76, "end": 90, "type": "ДОМ_КВАРТИРА"}, {"start": 99, "end": 117, "type": "МЕСТОПОЛОЖЕНИЕ"}, {"start": 135, "end": 141, "type": "ИНДЕКС"}]}
+{"row_1based": 888, "entities": []}
+{"row_1based": 847, "entities": []}
+{"row_1based": 254, "entities": [{"start": 18, "end": 36, "type": "МЕСТО_РОЖДЕНИЯ"}, {"start": 49, "end": 65, "type": "ДАТА_РОЖДЕНИЯ"}, {"start": 84, "end": 91, "type": "СТРАНА"}]}
+{"row_1based": 985, "entities": []}
+{"row_1based": 848, "entities": []}
+{"row_1based": 343, "entities": [{"start": 11, "end": 14, "type": "КАРТА_CVV"}, {"start": 26, "end": 30, "type": "КАРТА_PIN"}, {"start": 44, "end": 63, "type": "КАРТА_PAN"}, {"start": 78, "end": 83, "type": "КАРТА_СРОК"}]}
+{"row_1based": 1035, "entities": []}
+{"row_1based": 709, "entities": [{"start": 10, "end": 29, "type": "ОРГАНИЗАЦИЯ"}, {"start": 41, "end": 58, "type": "ОТРАСЛЬ"}, {"start": 71, "end": 81, "type": "ИНН_ЮЛ"}, {"start": 88, "end": 101, "type": "ОГРН"}, {"start": 118, "end": 138, "type": "РАСЧЕТНЫЙ_СЧЕТ"}]}
+{"row_1based": 966, "entities": []}
+{"row_1based": 1063, "entities": []}
+{"row_1based": 958, "entities": []}
+{"row_1based": 1026, "entities": []}
+{"row_1based": 951, "entities": []}
+{"row_1based": 44, "entities": [{"start": 38, "end": 44, "type": "СТРАНА"}, {"start": 69, "end": 79, "type": "ДАТА_РОЖДЕНИЯ"}, {"start": 104, "end": 122, "type": "МЕСТО_РОЖДЕНИЯ"}]}
+{"row_1based": 1067, "entities": []}
+{"row_1based": 850, "entities": []}
+{"row_1based": 942, "entities": []}
+{"row_1based": 1077, "entities": []}
+{"row_1based": 559, "entities": [{"start": 27, "end": 42, "type": "ПТС"}, {"start": 57, "end": 71, "type": "ОСАГО"}, {"start": 78, "end": 95, "type": "VIN"}, {"start": 107, "end": 116, "type": "ГОСНОМЕР"}]}
+{"row_1based": 867, "entities": []}
+{"row_1based": 1038, "entities": []}
+{"row_1based": 998, "entities": []}
+{"row_1based": 925, "entities": []}
+{"row_1based": 854, "entities": []}
+{"row_1based": 976, "entities": []}
+{"row_1based": 870, "entities": []}
+{"row_1based": 891, "entities": []}
+{"row_1based": 945, "entities": []}
+{"row_1based": 926, "entities": []}
+{"row_1based": 949, "entities": []}
+{"row_1based": 883, "entities": []}
+{"row_1based": 228, "entities": [{"start": 46, "end": 69, "type": "ГЕОЛОКАЦИЯ"}, {"start": 75, "end": 90, "type": "IP"}, {"start": 97, "end": 114, "type": "MAC"}, {"start": 121, "end": 163, "type": "URL"}]}
+{"row_1based": 1053, "entities": []}
+{"row_1based": 981, "entities": []}
+{"row_1based": 982, "entities": []}
+{"row_1based": 490, "entities": [{"start": 51, "end": 56, "type": "ПАСПОРТ_СЕРИЯ"}, {"start": 77, "end": 83, "type": "ПАСПОРТ_НОМЕР"}, {"start": 104, "end": 146, "type": "ПАСПОРТ_КЕМ_ВЫДАН"}, {"start": 167, "end": 174, "type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"}, {"start": 186, "end": 191, "type": "ВУ_СЕРИЯ"}, {"start": 203, "end": 209, "type": "ВУ_НОМЕР"}], "ambiguity": "jurisdiction_in_field_title"}
+{"row_1based": 858, "entities": []}
+{"row_1based": 871, "entities": []}
+{"row_1based": 880, "entities": []}
+{"row_1based": 1001, "entities": []}
+{"row_1based": 987, "entities": []}
+{"row_1based": 1044, "entities": []}
+{"row_1based": 1046, "entities": []}
+{"row_1based": 879, "entities": []}
+{"row_1based": 970, "entities": []}
+{"row_1based": 1054, "entities": []}
+{"row_1based": 924, "entities": []}
+{"row_1based": 915, "entities": []}
+{"row_1based": 914, "entities": []}
+{"row_1based": 953, "entities": []}
+{"row_1based": 865, "entities": []}
+{"row_1based": 909, "entities": []}
+{"row_1based": 855, "entities": []}
+{"row_1based": 857, "entities": []}
+{"row_1based": 991, "entities": []}
+{"row_1based": 1058, "entities": []}
+{"row_1based": 1013, "entities": []}
+{"row_1based": 969, "entities": []}
+{"row_1based": 887, "entities": []}
+{"row_1based": 946, "entities": []}
+{"row_1based": 873, "entities": []}
+{"row_1based": 893, "entities": []}
+{"row_1based": 903, "entities": []}
+{"row_1based": 866, "entities": []}
+{"row_1based": 881, "entities": []}
+{"row_1based": 1055, "entities": []}
+{"row_1based": 897, "entities": []}
+{"row_1based": 890, "entities": []}
+{"row_1based": 544, "entities": [{"start": 30, "end": 38, "type": "ДОЛЖНОСТЬ"}, {"start": 50, "end": 66, "type": "ЗАРПЛАТА"}, {"start": 81, "end": 93, "type": "ИНН_ФЛ"}, {"start": 102, "end": 116, "type": "СНИЛС"}]}
+{"row_1based": 898, "entities": []}
+{"row_1based": 978, "entities": []}
+{"row_1based": 842, "entities": []}
+{"row_1based": 1062, "entities": []}
+{"row_1based": 936, "entities": []}
+{"row_1based": 972, "entities": []}
+{"row_1based": 1061, "entities": []}
+{"row_1based": 1048, "entities": []}
+{"row_1based": 947, "entities": []}
+{"row_1based": 989, "entities": []}
+{"row_1based": 1010, "entities": []}
+{"row_1based": 614, "entities": [{"start": 59, "end": 73, "type": "ОСАГО"}, {"start": 98, "end": 110, "type": "ПТС"}, {"start": 135, "end": 152, "type": "VIN"}, {"start": 177, "end": 186, "type": "ГОСНОМЕР"}]}
+{"row_1based": 927, "entities": []}
+{"row_1based": 1029, "entities": []}
+{"row_1based": 939, "entities": []}
+{"row_1based": 1041, "entities": []}
+{"row_1based": 918, "entities": []}
+{"row_1based": 990, "entities": []}
+{"row_1based": 911, "entities": []}
+{"row_1based": 1034, "entities": []}
+{"row_1based": 849, "entities": []}
+{"row_1based": 933, "entities": []}
+{"row_1based": 859, "entities": []}
+{"row_1based": 1073, "entities": []}
+{"row_1based": 1023, "entities": []}
+{"row_1based": 920, "entities": []}
+{"row_1based": 1002, "entities": []}
+{"row_1based": 869, "entities": []}
+{"row_1based": 862, "entities": []}
+{"row_1based": 874, "entities": []}
+{"row_1based": 1016, "entities": []}
+{"row_1based": 928, "entities": []}
+{"row_1based": 1042, "entities": []}
+{"row_1based": 1076, "entities": []}
+{"row_1based": 843, "entities": []}
+{"row_1based": 253, "entities": [{"start": 34, "end": 68, "type": "EMAIL"}, {"start": 79, "end": 85, "type": "ИМЯ"}, {"start": 86, "end": 96, "type": "ОТЧЕСТВО"}, {"start": 97, "end": 108, "type": "ФАМИЛИЯ"}, {"start": 118, "end": 133, "type": "ТЕЛЕФОН"}]}
+{"row_1based": 934, "entities": []}
+{"row_1based": 895, "entities": []}
+{"row_1based": 1059, "entities": []}
+{"row_1based": 1025, "entities": []}
+{"row_1based": 983, "entities": []}
+{"row_1based": 244, "entities": [{"start": 34, "end": 54, "type": "СЧЕТ"}, {"start": 88, "end": 110, "type": "IBAN"}, {"start": 142, "end": 156, "type": "ЭСП"}]}
+{"row_1based": 884, "entities": []}
+{"row_1based": 1049, "entities": []}
+{"row_1based": 988, "entities": []}
+{"row_1based": 956, "entities": []}
+{"row_1based": 1017, "entities": []}
+{"row_1based": 930, "entities": []}
+{"row_1based": 904, "entities": []}
+{"row_1based": 940, "entities": []}
+{"row_1based": 965, "entities": []}
+{"row_1based": 1071, "entities": []}
+{"row_1based": 912, "entities": []}
+{"row_1based": 1018, "entities": []}
+{"row_1based": 1032, "entities": []}
+{"row_1based": 902, "entities": []}
+{"row_1based": 977, "entities": []}
+{"row_1based": 1057, "entities": []}
+{"row_1based": 896, "entities": []}
+{"row_1based": 1000, "entities": []}
+{"row_1based": 944, "entities": []}
+{"row_1based": 1036, "entities": []}
+{"row_1based": 1031, "entities": []}
+{"row_1based": 929, "entities": []}
+{"row_1based": 1015, "entities": []}
+{"row_1based": 913, "entities": []}
+{"row_1based": 955, "entities": []}
+{"row_1based": 1066, "entities": []}
+{"row_1based": 876, "entities": []}
+{"row_1based": 1056, "entities": []}
+{"row_1based": 900, "entities": []}
+{"row_1based": 922, "entities": []}
+{"row_1based": 1052, "entities": []}
+{"row_1based": 941, "entities": []}
+{"row_1based": 994, "entities": []}
+{"row_1based": 116, "entities": [{"start": 19, "end": 42, "type": "ГЕОЛОКАЦИЯ"}, {"start": 60, "end": 75, "type": "IP"}, {"start": 77, "end": 94, "type": "MAC"}, {"start": 105, "end": 149, "type": "URL"}]}
+{"row_1based": 176, "entities": [{"start": 32, "end": 56, "type": "БАНК"}, {"start": 58, "end": 66, "type": "SWIFT"}, {"start": 83, "end": 92, "type": "БИК"}, {"start": 94, "end": 114, "type": "КОРР_СЧЕТ"}]}
+{"row_1based": 863, "entities": []}
+{"row_1based": 1080, "entities": []}
+{"row_1based": 861, "entities": []}
+{"row_1based": 856, "entities": []}
+{"row_1based": 1033, "entities": []}
+{"row_1based": 962, "entities": []}
+{"row_1based": 974, "entities": []}
+{"row_1based": 967, "entities": [], "ambiguity": "sms_application_confirmation"}
+{"row_1based": 957, "entities": []}
+{"row_1based": 1004, "entities": []}
+{"row_1based": 931, "entities": []}
+{"row_1based": 1007, "entities": []}
+{"row_1based": 33, "entities": [{"start": 18, "end": 33, "type": "ЛОГИН"}, {"start": 45, "end": 63, "type": "ПАРОЛЬ"}, {"start": 82, "end": 114, "type": "ТОКЕН"}, {"start": 134, "end": 162, "type": "COOKIE"}]}
+{"row_1based": 878, "entities": []}
+{"row_1based": 872, "entities": []}
+{"row_1based": 882, "entities": []}
+{"row_1based": 1069, "entities": []}
+{"row_1based": 851, "entities": []}
+{"row_1based": 910, "entities": []}
+{"row_1based": 1039, "entities": []}
+{"row_1based": 875, "entities": []}
+{"row_1based": 1024, "entities": []}
+{"row_1based": 993, "entities": []}
+{"row_1based": 892, "entities": []}
+{"row_1based": 141, "entities": [{"start": 11, "end": 43, "type": "EMAIL"}, {"start": 67, "end": 82, "type": "ТЕЛЕФОН"}, {"start": 92, "end": 105, "type": "ФАМИЛИЯ"}, {"start": 106, "end": 114, "type": "ИМЯ"}, {"start": 115, "end": 128, "type": "ОТЧЕСТВО"}]}
+{"row_1based": 1003, "entities": []}
+{"row_1based": 853, "entities": []}
+{"row_1based": 960, "entities": []}
+{"row_1based": 995, "entities": []}
+{"row_1based": 532, "entities": [{"start": 20, "end": 25, "type": "ПАСПОРТ_СЕРИЯ"}, {"start": 28, "end": 34, "type": "ПАСПОРТ_НОМЕР"}, {"start": 50, "end": 89, "type": "ПАСПОРТ_КЕМ_ВЫДАН"}, {"start": 109, "end": 116, "type": "ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ"}, {"start": 129, "end": 134, "type": "ВУ_СЕРИЯ"}, {"start": 142, "end": 148, "type": "ВУ_НОМЕР"}]}
+{"row_1based": 996, "entities": []}
+{"row_1based": 846, "entities": []}
+{"row_1based": 1068, "entities": []}
+{"row_1based": 979, "entities": [], "ambiguity": "sms_application_confirmation"}
+{"row_1based": 885, "entities": []}
+{"row_1based": 1060, "entities": []}
+{"row_1based": 1040, "entities": []}
+{"row_1based": 906, "entities": []}
+{"row_1based": 971, "entities": [], "ambiguity": "sms_application_confirmation"}
+{"row_1based": 1078, "entities": []}
+{"row_1based": 973, "entities": []}
+{"row_1based": 938, "entities": []}
+{"row_1based": 1045, "entities": []}
+{"row_1based": 1027, "entities": []}
+{"row_1based": 1021, "entities": []}
+{"row_1based": 841, "entities": []}
+{"row_1based": 986, "entities": []}
+{"row_1based": 923, "entities": []}
+{"row_1based": 1072, "entities": []}
+{"row_1based": 894, "entities": []}
+{"row_1based": 877, "entities": []}

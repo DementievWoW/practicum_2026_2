@@ -1,0 +1,69 @@
+{
+  "candidate_sha256": "5817f260ac8081c1e31a7f48222bfd87f9631b6a47905fa76c64aa7949c3c97b",
+  "final_sha256": "9a91b51a9ead2d6ba6e5241ea63effcc247e05711582fa371ea3444d87e717c0",
+  "final_structure": {
+    "errors": {},
+    "classes": 51,
+    "documents": 440,
+    "entities": 1068,
+    "maximum_line_width": 104,
+    "maximum_lines": 5
+  },
+  "final_overlap": {
+    "cross": {
+      "prior_docs": 450,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "balanced": {
+      "prior_docs": 384,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "contrast": {
+      "prior_docs": 180,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "diverse": {
+      "prior_docs": 1080,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "fresh": {
+      "prior_docs": 15,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "hold": {
+      "prior_docs": 49,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "reserve": {
+      "prior_docs": 280,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "transfer": {
+      "prior_docs": 312,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    },
+    "generalization": {
+      "prior_docs": 312,
+      "exact_text_matches": 0,
+      "case_whitespace_normalized_matches": 0
+    }
+  },
+  "remaining_double_period_docs": 0,
+  "selected_records": 152,
+  "selected_records_text_changed": 1,
+  "changed_blind_ids": [
+    "U044"
+  ],
+  "selected_records_exact": 152,
+  "selected_entities": 113,
+  "selected_entities_exact": 113,
+  "limitation": "The old full corpus bytes were replaced before this check; textual edit isolation is independently confirmed on the 152 retained blind copies, and the final full corpus was structurally revalidated."
+}

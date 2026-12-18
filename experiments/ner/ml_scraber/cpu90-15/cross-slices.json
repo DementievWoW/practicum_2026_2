@@ -1,0 +1,406 @@
+{
+  "arms": {
+    "baseline": {
+      "image_id": "sha256:6dd40eebfd78f7f27debc730c1937c5769ceb35c25c24f560338a42536a7027c",
+      "scores": {
+        "all": {
+          "Q_active": 0.7884586627840058,
+          "classes": 51,
+          "empty_fp": 22,
+          "exact": {
+            "fn": 278,
+            "fp": 60,
+            "tp": 742
+          },
+          "false_alarm_types": {
+            "IP": 4,
+            "ВУ_НОМЕР": 1,
+            "ДОЛЖНОСТЬ": 2,
+            "ИНН_ЮЛ": 2,
+            "КАРТА_PAN": 3,
+            "КОРР_СЧЕТ": 4,
+            "ПАСПОРТ_КЕМ_ВЫДАН": 1,
+            "РАСЧЕТНЫЙ_СЧЕТ": 3,
+            "ТЕЛЕФОН": 3
+          },
+          "micro": {
+            "f1": 0.8210757409440176,
+            "gold": 1020,
+            "matched": 748,
+            "mean_matched_iou": 0.9989238518781921,
+            "precision": 0.9326683291770573,
+            "predicted": 802,
+            "q": 0.8201921418275386,
+            "recall": 0.7333333333333333
+          },
+          "negative_pages": 150,
+          "positive_documents": 300,
+          "positive_exact_documents": 122
+        },
+        "en": {
+          "Q_active": 0.6303607878088847,
+          "classes": 51,
+          "empty_fp": 4,
+          "exact": {
+            "fn": 78,
+            "fp": 19,
+            "tp": 126
+          },
+          "false_alarm_types": {
+            "ИНН_ЮЛ": 1,
+            "РАСЧЕТНЫЙ_СЧЕТ": 2,
+            "ТЕЛЕФОН": 1
+          },
+          "micro": {
+            "f1": 0.7507163323782235,
+            "gold": 204,
+            "matched": 131,
+            "mean_matched_iou": 0.9951828568577558,
+            "precision": 0.903448275862069,
+            "predicted": 145,
+            "q": 0.747100024345937,
+            "recall": 0.6421568627450981
+          },
+          "negative_pages": 30,
+          "positive_documents": 60,
+          "positive_exact_documents": 18
+        },
+        "ru": {
+          "Q_active": 0.8047176654337981,
+          "classes": 51,
+          "empty_fp": 18,
+          "exact": {
+            "fn": 200,
+            "fp": 41,
+            "tp": 616
+          },
+          "false_alarm_types": {
+            "IP": 4,
+            "ВУ_НОМЕР": 1,
+            "ДОЛЖНОСТЬ": 2,
+            "ИНН_ЮЛ": 1,
+            "КАРТА_PAN": 3,
+            "КОРР_СЧЕТ": 4,
+            "ПАСПОРТ_КЕМ_ВЫДАН": 1,
+            "РАСЧЕТНЫЙ_СЧЕТ": 1,
+            "ТЕЛЕФОН": 2
+          },
+          "micro": {
+            "f1": 0.8377460964019009,
+            "gold": 816,
+            "matched": 617,
+            "mean_matched_iou": 0.9997181312099218,
+            "precision": 0.939117199391172,
+            "predicted": 657,
+            "q": 0.8375099619233154,
+            "recall": 0.7561274509803921
+          },
+          "negative_pages": 120,
+          "positive_documents": 240,
+          "positive_exact_documents": 104
+        },
+        "unseen_in_c200": {
+          "Q_active": 0.7854638824741096,
+          "classes": 51,
+          "empty_fp": 22,
+          "exact": {
+            "fn": 247,
+            "fp": 57,
+            "tp": 666
+          },
+          "false_alarm_types": {
+            "IP": 4,
+            "ВУ_НОМЕР": 1,
+            "ДОЛЖНОСТЬ": 2,
+            "ИНН_ЮЛ": 2,
+            "КАРТА_PAN": 3,
+            "КОРР_СЧЕТ": 4,
+            "ПАСПОРТ_КЕМ_ВЫДАН": 1,
+            "РАСЧЕТНЫЙ_СЧЕТ": 3,
+            "ТЕЛЕФОН": 3
+          },
+          "micro": {
+            "f1": 0.8202933985330073,
+            "gold": 913,
+            "matched": 671,
+            "mean_matched_iou": 0.9990595443343755,
+            "precision": 0.9280774550484094,
+            "predicted": 723,
+            "q": 0.8195219489588825,
+            "recall": 0.7349397590361446
+          },
+          "negative_pages": 150,
+          "positive_documents": 272,
+          "positive_exact_documents": 110
+        },
+        "with_negation": {
+          "Q_active": 0.7846947003630271,
+          "classes": 51,
+          "empty_fp": 12,
+          "exact": {
+            "fn": 140,
+            "fp": 34,
+            "tp": 370
+          },
+          "false_alarm_types": {
+            "IP": 2,
+            "ВУ_НОМЕР": 1,
+            "ДОЛЖНОСТЬ": 1,
+            "ИНН_ЮЛ": 1,
+            "КАРТА_PAN": 2,
+            "КОРР_СЧЕТ": 2,
+            "РАСЧЕТНЫЙ_СЧЕТ": 2,
+            "ТЕЛЕФОН": 2
+          },
+          "micro": {
+            "f1": 0.8161925601750547,
+            "gold": 510,
+            "matched": 373,
+            "mean_matched_iou": 0.9992419931021715,
+            "precision": 0.9232673267326733,
+            "predicted": 404,
+            "q": 0.8155738805844858,
+            "recall": 0.7313725490196078
+          },
+          "negative_pages": 75,
+          "positive_documents": 150,
+          "positive_exact_documents": 58
+        },
+        "without_negation": {
+          "Q_active": 0.7887518377690174,
+          "classes": 51,
+          "empty_fp": 10,
+          "exact": {
+            "fn": 138,
+            "fp": 26,
+            "tp": 372
+          },
+          "false_alarm_types": {
+            "IP": 2,
+            "ДОЛЖНОСТЬ": 1,
+            "ИНН_ЮЛ": 1,
+            "КАРТА_PAN": 1,
+            "КОРР_СЧЕТ": 2,
+            "ПАСПОРТ_КЕМ_ВЫДАН": 1,
+            "РАСЧЕТНЫЙ_СЧЕТ": 1,
+            "ТЕЛЕФОН": 1
+          },
+          "micro": {
+            "f1": 0.8259911894273128,
+            "gold": 510,
+            "matched": 375,
+            "mean_matched_iou": 0.9986074074074074,
+            "precision": 0.9422110552763819,
+            "predicted": 398,
+            "q": 0.8248409202153695,
+            "recall": 0.7352941176470589
+          },
+          "negative_pages": 75,
+          "positive_documents": 150,
+          "positive_exact_documents": 64
+        }
+      },
+      "sha256": "716882177ec84c604c360ff65143c3bb2e05b84ca33c57aaeb4fbf902247e58b"
+    },
+    "candidate": {
+      "image_id": "sha256:ed8f47130f0468779ec5e2aa258b12c7160a77d9c2170ff420297ea81f2cc907",
+      "scores": {
+        "all": {
+          "Q_active": 0.7941522835468484,
+          "classes": 51,
+          "empty_fp": 19,
+          "exact": {
+            "fn": 273,
+            "fp": 57,
+            "tp": 747
+          },
+          "false_alarm_types": {
+            "IP": 4,
+            "ДОЛЖНОСТЬ": 2,
+            "ИНН_ЮЛ": 2,
+            "КАРТА_PAN": 3,
+            "КОРР_СЧЕТ": 4,
+            "ПАСПОРТ_КЕМ_ВЫДАН": 1,
+            "РАСЧЕТНЫЙ_СЧЕТ": 1,
+            "ТЕЛЕФОН": 3
+          },
+          "micro": {
+            "f1": 0.8256578947368421,
+            "gold": 1020,
+            "matched": 753,
+            "mean_matched_iou": 0.9989309976160528,
+            "precision": 0.9365671641791045,
+            "predicted": 804,
+            "q": 0.8247752644790436,
+            "recall": 0.7382352941176471
+          },
+          "negative_pages": 150,
+          "positive_documents": 300,
+          "positive_exact_documents": 123
+        },
+        "en": {
+          "Q_active": 0.6538901995735906,
+          "classes": 51,
+          "empty_fp": 2,
+          "exact": {
+            "fn": 74,
+            "fp": 17,
+            "tp": 130
+          },
+          "false_alarm_types": {
+            "ИНН_ЮЛ": 1,
+            "ТЕЛЕФОН": 1
+          },
+          "micro": {
+            "f1": 0.7692307692307693,
+            "gold": 204,
+            "matched": 135,
+            "mean_matched_iou": 0.9953255870249335,
+            "precision": 0.9183673469387755,
+            "predicted": 147,
+            "q": 0.7656350669422566,
+            "recall": 0.6617647058823529
+          },
+          "negative_pages": 30,
+          "positive_documents": 60,
+          "positive_exact_documents": 18
+        },
+        "ru": {
+          "Q_active": 0.8060857488990683,
+          "classes": 51,
+          "empty_fp": 17,
+          "exact": {
+            "fn": 199,
+            "fp": 40,
+            "tp": 617
+          },
+          "false_alarm_types": {
+            "IP": 4,
+            "ДОЛЖНОСТЬ": 2,
+            "ИНН_ЮЛ": 1,
+            "КАРТА_PAN": 3,
+            "КОРР_СЧЕТ": 4,
+            "ПАСПОРТ_КЕМ_ВЫДАН": 1,
+            "РАСЧЕТНЫЙ_СЧЕТ": 1,
+            "ТЕЛЕФОН": 2
+          },
+          "micro": {
+            "f1": 0.8391038696537678,
+            "gold": 816,
+            "matched": 618,
+            "mean_matched_iou": 0.9997185873082877,
+            "precision": 0.9406392694063926,
+            "predicted": 657,
+            "q": 0.8388677351751823,
+            "recall": 0.7573529411764706
+          },
+          "negative_pages": 120,
+          "positive_documents": 240,
+          "positive_exact_documents": 105
+        },
+        "unseen_in_c200": {
+          "Q_active": 0.7891938334560643,
+          "classes": 51,
+          "empty_fp": 19,
+          "exact": {
+            "fn": 245,
+            "fp": 54,
+            "tp": 668
+          },
+          "false_alarm_types": {
+            "IP": 4,
+            "ДОЛЖНОСТЬ": 2,
+            "ИНН_ЮЛ": 2,
+            "КАРТА_PAN": 3,
+            "КОРР_СЧЕТ": 4,
+            "ПАСПОРТ_КЕМ_ВЫДАН": 1,
+            "РАСЧЕТНЫЙ_СЧЕТ": 1,
+            "ТЕЛЕФОН": 3
+          },
+          "micro": {
+            "f1": 0.8232415902140673,
+            "gold": 913,
+            "matched": 673,
+            "mean_matched_iou": 0.9990623391506182,
+            "precision": 0.9321329639889196,
+            "predicted": 722,
+            "q": 0.8224696688053407,
+            "recall": 0.7371303395399781
+          },
+          "negative_pages": 150,
+          "positive_documents": 272,
+          "positive_exact_documents": 111
+        },
+        "with_negation": {
+          "Q_active": 0.7897918907543352,
+          "classes": 51,
+          "empty_fp": 10,
+          "exact": {
+            "fn": 138,
+            "fp": 32,
+            "tp": 372
+          },
+          "false_alarm_types": {
+            "IP": 2,
+            "ДОЛЖНОСТЬ": 1,
+            "ИНН_ЮЛ": 1,
+            "КАРТА_PAN": 2,
+            "КОРР_СЧЕТ": 2,
+            "РАСЧЕТНЫЙ_СЧЕТ": 1,
+            "ТЕЛЕФОН": 2
+          },
+          "micro": {
+            "f1": 0.8205689277899344,
+            "gold": 510,
+            "matched": 375,
+            "mean_matched_iou": 0.9992460358056265,
+            "precision": 0.9282178217821783,
+            "predicted": 404,
+            "q": 0.8199502481993654,
+            "recall": 0.7352941176470589
+          },
+          "negative_pages": 75,
+          "positive_documents": 150,
+          "positive_exact_documents": 58
+        },
+        "without_negation": {
+          "Q_active": 0.7952411001406327,
+          "classes": 51,
+          "empty_fp": 9,
+          "exact": {
+            "fn": 135,
+            "fp": 25,
+            "tp": 375
+          },
+          "false_alarm_types": {
+            "IP": 2,
+            "ДОЛЖНОСТЬ": 1,
+            "ИНН_ЮЛ": 1,
+            "КАРТА_PAN": 1,
+            "КОРР_СЧЕТ": 2,
+            "ПАСПОРТ_КЕМ_ВЫДАН": 1,
+            "ТЕЛЕФОН": 1
+          },
+          "micro": {
+            "f1": 0.8307692307692308,
+            "gold": 510,
+            "matched": 378,
+            "mean_matched_iou": 0.9986184597295708,
+            "precision": 0.945,
+            "predicted": 400,
+            "q": 0.8296214896214896,
+            "recall": 0.7411764705882353
+          },
+          "negative_pages": 75,
+          "positive_documents": 150,
+          "positive_exact_documents": 65
+        }
+      },
+      "sha256": "00f2787ea69bf59bd7c8a404b851eb6882cbce4cfebf6d768228e332f8f1d960"
+    }
+  },
+  "dataset_sha256": "34c71c01c5a28e203a5195efa71d62816a6b3c562e074bed830b65f64ebde421",
+  "source_sha256": "8eb3952d1097e638bbf63d3f0c194630fa1d6edd75d6c33771a7930b1106aba3",
+  "text_sha256": "23d5c9af27eb6a10d4ee12562cf553720dedb47fe2fc604d3cf70862ecb0707b",
+  "training_sha256": "4142836cb3db509e06a98f04153fed2b0df15611205652a63aedfdbd67b3e43c"
+}

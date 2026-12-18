@@ -1,0 +1,521 @@
+{
+  "baseline": {
+    "Q_active": 0.5960486289588868,
+    "classes": 22,
+    "empty_fp": 120,
+    "exact_misses": {
+      "ГЕОЛОКАЦИЯ": 44,
+      "ГОРОД": 36,
+      "ДОЛЖНОСТЬ": 17,
+      "ДОМ_КВАРТИРА": 36,
+      "ИНДЕКС": 36,
+      "КАРТА_CVV": 60,
+      "КАРТА_PIN": 12,
+      "МЕСТО_РОЖДЕНИЯ": 23,
+      "МЕСТОПОЛОЖЕНИЕ": 60,
+      "ОТРАСЛЬ": 23,
+      "УЛИЦА": 10
+    },
+    "micro": {
+      "f1": 0.7335120643431635,
+      "gold": 1032,
+      "matched": 684,
+      "mean_matched_iou": 0.9946718648473035,
+      "precision": 0.8211284513805522,
+      "predicted": 833,
+      "q": 0.7296038129282097,
+      "recall": 0.6627906976744186
+    },
+    "negative_pages": 432,
+    "per_class": {
+      "COOKIE": {
+        "f1": 1.0,
+        "gold": 48,
+        "matched": 48,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 48,
+        "q": 1.0,
+        "recall": 1.0
+      },
+      "IP": {
+        "f1": 1.0,
+        "gold": 60,
+        "matched": 60,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 60,
+        "q": 1.0,
+        "recall": 1.0
+      },
+      "MAC": {
+        "f1": 0.8,
+        "gold": 48,
+        "matched": 48,
+        "mean_matched_iou": 1.0,
+        "precision": 0.6666666666666666,
+        "predicted": 72,
+        "q": 0.8,
+        "recall": 1.0
+      },
+      "ГЕОЛОКАЦИЯ": {
+        "f1": 0.36363636363636365,
+        "gold": 60,
+        "matched": 16,
+        "mean_matched_iou": 1.0,
+        "precision": 0.5714285714285714,
+        "predicted": 28,
+        "q": 0.36363636363636365,
+        "recall": 0.26666666666666666
+      },
+      "ГОРОД": {
+        "f1": 0.6666666666666666,
+        "gold": 72,
+        "matched": 36,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 36,
+        "q": 0.6666666666666666,
+        "recall": 0.5
+      },
+      "ДОЛЖНОСТЬ": {
+        "f1": 0.8269230769230769,
+        "gold": 60,
+        "matched": 43,
+        "mean_matched_iou": 1.0,
+        "precision": 0.9772727272727273,
+        "predicted": 44,
+        "q": 0.8269230769230769,
+        "recall": 0.7166666666666667
+      },
+      "ДОМ_КВАРТИРА": {
+        "f1": 0.7627118644067796,
+        "gold": 72,
+        "matched": 45,
+        "mean_matched_iou": 0.9190123456790127,
+        "precision": 0.9782608695652174,
+        "predicted": 46,
+        "q": 0.7009416195856876,
+        "recall": 0.625
+      },
+      "ЗАРПЛАТА": {
+        "f1": 0.8,
+        "gold": 48,
+        "matched": 48,
+        "mean_matched_iou": 1.0,
+        "precision": 0.6666666666666666,
+        "predicted": 72,
+        "q": 0.8,
+        "recall": 1.0
+      },
+      "ИМЯ": {
+        "f1": 0.0,
+        "gold": 0,
+        "matched": 0,
+        "mean_matched_iou": 0.0,
+        "precision": 0.0,
+        "predicted": 10,
+        "q": 0.0,
+        "recall": 0.0
+      },
+      "ИНДЕКС": {
+        "f1": 0.6666666666666666,
+        "gold": 72,
+        "matched": 36,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 36,
+        "q": 0.6666666666666666,
+        "recall": 0.5
+      },
+      "КАРТА_CVV": {
+        "f1": 0.0,
+        "gold": 60,
+        "matched": 0,
+        "mean_matched_iou": 0.0,
+        "precision": 0.0,
+        "predicted": 0,
+        "q": 0.0,
+        "recall": 0.0
+      },
+      "КАРТА_PIN": {
+        "f1": 0.8,
+        "gold": 36,
+        "matched": 24,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 24,
+        "q": 0.8,
+        "recall": 0.6666666666666666
+      },
+      "КАРТА_СРОК": {
+        "f1": 0.9090909090909091,
+        "gold": 60,
+        "matched": 60,
+        "mean_matched_iou": 1.0,
+        "precision": 0.8333333333333334,
+        "predicted": 72,
+        "q": 0.9090909090909091,
+        "recall": 1.0
+      },
+      "КОРР_СЧЕТ": {
+        "f1": 0.8571428571428571,
+        "gold": 36,
+        "matched": 36,
+        "mean_matched_iou": 1.0,
+        "precision": 0.75,
+        "predicted": 48,
+        "q": 0.8571428571428571,
+        "recall": 1.0
+      },
+      "МЕСТО_РОЖДЕНИЯ": {
+        "f1": 0.684931506849315,
+        "gold": 48,
+        "matched": 25,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 25,
+        "q": 0.684931506849315,
+        "recall": 0.5208333333333334
+      },
+      "МЕСТОПОЛОЖЕНИЕ": {
+        "f1": 0.0,
+        "gold": 60,
+        "matched": 0,
+        "mean_matched_iou": 0.0,
+        "precision": 0.0,
+        "predicted": 0,
+        "q": 0.0,
+        "recall": 0.0
+      },
+      "ОТРАСЛЬ": {
+        "f1": 0.5306122448979592,
+        "gold": 36,
+        "matched": 13,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 13,
+        "q": 0.5306122448979592,
+        "recall": 0.3611111111111111
+      },
+      "ОТЧЕСТВО": {
+        "f1": 0.0,
+        "gold": 0,
+        "matched": 0,
+        "mean_matched_iou": 0.0,
+        "precision": 0.0,
+        "predicted": 3,
+        "q": 0.0,
+        "recall": 0.0
+      },
+      "РАСЧЕТНЫЙ_СЧЕТ": {
+        "f1": 0.8571428571428571,
+        "gold": 36,
+        "matched": 36,
+        "mean_matched_iou": 1.0,
+        "precision": 0.75,
+        "predicted": 48,
+        "q": 0.8571428571428571,
+        "recall": 1.0
+      },
+      "СЧЕТ": {
+        "f1": 0.8,
+        "gold": 48,
+        "matched": 48,
+        "mean_matched_iou": 1.0,
+        "precision": 0.6666666666666666,
+        "predicted": 72,
+        "q": 0.8,
+        "recall": 1.0
+      },
+      "УЛИЦА": {
+        "f1": 0.8493150684931506,
+        "gold": 72,
+        "matched": 62,
+        "mean_matched_iou": 1.0,
+        "precision": 0.8378378378378378,
+        "predicted": 74,
+        "q": 0.8493150684931506,
+        "recall": 0.8611111111111112
+      },
+      "ФАМИЛИЯ": {
+        "f1": 0.0,
+        "gold": 0,
+        "matched": 0,
+        "mean_matched_iou": 0.0,
+        "precision": 0.0,
+        "predicted": 2,
+        "q": 0.0,
+        "recall": 0.0
+      }
+    },
+    "predictions_on_empty": {
+      "MAC": 24,
+      "ГЕОЛОКАЦИЯ": 12,
+      "ЗАРПЛАТА": 24,
+      "КАРТА_СРОК": 12,
+      "КОРР_СЧЕТ": 12,
+      "РАСЧЕТНЫЙ_СЧЕТ": 12,
+      "СЧЕТ": 24
+    }
+  },
+  "candidate": {
+    "Q_active": 0.6357180699321733,
+    "classes": 22,
+    "empty_fp": 108,
+    "exact_misses": {
+      "ГЕОЛОКАЦИЯ": 44,
+      "ГОРОД": 36,
+      "ДОЛЖНОСТЬ": 17,
+      "ДОМ_КВАРТИРА": 36,
+      "ИНДЕКС": 36,
+      "КАРТА_CVV": 60,
+      "КАРТА_PIN": 12,
+      "МЕСТО_РОЖДЕНИЯ": 13,
+      "МЕСТОПОЛОЖЕНИЕ": 36,
+      "ОТРАСЛЬ": 23,
+      "УЛИЦА": 10
+    },
+    "micro": {
+      "f1": 0.7630180658873539,
+      "gold": 1032,
+      "matched": 718,
+      "mean_matched_iou": 0.9949241720829465,
+      "precision": 0.8447058823529412,
+      "predicted": 850,
+      "q": 0.7591451174873066,
+      "recall": 0.6957364341085271
+    },
+    "negative_pages": 432,
+    "per_class": {
+      "COOKIE": {
+        "f1": 1.0,
+        "gold": 48,
+        "matched": 48,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 48,
+        "q": 1.0,
+        "recall": 1.0
+      },
+      "IP": {
+        "f1": 1.0,
+        "gold": 60,
+        "matched": 60,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 60,
+        "q": 1.0,
+        "recall": 1.0
+      },
+      "MAC": {
+        "f1": 0.8,
+        "gold": 48,
+        "matched": 48,
+        "mean_matched_iou": 1.0,
+        "precision": 0.6666666666666666,
+        "predicted": 72,
+        "q": 0.8,
+        "recall": 1.0
+      },
+      "ГЕОЛОКАЦИЯ": {
+        "f1": 0.36363636363636365,
+        "gold": 60,
+        "matched": 16,
+        "mean_matched_iou": 1.0,
+        "precision": 0.5714285714285714,
+        "predicted": 28,
+        "q": 0.36363636363636365,
+        "recall": 0.26666666666666666
+      },
+      "ГОРОД": {
+        "f1": 0.6666666666666666,
+        "gold": 72,
+        "matched": 36,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 36,
+        "q": 0.6666666666666666,
+        "recall": 0.5
+      },
+      "ДОЛЖНОСТЬ": {
+        "f1": 0.8269230769230769,
+        "gold": 60,
+        "matched": 43,
+        "mean_matched_iou": 1.0,
+        "precision": 0.9772727272727273,
+        "predicted": 44,
+        "q": 0.8269230769230769,
+        "recall": 0.7166666666666667
+      },
+      "ДОМ_КВАРТИРА": {
+        "f1": 0.7627118644067796,
+        "gold": 72,
+        "matched": 45,
+        "mean_matched_iou": 0.9190123456790127,
+        "precision": 0.9782608695652174,
+        "predicted": 46,
+        "q": 0.7009416195856876,
+        "recall": 0.625
+      },
+      "ЗАРПЛАТА": {
+        "f1": 0.8,
+        "gold": 48,
+        "matched": 48,
+        "mean_matched_iou": 1.0,
+        "precision": 0.6666666666666666,
+        "predicted": 72,
+        "q": 0.8,
+        "recall": 1.0
+      },
+      "ИМЯ": {
+        "f1": 0.0,
+        "gold": 0,
+        "matched": 0,
+        "mean_matched_iou": 0.0,
+        "precision": 0.0,
+        "predicted": 7,
+        "q": 0.0,
+        "recall": 0.0
+      },
+      "ИНДЕКС": {
+        "f1": 0.6666666666666666,
+        "gold": 72,
+        "matched": 36,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 36,
+        "q": 0.6666666666666666,
+        "recall": 0.5
+      },
+      "КАРТА_CVV": {
+        "f1": 0.0,
+        "gold": 60,
+        "matched": 0,
+        "mean_matched_iou": 0.0,
+        "precision": 0.0,
+        "predicted": 0,
+        "q": 0.0,
+        "recall": 0.0
+      },
+      "КАРТА_PIN": {
+        "f1": 0.8,
+        "gold": 36,
+        "matched": 24,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 24,
+        "q": 0.8,
+        "recall": 0.6666666666666666
+      },
+      "КАРТА_СРОК": {
+        "f1": 0.9090909090909091,
+        "gold": 60,
+        "matched": 60,
+        "mean_matched_iou": 1.0,
+        "precision": 0.8333333333333334,
+        "predicted": 72,
+        "q": 0.9090909090909091,
+        "recall": 1.0
+      },
+      "КОРР_СЧЕТ": {
+        "f1": 1.0,
+        "gold": 36,
+        "matched": 36,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 36,
+        "q": 1.0,
+        "recall": 1.0
+      },
+      "МЕСТО_РОЖДЕНИЯ": {
+        "f1": 0.8433734939759037,
+        "gold": 48,
+        "matched": 35,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 35,
+        "q": 0.8433734939759037,
+        "recall": 0.7291666666666666
+      },
+      "МЕСТОПОЛОЖЕНИЕ": {
+        "f1": 0.5714285714285714,
+        "gold": 60,
+        "matched": 24,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 24,
+        "q": 0.5714285714285714,
+        "recall": 0.4
+      },
+      "ОТРАСЛЬ": {
+        "f1": 0.5306122448979592,
+        "gold": 36,
+        "matched": 13,
+        "mean_matched_iou": 1.0,
+        "precision": 1.0,
+        "predicted": 13,
+        "q": 0.5306122448979592,
+        "recall": 0.3611111111111111
+      },
+      "ОТЧЕСТВО": {
+        "f1": 0.0,
+        "gold": 0,
+        "matched": 0,
+        "mean_matched_iou": 0.0,
+        "precision": 0.0,
+        "predicted": 1,
+        "q": 0.0,
+        "recall": 0.0
+      },
+      "РАСЧЕТНЫЙ_СЧЕТ": {
+        "f1": 0.8571428571428571,
+        "gold": 36,
+        "matched": 36,
+        "mean_matched_iou": 1.0,
+        "precision": 0.75,
+        "predicted": 48,
+        "q": 0.8571428571428571,
+        "recall": 1.0
+      },
+      "СЧЕТ": {
+        "f1": 0.8,
+        "gold": 48,
+        "matched": 48,
+        "mean_matched_iou": 1.0,
+        "precision": 0.6666666666666666,
+        "predicted": 72,
+        "q": 0.8,
+        "recall": 1.0
+      },
+      "УЛИЦА": {
+        "f1": 0.8493150684931506,
+        "gold": 72,
+        "matched": 62,
+        "mean_matched_iou": 1.0,
+        "precision": 0.8378378378378378,
+        "predicted": 74,
+        "q": 0.8493150684931506,
+        "recall": 0.8611111111111112
+      },
+      "ФАМИЛИЯ": {
+        "f1": 0.0,
+        "gold": 0,
+        "matched": 0,
+        "mean_matched_iou": 0.0,
+        "precision": 0.0,
+        "predicted": 2,
+        "q": 0.0,
+        "recall": 0.0
+      }
+    },
+    "predictions_on_empty": {
+      "MAC": 24,
+      "ГЕОЛОКАЦИЯ": 12,
+      "ЗАРПЛАТА": 24,
+      "КАРТА_СРОК": 12,
+      "РАСЧЕТНЫЙ_СЧЕТ": 12,
+      "СЧЕТ": 24
+    }
+  }
+}

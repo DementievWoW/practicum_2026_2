@@ -1,0 +1,1393 @@
+{
+  "source_sha256": "898e27bd3d8fcf7737a57297fb04714dcdf927c7c89d089a1f61f51fe1523f5b",
+  "container_image": "practicum-cpu:cpu90-09",
+  "container_id": "sha256:ed8f47130f0468779ec5e2aa258b12c7160a77d9c2170ff420297ea81f2cc907",
+  "CPU_quota": 4,
+  "network": "none",
+  "gold_size": 10,
+  "gold_entities": 39,
+  "geometry": "visible-ink boxes, analytic rotated boxes and rasterized native PDF text",
+  "comparison": "PSM3/6 direct hOCR, same detector and projector; production includes its routing, reread and PDF text-layer",
+  "seconds": {
+    "psm6": 6.743131231982261,
+    "psm3": 6.297839923994616,
+    "runtime_start_to_exit": 10.662917756999377,
+    "psm_comparison_start_to_exit": 21.695976355986204
+  },
+  "scores": {
+    "runtime": {
+      "all": {
+        "pages": 10,
+        "Q_active": 0.9396323137870456,
+        "TP": 38,
+        "FP": 0,
+        "FN": 1,
+        "mean_matched_iou": 0.9555856792743107,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 10,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9356344873733408
+          },
+          "IP": {
+            "TP": 5,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9988571428571429
+          },
+          "MAC": {
+            "TP": 2,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.996875
+          },
+          "URL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.7806549064034094
+          },
+          "КАРТА_PIN": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ЛОГИН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9959839357429718
+          },
+          "ПАРОЛЬ": {
+            "TP": 4,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9951219512195122
+          },
+          "ПАСПОРТ_НОМЕР": {
+            "TP": 2,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.8
+          },
+          "ПАСПОРТ_СЕРИЯ": {
+            "TP": 3,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9047619047619048
+          },
+          "ТЕЛЕФОН": {
+            "TP": 7,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9280661232992193
+          },
+          "ТОКЕН": {
+            "TP": 2,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      },
+      "jpeg": {
+        "pages": 1,
+        "Q_active": 0.9580284705039719,
+        "TP": 5,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.958028470503972,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.7932673525198594
+          },
+          "MAC": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.996875
+          },
+          "ПАСПОРТ_НОМЕР": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ПАСПОРТ_СЕРИЯ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ТОКЕН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      },
+      "pdf_blank": {
+        "pages": 1,
+        "Q_active": null,
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.0,
+        "negative_page_fp": 0,
+        "per_class": {}
+      },
+      "pdf_scan": {
+        "pages": 1,
+        "Q_active": 0.538363951450441,
+        "TP": 3,
+        "FP": 0,
+        "FN": 1,
+        "mean_matched_iou": 0.7178186019339213,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.7297297297297297
+          },
+          "ПАСПОРТ_НОМЕР": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАСПОРТ_СЕРИЯ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.7142857142857143
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.70944036178632
+          }
+        }
+      },
+      "pdf_text_repeated": {
+        "pages": 1,
+        "Q_active": 0.8554677723932382,
+        "TP": 3,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.8782828627549124,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 2,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9239130434782609
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.7870225013082156
+          }
+        }
+      },
+      "rotation_180": {
+        "pages": 1,
+        "Q_active": 0.9982017841011743,
+        "TP": 4,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.9982017841011743,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9976851851851852
+          },
+          "IP": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ПАРОЛЬ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9951219512195122
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      },
+      "rotation_270": {
+        "pages": 1,
+        "Q_active": 0.9982017841011743,
+        "TP": 4,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.9982017841011743,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9976851851851852
+          },
+          "IP": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ПАРОЛЬ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9951219512195122
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      },
+      "rotation_90": {
+        "pages": 1,
+        "Q_active": 0.9982017841011743,
+        "TP": 4,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.9982017841011743,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9976851851851852
+          },
+          "IP": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ПАРОЛЬ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9951219512195122
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      },
+      "rotation_control": {
+        "pages": 1,
+        "Q_active": 0.9982017841011743,
+        "TP": 4,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.9982017841011743,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9976851851851852
+          },
+          "IP": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ПАРОЛЬ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9951219512195122
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      },
+      "table": {
+        "pages": 1,
+        "Q_active": 0.998867385786802,
+        "TP": 5,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.998867385786802,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9974619289340102
+          },
+          "MAC": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.996875
+          },
+          "ПАСПОРТ_НОМЕР": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ПАСПОРТ_СЕРИЯ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ТОКЕН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      },
+      "two_columns": {
+        "pages": 1,
+        "Q_active": 0.9613739318807737,
+        "TP": 6,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.9613739318807738,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9973190348525469
+          },
+          "IP": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9942857142857143
+          },
+          "URL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.7806549064034094
+          },
+          "КАРТА_PIN": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ЛОГИН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9959839357429718
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      }
+    },
+    "psm6": {
+      "all": {
+        "pages": 10,
+        "Q_active": 0.4867727564357384,
+        "TP": 14,
+        "FP": 0,
+        "FN": 25,
+        "mean_matched_iou": 0.9745323535510911,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 3,
+            "FP": 0,
+            "FN": 7,
+            "Q": 0.460769880005805
+          },
+          "IP": {
+            "TP": 2,
+            "FP": 0,
+            "FN": 3,
+            "Q": 0.5697959183673469
+          },
+          "MAC": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 2,
+            "Q": 0.0
+          },
+          "URL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.7114228456913828
+          },
+          "КАРТА_PIN": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ЛОГИН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9959839357429718
+          },
+          "ПАРОЛЬ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 3,
+            "Q": 0.3980487804878049
+          },
+          "ПАСПОРТ_НОМЕР": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 3,
+            "Q": 0.0
+          },
+          "ПАСПОРТ_СЕРИЯ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 2,
+            "Q": 0.5
+          },
+          "ТЕЛЕФОН": {
+            "TP": 4,
+            "FP": 0,
+            "FN": 3,
+            "Q": 0.7184789604978112
+          },
+          "ТОКЕН": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 2,
+            "Q": 0.0
+          }
+        }
+      },
+      "jpeg": {
+        "pages": 1,
+        "Q_active": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 5,
+        "mean_matched_iou": 0.0,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "MAC": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАСПОРТ_НОМЕР": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАСПОРТ_СЕРИЯ": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ТОКЕН": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          }
+        }
+      },
+      "pdf_blank": {
+        "pages": 1,
+        "Q_active": null,
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.0,
+        "negative_page_fp": 0,
+        "per_class": {}
+      },
+      "pdf_scan": {
+        "pages": 1,
+        "Q_active": 0.7480237154150198,
+        "TP": 3,
+        "FP": 0,
+        "FN": 1,
+        "mean_matched_iou": 0.997364953886693,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ПАСПОРТ_НОМЕР": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАСПОРТ_СЕРИЯ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9920948616600791
+          }
+        }
+      },
+      "pdf_text_repeated": {
+        "pages": 1,
+        "Q_active": 0.4797697105389413,
+        "TP": 1,
+        "FP": 0,
+        "FN": 2,
+        "mean_matched_iou": 0.9595394210778826,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 2,
+            "Q": 0.0
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9595394210778826
+          }
+        }
+      },
+      "rotation_180": {
+        "pages": 1,
+        "Q_active": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 4,
+        "mean_matched_iou": 0.0,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "IP": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАРОЛЬ": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ТЕЛЕФОН": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          }
+        }
+      },
+      "rotation_270": {
+        "pages": 1,
+        "Q_active": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 4,
+        "mean_matched_iou": 0.0,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "IP": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАРОЛЬ": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ТЕЛЕФОН": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          }
+        }
+      },
+      "rotation_90": {
+        "pages": 1,
+        "Q_active": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 4,
+        "mean_matched_iou": 0.0,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "IP": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАРОЛЬ": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ТЕЛЕФОН": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          }
+        }
+      },
+      "rotation_control": {
+        "pages": 1,
+        "Q_active": 0.9982017841011743,
+        "TP": 4,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.9982017841011743,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9976851851851852
+          },
+          "IP": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ПАРОЛЬ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9951219512195122
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      },
+      "table": {
+        "pages": 1,
+        "Q_active": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 5,
+        "mean_matched_iou": 0.0,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "MAC": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАСПОРТ_НОМЕР": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАСПОРТ_СЕРИЯ": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ТОКЕН": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          }
+        }
+      },
+      "two_columns": {
+        "pages": 1,
+        "Q_active": 0.949835255095436,
+        "TP": 6,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.949835255095436,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9973190348525469
+          },
+          "IP": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9942857142857143
+          },
+          "URL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.7114228456913828
+          },
+          "КАРТА_PIN": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ЛОГИН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9959839357429718
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      }
+    },
+    "psm3": {
+      "all": {
+        "pages": 10,
+        "Q_active": 0.6958636655266475,
+        "TP": 20,
+        "FP": 0,
+        "FN": 19,
+        "mean_matched_iou": 0.9821726474857637,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 3,
+            "FP": 0,
+            "FN": 7,
+            "Q": 0.460769880005805
+          },
+          "IP": {
+            "TP": 2,
+            "FP": 0,
+            "FN": 3,
+            "Q": 0.5697959183673469
+          },
+          "MAC": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 2,
+            "Q": 0.0
+          },
+          "URL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.7114228456913828
+          },
+          "КАРТА_PIN": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ЛОГИН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9959839357429718
+          },
+          "ПАРОЛЬ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 3,
+            "Q": 0.3980487804878049
+          },
+          "ПАСПОРТ_НОМЕР": {
+            "TP": 2,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.8
+          },
+          "ПАСПОРТ_СЕРИЯ": {
+            "TP": 3,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ТЕЛЕФОН": {
+            "TP": 4,
+            "FP": 0,
+            "FN": 3,
+            "Q": 0.7184789604978112
+          },
+          "ТОКЕН": {
+            "TP": 2,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      },
+      "jpeg": {
+        "pages": 1,
+        "Q_active": 0.6,
+        "TP": 3,
+        "FP": 0,
+        "FN": 2,
+        "mean_matched_iou": 1.0,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "MAC": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАСПОРТ_НОМЕР": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ПАСПОРТ_СЕРИЯ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ТОКЕН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      },
+      "pdf_blank": {
+        "pages": 1,
+        "Q_active": null,
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.0,
+        "negative_page_fp": 0,
+        "per_class": {}
+      },
+      "pdf_scan": {
+        "pages": 1,
+        "Q_active": 0.7480237154150198,
+        "TP": 3,
+        "FP": 0,
+        "FN": 1,
+        "mean_matched_iou": 0.997364953886693,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ПАСПОРТ_НОМЕР": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАСПОРТ_СЕРИЯ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9920948616600791
+          }
+        }
+      },
+      "pdf_text_repeated": {
+        "pages": 1,
+        "Q_active": 0.4797697105389413,
+        "TP": 1,
+        "FP": 0,
+        "FN": 2,
+        "mean_matched_iou": 0.9595394210778826,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 2,
+            "Q": 0.0
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9595394210778826
+          }
+        }
+      },
+      "rotation_180": {
+        "pages": 1,
+        "Q_active": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 4,
+        "mean_matched_iou": 0.0,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "IP": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАРОЛЬ": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ТЕЛЕФОН": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          }
+        }
+      },
+      "rotation_270": {
+        "pages": 1,
+        "Q_active": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 4,
+        "mean_matched_iou": 0.0,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "IP": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАРОЛЬ": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ТЕЛЕФОН": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          }
+        }
+      },
+      "rotation_90": {
+        "pages": 1,
+        "Q_active": 0.0,
+        "TP": 0,
+        "FP": 0,
+        "FN": 4,
+        "mean_matched_iou": 0.0,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "IP": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАРОЛЬ": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ТЕЛЕФОН": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          }
+        }
+      },
+      "rotation_control": {
+        "pages": 1,
+        "Q_active": 0.9982017841011743,
+        "TP": 4,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.9982017841011743,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9976851851851852
+          },
+          "IP": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ПАРОЛЬ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9951219512195122
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      },
+      "table": {
+        "pages": 1,
+        "Q_active": 0.6,
+        "TP": 3,
+        "FP": 0,
+        "FN": 2,
+        "mean_matched_iou": 1.0,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "MAC": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 1,
+            "Q": 0.0
+          },
+          "ПАСПОРТ_НОМЕР": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ПАСПОРТ_СЕРИЯ": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ТОКЕН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      },
+      "two_columns": {
+        "pages": 1,
+        "Q_active": 0.949835255095436,
+        "TP": 6,
+        "FP": 0,
+        "FN": 0,
+        "mean_matched_iou": 0.949835255095436,
+        "negative_page_fp": 0,
+        "per_class": {
+          "EMAIL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9973190348525469
+          },
+          "IP": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9942857142857143
+          },
+          "URL": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.7114228456913828
+          },
+          "КАРТА_PIN": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          },
+          "ЛОГИН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 0.9959839357429718
+          },
+          "ТЕЛЕФОН": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 0,
+            "Q": 1.0
+          }
+        }
+      }
+    }
+  },
+  "recognition": {
+    "psm6": {
+      "two_columns": {
+        "characters": 157,
+        "mapped_characters": 139,
+        "predictions": 6,
+        "pages": 1
+      },
+      "pdf_scan": {
+        "characters": 126,
+        "mapped_characters": 110,
+        "predictions": 3,
+        "pages": 1
+      },
+      "pdf_blank": {
+        "characters": 0,
+        "mapped_characters": 0,
+        "predictions": 0,
+        "pages": 1
+      },
+      "pdf_text_repeated": {
+        "characters": 107,
+        "mapped_characters": 96,
+        "predictions": 1,
+        "pages": 1
+      },
+      "rotation_180": {
+        "characters": 120,
+        "mapped_characters": 106,
+        "predictions": 0,
+        "pages": 1
+      },
+      "rotation_270": {
+        "characters": 228,
+        "mapped_characters": 132,
+        "predictions": 0,
+        "pages": 1
+      },
+      "rotation_90": {
+        "characters": 257,
+        "mapped_characters": 152,
+        "predictions": 0,
+        "pages": 1
+      },
+      "rotation_control": {
+        "characters": 119,
+        "mapped_characters": 106,
+        "predictions": 4,
+        "pages": 1
+      },
+      "jpeg": {
+        "characters": 33,
+        "mapped_characters": 31,
+        "predictions": 0,
+        "pages": 1
+      },
+      "table": {
+        "characters": 33,
+        "mapped_characters": 31,
+        "predictions": 0,
+        "pages": 1
+      }
+    },
+    "psm3": {
+      "two_columns": {
+        "characters": 157,
+        "mapped_characters": 139,
+        "predictions": 6,
+        "pages": 1
+      },
+      "pdf_scan": {
+        "characters": 126,
+        "mapped_characters": 110,
+        "predictions": 3,
+        "pages": 1
+      },
+      "pdf_blank": {
+        "characters": 0,
+        "mapped_characters": 0,
+        "predictions": 0,
+        "pages": 1
+      },
+      "pdf_text_repeated": {
+        "characters": 107,
+        "mapped_characters": 96,
+        "predictions": 1,
+        "pages": 1
+      },
+      "rotation_180": {
+        "characters": 121,
+        "mapped_characters": 107,
+        "predictions": 0,
+        "pages": 1
+      },
+      "rotation_270": {
+        "characters": 119,
+        "mapped_characters": 106,
+        "predictions": 0,
+        "pages": 1
+      },
+      "rotation_90": {
+        "characters": 121,
+        "mapped_characters": 105,
+        "predictions": 0,
+        "pages": 1
+      },
+      "rotation_control": {
+        "characters": 119,
+        "mapped_characters": 106,
+        "predictions": 4,
+        "pages": 1
+      },
+      "jpeg": {
+        "characters": 127,
+        "mapped_characters": 110,
+        "predictions": 3,
+        "pages": 1
+      },
+      "table": {
+        "characters": 126,
+        "mapped_characters": 109,
+        "predictions": 3,
+        "pages": 1
+      }
+    }
+  }
+}

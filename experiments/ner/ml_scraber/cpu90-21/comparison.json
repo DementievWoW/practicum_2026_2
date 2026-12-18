@@ -1,0 +1,100 @@
+{
+  "batch_size": 12,
+  "batches": 20,
+  "hashes": {
+    "hold-blind.json": "4fed179beb98409fdd3b4ebdb457ea0ac09f238f303705d984332419a0e0b436",
+    "hold.jsonl": "0a60323ff49378f8ad5e492599fc203febdfb5f679703d5d18ca69529e2530ad",
+    "reviewed.jsonl": "c452ab05437942334f86aa454b210faacbf20f7eb79e840dd918ae7f74c2b21c"
+  },
+  "inferred_occurrences": {
+    "luna": 0,
+    "sol": 0
+  },
+  "luna_vs_reviewed": {
+    "differences": [
+      {
+        "extra": [],
+        "id": "hold20-0076",
+        "key": "129",
+        "missing": [
+          [
+            22,
+            39,
+            "МЕСТОПОЛОЖЕНИЕ"
+          ]
+        ]
+      }
+    ],
+    "documents": 240,
+    "empty": 90,
+    "empty_fires": 0,
+    "exact_documents": 239,
+    "exact_micro_f1": 0.9978308026030369,
+    "exact_spans": 230,
+    "gold": 231,
+    "returned": 230
+  },
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "seed": 2090,
+  "sol_sha256": "51874a53828035502c97f74d4c3a5b987a2a4d06f52d8ac4e8d9276a8d816fc2",
+  "sol_vs_luna": {
+    "differences": [
+      {
+        "extra": [
+          [
+            22,
+            39,
+            "МЕСТОПОЛОЖЕНИЕ"
+          ]
+        ],
+        "id": "hold20-0076",
+        "key": "129",
+        "missing": []
+      }
+    ],
+    "documents": 240,
+    "empty": 91,
+    "empty_fires": 1,
+    "exact_documents": 239,
+    "exact_micro_f1": 0.9978308026030369,
+    "exact_spans": 230,
+    "gold": 230,
+    "returned": 231
+  },
+  "sol_vs_original": {
+    "differences": [
+      {
+        "extra": [
+          [
+            0,
+            3,
+            "ИМЯ"
+          ]
+        ],
+        "id": "hold20-0008",
+        "key": "096",
+        "missing": []
+      }
+    ],
+    "documents": 240,
+    "empty": 90,
+    "empty_fires": 0,
+    "exact_documents": 239,
+    "exact_micro_f1": 0.9978308026030369,
+    "exact_spans": 230,
+    "gold": 230,
+    "returned": 231
+  },
+  "sol_vs_reviewed": {
+    "differences": [],
+    "documents": 240,
+    "empty": 90,
+    "empty_fires": 0,
+    "exact_documents": 240,
+    "exact_micro_f1": 1.0,
+    "exact_spans": 231,
+    "gold": 231,
+    "returned": 231
+  }
+}
