@@ -1,0 +1,96 @@
+{
+  "counts": {
+    "annotations": 229,
+    "base_fp": 62,
+    "base_tp": 188,
+    "common_remaining": 181,
+    "free_remaining": 178,
+    "gold": 542,
+    "observations": 128,
+    "possible_in_pool": 177
+  },
+  "exceptions": [
+    {
+      "absent_from_pool": [],
+      "group": "mixed",
+      "key": "wrap-orphan",
+      "occupied_by_base": [
+        [
+          "ГОРОД",
+          [
+            40,
+            50,
+            72,
+            70
+          ],
+          [
+            40,
+            105,
+            96,
+            155
+          ]
+        ]
+      ]
+    },
+    {
+      "absent_from_pool": [
+        [
+          "БАНК",
+          [
+            100,
+            50,
+            132,
+            70
+          ],
+          [
+            100,
+            105,
+            156,
+            125
+          ]
+        ]
+      ],
+      "group": "sol",
+      "key": "2",
+      "occupied_by_base": []
+    },
+    {
+      "absent_from_pool": [],
+      "group": "sol",
+      "key": "3",
+      "occupied_by_base": [
+        [
+          "БАНК",
+          [
+            620,
+            50,
+            652,
+            70
+          ],
+          [
+            620,
+            145,
+            676,
+            165
+          ]
+        ],
+        [
+          "ГОРОД",
+          [
+            40,
+            50,
+            80,
+            70
+          ],
+          [
+            40,
+            145,
+            80,
+            165
+          ]
+        ]
+      ]
+    }
+  ],
+  "reference": "b31b6ef1aa5a43f3091c29bc4e4f1ba2a39ef2be62e4780a0bf63dc7e92f3bf3"
+}

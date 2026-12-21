@@ -1,0 +1,71 @@
+{
+  "branch": "codex/post074-architecture-lab",
+  "source_commit": "fcc6e0ff2ce6a372ee863d4d18f07b219de3403e",
+  "plan": "PLAN.md",
+  "plan_sha256": "a0bfbd71c27eb77043e642bf438957425a71c5b166e398ae8e3f3f92ac6649dc",
+  "initial_fleet_revision": 616,
+  "phase": "5.10",
+  "status": "done",
+  "predecessor": "../ownership-cycle/manifest.sha256",
+  "predecessor_sha256": "44edaddd892010dde164ad96db02a263f13739ee4226be1cc45cd28095076a95",
+  "workers": [
+    {
+      "name": "luna_ownership_guard",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "task": "1–4, 5.01–5.04",
+      "status": "completed, reviewed",
+      "manifest": "luna/manifest.sha256",
+      "manifest_sha256": "2d88c8f95a6269a473f898f93e1d6e7aa42fc4aa7eb557edabda350ed449d2ee",
+      "report_sha256": "793d0ce362eb6166a2eb0be1a4e37dce80a3c11561fea26a17ec3d3a93cc61b1",
+      "results_sha256": "5aaf101fb27bc10bd9ed8c2876111a6c1b7a3185968b001a481cf62094d38a63"
+    },
+    {
+      "name": "sol_guard_review",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "task": "5.05",
+      "status": "ACCEPT for experiment only",
+      "manifest": "sol/manifest.sha256",
+      "manifest_sha256": "da61923f55eed6a472a1c1ff5ae3dfa86075c0b7a1c101c34c13d12b53d6f811",
+      "report_sha256": "3c1419a74a20ddcb8c52f287665f196f5c335f227680c55620e0a3587bf7be7c",
+      "results_sha256": "d7d202ff98793a870248227e962750f4c77772f359470f63080adc47eff89f9f"
+    }
+  ],
+  "pending": [],
+  "separate_stage": {
+    "status": "awaiting_owner",
+    "source": "docs/practicum-post074-bindings-luna-fix1-protocol-fix-astra.md",
+    "sha256": "8deb048ff833141e74f927e3a942d0a9f30a93ea7af39d2a6cbbbb22b85a459c",
+    "decisions": [
+      "visibility threshold",
+      "CPU budget"
+    ],
+    "executed": false
+  },
+  "open": [
+    "Scope",
+    "Score",
+    "real quality",
+    "real coverage"
+  ],
+  "verdict": "ACCEPT experiment, reject automatic guard",
+  "report_sha256": "3093c54fd694ef519ceddd82da2ed00d2ac3662c635416b0821e1a33161981b3",
+  "next_plan": "../ownership-context/PLAN.md",
+  "next_plan_sha256": "f89fd4431e2ed241c6c6a7a0143cc3ddbd3a9847b5d847f40ca9551a05368f7a",
+  "observations": 128,
+  "annotations": 229,
+  "new_fp": 0,
+  "gain_tp": 177,
+  "lost_tp": 0,
+  "author_controls": {
+    "annotations": 26,
+    "observations": 23,
+    "new_fp": 1
+  },
+  "independent_controls": {
+    "annotations": 12,
+    "observations": 8,
+    "new_fp": 5
+  }
+}
