@@ -1,0 +1,647 @@
+[
+  {
+    "factors": [
+      "missing",
+      "shift"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7
+      },
+      "mono": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7
+      },
+      "wide": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "missing",
+      "wrap"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 3
+      },
+      "mono": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 1
+      },
+      "wide": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 1
+      },
+      "graph": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 1
+      },
+      "defer": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 1
+      },
+      "layout": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 1
+      },
+      "layout_join": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "missing",
+      "noise"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 3
+      },
+      "mono": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "missing",
+      "rotation"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 3
+      },
+      "mono": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "missing",
+      "overlap"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 3
+      },
+      "mono": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "shift",
+      "wrap"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "mono": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "wide": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "graph": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "defer": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 1
+      },
+      "layout": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "shift",
+      "noise"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "mono": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "shift",
+      "rotation"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "mono": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "shift",
+      "overlap"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "mono": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "wrap",
+      "noise"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "mono": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "wide": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "graph": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "defer": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "layout": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "wrap",
+      "rotation"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "mono": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "wide": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "graph": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "defer": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "layout": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "wrap",
+      "overlap"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "mono": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "wide": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "graph": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "defer": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "layout": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "noise",
+      "rotation"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "noise",
+      "overlap"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factors": [
+      "rotation",
+      "overlap"
+    ],
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  }
+]

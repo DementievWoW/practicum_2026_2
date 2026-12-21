@@ -1,0 +1,2052 @@
+[
+  {
+    "factor": "missing",
+    "level": 0,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "missing",
+    "level": 1,
+    "methods": {
+      "46a": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 3
+      },
+      "mono": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "missing",
+    "level": 2,
+    "methods": {
+      "46a": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2
+      },
+      "mono": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "missing",
+    "level": 3,
+    "methods": {
+      "46a": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 1
+      },
+      "mono": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "missing",
+    "level": 4,
+    "methods": {
+      "46a": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "shift",
+    "level": -31,
+    "methods": {
+      "46a": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "mono": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "shift",
+    "level": -30,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "shift",
+    "level": 0,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "shift",
+    "level": 30,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "shift",
+    "level": 31,
+    "methods": {
+      "46a": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "mono": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "rotation",
+    "level": 0,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "rotation",
+    "level": 90,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "rotation",
+    "level": 180,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "rotation",
+    "level": 270,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "rotation",
+    "level": 360,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "wrap",
+    "level": 0,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "wrap",
+    "level": 1,
+    "methods": {
+      "46a": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "mono": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "wide": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "graph": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "defer": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "layout": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "wrap",
+    "level": 2,
+    "methods": {
+      "46a": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 2
+      },
+      "mono": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 2
+      },
+      "wide": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 2
+      },
+      "graph": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 2
+      },
+      "defer": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 2
+      },
+      "layout": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 2
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "wrap",
+    "level": 3,
+    "methods": {
+      "46a": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 3
+      },
+      "mono": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 3
+      },
+      "wide": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 3
+      },
+      "graph": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 3
+      },
+      "defer": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 3
+      },
+      "layout": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 3
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "wrap",
+    "level": 4,
+    "methods": {
+      "46a": {
+        "tp": 4,
+        "fp": 4,
+        "fn": 4
+      },
+      "mono": {
+        "tp": 4,
+        "fp": 4,
+        "fn": 4
+      },
+      "wide": {
+        "tp": 4,
+        "fp": 4,
+        "fn": 4
+      },
+      "graph": {
+        "tp": 4,
+        "fp": 4,
+        "fn": 4
+      },
+      "defer": {
+        "tp": 4,
+        "fp": 4,
+        "fn": 4
+      },
+      "layout": {
+        "tp": 4,
+        "fp": 4,
+        "fn": 4
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "overlap",
+    "level": 0,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "overlap",
+    "level": 1,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "overlap",
+    "level": 2,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "overlap",
+    "level": 3,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "overlap",
+    "level": 4,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "duplicate",
+    "level": 0,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "duplicate",
+    "level": 1,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "duplicate",
+    "level": 2,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "duplicate",
+    "level": 3,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "duplicate",
+    "level": 4,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "swap",
+    "level": 0,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "swap",
+    "level": 1,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "swap",
+    "level": 2,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "swap",
+    "level": 3,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "swap",
+    "level": 4,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "noise",
+    "level": 0,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "noise",
+    "level": 1,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 1
+      }
+    }
+  },
+  {
+    "factor": "noise",
+    "level": 2,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 2
+      }
+    }
+  },
+  {
+    "factor": "noise",
+    "level": 3,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 3
+      }
+    }
+  },
+  {
+    "factor": "noise",
+    "level": 4,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 4,
+        "fp": 4,
+        "fn": 4
+      }
+    }
+  },
+  {
+    "factor": "sections",
+    "level": 1,
+    "methods": {
+      "46a": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "sections",
+    "level": 2,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "sections",
+    "level": 3,
+    "methods": {
+      "46a": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "sections",
+    "level": 4,
+    "methods": {
+      "46a": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "sections",
+    "level": 5,
+    "methods": {
+      "46a": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "columns",
+    "level": 1,
+    "methods": {
+      "46a": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      },
+      "mono": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      },
+      "wide": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      },
+      "graph": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      },
+      "defer": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      },
+      "layout": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      },
+      "layout_join": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      }
+    }
+  },
+  {
+    "factor": "columns",
+    "level": 2,
+    "methods": {
+      "46a": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "columns",
+    "level": 3,
+    "methods": {
+      "46a": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "columns",
+    "level": 4,
+    "methods": {
+      "46a": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "mono": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "wide": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "graph": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "defer": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "layout_join": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "factor": "columns",
+    "level": 5,
+    "methods": {
+      "46a": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "mono": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "wide": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "graph": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "defer": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "layout": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "layout_join": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      }
+    }
+  }
+]
