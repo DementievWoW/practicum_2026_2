@@ -3,7 +3,7 @@
   "base_manifest_sha256": "bb4211eaefe13fb55c03876aec2d3be90e0af89a1194cb8cdc54612d5ab44553",
   "base_report_sha256": "c91fab38f037bba1691bee9ba628ffdc415e8b086880c37077b28ce056859027",
   "base_result_sha256": "9e6c5822677792255701fdeb6db873439ca5595beedee55be936bde900335bc5",
-  "phase": "2–4",
+  "phase": "5.10",
   "plan": "PLAN.md",
   "initial_fleet_revision": 614,
   "workers": [
@@ -22,13 +22,25 @@
       "model": "gpt-6-luna",
       "effort": "max",
       "task": "2–4 and 5.01–5.03",
-      "status": "running"
+      "status": "completed, reviewed",
+      "manifest": "luna/manifest.sha256",
+      "manifest_sha256": "b5b24a11e24aea30250e685e94509d10beee63e8efbb4e25478e6979843fec45",
+      "report_sha256": "38445944ce2eae3b8b45ba441ee1089100659a767b236061086fcd091540ef33",
+      "results_sha256": "b31b6ef1aa5a43f3091c29bc4e4f1ba2a39ef2be62e4780a0bf63dc7e92f3bf3"
+    },
+    {
+      "name": "sol_ownership_review",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "task": "5.04",
+      "status": "ACCEPT for experiment only",
+      "manifest": "sol/manifest.sha256",
+      "manifest_sha256": "28bc4cfec7d8f18bf3bed67935ce21993fdb8a4dc7aeea6393574d94eee3f58e",
+      "report_sha256": "d33ca78dc406ce31d15ff10cda3ddc60d7c1a6add94183727170a3f28ffc40eb",
+      "results_sha256": "24c3e5cbea3466d7b6e13f25287c53680d4e098ec2a89853a82de3fb3b2c7710"
     }
   ],
-  "pending": [
-    "Sol 5",
-    "Astra acceptance"
-  ],
+  "pending": [],
   "separate_stage": {
     "status": "awaiting_owner",
     "source": "docs/practicum-post074-bindings-luna-fix1-protocol-fix-astra.md",
@@ -48,5 +60,14 @@
   "frozen": {
     "PLAN.md": "2d532c66b8fd32cbe2da2cbb16cfcea021b3f5d066288dc265e30a6453ffd1c2",
     "CASES.md": "a283779c763dfe0a05bcf90c79ceac49d6a7d337692545911bb33f8cdab946c1"
-  }
+  },
+  "verdict": "ACCEPT experiment, reject methods",
+  "report_sha256": "e5134faf4f5657d6f2e0d441d9906c44a302dc4069db57f4da078ea4ca652d54",
+  "next_plan": "../ownership-guard/PLAN.md",
+  "next_plan_sha256": "a0bfbd71c27eb77043e642bf438957425a71c5b166e398ae8e3f3f92ac6649dc",
+  "observations": 128,
+  "annotations": 229,
+  "new_fp": 28,
+  "gain_tp": 201,
+  "lost_tp": 0
 }
