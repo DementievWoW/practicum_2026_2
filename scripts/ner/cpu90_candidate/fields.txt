@@ -1,0 +1,51 @@
+ПАСПОРТ_КОД_ПОДРАЗДЕЛЕНИЯ|Код выдавшего подразделения|Код органа выдачи паспорта|Код паспортного подразделения|Код подразделения|Authority subdivision code|Department code|Issuing department code
+ПАСПОРТ_КЕМ_ВЫДАН|Выдавший паспорт орган|Кем выдан паспорт|Наименование учреждения выдачи|Орган выдачи|Issuing authority|Issuing office|Passport authority|Passport issued by
+ПАСПОРТ_НОМЕР|Номер паспорта|Номер паспорта гражданина|Паспорт, номер|Паспортный номер|Citizen passport number|Number of passport|Passport document no.|Passport number
+ПАСПОРТ_СЕРИЯ|Паспорт, серия|Паспортная серия|Серия паспорта|Passport series|Passport series code|Series of passport
+ВУ_СЕРИЯ|Серия ВУ|Серия прав|Driver permit series|Driving licence series
+ВУ_НОМЕР|Водительское удостоверение, номер|Номер водительского удостоверения|Licence number|Number of driving licence
+КАРТА_CVV|CVV|Код CVV|Код безопасности карты|Проверочный код карты CVV|CVV value|Card security code|Card verification value
+КАРТА_PIN|PIN|PIN карты|Код PIN для карты|ПИН-код|Card PIN|Cardholder PIN|PIN code
+КАРТА_СРОК|Действительна до|Месяц и год окончания действия|Окончание срока карты|Срок действия карты|Expiry|Expiry month and year|Valid until
+КАРТА_PAN|PAN карты|Номер банковской карты|Номер карты|Платёжная карта, номер|Card number|PAN|Payment card number|Primary account number
+ИНДЕКС|Индекс|Индекс отделения|Почтовая зона по индексу|Почтовый индекс|Mail routing code|Postal code|Postcode|ZIP code
+ГОРОД|Город|Город доставки|Муниципалитет|Населённый пункт|City|Delivery town|Locality|Municipality
+УЛИЦА|Название улицы|Улица|Улица доставки|Уличная часть адреса|Delivery street|Street|Street name|Thoroughfare
+ДОМ_КВАРТИРА|Адрес внутри улицы|Дом и квартира|Дом, квартира|Номер дома и квартиры|Building and apartment|Building and unit|House and flat
+ДАТА_РОЖДЕНИЯ|Дата появления на свет|Дата рождения|День рождения|Birth date|Birthday|Born on|Date of birth
+СТРАНА|Государство гражданства|Гражданство|Подданство|Страна гражданства|Citizenship|Citizenship country|Country of citizenship|Nationality
+МЕСТО_РОЖДЕНИЯ|Где родился|Место рождения|Населённый пункт рождения|Родной населённый пункт|Birth locality|Birthplace|Place of birth|Town of birth
+ФАМИЛИЯ|Фамилия|Фамилия по анкете|Фамилия сотрудника|Фамильное имя|Employee surname|Family name|Last name|Surname
+ИМЯ|Имя|Имя по анкете|Имя работника|Личное имя|Employee name|First name|Given name|Personal name
+ОТЧЕСТВО|Отчество|Отчество по анкете|Отчество работника|Отчество сотрудника|Employee patronymic|Father-derived name|Middle name|Patronymic
+ДОЛЖНОСТЬ|Должность|Занимаемая должность|Профессия|Специальность|Occupation|Position|Profession
+ЗАРПЛАТА|Заработок сотрудника|Зарплата|Оплата труда работника|Размер заработной платы|Employee compensation|Employee earnings|Salary|Wage
+ОРГАНИЗАЦИЯ|Компания|Название организации|Наименование юридического лица|Фирменное наименование|Company name|Firm|Legal entity name|Registered business name
+ОТРАСЛЬ|Основное направление бизнеса|Отрасль|Отрасль экономики|Сфера деятельности|Business sector|Economic sector|Industry|Line of business
+ИНН_ФЛ|ИНН работника|ИНН сотрудника|ИНН физлица|Личный ИНН|Employee INN|Individual tax ID|Individual taxpayer ID|Personal tax number
+ИНН_ЮЛ|ИНН компании|ИНН организации|ИНН юрлица|Корпоративный ИНН|Business tax identification number|Company tax ID|Corporate INN|Legal entity taxpayer number
+ОГРН|ОГРН|ОГРН организации|Основной госрегномер|Регистрационный номер ОГРН|Company OGRN|OGRN|Russian company registration number
+СНИЛС|Номер СНИЛС|СНИЛС|СНИЛС работника|Страховой номер индивидуального лицевого счёта|Employee SNILS|Individual insurance account number|Pension insurance number|SNILS
+БАНК|Банк|Кредитная организация|Название банка|Обслуживающий банк|Bank|Bank name|Credit institution|Servicing bank
+БИК|БИК|БИК банка|Банковский идентификационный код|Код банка БИК|BIK|Bank BIK|Bank identification code|Russian bank identifier
+SWIFT|SWIFT|SWIFT банка|Идентификатор SWIFT|Код SWIFT|SWIFT code|SWIFT identifier
+КОРР_СЧЕТ|К/с|Корреспондентский счёт|Корсчёт|Номер корреспондентского счёта|Bank correspondent account|Clearing account|Correspondent account|Correspondent account number
+РАСЧЕТНЫЙ_СЧЕТ|Номер расчётного счёта|Р/с компании|Расчётный счёт организации|Счёт юрлица|Business settlement account|Company account|Corporate account number|Corporate current account
+СЧЕТ|Лицевой счёт получателя|Личный банковский счёт|Номер личного счёта физлица|Счёт физлица|Individual account|Personal bank account|Personal savings account|Private account number
+ЭСП|Идентификатор электронного кошелька|Номер ЭСП|Номер кошелька ЭСП|Номер электронного средства платежа|E-wallet identifier|Electronic wallet number|Wallet account number
+IBAN|IBAN|Международный номер банковского счёта|Номер IBAN|Счёт в формате IBAN|IBAN account|International account identifier|International bank account number
+VIN|VIN|VIN автомобиля|Идентификационный номер автомобиля|Номер кузова VIN|VIN identifier|Vehicle VIN|Vehicle identification number
+ПТС|Номер ПТС|ПТС|Паспорт транспортного средства|Реквизиты ПТС|PTS|PTS reference|Vehicle passport|Vehicle title number
+ОСАГО|Номер ОСАГО|Полис ОСАГО|Реквизиты страхового полиса ОСАГО|Страховка ОСАГО|Compulsory motor insurance|OSAGO policy|OSAGO reference
+ГОСНОМЕР|ГРЗ|Госномер|Государственный регистрационный знак|Номерной знак с регионом|Licence plate|Registration mark|Registration plate|Vehicle plate with region
+МЕСТОПОЛОЖЕНИЕ|Географический объект|Объект наблюдения на карте|Geographic feature|Surveyed feature
+ГЕОЛОКАЦИЯ|GPS точки|Широта и долгота|Latitude and longitude|Waypoint coordinates
+EMAIL|Адрес для писем|Контактный email|Почтовый ящик для ответов|Электронная почта|Contact mailbox|Email|Email address|Reply email
+ТЕЛЕФОН|Контактный номер|Номер для звонка|Номер телефона|Телефон|Callback number|Contact phone|Phone|Telephone
+URL|Адрес сайта|Веб-адрес|Ссылка на профиль|Ссылка на страницу|Page URL|Profile link|Web address|Website|URL
+ЛОГИН|Логин|Учётное имя|User handle|Username|Login
+ПАРОЛЬ|Пароль авторизации|Пароль для входа|Login secret|Sign-in password|Password|Пароль
+ТОКЕН|Маркер авторизации|Токен|Токен доступа|Токен сеанса|Access token|Session token|Token
+COOKIE|Cookie сеанса|Куки HTTP|Поле cookie|Сессионная cookie|Browser cookie|Cookie pair|HTTP cookie|Session cookie|Cookie
+IP|IP клиента|IP-адрес|Адрес по протоколу IP|Сетевой IP|Client IP|IP address|Network IP|Source IP|IP
+MAC|MAC интерфейса|MAC-адрес|Аппаратный адрес|Физический адрес адаптера|Adapter MAC|Hardware address|Interface MAC|MAC address|MAC

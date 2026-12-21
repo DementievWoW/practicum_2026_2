@@ -13,6 +13,9 @@ def files():
         if line.startswith("!") and not line.endswith("/"):
             name = line[1:]
             path = ROOT / name
+            # Only experimental 47a/48b builds require this extra checkpoint.
+            if name == "experiments/ner/field47/mlp.npz" and not path.exists() and not path.is_symlink():
+                continue
             if (not path.is_file() or path.is_symlink() or not path.resolve().is_relative_to(ROOT)
                     or Path(name).is_absolute() or ".." in Path(name).parts or "*" in name):
                 raise ValueError(f"Only explicit project files are supported: {line}")

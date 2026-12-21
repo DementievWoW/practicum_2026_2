@@ -48,9 +48,9 @@ def restore(box, angle, width, height):
     raise ValueError("Unsupported rotation")
 
 
-def recognize(raw, psm):
+def recognize(raw, psm, language="rus+eng"):
     ocr = subprocess.run(
-        ["tesseract", "stdin", "stdout", "-l", "rus+eng", "--psm", str(psm),
+        ["tesseract", "stdin", "stdout", "-l", language, "--psm", str(psm),
          "-c", "hocr_char_boxes=1", "hocr"],
         input=raw, stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True)
     words = [int(value) for value in CONFIDENCE.findall(ocr.stdout)]
@@ -87,23 +87,24 @@ def erase_grid(im):
     return Image.fromarray(clean)
 
 
-def alternate(im):
+def alternate(im, language="rus+eng"):
     buf = io.BytesIO()
     im.save(buf, "PNG")
     try:
-        return buf.getvalue(), recognize(buf.getvalue(), 6)
+        return buf.getvalue(), recognize(buf.getvalue(), 6, language)
     except (ValueError, KeyError, ElementTree.ParseError, RuntimeError, subprocess.CalledProcessError):
         return None, ("", [], 0, 0)
 
 
-def read(raw, width, height, scan):
-    text, boxes, confidence, count = recognize(raw, 3 if scan else 6)
+def read_aligned(raw, width, height, scan, *, language="rus+eng"):
+    """Keep the OCR reading frame and report its CCW rotation from the input."""
+    text, boxes, confidence, count = recognize(raw, 3 if scan else 6, language)
     angle = 0
     if min(width, height) >= 450 and count < 10:
         with Image.open(io.BytesIO(raw)) as im:
             clean = erase_grid(im)
         if clean is not None:
-            data, (s, rects, score, words) = alternate(clean)
+            data, (s, rects, score, words) = alternate(clean, language)
             if score >= 60 and words >= count+3:
                 raw, text, boxes, confidence, count = data, s, rects, score, words
     if min(width, height) >= 340 and count >= 8 and confidence < 74:
@@ -112,11 +113,18 @@ def read(raw, width, height, scan):
         rotations = (90, 270) if short > count*.70 else ((180,) if confidence < 60 else ())
         with Image.open(io.BytesIO(raw)) as im:
             for rotation in rotations:
-                data, (s, rects, score, words) = alternate(im.transpose(TURN[rotation]))
+                data, (s, rects, score, words) = alternate(im.transpose(TURN[rotation]), language)
                 if words >= 4 and score >= max(confidence+16, 76):
                     raw, text, boxes, angle = data, s, rects, rotation
                     break
     text, boxes, _, _ = cpu90_reread.reread(raw, text, boxes)
+    text, boxes = join_fragments(text, boxes)
+    return text, boxes, angle
+
+
+def read(raw, width, height, scan, *, language="rus+eng"):
+    """Return characters and rectangles in the input image's coordinates."""
+    text, boxes, angle = read_aligned(raw, width, height, scan, language=language)
     if angle:
         boxes = [restore(box, angle, width, height) for box in boxes]
-    return join_fragments(text, boxes)
+    return text, boxes

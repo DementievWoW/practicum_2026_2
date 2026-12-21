@@ -102,7 +102,9 @@ def account_key_valid(account, bik, correspondent=False):
     if len(number) != 20 or len(code) != 9:
         return None
     conditional = ("0" + code[4:6]) if correspondent else code[6:9]
-    sequence = conditional + number[:8] + number[9:]
+    # Validate all 23 positions including the existing key. Omitting digit 9
+    # would shift every subsequent coefficient and ignore changes to the key.
+    sequence = conditional + number
     weights = (7, 1, 3)
     return sum(int(char) * weights[index % 3] for index, char in enumerate(sequence)) % 10 == 0
 

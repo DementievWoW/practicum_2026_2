@@ -6,6 +6,7 @@ import multiprocessing as mp
 import os
 import re
 import subprocess
+import sys
 from collections import deque
 from concurrent.futures import ProcessPoolExecutor
 from itertools import chain, islice
@@ -263,22 +264,47 @@ def parallel(items, workers):
             yield pending.popleft().result()
 
 
-def main():
+def main(detector_factory=None):
     global _detector
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--workers", type=int, default=available_cpus())
+    parser.add_argument("--check-coordinates", type=Path, metavar="LABEL_DIR",
+                        help="After inference, compare outputs to labelled text and/or images")
+    parser.add_argument("--coordinate-report", type=Path, metavar="JSON",
+                        help="Write detailed overlap metrics outside the prediction directory")
     args = parser.parse_args()
     root = args.input.resolve()
     if not root.is_dir() or root == args.output.resolve() or args.workers < 1:
         parser.error("Provide an input directory, a distinct output directory and positive workers")
+    if args.coordinate_report and not args.check_coordinates:
+        parser.error("--coordinate-report requires --check-coordinates LABEL_DIR")
+    if args.coordinate_report and (args.coordinate_report.exists() or
+                                   args.coordinate_report.resolve().is_relative_to(args.output.resolve())):
+        parser.error("Choose a new report file outside the prediction directory")
     torch.set_num_threads(1)
     torch.set_num_interop_threads(1)
-    _detector = Detector()
+    _detector = (detector_factory or Detector)()
     args.output.mkdir(parents=True, exist_ok=True)
     with (args.output / "text_pred.jsonl").open("w", encoding="utf-8") as text, \
          (args.output / "img_pred.jsonl").open("w", encoding="utf-8") as image:
         files = {"text": text, "img": image}
         for kind, line in parallel(tasks(root), args.workers):
             files[kind].write(line + "\n")
+    # Evaluate only after both output files are closed. Workers never receive labels.
+    if args.check_coordinates:
+        command = [sys.executable, "-IB", str(ROOT / "scripts" / "score.py"),
+                   "--classes", str(ROOT / "extracted/docs/classes.md"),
+                   "--pred-dir", str(args.output), "--check-coordinates"]
+        text_gt = args.check_coordinates / "text_labels.jsonl"
+        image_gt = args.check_coordinates / "imgs_labels.jsonl"
+        if text_gt.is_file():
+            command.extend(["--text-gt", str(text_gt), "--text-input", str(root / "text_input.jsonl")])
+        if image_gt.is_file():
+            command.extend(["--img-gt", str(image_gt)])
+        if not (text_gt.is_file() or image_gt.is_file()):
+            parser.error("No text_labels.jsonl or imgs_labels.jsonl in the reference directory")
+        if args.coordinate_report:
+            command.extend(["--coordinate-report", str(args.coordinate_report)])
+        subprocess.run(command, check=True)
