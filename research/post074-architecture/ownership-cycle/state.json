@@ -1,0 +1,52 @@
+{
+  "base_commit": "56bda386569b37c6df2859a708ca3d453572de43",
+  "base_manifest_sha256": "bb4211eaefe13fb55c03876aec2d3be90e0af89a1194cb8cdc54612d5ab44553",
+  "base_report_sha256": "c91fab38f037bba1691bee9ba628ffdc415e8b086880c37077b28ce056859027",
+  "base_result_sha256": "9e6c5822677792255701fdeb6db873439ca5595beedee55be936bde900335bc5",
+  "phase": "2–4",
+  "plan": "PLAN.md",
+  "initial_fleet_revision": 614,
+  "workers": [
+    {
+      "name": "sol_layout_audit",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "task": "1.01–1.10",
+      "status": "ACCEPT for replay, methods not promoted",
+      "manifest": "../review-layout-sol/manifest.sha256",
+      "manifest_sha256": "d2acb4e1c03b17d27043ab10eacb5b3a7326585b04c6a7479fabb7c4423ca119",
+      "report_sha256": "434d6ab512a172676f11b6e7281a8bd019e8b4cc66e6a87b255932dbe8aadd20"
+    },
+    {
+      "name": "luna_row_ownership",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "task": "2–4 and 5.01–5.03",
+      "status": "running"
+    }
+  ],
+  "pending": [
+    "Sol 5",
+    "Astra acceptance"
+  ],
+  "separate_stage": {
+    "status": "awaiting_owner",
+    "source": "docs/practicum-post074-bindings-luna-fix1-protocol-fix-astra.md",
+    "sha256": "8deb048ff833141e74f927e3a942d0a9f30a93ea7af39d2a6cbbbb22b85a459c",
+    "decisions": [
+      "visibility threshold",
+      "CPU budget"
+    ],
+    "executed": false
+  },
+  "open": [
+    "Scope",
+    "Score",
+    "real quality",
+    "real coverage"
+  ],
+  "frozen": {
+    "PLAN.md": "2d532c66b8fd32cbe2da2cbb16cfcea021b3f5d066288dc265e30a6453ffd1c2",
+    "CASES.md": "a283779c763dfe0a05bcf90c79ceac49d6a7d337692545911bb33f8cdab946c1"
+  }
+}

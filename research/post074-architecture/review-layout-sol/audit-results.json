@@ -1,0 +1,1901 @@
+{
+  "manifest_sha256": "bb4211eaefe13fb55c03876aec2d3be90e0af89a1194cb8cdc54612d5ab44553",
+  "manifest_verified_entries": 29,
+  "baseline_files": {
+    "scripts/ner/cpu90_candidate/columns.py": "cf59c0ab436ba1fa38c35c15aedb5974de8ff1de6737eaf35378439df1c0262b",
+    "scripts/ner/cpu90_candidate/anchor.py": "a132e13f2ede9e0afb3283018771725253a25d236bb87ecc30f4142fba213556",
+    "scripts/ner/cpu90_candidate/structure.py": "b694ec275e164e4b0377292dac26bbcaabfa0c37c1c1d870f1a4ecf838fc2711",
+    "scripts/ner/cpu90_candidate/fields.txt": "67357f1d22027b17d407a51cd07f7134658196efefcf639ffae778b789fe4ea3",
+    "scripts/ner/cpu90_candidate/literals.py": "34df6c6e51694beb5a84bdf3f684920058b6cbc82e786313ca4af34125f36046",
+    "scripts/ner/cpu90_orientation.py": "ef6c15f21feda2de0ce5e56ae94f5be9c1a663c5870142fad925a7b4e66e0fa1",
+    "scripts/score.py": "0d9c97c36e6421d3d85fbf12086a1707357a302d56f45ea3df570d3100eb1eb5"
+  },
+  "geometry_checks": 9864,
+  "annotated_cases": 27,
+  "rotated_cases": 108,
+  "unique_normalized_observations": 24,
+  "unique_rotated_observations": 96,
+  "duplicates": [
+    {
+      "pages": [
+        "stacked-wrap-0",
+        "stacked-orphan-0"
+      ],
+      "shared_gold": 0,
+      "gold_a": [
+        [
+          "СТРАНА",
+          [
+            40,
+            50,
+            128,
+            70
+          ],
+          [
+            40,
+            105,
+            96,
+            155
+          ]
+        ],
+        [
+          "ДОЛЖНОСТЬ",
+          [
+            40,
+            310,
+            120,
+            330
+          ],
+          [
+            40,
+            365,
+            104,
+            415
+          ]
+        ],
+        [
+          "ГОРОД",
+          [
+            40,
+            570,
+            72,
+            590
+          ],
+          [
+            40,
+            625,
+            96,
+            675
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            620,
+            62,
+            652,
+            82
+          ],
+          [
+            620,
+            117,
+            692,
+            167
+          ]
+        ],
+        [
+          "СТРАНА",
+          [
+            620,
+            322,
+            708,
+            342
+          ],
+          [
+            620,
+            377,
+            676,
+            427
+          ]
+        ],
+        [
+          "ДОЛЖНОСТЬ",
+          [
+            620,
+            582,
+            700,
+            602
+          ],
+          [
+            620,
+            637,
+            684,
+            687
+          ]
+        ]
+      ],
+      "gold_b": [
+        [
+          "СТРАНА",
+          [
+            40,
+            50,
+            128,
+            70
+          ],
+          [
+            40,
+            105,
+            96,
+            125
+          ]
+        ],
+        [
+          "ДОЛЖНОСТЬ",
+          [
+            40,
+            310,
+            120,
+            330
+          ],
+          [
+            40,
+            365,
+            104,
+            385
+          ]
+        ],
+        [
+          "ГОРОД",
+          [
+            40,
+            570,
+            72,
+            590
+          ],
+          [
+            40,
+            625,
+            96,
+            645
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            620,
+            62,
+            652,
+            82
+          ],
+          [
+            620,
+            117,
+            692,
+            137
+          ]
+        ],
+        [
+          "СТРАНА",
+          [
+            620,
+            322,
+            708,
+            342
+          ],
+          [
+            620,
+            377,
+            676,
+            397
+          ]
+        ],
+        [
+          "ДОЛЖНОСТЬ",
+          [
+            620,
+            582,
+            700,
+            602
+          ],
+          [
+            620,
+            637,
+            684,
+            657
+          ]
+        ]
+      ]
+    },
+    {
+      "pages": [
+        "inline-wrap-0",
+        "inline-orphan-0"
+      ],
+      "shared_gold": 0,
+      "gold_a": [
+        [
+          "СТРАНА",
+          [
+            40,
+            50,
+            128,
+            70
+          ],
+          [
+            300,
+            50,
+            356,
+            100
+          ]
+        ],
+        [
+          "ДОЛЖНОСТЬ",
+          [
+            40,
+            310,
+            120,
+            330
+          ],
+          [
+            300,
+            310,
+            364,
+            360
+          ]
+        ],
+        [
+          "ГОРОД",
+          [
+            40,
+            570,
+            72,
+            590
+          ],
+          [
+            300,
+            570,
+            356,
+            620
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            620,
+            62,
+            652,
+            82
+          ],
+          [
+            880,
+            62,
+            952,
+            112
+          ]
+        ],
+        [
+          "СТРАНА",
+          [
+            620,
+            322,
+            708,
+            342
+          ],
+          [
+            880,
+            322,
+            936,
+            372
+          ]
+        ],
+        [
+          "ДОЛЖНОСТЬ",
+          [
+            620,
+            582,
+            700,
+            602
+          ],
+          [
+            880,
+            582,
+            944,
+            632
+          ]
+        ]
+      ],
+      "gold_b": [
+        [
+          "СТРАНА",
+          [
+            40,
+            50,
+            128,
+            70
+          ],
+          [
+            300,
+            50,
+            356,
+            70
+          ]
+        ],
+        [
+          "ДОЛЖНОСТЬ",
+          [
+            40,
+            310,
+            120,
+            330
+          ],
+          [
+            300,
+            310,
+            364,
+            330
+          ]
+        ],
+        [
+          "ГОРОД",
+          [
+            40,
+            570,
+            72,
+            590
+          ],
+          [
+            300,
+            570,
+            356,
+            590
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            620,
+            62,
+            652,
+            82
+          ],
+          [
+            880,
+            62,
+            952,
+            82
+          ]
+        ],
+        [
+          "СТРАНА",
+          [
+            620,
+            322,
+            708,
+            342
+          ],
+          [
+            880,
+            322,
+            936,
+            342
+          ]
+        ],
+        [
+          "ДОЛЖНОСТЬ",
+          [
+            620,
+            582,
+            700,
+            602
+          ],
+          [
+            880,
+            582,
+            944,
+            602
+          ]
+        ]
+      ]
+    },
+    {
+      "pages": [
+        "mixed-wrap-0",
+        "mixed-orphan-0"
+      ],
+      "shared_gold": 0,
+      "gold_a": [
+        [
+          "СТРАНА",
+          [
+            40,
+            50,
+            128,
+            70
+          ],
+          [
+            40,
+            105,
+            96,
+            155
+          ]
+        ],
+        [
+          "ДОЛЖНОСТЬ",
+          [
+            40,
+            310,
+            120,
+            330
+          ],
+          [
+            300,
+            310,
+            364,
+            360
+          ]
+        ],
+        [
+          "ГОРОД",
+          [
+            40,
+            570,
+            72,
+            590
+          ],
+          [
+            40,
+            625,
+            96,
+            675
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            620,
+            62,
+            652,
+            82
+          ],
+          [
+            620,
+            117,
+            692,
+            167
+          ]
+        ],
+        [
+          "СТРАНА",
+          [
+            620,
+            322,
+            708,
+            342
+          ],
+          [
+            880,
+            322,
+            936,
+            372
+          ]
+        ],
+        [
+          "ДОЛЖНОСТЬ",
+          [
+            620,
+            582,
+            700,
+            602
+          ],
+          [
+            620,
+            637,
+            684,
+            687
+          ]
+        ]
+      ],
+      "gold_b": [
+        [
+          "СТРАНА",
+          [
+            40,
+            50,
+            128,
+            70
+          ],
+          [
+            40,
+            105,
+            96,
+            125
+          ]
+        ],
+        [
+          "ДОЛЖНОСТЬ",
+          [
+            40,
+            310,
+            120,
+            330
+          ],
+          [
+            300,
+            310,
+            364,
+            330
+          ]
+        ],
+        [
+          "ГОРОД",
+          [
+            40,
+            570,
+            72,
+            590
+          ],
+          [
+            40,
+            625,
+            96,
+            645
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            620,
+            62,
+            652,
+            82
+          ],
+          [
+            620,
+            117,
+            692,
+            137
+          ]
+        ],
+        [
+          "СТРАНА",
+          [
+            620,
+            322,
+            708,
+            342
+          ],
+          [
+            880,
+            322,
+            936,
+            342
+          ]
+        ],
+        [
+          "ДОЛЖНОСТЬ",
+          [
+            620,
+            582,
+            700,
+            602
+          ],
+          [
+            620,
+            637,
+            684,
+            657
+          ]
+        ]
+      ]
+    }
+  ],
+  "aggregate": {
+    "46a": {
+      "tp": 160,
+      "fp": 40,
+      "fn": 416,
+      "new_fp": 0,
+      "removed_fp": 0,
+      "empty_fp": 0
+    },
+    "local": {
+      "tp": 504,
+      "fp": 72,
+      "fn": 72,
+      "new_fp": 32,
+      "removed_fp": 0,
+      "empty_fp": 0
+    },
+    "joined": {
+      "tp": 504,
+      "fp": 72,
+      "fn": 72,
+      "new_fp": 72,
+      "removed_fp": 40,
+      "empty_fp": 0
+    }
+  },
+  "upright_only": {
+    "46a": {
+      "tp": 40,
+      "fp": 10,
+      "fn": 104,
+      "new_fp": 0,
+      "removed_fp": 0,
+      "empty_fp": 0
+    },
+    "local": {
+      "tp": 126,
+      "fp": 18,
+      "fn": 18,
+      "new_fp": 8,
+      "removed_fp": 0,
+      "empty_fp": 0
+    },
+    "joined": {
+      "tp": 126,
+      "fp": 18,
+      "fn": 18,
+      "new_fp": 18,
+      "removed_fp": 10,
+      "empty_fp": 0
+    }
+  },
+  "scenarios": {
+    "stacked": {
+      "clean": {
+        "46a": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "shift": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "stagger": {
+        "46a": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "empty": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "refusal": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "same": {
+        "46a": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "wrap": {
+        "46a": {
+          "tp": 0,
+          "fp": 24,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 0,
+          "fp": 24,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 24,
+          "empty_fp": 0
+        }
+      },
+      "decoy": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "orphan": {
+        "46a": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 0,
+          "fp": 24,
+          "fn": 24,
+          "new_fp": 24,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      }
+    },
+    "inline": {
+      "clean": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "shift": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "stagger": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "empty": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "refusal": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "same": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "wrap": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 0,
+          "fp": 24,
+          "fn": 24,
+          "new_fp": 24,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "decoy": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "orphan": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 0,
+          "fp": 24,
+          "fn": 24,
+          "new_fp": 24,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      }
+    },
+    "mixed": {
+      "clean": {
+        "46a": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 8,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "shift": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "stagger": {
+        "46a": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 8,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "empty": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "refusal": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "same": {
+        "46a": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 8,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "wrap": {
+        "46a": {
+          "tp": 0,
+          "fp": 16,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 0,
+          "fp": 24,
+          "fn": 24,
+          "new_fp": 8,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 16,
+          "empty_fp": 0
+        }
+      },
+      "decoy": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      },
+      "orphan": {
+        "46a": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 8,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 0,
+          "fp": 24,
+          "fn": 24,
+          "new_fp": 24,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      }
+    }
+  },
+  "negative_probes": [
+    {
+      "name": "single_empty_with_unowned_note",
+      "words": [
+        [
+          "City",
+          [
+            40,
+            50,
+            72,
+            70
+          ]
+        ],
+        [
+          "Velar",
+          [
+            40,
+            105,
+            80,
+            125
+          ]
+        ]
+      ],
+      "truth": [],
+      "empty": [
+        [
+          40,
+          50,
+          72,
+          70
+        ]
+      ],
+      "predictions": {
+        "46a": [],
+        "local": [
+          [
+            "ГОРОД",
+            [
+              40,
+              50,
+              72,
+              70
+            ],
+            [
+              40,
+              105,
+              80,
+              125
+            ]
+          ]
+        ],
+        "joined": [
+          [
+            "ГОРОД",
+            [
+              40,
+              50,
+              72,
+              70
+            ],
+            [
+              40,
+              105,
+              80,
+              125
+            ]
+          ]
+        ]
+      },
+      "stats": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "new_fp": 1,
+          "removed_fp": 0,
+          "empty_fp": 1
+        },
+        "joined": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "new_fp": 1,
+          "removed_fp": 0,
+          "empty_fp": 1
+        }
+      }
+    },
+    {
+      "name": "single_visible_refusal",
+      "words": [
+        [
+          "City",
+          [
+            40,
+            50,
+            72,
+            70
+          ]
+        ],
+        [
+          "not provided",
+          [
+            40,
+            105,
+            136,
+            125
+          ]
+        ]
+      ],
+      "truth": [],
+      "empty": [
+        [
+          40,
+          50,
+          72,
+          70
+        ]
+      ],
+      "predictions": {
+        "46a": [],
+        "local": [
+          [
+            "ГОРОД",
+            [
+              40,
+              50,
+              72,
+              70
+            ],
+            [
+              40,
+              105,
+              136,
+              125
+            ]
+          ]
+        ],
+        "joined": [
+          [
+            "ГОРОД",
+            [
+              40,
+              50,
+              72,
+              70
+            ],
+            [
+              40,
+              105,
+              136,
+              125
+            ]
+          ]
+        ]
+      },
+      "stats": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "new_fp": 1,
+          "removed_fp": 0,
+          "empty_fp": 1
+        },
+        "joined": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "new_fp": 1,
+          "removed_fp": 0,
+          "empty_fp": 1
+        }
+      }
+    },
+    {
+      "name": "close_independent_columns",
+      "words": [
+        [
+          "City",
+          [
+            40,
+            50,
+            72,
+            70
+          ]
+        ],
+        [
+          "Bank",
+          [
+            100,
+            50,
+            132,
+            70
+          ]
+        ],
+        [
+          "Orbella",
+          [
+            100,
+            105,
+            156,
+            125
+          ]
+        ]
+      ],
+      "truth": [
+        [
+          "БАНК",
+          [
+            100,
+            50,
+            132,
+            70
+          ],
+          [
+            100,
+            105,
+            156,
+            125
+          ]
+        ]
+      ],
+      "empty": [
+        [
+          40,
+          50,
+          72,
+          70
+        ]
+      ],
+      "predictions": {
+        "46a": [],
+        "local": [
+          [
+            "ГОРОД",
+            [
+              40,
+              50,
+              132,
+              70
+            ],
+            [
+              100,
+              105,
+              156,
+              125
+            ]
+          ]
+        ],
+        "joined": [
+          [
+            "ГОРОД",
+            [
+              40,
+              50,
+              132,
+              70
+            ],
+            [
+              100,
+              105,
+              156,
+              125
+            ]
+          ]
+        ]
+      },
+      "stats": {
+        "46a": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "new_fp": 1,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "new_fp": 1,
+          "removed_fp": 0,
+          "empty_fp": 0
+        }
+      }
+    },
+    {
+      "name": "equal_total_fp_replaced",
+      "words": [
+        [
+          "Город",
+          [
+            40,
+            50,
+            80,
+            70
+          ]
+        ],
+        [
+          "Мивар",
+          [
+            40,
+            85,
+            80,
+            105
+          ]
+        ],
+        [
+          "Велар",
+          [
+            40,
+            105,
+            80,
+            125
+          ]
+        ],
+        [
+          "Лумир",
+          [
+            40,
+            145,
+            80,
+            165
+          ]
+        ],
+        [
+          "Банк",
+          [
+            620,
+            50,
+            652,
+            70
+          ]
+        ],
+        [
+          "Мивар",
+          [
+            620,
+            85,
+            660,
+            105
+          ]
+        ],
+        [
+          "Велар",
+          [
+            620,
+            105,
+            660,
+            125
+          ]
+        ],
+        [
+          "Зетфонд",
+          [
+            620,
+            145,
+            676,
+            165
+          ]
+        ]
+      ],
+      "truth": [
+        [
+          "ГОРОД",
+          [
+            40,
+            50,
+            80,
+            70
+          ],
+          [
+            40,
+            145,
+            80,
+            165
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            620,
+            50,
+            652,
+            70
+          ],
+          [
+            620,
+            145,
+            676,
+            165
+          ]
+        ]
+      ],
+      "empty": [],
+      "predictions": {
+        "46a": [
+          [
+            "ГОРОД",
+            [
+              40,
+              50,
+              80,
+              70
+            ],
+            [
+              40,
+              85,
+              80,
+              105
+            ]
+          ],
+          [
+            "БАНК",
+            [
+              620,
+              50,
+              652,
+              70
+            ],
+            [
+              620,
+              85,
+              660,
+              105
+            ]
+          ]
+        ],
+        "local": [
+          [
+            "БАНК",
+            [
+              620,
+              50,
+              652,
+              70
+            ],
+            [
+              620,
+              105,
+              660,
+              125
+            ]
+          ],
+          [
+            "ГОРОД",
+            [
+              40,
+              50,
+              80,
+              70
+            ],
+            [
+              40,
+              105,
+              80,
+              125
+            ]
+          ]
+        ],
+        "joined": [
+          [
+            "БАНК",
+            [
+              620,
+              50,
+              652,
+              70
+            ],
+            [
+              620,
+              105,
+              660,
+              125
+            ]
+          ],
+          [
+            "ГОРОД",
+            [
+              40,
+              50,
+              80,
+              70
+            ],
+            [
+              40,
+              105,
+              80,
+              125
+            ]
+          ]
+        ]
+      },
+      "stats": {
+        "46a": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "new_fp": 0,
+          "removed_fp": 0,
+          "empty_fp": 0
+        },
+        "local": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "new_fp": 2,
+          "removed_fp": 2,
+          "empty_fp": 0
+        },
+        "joined": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "new_fp": 2,
+          "removed_fp": 2,
+          "empty_fp": 0
+        }
+      }
+    }
+  ]
+}
