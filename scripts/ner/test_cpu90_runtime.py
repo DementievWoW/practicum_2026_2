@@ -57,6 +57,28 @@ def test_cli_order_across_empty_directories(tmp_path):
     assert list(runtime.tasks(tmp_path)) == [("text", {"id": "empty", "text": ""})]
 
 
+@pytest.mark.parametrize("layout", ["images", "imgs"])
+def test_image_tasks_for_contest_and_public_archive(tmp_path, monkeypatch, layout):
+    folder = tmp_path / layout
+    folder.mkdir()
+    for name in ("a.PDF", "b.jpg", "c.JPEG", "d.png", "ignored.txt"):
+        (folder / name).touch()
+    monkeypatch.setattr(runtime, "page_count", lambda p: 2 if p.suffix.lower() == ".pdf" else 1)
+    assert list(runtime.tasks(tmp_path)) == [
+        ("img", folder / "a.PDF", 0), ("img", folder / "a.PDF", 1),
+        ("img", folder / "b.jpg", 0), ("img", folder / "c.JPEG", 0),
+        ("img", folder / "d.png", 0),
+    ]
+
+
+def test_contest_directory_takes_precedence_over_public_alias(tmp_path):
+    for layout in ("images", "imgs"):
+        (tmp_path / layout).mkdir()
+        (tmp_path / layout / "one.png").touch()
+    (tmp_path / "imgs" / "other.png").touch()
+    assert list(runtime.tasks(tmp_path)) == [("img", tmp_path / "images" / "one.png", 0)]
+
+
 def test_long_document_needs_context_for_neural_guesses():
     text = "Событие обработано. " * 35 + "Имя: Велерия"
     first = (0, 7, "ИМЯ")

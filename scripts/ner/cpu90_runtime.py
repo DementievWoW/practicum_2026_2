@@ -199,6 +199,10 @@ def tasks(root):
     # Interleave image and text work so short inputs can run during OCR.
     def pages():
         folder = root / "images"
+        # The public example archive calls this directory "imgs". Prefer the
+        # contest layout when both exist so a page is never scheduled twice.
+        if not folder.is_dir():
+            folder = root / "imgs"
         if folder.is_dir():
             for path in sorted(folder.iterdir()):
                 if path.is_file() and path.suffix.lower() in {".png", ".jpg", ".jpeg", ".pdf"}:

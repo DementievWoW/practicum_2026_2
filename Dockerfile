@@ -12,10 +12,10 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
+RUN python -m pip install --no-cache-dir --timeout 90 --only-binary=:all: torch==2.9.1 \
+        --index-url https://download.pytorch.org/whl/cpu
 COPY requirements-docker.txt .
-RUN python -m pip install --no-cache-dir --only-binary=:all: torch==2.9.1 \
-        --index-url https://download.pytorch.org/whl/cpu \
-    && python -m pip install --no-cache-dir --only-binary=:all: -r requirements-docker.txt \
+RUN python -m pip install --no-cache-dir --timeout 90 --only-binary=:all: -r requirements-docker.txt \
     && python -m pip check
 
 FROM dependencies

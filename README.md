@@ -6,6 +6,8 @@
 
 Из каталога с Dockerfile выполните следующие команды. В каталоге input должны находиться text_input.jsonl в UTF-8 и подкаталог images с PNG, JPEG или PDF. Для каждого запуска используйте пустой каталог вывода.
 
+В публичном `example_dataset.zip` папка с изображениями называется `imgs/`. Можно монтировать `public/input` напрямую. Если во входе есть обе папки, программа читает только `images/`.
+
 ~~~bash
 docker build -t practicum-cpu:local .
 mkdir -p output
@@ -17,6 +19,8 @@ docker run --rm --network none \
 ~~~
 
 Контейнер также поддерживает запуск без явной команды. Если системе доступен GPU, с параметром Docker --gpus all вычисления останутся на CPU. По умолчанию число процессов выбирается по доступным CPU и квоте cgroup v2. Для явного выбора добавьте к команде predict.py параметр --workers с положительным целым числом.
+
+Чтобы упаковать текущую версию для сдачи, выполните `python3 scripts/ner/cpu90_package.py submission.zip` в корне репозитория. Выберите новое имя, если файл уже существует. В архив входят исходники и веса из списка `.dockerignore`. Сборка из распакованного архива использует тот же Dockerfile. Исторический архив в `release/cpu90-11b/` остаётся снимком старой версии.
 
 ### Проверка версий 30b, 40a, 41a и 46a
 
@@ -164,9 +168,9 @@ docker save practicum-cpu:cpu90-11b | gzip -n > practicum-cpu.tar.gz
 gzip -dk experiments/ner/ml_scraber/c200/train.jsonl.gz
 ~~~
 
-Для тестов в окружении Python 3.11 с зависимостями проекта, PyTorch CPU, pytest, mup 1.0.0 и Tesseract с языками rus и eng используйте следующую команду.
+Для полного набора тестов нужны Python 3.11 с зависимостями проекта, PyTorch CPU, pytest, mup 1.0.0, python-crfsuite, Poppler и Tesseract с языками rus и eng.
 
 ~~~bash
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 CUDA_VISIBLE_DEVICES=''
-CPU90_REPLAY="$PWD/experiments/ner/ml_scraber/cpu90-22/replay" python3 -m pytest -q -rs scripts/ner/
+CPU90_REPLAY="$PWD/experiments/ner/ml_scraber/cpu90-22/replay" python3 -m pytest -q -rs scripts/ner/ scripts/test_score.py
 ~~~
