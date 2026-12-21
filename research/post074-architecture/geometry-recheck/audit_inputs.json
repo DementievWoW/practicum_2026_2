@@ -1,0 +1,573 @@
+{
+  "distinct_calls": 36,
+  "duplicates": [
+    [
+      [
+        "missing",
+        0
+      ],
+      [
+        "shift",
+        0
+      ],
+      [
+        "rotation",
+        0
+      ],
+      [
+        "rotation",
+        360
+      ],
+      [
+        "wrap",
+        0
+      ],
+      [
+        "overlap",
+        0
+      ],
+      [
+        "duplicate",
+        0
+      ],
+      [
+        "swap",
+        0
+      ],
+      [
+        "swap",
+        1
+      ],
+      [
+        "swap",
+        2
+      ],
+      [
+        "swap",
+        3
+      ],
+      [
+        "swap",
+        4
+      ],
+      [
+        "noise",
+        0
+      ],
+      [
+        "sections",
+        2
+      ],
+      [
+        "columns",
+        4
+      ]
+    ]
+  ],
+  "input_file": "581a32d0d29b9bd378967288301c6859ba6ad4f3c1aeace02250d166d55dfd95",
+  "normalized_count": 33,
+  "positive_intersections": 0,
+  "records": [
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "missing",
+      "level": 0,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "e7a59edc7365eb22863f3e14b0b7102057bb3990a59ace7d0f3ff659624c16f8",
+      "factor": "missing",
+      "level": 1,
+      "normalized": "4b75105066d3b9a15a25d8b0239dc926d0eb80a123594d08590377f6aa2ae8a4",
+      "output": "7b44e8fb7359b055b684b5ed84cc15d6b63e20b062104180015ec9c3e5a6e715",
+      "truth": "cb583bb14cb946c7cdbc2018a20ef07cd83e85bcffecacad895c61f8488a257b",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "92ca0b351554daf572e2e2a8fb834a34aa4d01a5022ec937772d80bd4a127c9d",
+      "factor": "missing",
+      "level": 2,
+      "normalized": "165eafd83f0f8f611157cbf79fdaa2c7651995eccf3ad4c9f0e3327e8708539e",
+      "output": "b3f43d5277c53126872af44e62f17fd3730580f511440d4ffe5433f619de5cd5",
+      "truth": "c132c851e5c85bd51ef492d61a22975ea72a4ad64aa6de0b856b4f0b1317cfbe",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "ddff35efd8642fe7f91e8eb62ce10483a557266b2e2a1a3753b3a4f024ee4c12",
+      "factor": "missing",
+      "level": 3,
+      "normalized": "853051d6c3672f418f4c8001ad1d010f988fa64f6bbef8038b57ee6835421f2d",
+      "output": "9b9b730234b6983fd87381b09bc0b059c0ecc525c3772ac3aa6a78e83e27f82d",
+      "truth": "108aebab169217f03c76ef806fe66723dcd468d8b47a216d37d916c9d300cc95",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "08d5984c9184d2a699591afd49d104a63258f06ca84d68a4a6a2087d73c5ec61",
+      "factor": "missing",
+      "level": 4,
+      "normalized": "5603ac38994c6e0164dfabbca88c08eacc400ad0d55acc8e3d590ab5fbfdf0dc",
+      "output": "e5bf79541de1836747f745ad6524cd5a5c8b0415946984e6cc142757aef9698a",
+      "truth": "41bb3af39800f5f94e969ba5b335809fdbaf18f9d22e4b5bb86b47f44765d093",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "6d30d52dafaf79960e2b1ac2e9149dc0f49a2bd2c517c5bff97eb85f4f11b60c",
+      "factor": "shift",
+      "level": -31,
+      "normalized": "3bd139cb8fe3614ff43751661ae76182d5abf6f646c94a44e6c4fa92bd708afe",
+      "output": "d931d7d4dc02720ee161b549f04e7f1e8d2c1585f0020e3f08c77a44388efaaf",
+      "truth": "d223e69ee58a6e473de7b2457e2dee2be4ca7b2e522c6ae4c4e7c5527a94e5e0",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "c64cea541f603dc3c97e086bbdcbc600a5de94c8ba3b27bd1b9870c535f6391a",
+      "factor": "shift",
+      "level": -30,
+      "normalized": "a0b6ae6c390a4e8e10cbf191d9df881fccf09954c911767a2964b7906afe179c",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "7cc1d82b581e7efd0c3e16c1df744d904af78a9924501f18d145d10adc4c302e",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "shift",
+      "level": 0,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d823aef6e674f6d521132481c77b29460fc24294bfef26f1897e6d2dc3eb3eaa",
+      "factor": "shift",
+      "level": 30,
+      "normalized": "d4545309e1407cff58fe579720bdb67c8ac50a60817db1c689e73c0e86f90ca3",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "4f3f330fdf97d39bc4d2c4cac71711607f835698c8fa88a2ae14b2e56ba776c9",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "1960cb97f4f07ee5156377407dab6cbd4bb748840fe59865f51dfc7d7a7885c9",
+      "factor": "shift",
+      "level": 31,
+      "normalized": "c868a2bf72324b073bff93b30bb96fcffd53e10f0f33164051ff3c0bea3cb6cc",
+      "output": "d931d7d4dc02720ee161b549f04e7f1e8d2c1585f0020e3f08c77a44388efaaf",
+      "truth": "efd413369b0cdb872536b9d3ec88429e6911abcfb98700526dca278cfb8de915",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "rotation",
+      "level": 0,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 90,
+      "call": "bf8d7818991e02482a87738c03666173f105bdae656c66d1f104f63c0d1381de",
+      "factor": "rotation",
+      "level": 90,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 180,
+      "call": "e5b401d0f0e1ada820aec74d12e7b0397d0a8217d78cf53f9b57a75faac02976",
+      "factor": "rotation",
+      "level": 180,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 270,
+      "call": "f1449d1bc6ee627e1eb47277eaa8858e3bd4297d9666a8ed700eac8ae948f742",
+      "factor": "rotation",
+      "level": 270,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "rotation",
+      "level": 360,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "wrap",
+      "level": 0,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "3ca46afd3ef167d60daa53a133b4e2cc6e6c2b0de07e22bba1abc0c4fa868d7a",
+      "factor": "wrap",
+      "level": 1,
+      "normalized": "4593c6627ea0ba8cdc214d31347beb0fdc255dbe700f137b3e455fd5b9ea7c3b",
+      "output": "f738893950f5611d50c36a8772d47cfd387f3d87bf6c826e35098fd159042ca2",
+      "truth": "44f7e4cb8c62537f66cdef514de4d5bc12d1a31bdfb40236b77f15ddebd14507",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "c9915b85c72220095a653cf1f7d46bc482afab087179155102be5baa84eb9738",
+      "factor": "wrap",
+      "level": 2,
+      "normalized": "c6b45091bb6133283b7b1ad0fbf7f5d5da948b77ca3696e540327a954b527ba7",
+      "output": "b5f3a910eb399ec57ab477708194c969dd5a1f1a50fbd5cc2d89e136091e249a",
+      "truth": "381c1a306e2b7b196d4bf4a20a977ce3582715e8ea3aee98d9d36978ee9257c5",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "718ba6ed6d89265a7b630d5ed789291c76b045bdfbadf5712259fea7f56827ef",
+      "factor": "wrap",
+      "level": 3,
+      "normalized": "cd39c5038a0ce3d673b6a3ce13034281e173ce8ec7dfc175edc67d61282e5d86",
+      "output": "e4125ee8157d32798ad44a8cea2dca7883c84478dff7a312cf503d267ac8eac6",
+      "truth": "635824bd1f39faf97566685988cfb2833067b1b5e70c426c240bd68156fc4f46",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "9b530459ba3951e3d9848b637e058721080e85b7452c137ce0b387142dad8e55",
+      "factor": "wrap",
+      "level": 4,
+      "normalized": "bbfe0836310957156900d1c24a7e259ebbb37584c9ca669f22642f1f18af939d",
+      "output": "06fc1876de791af3848fceb719cb6ece5432fb8d3e171e5b8ec0688cf742ff90",
+      "truth": "092d478aa4424fa1798499a975765b2d9db6e6fe7a95fb39712481da9de5d8ae",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "overlap",
+      "level": 0,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "cca4a2800ca52614565a09eee7bcf8dc20034d5c2c1e0b0cc9f1334830364140",
+      "factor": "overlap",
+      "level": 1,
+      "normalized": "7dc4ce01caadb38ac87e16002262589faaf40c7dd197b95fe050ea06374d7485",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "905a2d5d813e51c514191cc4e3c58df7c4eee008d01d3e3d6f39f876f0c43437",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "9f978f5af73af216a31fabf3877392193110ee2acc632db7427e966a617deb05",
+      "factor": "overlap",
+      "level": 2,
+      "normalized": "d264b2205733f905a75514221ceca6cce8afe652a998f157cc92a43fed439e5b",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "afbb4e12dfaa32a006a6700d32ec0bc9fc452dbb3ed0c0e2c17cc2842998f66c",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "15a43b14b2ca205ed38efd1a6d8fd6b29f6cd823f81bf054f19231af8d60795f",
+      "factor": "overlap",
+      "level": 3,
+      "normalized": "806b4eadf97c4f3acb44793fc78fc34e14972253a6844b7473e78fb281273984",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "49dbedb4019963ec726c5214b64fa4d51c049a8172daeffe310c04d56d856f55",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "0cd4f0c2f5e471aed0e92f638e1a0848ac4028f0fedc24a19b7626e71013b554",
+      "factor": "overlap",
+      "level": 4,
+      "normalized": "4a4355336c640c24904c200cc783bb27e35b425778b40aa1219b33d850254ca4",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "e11c255aedfb088e2268865d09fe943a8d9cb3848b354413729d44c897dc97a9",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "duplicate",
+      "level": 0,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "937ab674f08538a3c3732beb8a8dca051f7ac913c9e59a87efe3a1e1dd9fabd6",
+      "factor": "duplicate",
+      "level": 1,
+      "normalized": "150515396a5a220fc820aff1a5e04911b9b0fa077087fc8cc110756e2640cae0",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "4a7318de68ad71a5ad20ea5c034022a541967b89d2099ed1173be6a04526fa14",
+      "factor": "duplicate",
+      "level": 2,
+      "normalized": "0abf8d4cae61e1144debf9ff436d1050895e1422a32294e31c06dc24194864b2",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "3cedeeac1459c0eb2584715ccdaaa076d1df5b33c951107f48d36c1dc582bf26",
+      "factor": "duplicate",
+      "level": 3,
+      "normalized": "ae737a5fdbd79e5a27263a016acbf8563e938d0d39e8a42cce47fd6af72787b9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "20a6ddc1e48dbbba8de84172011cfe3d0624490211e8bd10d68f11ccc3a95fc2",
+      "factor": "duplicate",
+      "level": 4,
+      "normalized": "a89ddc8e3e052c2cab09048deaf671dfcdd5bd0b192766b625586d2179562715",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "swap",
+      "level": 0,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "swap",
+      "level": 1,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "swap",
+      "level": 2,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "swap",
+      "level": 3,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "swap",
+      "level": 4,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "noise",
+      "level": 0,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "9afccc95b1f52af916e68e35db05f242f7bcce72e906c4e3c792d5976f8e2c15",
+      "factor": "noise",
+      "level": 1,
+      "normalized": "c3d5bcec33b18e878ce18aee7dcd470798b5b15aeb24472cb85c5f655435fed3",
+      "output": "98690c116bfc9a8ca53aa15ee664e18632bf0f93c2a9c3c0a5111db8cbf2b1d6",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "48d3144b72d3cfeccdaa21f383cd4ae2d60dc00560135c6ea9004207be30a30a",
+      "factor": "noise",
+      "level": 2,
+      "normalized": "16b2129ea0f1b750f3106900843122e01c68d4d574cf950d4947ea0f16c8eaec",
+      "output": "b894a83b68de5f71b194ebc1e7a4932e68de3538d6410d9d466b17edab3891f2",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "3e12eda4137fd4491f0a76f90ca829ba8bfdd9351caf3b6efd4b8312fb0c3786",
+      "factor": "noise",
+      "level": 3,
+      "normalized": "99c76229c9729388997da631e73f65da5d9d1923ef89023c9d2bf06a43917648",
+      "output": "a2909fc9aea3fefcb94f031ac599155fa5d428fa018eaf82aa753556b1920ff2",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d07c81cf4d242f9d10d182664ed5b16f60e275343adbfb5189b91437313e0708",
+      "factor": "noise",
+      "level": 4,
+      "normalized": "b825a78b8c460b6935b3796ea601d3b0373751cc8bdc4c31e3f30c9fa916dc61",
+      "output": "fa78b4ee91d4fcd46ac3243530ac82d43ad291e3861711f64364ff8bd72c6ffd",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "6592b2593a866cebae84f1cfe6024390530425daea82cd0b3bd72cae9bc1591e",
+      "factor": "sections",
+      "level": 1,
+      "normalized": "fc54d203e238448cbc921993d5f15624200115547f0081833e3e78be133f8d26",
+      "output": "e5bf79541de1836747f745ad6524cd5a5c8b0415946984e6cc142757aef9698a",
+      "truth": "51c63fbc9df8b78cd64a8d405f96eb4c9a9be62938b9231ee7133e439874c823",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "sections",
+      "level": 2,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "30a7f25f632cde7f3221c4d30989575fd5eb52ad8896d4b225bea844708d9f23",
+      "factor": "sections",
+      "level": 3,
+      "normalized": "d0ca8b06628f87aa5138a80664fce292b85a052d558d5d9eb104a324b944fe4e",
+      "output": "1a95914bdd0e4546d7313196c3a8ed7756185aa78e685e9c6426475bf0f0ba8d",
+      "truth": "96daf5a6ce385ffeabc63af6830538ecc8a2a129e569ec957bf7bda025989653",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "2f1b4ad7dae5a6d6b8de5a7d8449d95b69ecd86c78919b2d383eb5f94e156fc8",
+      "factor": "sections",
+      "level": 4,
+      "normalized": "2efc135e2b66184d6f9460e0790aaa7080054c6c27246f5d42d8550475f2f4e1",
+      "output": "12d92323e15e4059e0c641be96e7d7432b4ecedcc5a5bc2baae39a9db1b02de0",
+      "truth": "068a11f24144275d0e0942bc4ddc5d936063a6803d5c6c566a7e98c20a509c6e",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "c0f0a53e1134c730eeb9f180bbf3765a8c87b56998be5799550962579989e7b7",
+      "factor": "sections",
+      "level": 5,
+      "normalized": "d855fb4a5248659c628f9b85c780cd499e8bb1cde08ed29673eba5f09ea9e480",
+      "output": "7ab411abc80f7695d1a05930ecdefef78bb6f5e4d1416f91171c4d500f86ec18",
+      "truth": "6cadacf6f7147b5723042e2279f2f2928f756bd6105c91b1094db1b50301f06f",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "fc3cda9d9dfe86b08f64258b1683a8df817038fb29cd7aa50a717a5c177a4de3",
+      "factor": "columns",
+      "level": 1,
+      "normalized": "62af36bf10e81a3bdf75655328ac4dece1c730276db59adbd23adbd19236f5d4",
+      "output": "a9860e5ec191133d256495ff71680f107438a8da3efd322ce58ad1dc747eb4ee",
+      "truth": "8675fe78a010b94f5f46a29e645a6caf5733ab370466b79f08fa3ee0335a4549",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "633cfea53c3b886dedae914d0044a7da067970fee010cd0ce9d863417e99a14d",
+      "factor": "columns",
+      "level": 2,
+      "normalized": "0ba644d27c48791b716c8048ec7cd09fb63eb5345775ecca768432ee3e21c9bf",
+      "output": "e5bf79541de1836747f745ad6524cd5a5c8b0415946984e6cc142757aef9698a",
+      "truth": "41aba150d2d799adbce241222024e9106434b10f2221fcbc2eb4996876599331",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "b132081d4e919b080806809e42412ab6c7f69e42ac84166db0bc43c7552e6eea",
+      "factor": "columns",
+      "level": 3,
+      "normalized": "b2a390ce00b3037c47b91e9a994ace68e4351095618e77d9ff00a164f8784af4",
+      "output": "c71e702052d86a5fd162bdb7c588a1ce4313688e7e8135995b158c313bd5c456",
+      "truth": "2d650505092e488c80883e35be84a0dbfc0e6851ea581c58dc5a7062e26a5697",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "d62b97b3787d5b68635286b2a373655e387bdf53350ce952a193f7f05b93e6bd",
+      "factor": "columns",
+      "level": 4,
+      "normalized": "6b1cc9158e403bdb8aacd1693cc66b5326ce7dfbc20fca993cd33120328cefe9",
+      "output": "fc0783dfca298dc9f129586aba12da37440c5f7a5bb3dd3fe867bbfc65c3f717",
+      "truth": "95cc1d213dc9e22e046240151a07c6cf6e69341dd276b02ab9cfd923e38f8252",
+      "word_intersection_area": 0
+    },
+    {
+      "angle": 0,
+      "call": "489d3a996e8412268c88b94b95f644c12e99d1299f02394159b21273d2bc932a",
+      "factor": "columns",
+      "level": 5,
+      "normalized": "3de6c0544f87f533a96f5529e34e20e4d0c0e297dc35dbed102d4950438e30ea",
+      "output": "27d025277ac756d7ecca261cdaba7f85e6792ddf5c720293d178889494d51336",
+      "truth": "3a013842e9a368c254f09b4d999be4e72cedc76578f8c8cf5614ed1917c607e6",
+      "word_intersection_area": 0
+    }
+  ],
+  "results_file": "c9667768f8dabe4feefb287cbe7ab9ddf4d62a7aac56d3fa9bb757ebfea1a4a8"
+}

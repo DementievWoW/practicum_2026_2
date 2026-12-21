@@ -1,0 +1,113 @@
+{
+  "branch": "codex/post074-architecture-lab",
+  "source_commit": "c577dfb02019cbf643608eb52335139b2c56d872",
+  "plan": "PLAN.md",
+  "plan_sha256": "f89fd4431e2ed241c6c6a7a0143cc3ddbd3a9847b5d847f40ca9551a05368f7a",
+  "reference_sha256": "99bdbb078504bea3a9220ab720ba02616ff9bfb0f5e67eadb50a8b4db4b32ec3",
+  "initial_fleet_revision": 617,
+  "phase": "checkpoint after independent fix1 review work, coordinator decision pending",
+  "status": "run",
+  "predecessor": "../ownership-guard/manifest.sha256",
+  "predecessor_sha256": "c34dcede3c17d7f21d447064e2d5d6e35b9467166095b9a7a43cccea51f41fd3",
+  "workers": [
+    {
+      "name": "luna_ownership_context",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "task": "1–4, 5.01–5.02",
+      "status": "reviewed, repair 2.03 and 5.07",
+      "manifest": "luna/manifest.sha256",
+      "manifest_sha256": "48a9b6e9960748eafac56cfcce49c68906293a61419ffdf42827f6cead324cd2",
+      "report_sha256": "6e3b93346da3cb98f95291962ea068733a39ef85cf8ee31cda1e39409648db53",
+      "results_sha256": "4b6c00cb83d37420b923323e4a1443e70b9cfa148a5ed270e29ac4c422065d6d"
+    },
+    {
+      "name": "sol_context_review",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "task": "5.03–5.04, 4.09",
+      "status": "REPAIR 2.03 and 5.07",
+      "manifest": "sol/manifest.sha256",
+      "manifest_sha256": "0addde1c09b66b0e8bef379d43b2e2e3ec573649d510cdd7fda505e366d7a583",
+      "report_sha256": "e62de3d1bb236683bd1acfd7c2e57dfae92d0947854c6006de6e350b853de384",
+      "results_sha256": "c9ea4d56bfe6f78822a04099cea4286d7c6f7df9ad8d091e7879cccf01b1cc15"
+    },
+    {
+      "name": "luna_ownership_context",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "task": "2.03/5.07 fix1",
+      "status": "completed, fix1 saved",
+      "manifest": "luna-fix1/manifest.sha256",
+      "manifest_sha256": "937b45d7960b4f0299a9bbbdcca9e9127f07313ba752e68b5ffe6f01b1a184f2",
+      "report_sha256": "8b0533cde0bb2f4b1e6de57649a4a5cd23d449d5153ffc9fdb24ee56200db961",
+      "results_sha256": "436fbaa1e50adbc8676423fb669a11ed0b3a29d705f46abee1aca37f1b8014df"
+    },
+    {
+      "name": "sol_context_review",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "task": "5.03–5.04 fix1",
+      "status": "completed, Sol ACCEPT fix1, pending coordinator confirmation",
+      "saved": {
+        "REPORT.md": "6a30c9bb34eb5ef2546d66ca787aa02f6ccdcc20d68dde5813ea6a260c2175d4",
+        "audit_fix.py": "35a85590a9b51c01ca4034c94a6fb01213e66641e479b45f59585fd4cbf6ea94",
+        "manifest.sha256": "83e4580ff53476e097658017f31ebddf16f2845cebe06d0467a46f43e7b7375a",
+        "results.json": "143359efcd560f6b1073eba2cd2b392673e13c3ce339e79a6baefa160c9b0c90"
+      }
+    }
+  ],
+  "pending": [
+    "Resume this same thread on gpt-6.2-sol/max. Check sol-fix1 evidence, replay audit_fix.py and assess 2.03/5.07 against 12 previous Sol probes, 20 Luna probes and 36 coordinator checks. Finish independent verdict if needed.",
+    "Record coordinator decision on ownership-context/REPORT.md and state, verify checksums. On REPAIR return exact case to existing Luna then independent Sol medium.",
+    "Only after acceptance use ../geometry-recheck/PLAN.md. No corrected 50-case or 15-pair runs started at checkpoint."
+  ],
+  "separate_stage": {
+    "status": "awaiting_owner",
+    "source": "docs/practicum-post074-bindings-luna-fix1-protocol-fix-astra.md",
+    "sha256": "8deb048ff833141e74f927e3a942d0a9f30a93ea7af39d2a6cbbbb22b85a459c",
+    "decisions": [
+      "visibility threshold",
+      "CPU budget"
+    ],
+    "executed": false
+  },
+  "open": [
+    "Scope",
+    "Score",
+    "real quality",
+    "real coverage"
+  ],
+  "fleet_revision": 618,
+  "coordinator": {
+    "model": "gpt-6.2-sol",
+    "effort": "max",
+    "stage": "resume on next turn via monitor, same thread",
+    "source": "Mike, current thread settings"
+  },
+  "fleet_revision_before_checkpoint": 619,
+  "checkpoint_reason": "Mike requested immediate turn end for model switch",
+  "next_plan": "../geometry-recheck/PLAN.md",
+  "next_plan_sha256": "48c466370730817921c38180c043ad1ac9f654379fbef161a083a3a412d0f1fd",
+  "next_baseline_sha256": "15533d441a47ea2700c1bcdbe481a4ca258d38aac91fc78d605cf8451cf9d238",
+  "report_sha256": "76013c949e79fd60a9281c98cbb9ab9a43e695aee78b7e9f46778ac44733301a",
+  "worker_policy": "Reuse Luna max for implementation and separate Sol medium for independent review, in series. No other project chats.",
+  "limits": "Local synthetic row ownership only. No OCR, training, GPU, external actions, network, servers, sync, trade, devices, weapons or heavy work. mike-fleet plan only. Preserve submission and other changes.",
+  "confirmed": {
+    "observations": 96,
+    "annotations": 192,
+    "previous": 229,
+    "one_vote_added_tp_fp": [
+      48,
+      48
+    ],
+    "two_votes_added_tp_fp": [
+      24,
+      24
+    ],
+    "auto_promotion": false,
+    "author_tests": 15,
+    "author_probes": 20,
+    "coordinator_checks": 36
+  }
+}
