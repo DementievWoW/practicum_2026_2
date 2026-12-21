@@ -1,0 +1,9356 @@
+{
+  "main": {
+    "A": {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1
+        ]
+      ]
+    },
+    "B": {
+      "available_fragments": [],
+      "available_links": [],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0
+        ]
+      ]
+    },
+    "C": {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    "D": {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "E": {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "F": {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 3,
+      "required_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "G": {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1
+        ]
+      ]
+    },
+    "H": {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ]
+    },
+    "I": {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ]
+    },
+    "J": {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "K": {
+      "available_fragments": [],
+      "available_links": [],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    "L": {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "main_totals": {
+    "annotation": 64,
+    "gold": 56,
+    "gold_fragments": 64,
+    "physical": 48,
+    "required_fragments_by_annotation": 40,
+    "required_fragments_by_observation": 36,
+    "required_tp": 28,
+    "worlds": 60
+  },
+  "small": [
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 10,
+      "gold_part_occurrences": 12,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 6,
+      "gold_part_occurrences": 7,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 6,
+      "gold_part_occurrences": 7,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 6,
+      "gold_part_occurrences": 6,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 3,
+      "gold_part_occurrences": 3,
+      "required_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 3,
+      "gold_part_occurrences": 3,
+      "required_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 4,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          null
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 6,
+      "gold_part_occurrences": 7,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 3,
+      "gold_part_occurrences": 4,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 4,
+      "gold_part_occurrences": 4,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 4,
+      "gold_part_occurrences": 4,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 3,
+      "gold_part_occurrences": 3,
+      "required_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R1"
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 6,
+      "gold_part_occurrences": 7,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 4,
+      "gold_part_occurrences": 4,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 3,
+      "gold_part_occurrences": 4,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 4,
+      "gold_part_occurrences": 4,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 3,
+      "gold_part_occurrences": 3,
+      "required_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R2"
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          null,
+          "R9"
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 8,
+      "gold_part_occurrences": 10,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 5,
+      "gold_part_occurrences": 6,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 5,
+      "gold_part_occurrences": 6,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 4,
+      "gold_part_occurrences": 4,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 4,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          null
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 4,
+      "gold_part_occurrences": 5,
+      "required_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 3,
+      "required_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_links": [],
+      "worlds": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 3,
+      "gold_part_occurrences": 3,
+      "required_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R1"
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 4,
+      "gold_part_occurrences": 5,
+      "required_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_links": [],
+      "worlds": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 3,
+      "gold_part_occurrences": 3,
+      "required_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 3,
+      "required_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_links": [],
+      "worlds": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 2,
+      "required_fragments": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "VAL",
+          "R2"
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            0
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "VAL",
+          "R9"
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          null
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R1"
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R2"
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "CONT",
+          "R9"
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          null
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R1"
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R2"
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          null,
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          null,
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          null,
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          "VAL",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 2,
+      "gold_part_occurrences": 2,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          "VAL",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "available_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "available_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          "VAL",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 1,
+      "gold_part_occurrences": 1,
+      "required_fragments": [
+        [
+          2,
+          1
+        ]
+      ],
+      "required_links": [
+        [
+          2,
+          [
+            1
+          ]
+        ]
+      ],
+      "worlds": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          "VAL",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          "CONT",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          "CONT",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          "CONT",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          "CONT",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": []
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          "NOTE",
+          null
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          "NOTE",
+          "R1"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          "NOTE",
+          "R2"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "available_fragments": [],
+      "available_links": [],
+      "fragments": [
+        [
+          "NOTE",
+          "R9"
+        ],
+        [
+          "NOTE",
+          "R9"
+        ]
+      ],
+      "gold_link_occurrences": 0,
+      "gold_part_occurrences": 0,
+      "required_fragments": [],
+      "required_links": [],
+      "worlds": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "small_totals": {
+    "compatible_worlds": 256,
+    "compulsory_fragments": 68,
+    "compulsory_links": 52,
+    "histogram": {
+      "0": 123,
+      "1": 65,
+      "2": 41,
+      "3": 14,
+      "4": 7,
+      "6": 5,
+      "9": 1
+    },
+    "physical": 256,
+    "pre_filter_vectors": 2304
+  }
+}

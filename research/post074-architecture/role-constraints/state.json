@@ -11,12 +11,27 @@
   "reference": "REFERENCE.md",
   "reference_sha256": "db081cd678bcd2a99b899241ba50ab6d94acb2e927096fd2e21c4998111257ae",
   "status": "run",
-  "phase": "1.01–5.02 Luna max ready",
-  "workers": [],
+  "phase": "checkpoint for Luna max resumption of 1.01–5.02",
+  "workers": [
+    {
+      "name": "luna_role_constraints",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "task": "48/64/56 synthetic role assignments, 60 admissible worlds, 48 transforms, 256 small combinations, controls and reproducibility",
+      "status": "checkpointed",
+      "output": "luna/",
+      "checkpoint": "luna/CHECKPOINT.md",
+      "checkpoint_sha256": "7c678f542c456c1b6f1e0b6b91614c9d83b5c56b8dda49c3ed8629ee7db5a5ad",
+      "manifest_sha256": "5f2598ba6ce1903587111a21868bcaeb4711225544bdf8f8695a3c8ae29f3c33",
+      "physical_inputs_written": 48,
+      "solve_executed": false,
+      "review_complete": false
+    }
+  ],
   "pending": [
-    "Luna max 1.01–5.02",
-    "Sol medium 5.03–5.04 independent review",
-    "Sol max 5.05–5.10 decision"
+    "Luna max resume 1.01–5.02 from frozen checkpoint",
+    "Sol medium 5.03–5.04 independent review only after author completion",
+    "Luna max coordinator 5.05–5.10 decision"
   ],
   "expected": {
     "physical": 48,
@@ -52,5 +67,54 @@
   "limits": "Local synthetic row ownership only. No OCR, training, GPU, external actions, network, servers, sync, trade, devices, weapons or heavy work. mike-fleet plan only. Preserve submission and other changes.",
   "fleet_revision_before": 635,
   "fleet_key": "practicum-cell-mask-accept-role-constraints-20261221",
-  "initial_fleet_revision": 636
+  "initial_fleet_revision": 636,
+  "run_revision": 637,
+  "coordinator_pre_experiment_reference": {
+    "code": "coordinator_reference.py",
+    "code_sha256": "2472abd9a54ceb421bd6d14395e7d8f6c2b6a90be028f47bd1b7cc39fa3aa802",
+    "output": "coordinator-reference.json",
+    "output_sha256": "63136c29ba62388c9dd5dd3b1f8a855c55d57bd8aaf7e4fa37d612120523cfea",
+    "observed_results": false,
+    "small_reference": {
+      "physical": 256,
+      "pre_filter_vectors": 2304,
+      "worlds": 256,
+      "histogram": {
+        "0": 123,
+        "1": 65,
+        "2": 41,
+        "3": 14,
+        "4": 7,
+        "6": 5,
+        "9": 1
+      }
+    }
+  },
+  "transition": {
+    "status": "checkpoint_saved_pending_model_switch",
+    "from": {
+      "model": "gpt-6.2-sol",
+      "effort": "max"
+    },
+    "to": {
+      "model": "gpt-6-luna",
+      "effort": "max"
+    },
+    "requested_by": "Mike/Main",
+    "reviewer": {
+      "model": "gpt-6.2-sol",
+      "effort": "medium"
+    },
+    "no_next_task_this_turn": true,
+    "worker_checkpoint_requested": "luna_role_constraints",
+    "workers_active": false,
+    "checkpoint": "CHECKPOINT-COORDINATOR.md",
+    "checkpoint_manifest_sha256": "a49673fc79c0d5378b282a9ea8b8c7f8fd5a190fcae5c446918d58f83ab65166",
+    "fleet_revision": 638
+  },
+  "checkpoint": "CHECKPOINT-COORDINATOR.md",
+  "checkpoint_sha256": "231f1d7daf630c5c7f92ed18661cf8ed7fbefb752a5895139bac66e6c81fed55",
+  "checkpoint_manifest_sha256": "a49673fc79c0d5378b282a9ea8b8c7f8fd5a190fcae5c446918d58f83ab65166",
+  "next_fleet_key": "practicum-role-constraints-luna-coordinator-checkpoint-20261221",
+  "checkpoint_fleet_revision": 638
 }
