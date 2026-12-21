@@ -1,0 +1,19 @@
+{
+  "clean_rounds": [
+    {
+      "audit.json": "7fb81e186f33e1e811d98bc5c36336157252de9bee8596b3b37f72f08f8f3c9e",
+      "replay.json": "c036cb7430f737342dd647a1ffa601b8a75e352d14d497ebb1747d6fa7538af2",
+      "results.json": "972debd76e90e1cdfc4f20c30fb2d7690760e2f8af89fab298ba40d90a21cebc",
+      "summary.json": "3c7f664a412f2d12d76cc4c9d349abc8672672ecb34bc028f6b5b0788f3470ed",
+      "tests.json": "e3b30f0bc6752e9b30404473baaaa1c3cba94de6c820ea4b7a499a7cf9c80e42"
+    },
+    {
+      "audit.json": "7fb81e186f33e1e811d98bc5c36336157252de9bee8596b3b37f72f08f8f3c9e",
+      "replay.json": "c036cb7430f737342dd647a1ffa601b8a75e352d14d497ebb1747d6fa7538af2",
+      "results.json": "972debd76e90e1cdfc4f20c30fb2d7690760e2f8af89fab298ba40d90a21cebc",
+      "summary.json": "3c7f664a412f2d12d76cc4c9d349abc8672672ecb34bc028f6b5b0788f3470ed",
+      "tests.json": "e3b30f0bc6752e9b30404473baaaa1c3cba94de6c820ea4b7a499a7cf9c80e42"
+    }
+  ],
+  "identical": true
+}

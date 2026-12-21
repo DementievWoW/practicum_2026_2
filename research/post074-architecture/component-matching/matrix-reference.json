@@ -1,0 +1,57 @@
+{
+  "chains": [
+    {
+      "labels": 5,
+      "required": 5,
+      "values": 5,
+      "weight": 150
+    },
+    {
+      "labels": 5,
+      "required": 0,
+      "values": 4,
+      "weight": 120
+    },
+    {
+      "labels": 7,
+      "required": 7,
+      "values": 7,
+      "weight": 210
+    },
+    {
+      "labels": 7,
+      "required": 0,
+      "values": 6,
+      "weight": 180
+    },
+    {
+      "labels": 10,
+      "required": 10,
+      "values": 10,
+      "weight": 300
+    },
+    {
+      "labels": 10,
+      "required": 0,
+      "values": 9,
+      "weight": 270
+    },
+    {
+      "labels": 12,
+      "required": 12,
+      "values": 12,
+      "weight": 360
+    },
+    {
+      "labels": 12,
+      "required": 0,
+      "values": 11,
+      "weight": 330
+    }
+  ],
+  "enumerations": {
+    "binary": 689,
+    "ternary": 729
+  },
+  "total": 1418
+}

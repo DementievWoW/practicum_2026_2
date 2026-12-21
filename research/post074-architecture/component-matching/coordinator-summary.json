@@ -1,0 +1,897 @@
+{
+  "annotations": 152,
+  "earlier_common": {
+    "recovered": 38,
+    "total": 38
+  },
+  "groups": {
+    "A": {
+      "base": {
+        "empty": 0,
+        "fn": 164,
+        "fp": 0,
+        "full": 0,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 24
+      },
+      "graph": {
+        "empty": 0,
+        "fn": 164,
+        "fp": 0,
+        "full": 0,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 24
+      },
+      "hybrid": {
+        "empty": 0,
+        "fn": 0,
+        "fp": 0,
+        "full": 0,
+        "gained": 164,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 188
+      },
+      "layout_join": {
+        "empty": 0,
+        "fn": 164,
+        "fp": 0,
+        "full": 0,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 24
+      },
+      "merged_forced": {
+        "empty": 0,
+        "fn": 0,
+        "fp": 0,
+        "full": 0,
+        "gained": 164,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 188
+      },
+      "raw_forced": {
+        "empty": 0,
+        "fn": 0,
+        "fp": 0,
+        "full": 0,
+        "gained": 164,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 188
+      },
+      "supported": {
+        "empty": 0,
+        "fn": 0,
+        "fp": 0,
+        "full": 0,
+        "gained": 164,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 188
+      }
+    },
+    "B": {
+      "base": {
+        "empty": 0,
+        "fn": 160,
+        "fp": 0,
+        "full": 0,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 12
+      },
+      "graph": {
+        "empty": 0,
+        "fn": 152,
+        "fp": 0,
+        "full": 0,
+        "gained": 8,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 20
+      },
+      "hybrid": {
+        "empty": 0,
+        "fn": 0,
+        "fp": 0,
+        "full": 0,
+        "gained": 160,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 172
+      },
+      "layout_join": {
+        "empty": 0,
+        "fn": 152,
+        "fp": 0,
+        "full": 0,
+        "gained": 8,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 20
+      },
+      "merged_forced": {
+        "empty": 0,
+        "fn": 0,
+        "fp": 0,
+        "full": 0,
+        "gained": 160,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 172
+      },
+      "raw_forced": {
+        "empty": 0,
+        "fn": 0,
+        "fp": 0,
+        "full": 0,
+        "gained": 160,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 172
+      },
+      "supported": {
+        "empty": 0,
+        "fn": 2,
+        "fp": 0,
+        "full": 0,
+        "gained": 158,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 170
+      }
+    },
+    "C": {
+      "base": {
+        "empty": 0,
+        "fn": 152,
+        "fp": 0,
+        "full": 0,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 20
+      },
+      "graph": {
+        "empty": 4,
+        "fn": 152,
+        "fp": 4,
+        "full": 4,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 4,
+        "partial": 0,
+        "tp": 20
+      },
+      "hybrid": {
+        "empty": 16,
+        "fn": 0,
+        "fp": 16,
+        "full": 16,
+        "gained": 152,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 16,
+        "partial": 0,
+        "tp": 172
+      },
+      "layout_join": {
+        "empty": 4,
+        "fn": 152,
+        "fp": 4,
+        "full": 4,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 4,
+        "partial": 0,
+        "tp": 20
+      },
+      "merged_forced": {
+        "empty": 16,
+        "fn": 0,
+        "fp": 16,
+        "full": 16,
+        "gained": 152,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 16,
+        "partial": 0,
+        "tp": 172
+      },
+      "raw_forced": {
+        "empty": 16,
+        "fn": 0,
+        "fp": 16,
+        "full": 16,
+        "gained": 152,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 16,
+        "partial": 0,
+        "tp": 172
+      },
+      "supported": {
+        "empty": 16,
+        "fn": 0,
+        "fp": 16,
+        "full": 16,
+        "gained": 152,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 16,
+        "partial": 0,
+        "tp": 172
+      }
+    },
+    "D": {
+      "base": {
+        "empty": 0,
+        "fn": 168,
+        "fp": 0,
+        "full": 0,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 20
+      },
+      "graph": {
+        "empty": 0,
+        "fn": 164,
+        "fp": 0,
+        "full": 0,
+        "gained": 4,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 24
+      },
+      "hybrid": {
+        "empty": 0,
+        "fn": 0,
+        "fp": 0,
+        "full": 0,
+        "gained": 168,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 188
+      },
+      "layout_join": {
+        "empty": 0,
+        "fn": 164,
+        "fp": 0,
+        "full": 0,
+        "gained": 4,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 24
+      },
+      "merged_forced": {
+        "empty": 0,
+        "fn": 0,
+        "fp": 0,
+        "full": 0,
+        "gained": 168,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 188
+      },
+      "raw_forced": {
+        "empty": 0,
+        "fn": 0,
+        "fp": 0,
+        "full": 0,
+        "gained": 168,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 188
+      },
+      "supported": {
+        "empty": 0,
+        "fn": 0,
+        "fp": 0,
+        "full": 0,
+        "gained": 168,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 188
+      }
+    },
+    "E": {
+      "base": {
+        "empty": 0,
+        "fn": 332,
+        "fp": 4,
+        "full": 4,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 44
+      },
+      "graph": {
+        "empty": 0,
+        "fn": 332,
+        "fp": 4,
+        "full": 4,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 44
+      },
+      "hybrid": {
+        "empty": 0,
+        "fn": 28,
+        "fp": 4,
+        "full": 4,
+        "gained": 304,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 348
+      },
+      "layout_join": {
+        "empty": 0,
+        "fn": 336,
+        "fp": 8,
+        "full": 8,
+        "gained": 0,
+        "gone_fp": 4,
+        "lost": 4,
+        "new_fp": 8,
+        "partial": 0,
+        "tp": 40
+      },
+      "merged_forced": {
+        "empty": 0,
+        "fn": 32,
+        "fp": 32,
+        "full": 32,
+        "gained": 304,
+        "gone_fp": 4,
+        "lost": 4,
+        "new_fp": 32,
+        "partial": 0,
+        "tp": 344
+      },
+      "raw_forced": {
+        "empty": 0,
+        "fn": 32,
+        "fp": 0,
+        "full": 0,
+        "gained": 304,
+        "gone_fp": 4,
+        "lost": 4,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 344
+      },
+      "supported": {
+        "empty": 0,
+        "fn": 32,
+        "fp": 4,
+        "full": 4,
+        "gained": 300,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 344
+      }
+    },
+    "F": {
+      "base": {
+        "empty": 0,
+        "fn": 332,
+        "fp": 4,
+        "full": 0,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 44
+      },
+      "graph": {
+        "empty": 0,
+        "fn": 332,
+        "fp": 4,
+        "full": 0,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 44
+      },
+      "hybrid": {
+        "empty": 0,
+        "fn": 28,
+        "fp": 4,
+        "full": 0,
+        "gained": 304,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 348
+      },
+      "layout_join": {
+        "empty": 0,
+        "fn": 332,
+        "fp": 4,
+        "full": 4,
+        "gained": 4,
+        "gone_fp": 4,
+        "lost": 4,
+        "new_fp": 4,
+        "partial": 0,
+        "tp": 44
+      },
+      "merged_forced": {
+        "empty": 0,
+        "fn": 16,
+        "fp": 16,
+        "full": 16,
+        "gained": 320,
+        "gone_fp": 4,
+        "lost": 4,
+        "new_fp": 16,
+        "partial": 0,
+        "tp": 360
+      },
+      "raw_forced": {
+        "empty": 0,
+        "fn": 32,
+        "fp": 0,
+        "full": 0,
+        "gained": 304,
+        "gone_fp": 4,
+        "lost": 4,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 344
+      },
+      "supported": {
+        "empty": 0,
+        "fn": 32,
+        "fp": 4,
+        "full": 0,
+        "gained": 300,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 344
+      }
+    },
+    "chain": {
+      "base": {
+        "empty": 0,
+        "fn": 188,
+        "fp": 0,
+        "full": 0,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 0
+      },
+      "graph": {
+        "empty": 0,
+        "fn": 188,
+        "fp": 0,
+        "full": 0,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 0
+      },
+      "hybrid": {
+        "empty": 0,
+        "fn": 120,
+        "fp": 0,
+        "full": 0,
+        "gained": 68,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 68
+      },
+      "layout_join": {
+        "empty": 0,
+        "fn": 188,
+        "fp": 0,
+        "full": 0,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 0
+      },
+      "merged_forced": {
+        "empty": 0,
+        "fn": 120,
+        "fp": 0,
+        "full": 0,
+        "gained": 68,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 68
+      },
+      "raw_forced": {
+        "empty": 0,
+        "fn": 120,
+        "fp": 0,
+        "full": 0,
+        "gained": 68,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 68
+      },
+      "supported": {
+        "empty": 0,
+        "fn": 120,
+        "fp": 0,
+        "full": 0,
+        "gained": 68,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "partial": 0,
+        "tp": 68
+      }
+    }
+  },
+  "links": 1660,
+  "main": {
+    "base": {
+      "empty": 0,
+      "fn": 1496,
+      "fp": 8,
+      "full": 4,
+      "gained": 0,
+      "gone_fp": 0,
+      "lost": 0,
+      "new_fp": 0,
+      "partial": 0,
+      "tp": 164
+    },
+    "graph": {
+      "empty": 4,
+      "fn": 1484,
+      "fp": 12,
+      "full": 8,
+      "gained": 12,
+      "gone_fp": 0,
+      "lost": 0,
+      "new_fp": 4,
+      "partial": 0,
+      "tp": 176
+    },
+    "hybrid": {
+      "empty": 16,
+      "fn": 176,
+      "fp": 24,
+      "full": 20,
+      "gained": 1320,
+      "gone_fp": 0,
+      "lost": 0,
+      "new_fp": 16,
+      "partial": 0,
+      "tp": 1484
+    },
+    "layout_join": {
+      "empty": 4,
+      "fn": 1488,
+      "fp": 16,
+      "full": 16,
+      "gained": 16,
+      "gone_fp": 8,
+      "lost": 8,
+      "new_fp": 16,
+      "partial": 0,
+      "tp": 172
+    },
+    "merged_forced": {
+      "empty": 16,
+      "fn": 168,
+      "fp": 64,
+      "full": 64,
+      "gained": 1336,
+      "gone_fp": 8,
+      "lost": 8,
+      "new_fp": 64,
+      "partial": 0,
+      "tp": 1492
+    },
+    "raw_forced": {
+      "empty": 16,
+      "fn": 184,
+      "fp": 16,
+      "full": 16,
+      "gained": 1320,
+      "gone_fp": 8,
+      "lost": 8,
+      "new_fp": 16,
+      "partial": 0,
+      "tp": 1476
+    },
+    "supported": {
+      "empty": 16,
+      "fn": 186,
+      "fp": 24,
+      "full": 20,
+      "gained": 1310,
+      "gone_fp": 0,
+      "lost": 0,
+      "new_fp": 16,
+      "partial": 0,
+      "tp": 1474
+    }
+  },
+  "observations": 112,
+  "old": {
+    "base": {
+      "fn": 136,
+      "fp": 44,
+      "gained": 0,
+      "gone_fp": 0,
+      "lost": 0,
+      "new_fp": 0,
+      "tp": 751
+    },
+    "graph": {
+      "fn": 84,
+      "fp": 46,
+      "gained": 52,
+      "gone_fp": 0,
+      "lost": 0,
+      "new_fp": 2,
+      "tp": 803
+    },
+    "hybrid": {
+      "fn": 46,
+      "fp": 45,
+      "gained": 90,
+      "gone_fp": 0,
+      "lost": 0,
+      "new_fp": 1,
+      "tp": 841
+    },
+    "layout_join": {
+      "fn": 69,
+      "fp": 31,
+      "gained": 67,
+      "gone_fp": 15,
+      "lost": 0,
+      "new_fp": 2,
+      "tp": 818
+    },
+    "merged_forced": {
+      "fn": 37,
+      "fp": 31,
+      "gained": 105,
+      "gone_fp": 15,
+      "lost": 6,
+      "new_fp": 2,
+      "tp": 850
+    },
+    "raw_forced": {
+      "fn": 52,
+      "fp": 30,
+      "gained": 90,
+      "gone_fp": 15,
+      "lost": 6,
+      "new_fp": 1,
+      "tp": 835
+    },
+    "supported": {
+      "fn": 46,
+      "fp": 45,
+      "gained": 90,
+      "gone_fp": 0,
+      "lost": 0,
+      "new_fp": 1,
+      "tp": 841
+    }
+  },
+  "old_groups": {
+    "pair": {
+      "base": {
+        "fn": 66,
+        "fp": 27,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "tp": 404
+      },
+      "graph": {
+        "fn": 29,
+        "fp": 29,
+        "gained": 37,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 2,
+        "tp": 441
+      },
+      "hybrid": {
+        "fn": 29,
+        "fp": 28,
+        "gained": 37,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 1,
+        "tp": 441
+      },
+      "layout_join": {
+        "fn": 20,
+        "fp": 20,
+        "gained": 46,
+        "gone_fp": 9,
+        "lost": 0,
+        "new_fp": 2,
+        "tp": 450
+      },
+      "merged_forced": {
+        "fn": 20,
+        "fp": 20,
+        "gained": 46,
+        "gone_fp": 9,
+        "lost": 0,
+        "new_fp": 2,
+        "tp": 450
+      },
+      "raw_forced": {
+        "fn": 29,
+        "fp": 19,
+        "gained": 37,
+        "gone_fp": 9,
+        "lost": 0,
+        "new_fp": 1,
+        "tp": 441
+      },
+      "supported": {
+        "fn": 29,
+        "fp": 28,
+        "gained": 37,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 1,
+        "tp": 441
+      }
+    },
+    "single": {
+      "base": {
+        "fn": 70,
+        "fp": 17,
+        "gained": 0,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "tp": 347
+      },
+      "graph": {
+        "fn": 55,
+        "fp": 17,
+        "gained": 15,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "tp": 362
+      },
+      "hybrid": {
+        "fn": 17,
+        "fp": 17,
+        "gained": 53,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "tp": 400
+      },
+      "layout_join": {
+        "fn": 49,
+        "fp": 11,
+        "gained": 21,
+        "gone_fp": 6,
+        "lost": 0,
+        "new_fp": 0,
+        "tp": 368
+      },
+      "merged_forced": {
+        "fn": 17,
+        "fp": 11,
+        "gained": 59,
+        "gone_fp": 6,
+        "lost": 6,
+        "new_fp": 0,
+        "tp": 400
+      },
+      "raw_forced": {
+        "fn": 23,
+        "fp": 11,
+        "gained": 53,
+        "gone_fp": 6,
+        "lost": 6,
+        "new_fp": 0,
+        "tp": 394
+      },
+      "supported": {
+        "fn": 17,
+        "fp": 17,
+        "gained": 53,
+        "gone_fp": 0,
+        "lost": 0,
+        "new_fp": 0,
+        "tp": 400
+      }
+    }
+  },
+  "old_observations": 110
+}

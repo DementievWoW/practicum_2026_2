@@ -9,19 +9,43 @@
   "plan": "PLAN.md",
   "plan_sha256": "3b571cf04ce9537507370ed282e3f573a008c75169fdd1977d51924eefd43075",
   "status": "run",
-  "phase": "1.01–4.10, 5.01–5.02",
+  "phase": "REPAIR 2.02, 2.04, 3.02",
   "workers": [
     {
       "name": "luna_component_matching",
       "model": "gpt-6-luna",
       "effort": "max",
       "task": "component graph assignment on frozen synthetic corpus",
-      "status": "pending"
+      "status": "completed",
+      "result": "luna/REPORT.md",
+      "report_sha256": "6648b2c269d48c5281fd842479f0c40e3e407c72cb7f0602fca6b15fbfffb10e",
+      "manifest_sha256": "45944449c535f95ed1bbdb217037ea4847b9ea408c0b8dba5e563311b1ed8570",
+      "dependencies_sha256": "cfa10e84b2ecaa72f95aa71c4e65ed462327381a2c6972863e4a6c757a5bb638"
+    },
+    {
+      "name": "sol_component_matching",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "task": "independent audit of corpus, exact component solver, replay, metrics and negative controls",
+      "status": "completed",
+      "verdict": "REPAIR",
+      "result": "sol/REPORT.md",
+      "report_sha256": "3dd91dd14f400f5dd0f3b8917bb2c08cef5c14b18d2b083b3ce400447e632bbb",
+      "manifest_sha256": "d676864f10cbb5637cd97cb2189c680cd71a3c86f99b448e3a771bda4c849c1b",
+      "repeats_sha256": "79bc1fe057a5a18f7a43cd246d1cadce3492cafd3fd6fe5b30687c2d5073a200"
+    },
+    {
+      "name": "luna_component_matching",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "task": "fix1: retain empty blocks and isolated labels; account non-block cells; trace reasons for zero-weight edges; preserve predictions",
+      "status": "running"
     }
   ],
   "pending": [
-    "5.03–5.04 independent Sol medium",
-    "5.05–5.10 Sol max acceptance and next plan"
+    "Luna fix1 for 2.02, 2.04, 3.02",
+    "Sol medium fix1 review",
+    "Sol max acceptance"
   ],
   "separate_stage": {
     "status": "awaiting_owner",
@@ -40,5 +64,11 @@
     "real coverage"
   ],
   "limits": "Local synthetic row ownership only. No OCR, training, GPU, external actions, network, servers, sync, trade, devices, weapons or heavy work. mike-fleet plan only. Preserve submission and other changes.",
-  "fleet_revision_before": 624
+  "fleet_revision_before": 624,
+  "initial_fleet_revision": 625,
+  "source_commit": "df467da0296918a85f215a286c532232be922cc5",
+  "reference_sha256": "896f08ff7953189b3a73d0b1dc40ac09744b6576c1155159ee912905bbe45468",
+  "next_draft": "../cell-mask/PLAN.md",
+  "next_draft_sha256": "0581bc056e3fe0290afe1c6ee3e47d5b49792b2e2f61e710a757b172aed139e3",
+  "coordinator_summary_sha256": "0738d48a47170e02bfcf23f771dfb009cea281eda7f5b15a1dc50724959efe98"
 }
