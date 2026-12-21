@@ -1,0 +1,15 @@
+{
+  "mapping": {
+    "Larven": "Farven",
+    "Orvellar": "Tirvelor",
+    "Taloria": "Meloria",
+    "Velmark": "Nevrant",
+    "Zorenia": "Elvania",
+    "Веларий": "Неварий",
+    "Зорения": "Эльвина",
+    "Ларвен": "Фарвен",
+    "Орвент": "Тирвек",
+    "Талвия": "Мелвия"
+  },
+  "reason": "New synthetic values requested in coordinator review; fixed before rerun; same lengths and roles"
+}

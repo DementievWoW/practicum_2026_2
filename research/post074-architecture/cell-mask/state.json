@@ -9,24 +9,43 @@
   "plan": "PLAN.md",
   "plan_sha256": "0581bc056e3fe0290afe1c6ee3e47d5b49792b2e2f61e710a757b172aed139e3",
   "status": "run",
-  "phase": "1.01–5.02, Luna max ready",
-  "workers": [],
-  "pending": [
+  "phase": "REPAIR 4.03,4.06,4.07,4.09",
+  "workers": [
     {
-      "task": "Execute 1.01–5.02 from frozen plan with separate local synthetic cells/masks and tests",
+      "name": "luna_cell_mask",
       "model": "gpt-6-luna",
-      "effort": "max"
+      "effort": "max",
+      "task": "masked cell geometry and exact label-value bindings, 48/78/314 plus controls",
+      "status": "completed",
+      "result": "luna/REPORT.md",
+      "report_sha256": "bdf3441f5e29b95a82aa044e205e93e98ce8fd0971d21658a323c5f58d84ba34",
+      "manifest_sha256": "54ce23c0f2a03d4d87ce4c509ac276e48e074c839ac7a8e133aacffe86b3e906",
+      "dependencies_sha256": "715296cc13bc364134e13ca143b10be75b10438e777997791b74091863e310d1",
+      "frozen_sha256": "aff43ceac8bdee228766398050872e32b8479a1713e4d3e6204d2c035478b74d"
     },
     {
-      "task": "Independent 5.03–5.04 verification",
+      "name": "sol_cell_mask",
       "model": "gpt-6.2-sol",
-      "effort": "medium"
+      "effort": "medium",
+      "task": "independent mask geometry, 4-connectivity, whole trace, ownership, transformations, attacks and exact metrics",
+      "status": "completed",
+      "verdict": "REPAIR controls and trace validation only",
+      "result": "sol/REPORT.md",
+      "report_sha256": "38da6b146db57c23e2a299761dd726cb31788fa45254f7e79648cb7208585272",
+      "manifest_sha256": "42a0bf26abb5ae50c7d3e51399456c874241dbd0d0352fb75af5d0286e51bbf4"
     },
     {
-      "task": "Coordinator 5.05–5.10 acceptance",
-      "model": "gpt-6.2-sol",
-      "effort": "max"
+      "name": "luna_cell_mask",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "task": "fix1: true pair.4.3 with empty field, initially closed gap suite, five saved evidence mutations, unchanged data and results",
+      "status": "running"
     }
+  ],
+  "pending": [
+    "Luna fix1 for 4.03,4.06,4.07,4.09",
+    "Sol medium fix1 review",
+    "Sol max acceptance"
   ],
   "expected": {
     "physical": 48,
@@ -56,5 +75,11 @@
   "limits": "Local synthetic row ownership only. No OCR, training, GPU, external actions, network, servers, sync, trade, devices, weapons or heavy work. mike-fleet plan only. Preserve submission and other changes.",
   "fleet_revision_before": 630,
   "fleet_key": "practicum-component-matching-accept-cell-mask-20261221",
-  "initial_fleet_revision": 631
+  "initial_fleet_revision": 631,
+  "source_commit": "8c5264334bc2b8a55d73d8f1cf0a1515f50c402b",
+  "run_revision": 632,
+  "reference_sha256": "6af879f7a03c8ae40f3aee9eccc1e7bcecf067c4000faa9a98eaaac7eeb757df",
+  "coordinator_summary_sha256": "a93d9296049b9a1e328901dea5c8945f1ace4071ecef333f94ec0cd1b57a4bba",
+  "next_draft": "../role-constraints/PLAN.md",
+  "next_draft_sha256": "c695c59eaa6b00f099b6d367e204c3401845fc39659b31c51681e0fc4e22d790"
 }

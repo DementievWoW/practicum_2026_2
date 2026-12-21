@@ -1,0 +1,359 @@
+{
+  "attacks": {
+    "duplicate_region": {
+      "accepted": false,
+      "expected_reject": true
+    },
+    "duplicate_transform": {
+      "accepted": true,
+      "expected_reject": true
+    },
+    "false_bad_trace": {
+      "accepted": true,
+      "expected_reject": true
+    },
+    "false_conflicts_trace": {
+      "accepted": true,
+      "expected_reject": true
+    },
+    "input_and_registry": {
+      "accepted": false,
+      "expected_reject": true
+    },
+    "mask_and_hash": {
+      "accepted": false,
+      "expected_reject": true
+    },
+    "missing_annotation": {
+      "accepted": false,
+      "expected_reject": true
+    },
+    "missing_region": {
+      "accepted": false,
+      "expected_reject": true
+    },
+    "physical_missing_method": {
+      "accepted": true,
+      "expected_reject": true
+    },
+    "physical_wrong_box": {
+      "accepted": false,
+      "expected_reject": true
+    },
+    "positive_unchanged": {
+      "accepted": true,
+      "expected_reject": false
+    },
+    "same_area_wrong_component_pixels": {
+      "accepted": true,
+      "expected_reject": true
+    },
+    "unowned_removed": {
+      "accepted": false,
+      "expected_reject": true
+    },
+    "wrong_bbox": {
+      "accepted": false,
+      "expected_reject": true
+    },
+    "wrong_fragment": {
+      "accepted": false,
+      "expected_reject": true
+    },
+    "wrong_metric": {
+      "accepted": false,
+      "expected_reject": true
+    },
+    "wrong_selected": {
+      "accepted": false,
+      "expected_reject": true
+    },
+    "wrong_word_owner": {
+      "accepted": false,
+      "expected_reject": true
+    }
+  },
+  "gap_closed": {
+    "gap_counts": {
+      "1": 5,
+      "2": 14,
+      "3": 6
+    },
+    "initial_components": 2,
+    "total": 25
+  },
+  "gap_old": {
+    "gap_counts": {
+      "1": 19,
+      "2": 4
+    },
+    "initial_components": 1,
+    "total": 23
+  },
+  "independent_controls": {
+    "controls": {
+      "closed-empty-neighbor": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            132,
+            19,
+            156,
+            35
+          ],
+          [
+            132,
+            52,
+            174,
+            68
+          ]
+        ]
+      ],
+      "conflict": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ]
+      ],
+      "cross-cell-by-one-pixel": [
+        [
+          "БАНК",
+          [
+            132,
+            19,
+            156,
+            35
+          ],
+          [
+            132,
+            52,
+            174,
+            68
+          ]
+        ]
+      ],
+      "line-overlap": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ]
+      ],
+      "outer-gap": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ]
+      ],
+      "single-divider-gap": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ]
+      ],
+      "split-note": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ]
+      ],
+      "touch": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            132,
+            19,
+            156,
+            35
+          ],
+          [
+            132,
+            52,
+            200,
+            68
+          ]
+        ]
+      ],
+      "touch-cell-without-ink": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            10,
+            49,
+            52,
+            65
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            132,
+            19,
+            156,
+            35
+          ],
+          [
+            132,
+            52,
+            174,
+            68
+          ]
+        ]
+      ],
+      "two-roles": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ]
+      ]
+    },
+    "words": [
+      [
+        "City",
+        [
+          15,
+          14,
+          39,
+          30
+        ]
+      ],
+      [
+        "Flanira",
+        [
+          15,
+          49,
+          57,
+          65
+        ]
+      ],
+      [
+        "Bank",
+        [
+          132,
+          19,
+          156,
+          35
+        ]
+      ],
+      [
+        "Vernivo",
+        [
+          132,
+          52,
+          174,
+          68
+        ]
+      ],
+      [
+        "Citizenship",
+        [
+          261,
+          15,
+          327,
+          31
+        ]
+      ]
+    ]
+  }
+}
