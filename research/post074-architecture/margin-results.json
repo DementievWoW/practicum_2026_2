@@ -1,0 +1,146 @@
+{
+  "seeds": {
+    "train": 4201,
+    "cal": 4202,
+    "check": 4203,
+    "test": 4204
+  },
+  "train_edges": 1963,
+  "weights": [
+    0.6286051127579431,
+    -0.684312195235462,
+    -1.327280897493348,
+    0.022652830843479122,
+    0.6207913273666134,
+    1.0348473747554823,
+    0.25796534086729134,
+    0.10560896959971672
+  ],
+  "trials": [
+    {
+      "margin": null,
+      "tp": 387,
+      "fp": 11,
+      "fn": 348,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "margin": 0.0,
+      "tp": 673,
+      "fp": 13,
+      "fn": 62,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "margin": 0.1,
+      "tp": 659,
+      "fp": 13,
+      "fn": 76,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "margin": 0.25,
+      "tp": 654,
+      "fp": 13,
+      "fn": 81,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "margin": 0.5,
+      "tp": 654,
+      "fp": 13,
+      "fn": 81,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "margin": 1.0,
+      "tp": 654,
+      "fp": 13,
+      "fn": 81,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "margin": 2.0,
+      "tp": 481,
+      "fp": 13,
+      "fn": 254,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "margin": 4.0,
+      "tp": 387,
+      "fp": 11,
+      "fn": 348,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    }
+  ],
+  "selected": null,
+  "check": {
+    "46a": {
+      "tp": 361,
+      "fp": 16,
+      "fn": 343,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    "selected": {
+      "tp": 361,
+      "fp": 16,
+      "fn": 343,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    "zero_margin": {
+      "tp": 592,
+      "fp": 20,
+      "fn": 112,
+      "new_fp": 4,
+      "lost_tp": 0,
+      "empty": 0
+    }
+  },
+  "test": {
+    "46a": {
+      "tp": 338,
+      "fp": 10,
+      "fn": 365,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    "selected": {
+      "tp": 338,
+      "fp": 10,
+      "fn": 365,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    "zero_margin": {
+      "tp": 602,
+      "fp": 14,
+      "fn": 101,
+      "new_fp": 4,
+      "lost_tp": 0,
+      "empty": 0
+    }
+  }
+}

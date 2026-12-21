@@ -44,3 +44,24 @@ python -B research/post074-architecture/edge_model.py /tmp/post074-edges.json
 ```
 
 Следующий эксперимент — выбирать допустимый риск по отдельным семействам, проверять общую стоимость ошибок и добавлять независимые отрицательные примеры. Следует заранее зафиксировать бюджет ложных ответов и выделить новый тест. Обучение полноценной системы 46a с нуля остаётся открытой задачей.
+
+## Калибровка привязок
+
+Проверены прямой подбор порога, добавление только свободных связей к 46a и отбор по отрыву от конкурента. Порог выбирается на отдельном cal по максимуму TP при нуле новых FP и связей с пустыми полями. Новые FP считаются по каждой странице относительно 46a, исчезнувшие ошибки их не компенсируют. Для гибрида также проверяется сохранение TP базы. Выбор включает отказ от добавок.
+
+Прямой подбор выбрал 46a. Гибрид выбрал нулевой порог и на свежем тесте дал 547 TP / 15 FP против 304 TP / 10 FP у 46a, добавив пять ложных связей. Проверка отрыва выбрала 46a. У варианта без отрыва на его тесте 602 TP / 14 FP против 338 TP / 10 FP у 46a, четыре новых FP. Положительный эффект по полноте не подтверждает соблюдение бюджета на новых данных.
+
+Результаты сохранены в calibration-results.json, hybrid-results.json и margin-results.json. Разбиения отличаются seed, но используют общие генератор и грамматику. Это проверка привязок на синтетических координатах до слияния сущностей. Реальное качество, Scope и Score остаются открытыми.
+
+Повтор из корня проекта
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -B research/post074-architecture/calibrate.py /tmp/calibration-repeat.json
+python -B research/post074-architecture/hybrid.py /tmp/hybrid-repeat.json
+python -B research/post074-architecture/margin.py /tmp/margin-repeat.json
+python -B research/post074-architecture/test_hybrid.py
+cmp research/post074-architecture/calibration-results.json /tmp/calibration-repeat.json
+cmp research/post074-architecture/hybrid-results.json /tmp/hybrid-repeat.json
+cmp research/post074-architecture/margin-results.json /tmp/margin-repeat.json
+```

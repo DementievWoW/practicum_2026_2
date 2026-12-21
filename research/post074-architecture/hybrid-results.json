@@ -1,0 +1,182 @@
+{
+  "seeds": {
+    "train": 4101,
+    "cal": 4102,
+    "check": 4103,
+    "test": 4104
+  },
+  "train_edges": 2045,
+  "weights": [
+    0.5858851123229277,
+    -0.7065807994610029,
+    -1.3543721641282749,
+    0.012121357802973137,
+    0.6308430934167277,
+    1.044937996104852,
+    0.25661722391528663,
+    0.10400270407827777
+  ],
+  "trials": [
+    {
+      "threshold": null,
+      "tp": 294,
+      "fp": 10,
+      "fn": 346,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 0.0,
+      "tp": 563,
+      "fp": 10,
+      "fn": 77,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 0.25,
+      "tp": 561,
+      "fp": 10,
+      "fn": 79,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 0.5,
+      "tp": 561,
+      "fp": 10,
+      "fn": 79,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 0.75,
+      "tp": 561,
+      "fp": 10,
+      "fn": 79,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 1.0,
+      "tp": 561,
+      "fp": 10,
+      "fn": 79,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 1.25,
+      "tp": 454,
+      "fp": 10,
+      "fn": 186,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 1.5,
+      "tp": 385,
+      "fp": 10,
+      "fn": 255,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 2.0,
+      "tp": 385,
+      "fp": 10,
+      "fn": 255,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 2.5,
+      "tp": 294,
+      "fp": 10,
+      "fn": 346,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 3.0,
+      "tp": 294,
+      "fp": 10,
+      "fn": 346,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 4.0,
+      "tp": 294,
+      "fp": 10,
+      "fn": 346,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    }
+  ],
+  "selected": 0.0,
+  "check": {
+    "46a": {
+      "tp": 291,
+      "fp": 13,
+      "fn": 369,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    "hybrid": {
+      "tp": 540,
+      "fp": 14,
+      "fn": 120,
+      "new_fp": 1,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    "hybrid_zero": {
+      "tp": 540,
+      "fp": 14,
+      "fn": 120,
+      "new_fp": 1,
+      "lost_tp": 0,
+      "empty": 0
+    }
+  },
+  "test": {
+    "46a": {
+      "tp": 304,
+      "fp": 10,
+      "fn": 348,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    "hybrid": {
+      "tp": 547,
+      "fp": 15,
+      "fn": 105,
+      "new_fp": 5,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    "hybrid_zero": {
+      "tp": 547,
+      "fp": 15,
+      "fn": 105,
+      "new_fp": 5,
+      "lost_tp": 0,
+      "empty": 0
+    }
+  }
+}

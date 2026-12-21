@@ -1,0 +1,183 @@
+{
+  "seeds": {
+    "train": 4001,
+    "cal": 4002,
+    "check": 4003,
+    "test": 4004
+  },
+  "train_edges": 2154,
+  "weights": [
+    0.6225749621688643,
+    -0.7081665766462623,
+    -1.3123682504416818,
+    0.019100048624128754,
+    0.6337426297921033,
+    1.0475403661243934,
+    0.23002421787768026,
+    0.11263817811762895
+  ],
+  "budget": "0 new FP and 0 empty links on cal",
+  "trials": [
+    {
+      "threshold": null,
+      "tp": 330,
+      "fp": 18,
+      "fn": 344,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 0.0,
+      "tp": 567,
+      "fp": 20,
+      "fn": 107,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 0.25,
+      "tp": 550,
+      "fp": 20,
+      "fn": 124,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 0.5,
+      "tp": 550,
+      "fp": 20,
+      "fn": 124,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 0.75,
+      "tp": 550,
+      "fp": 20,
+      "fn": 124,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 1.0,
+      "tp": 547,
+      "fp": 20,
+      "fn": 127,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 1.25,
+      "tp": 459,
+      "fp": 20,
+      "fn": 215,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 1.5,
+      "tp": 397,
+      "fp": 20,
+      "fn": 277,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 2.0,
+      "tp": 397,
+      "fp": 20,
+      "fn": 277,
+      "new_fp": 2,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    {
+      "threshold": 2.5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 674,
+      "new_fp": 0,
+      "lost_tp": 330,
+      "empty": 0
+    },
+    {
+      "threshold": 3.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 674,
+      "new_fp": 0,
+      "lost_tp": 330,
+      "empty": 0
+    },
+    {
+      "threshold": 4.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 674,
+      "new_fp": 0,
+      "lost_tp": 330,
+      "empty": 0
+    }
+  ],
+  "selected": null,
+  "check": {
+    "46a": {
+      "tp": 423,
+      "fp": 11,
+      "fn": 299,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    "unrestricted": {
+      "tp": 640,
+      "fp": 15,
+      "fn": 82,
+      "new_fp": 4,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    "selected": {
+      "tp": 423,
+      "fp": 11,
+      "fn": 299,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    }
+  },
+  "test": {
+    "46a": {
+      "tp": 340,
+      "fp": 18,
+      "fn": 297,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    "unrestricted": {
+      "tp": 548,
+      "fp": 18,
+      "fn": 89,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    },
+    "selected": {
+      "tp": 340,
+      "fp": 18,
+      "fn": 297,
+      "new_fp": 0,
+      "lost_tp": 0,
+      "empty": 0
+    }
+  }
+}
