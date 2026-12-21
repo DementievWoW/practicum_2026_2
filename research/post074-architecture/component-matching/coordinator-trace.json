@@ -1,0 +1,174 @@
+{
+  "edge_matrix": [
+    [
+      20,
+      0,
+      0,
+      0
+    ]
+  ],
+  "edge_zeros": [
+    {
+      "dx": 111,
+      "dy": 16,
+      "edge": [
+        0,
+        1
+      ],
+      "label_as_value": false,
+      "reasons": [
+        "dx"
+      ],
+      "valid": true
+    },
+    {
+      "dx": 0,
+      "dy": 0,
+      "edge": [
+        0,
+        2
+      ],
+      "label_as_value": true,
+      "reasons": [
+        "dy",
+        "label_as_value"
+      ],
+      "valid": true
+    },
+    {
+      "dx": 0,
+      "dy": 16,
+      "edge": [
+        0,
+        3
+      ],
+      "label_as_value": false,
+      "reasons": [
+        "invalid"
+      ],
+      "valid": false
+    }
+  ],
+  "empty_cases": [
+    {
+      "component": {
+        "detail": {
+          "chosen": [],
+          "removals": [],
+          "scans": 1
+        },
+        "forced": [],
+        "left": [
+          0
+        ],
+        "right": [],
+        "weight": 0
+      },
+      "input": 1,
+      "labels": [
+        [
+          "Город",
+          [
+            120,
+            40,
+            160,
+            60
+          ]
+        ]
+      ],
+      "matrix": [
+        []
+      ]
+    },
+    {
+      "component": {
+        "detail": {
+          "chosen": [],
+          "removals": [],
+          "scans": 1
+        },
+        "forced": [],
+        "left": [
+          0
+        ],
+        "right": [],
+        "weight": 0
+      },
+      "input": 49,
+      "labels": [
+        [
+          "City",
+          [
+            120,
+            40,
+            152,
+            60
+          ]
+        ]
+      ],
+      "matrix": [
+        []
+      ]
+    }
+  ],
+  "outside": [
+    {
+      "box": [
+        20,
+        20,
+        68,
+        40
+      ],
+      "reason": "before_first_label",
+      "text": "Renvia"
+    },
+    {
+      "box": [
+        420,
+        80,
+        452,
+        100
+      ],
+      "reason": "nonlabel_on_header",
+      "text": "Note"
+    }
+  ],
+  "outside_words": [
+    [
+      "Renvia",
+      [
+        20,
+        20,
+        68,
+        40
+      ]
+    ],
+    [
+      "City",
+      [
+        220,
+        80,
+        252,
+        100
+      ]
+    ],
+    [
+      "Note",
+      [
+        420,
+        80,
+        452,
+        100
+      ]
+    ],
+    [
+      "Bank",
+      [
+        220,
+        200,
+        252,
+        220
+      ]
+    ]
+  ]
+}

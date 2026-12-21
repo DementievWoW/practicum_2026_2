@@ -9,7 +9,7 @@
   "plan": "PLAN.md",
   "plan_sha256": "3b571cf04ce9537507370ed282e3f573a008c75169fdd1977d51924eefd43075",
   "status": "run",
-  "phase": "REPAIR 2.02, 2.04, 3.02",
+  "phase": "REPAIR validator 2.04, 4.04, 2.08, 3.03",
   "workers": [
     {
       "name": "luna_component_matching",
@@ -39,12 +39,35 @@
       "model": "gpt-6-luna",
       "effort": "max",
       "task": "fix1: retain empty blocks and isolated labels; account non-block cells; trace reasons for zero-weight edges; preserve predictions",
+      "status": "completed",
+      "result": "luna-fix1/REPORT.md",
+      "report_sha256": "cc36499f0870814469ba929a91d27a3e5c5780756c98f68ab619a656233ad812",
+      "manifest_sha256": "2c77fb67c63105a164be91a8ef1f09fb49524b7d67bc8ba53d6e27154cd2fef5",
+      "dependencies_sha256": "303766622b7f790d73720d1261bbf795a4da1a70e8e96c847c95c026717ff40a"
+    },
+    {
+      "name": "sol_component_matching",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "task": "independent fix1 review: empty blocks, isolated vertices, non-block rows, zero-edge causes, unchanged predictions",
+      "status": "completed",
+      "verdict": "REPAIR validator only",
+      "result": "sol-fix1/REPORT.md",
+      "report_sha256": "81f82e6d3d250ac05326189a211501042bc4734c98f9a3a1745db2abc7cb90c8",
+      "manifest_sha256": "1424296802cb8fbdf0e3c5eeab613051b44a01e960db20f0a19e241afb1556b3",
+      "repeats_sha256": "553440e9561be73e270d8ab7b9ffcad17bc6fa2c8b6dd2f215f8f7043beb6ba6"
+    },
+    {
+      "name": "luna_component_matching",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "task": "fix2 independent coverage validator: exact multisets and merge policy, partition, optimum, forced, ban alternatives, common; 16 Sol attacks",
       "status": "running"
     }
   ],
   "pending": [
-    "Luna fix1 for 2.02, 2.04, 3.02",
-    "Sol medium fix1 review",
+    "Luna fix2 validator only",
+    "Sol medium fix2 review",
     "Sol max acceptance"
   ],
   "separate_stage": {

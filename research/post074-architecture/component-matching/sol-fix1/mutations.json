@@ -1,0 +1,5733 @@
+{
+  "author_false_accepts": [
+    "empty_same_count_duplicate",
+    "nonempty_same_count_duplicate",
+    "nonempty_component_deleted",
+    "nonempty_bad_index",
+    "nonempty_forged_weight",
+    "nonempty_forged_forced",
+    "nonempty_forged_alternative",
+    "common_removed",
+    "joined_duplicate_with_consistent_matrix",
+    "joined_unpermitted_merge_with_consistent_matrix"
+  ],
+  "independent_rejected": 16,
+  "mutations": [
+    {
+      "author_accepts": true,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    0
+                  ],
+                  "right": [],
+                  "weight": 0
+                },
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    1
+                  ],
+                  "right": [],
+                  "weight": 0
+                }
+              ],
+              "forced": [],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [],
+                []
+              ],
+              "scale": 2,
+              "values": [],
+              "weight": 0,
+              "zeros": []
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    0
+                  ],
+                  "right": [],
+                  "weight": 0
+                },
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    0
+                  ],
+                  "right": [],
+                  "weight": 0
+                }
+              ],
+              "forced": [],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [],
+                []
+              ],
+              "scale": 2,
+              "values": [],
+              "weight": 0,
+              "zeros": []
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "empty_same_count_duplicate",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": false,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    0
+                  ],
+                  "right": [],
+                  "weight": 0
+                },
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    1
+                  ],
+                  "right": [],
+                  "weight": 0
+                }
+              ],
+              "forced": [],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [],
+                []
+              ],
+              "scale": 2,
+              "values": [],
+              "weight": 0,
+              "zeros": []
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    0
+                  ],
+                  "right": [],
+                  "weight": 0
+                },
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    1
+                  ],
+                  "right": [],
+                  "weight": 0
+                },
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    0
+                  ],
+                  "right": [],
+                  "weight": 0
+                }
+              ],
+              "forced": [],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [],
+                []
+              ],
+              "scale": 2,
+              "values": [],
+              "weight": 0,
+              "zeros": []
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "empty_count_increased",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": false,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [],
+        "outside": []
+      },
+      "name": "empty_graph_removed",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": false,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    0
+                  ],
+                  "right": [],
+                  "weight": 0
+                },
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    1
+                  ],
+                  "right": [],
+                  "weight": 0
+                }
+              ],
+              "forced": [],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [],
+                []
+              ],
+              "scale": 2,
+              "values": [],
+              "weight": 0,
+              "zeros": []
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    0
+                  ],
+                  "right": [],
+                  "weight": 0
+                },
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    1
+                  ],
+                  "right": [],
+                  "weight": 0
+                }
+              ],
+              "forced": [],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ],
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [],
+                []
+              ],
+              "scale": 2,
+              "values": [],
+              "weight": 0,
+              "zeros": []
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "empty_duplicate_label",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": true,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [
+              [
+                "ГОРОД",
+                [
+                  100,
+                  40,
+                  132,
+                  60
+                ],
+                [
+                  100,
+                  76,
+                  148,
+                  96
+                ]
+              ],
+              [
+                "БАНК",
+                [
+                  500,
+                  40,
+                  532,
+                  60
+                ],
+                [
+                  500,
+                  76,
+                  572,
+                  96
+                ]
+              ]
+            ],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "nonempty_same_count_duplicate",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ],
+        [
+          "Mivora",
+          [
+            100,
+            76,
+            148,
+            96
+          ]
+        ],
+        [
+          "Faycredit",
+          [
+            500,
+            76,
+            572,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": true,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [
+              [
+                "ГОРОД",
+                [
+                  100,
+                  40,
+                  132,
+                  60
+                ],
+                [
+                  100,
+                  76,
+                  148,
+                  96
+                ]
+              ],
+              [
+                "БАНК",
+                [
+                  500,
+                  40,
+                  532,
+                  60
+                ],
+                [
+                  500,
+                  76,
+                  572,
+                  96
+                ]
+              ]
+            ],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "nonempty_component_deleted",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ],
+        [
+          "Mivora",
+          [
+            100,
+            76,
+            148,
+            96
+          ]
+        ],
+        [
+          "Faycredit",
+          [
+            500,
+            76,
+            572,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": true,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [
+              [
+                "ГОРОД",
+                [
+                  100,
+                  40,
+                  132,
+                  60
+                ],
+                [
+                  100,
+                  76,
+                  148,
+                  96
+                ]
+              ],
+              [
+                "БАНК",
+                [
+                  500,
+                  40,
+                  532,
+                  60
+                ],
+                [
+                  500,
+                  76,
+                  572,
+                  96
+                ]
+              ]
+            ],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    99
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "nonempty_bad_index",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ],
+        [
+          "Mivora",
+          [
+            100,
+            76,
+            148,
+            96
+          ]
+        ],
+        [
+          "Faycredit",
+          [
+            500,
+            76,
+            572,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": true,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [
+              [
+                "ГОРОД",
+                [
+                  100,
+                  40,
+                  132,
+                  60
+                ],
+                [
+                  100,
+                  76,
+                  148,
+                  96
+                ]
+              ],
+              [
+                "БАНК",
+                [
+                  500,
+                  40,
+                  532,
+                  60
+                ],
+                [
+                  500,
+                  76,
+                  572,
+                  96
+                ]
+              ]
+            ],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 481,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "nonempty_forged_weight",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ],
+        [
+          "Mivora",
+          [
+            100,
+            76,
+            148,
+            96
+          ]
+        ],
+        [
+          "Faycredit",
+          [
+            500,
+            76,
+            572,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": true,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [
+              [
+                "ГОРОД",
+                [
+                  100,
+                  40,
+                  132,
+                  60
+                ],
+                [
+                  100,
+                  76,
+                  148,
+                  96
+                ]
+              ],
+              [
+                "БАНК",
+                [
+                  500,
+                  40,
+                  532,
+                  60
+                ],
+                [
+                  500,
+                  76,
+                  572,
+                  96
+                ]
+              ]
+            ],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "nonempty_forged_forced",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ],
+        [
+          "Mivora",
+          [
+            100,
+            76,
+            148,
+            96
+          ]
+        ],
+        [
+          "Faycredit",
+          [
+            500,
+            76,
+            572,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": true,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [
+              [
+                "ГОРОД",
+                [
+                  100,
+                  40,
+                  132,
+                  60
+                ],
+                [
+                  100,
+                  76,
+                  148,
+                  96
+                ]
+              ],
+              [
+                "БАНК",
+                [
+                  500,
+                  40,
+                  532,
+                  60
+                ],
+                [
+                  500,
+                  76,
+                  572,
+                  96
+                ]
+              ]
+            ],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        99,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "nonempty_forged_alternative",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ],
+        [
+          "Mivora",
+          [
+            100,
+            76,
+            148,
+            96
+          ]
+        ],
+        [
+          "Faycredit",
+          [
+            500,
+            76,
+            572,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": true,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "common_removed",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ],
+        [
+          "Mivora",
+          [
+            100,
+            76,
+            148,
+            96
+          ]
+        ],
+        [
+          "Faycredit",
+          [
+            500,
+            76,
+            572,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": false,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [
+              [
+                "ГОРОД",
+                [
+                  100,
+                  40,
+                  132,
+                  60
+                ],
+                [
+                  100,
+                  76,
+                  148,
+                  96
+                ]
+              ],
+              [
+                "БАНК",
+                [
+                  500,
+                  40,
+                  532,
+                  60
+                ],
+                [
+                  500,
+                  76,
+                  572,
+                  96
+                ]
+              ]
+            ],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "invented"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "zero_reason",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ],
+        [
+          "Mivora",
+          [
+            100,
+            76,
+            148,
+            96
+          ]
+        ],
+        [
+          "Faycredit",
+          [
+            500,
+            76,
+            572,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": false,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [
+              [
+                "ГОРОД",
+                [
+                  100,
+                  40,
+                  132,
+                  60
+                ],
+                [
+                  100,
+                  76,
+                  148,
+                  96
+                ]
+              ],
+              [
+                "БАНК",
+                [
+                  500,
+                  40,
+                  532,
+                  60
+                ],
+                [
+                  500,
+                  76,
+                  572,
+                  96
+                ]
+              ]
+            ],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "zero_reason_duplicate",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ],
+        [
+          "Mivora",
+          [
+            100,
+            76,
+            148,
+            96
+          ]
+        ],
+        [
+          "Faycredit",
+          [
+            500,
+            76,
+            572,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": false,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [
+              [
+                "ГОРОД",
+                [
+                  100,
+                  40,
+                  132,
+                  60
+                ],
+                [
+                  100,
+                  76,
+                  148,
+                  96
+                ]
+              ],
+              [
+                "БАНК",
+                [
+                  500,
+                  40,
+                  532,
+                  60
+                ],
+                [
+                  500,
+                  76,
+                  572,
+                  96
+                ]
+              ]
+            ],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            }
+          }
+        ],
+        "outside": [
+          {
+            "box": [
+              100,
+              10,
+              148,
+              30
+            ],
+            "reason": "before_first_label",
+            "text": "Larven"
+          },
+          {
+            "box": [
+              100,
+              10,
+              148,
+              30
+            ],
+            "reason": "before_first_label",
+            "text": "Larven"
+          }
+        ]
+      },
+      "name": "outside_duplicated",
+      "words": [
+        [
+          "Larven",
+          [
+            100,
+            10,
+            148,
+            30
+          ]
+        ],
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ],
+        [
+          "Mivora",
+          [
+            100,
+            76,
+            148,
+            96
+          ]
+        ],
+        [
+          "Faycredit",
+          [
+            500,
+            76,
+            572,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": true,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [
+              [
+                "ГОРОД",
+                [
+                  100,
+                  40,
+                  132,
+                  60
+                ],
+                [
+                  100,
+                  76,
+                  148,
+                  96
+                ]
+              ],
+              [
+                "БАНК",
+                [
+                  500,
+                  40,
+                  532,
+                  60
+                ],
+                [
+                  500,
+                  76,
+                  572,
+                  96
+                ]
+              ]
+            ],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        240,
+                        [
+                          [
+                            0,
+                            1
+                          ]
+                        ]
+                      ]
+                    ],
+                    "scans": 6
+                  },
+                  "forced": [],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0,
+                    2
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0,
+                  240
+                ],
+                [
+                  0,
+                  240,
+                  0
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ],
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    2
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            },
+            "merge_fragments": [],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "joined_duplicate_with_consistent_matrix",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ],
+        [
+          "Mivora",
+          [
+            100,
+            76,
+            148,
+            96
+          ]
+        ],
+        [
+          "Faycredit",
+          [
+            500,
+            76,
+            572,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "author_accepts": true,
+      "independent_rejects": true,
+      "modified": {
+        "conflicts": [
+          0,
+          0
+        ],
+        "groups": [
+          {
+            "common": [
+              [
+                "ГОРОД",
+                [
+                  100,
+                  40,
+                  132,
+                  60
+                ],
+                [
+                  100,
+                  76,
+                  148,
+                  96
+                ]
+              ],
+              [
+                "БАНК",
+                [
+                  500,
+                  40,
+                  532,
+                  60
+                ],
+                [
+                  500,
+                  76,
+                  572,
+                  96
+                ]
+              ]
+            ],
+            "joined": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [],
+                    "removals": [],
+                    "scans": 1
+                  },
+                  "forced": [],
+                  "left": [
+                    1
+                  ],
+                  "right": [],
+                  "weight": 0
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240
+                ],
+                [
+                  0
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora Faycredit",
+                  [
+                    100,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 240,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            },
+            "merge_fragments": [
+              [
+                [
+                  100,
+                  76,
+                  148,
+                  96
+                ],
+                [
+                  500,
+                  76,
+                  572,
+                  96
+                ],
+                [
+                  100,
+                  76,
+                  572,
+                  96
+                ]
+              ]
+            ],
+            "raw": {
+              "components": [
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "left": [
+                    0
+                  ],
+                  "right": [
+                    0
+                  ],
+                  "weight": 240
+                },
+                {
+                  "detail": {
+                    "chosen": [
+                      [
+                        0,
+                        0
+                      ]
+                    ],
+                    "removals": [
+                      [
+                        [
+                          0,
+                          0
+                        ],
+                        0,
+                        []
+                      ]
+                    ],
+                    "scans": 4
+                  },
+                  "forced": [
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "left": [
+                    1
+                  ],
+                  "right": [
+                    1
+                  ],
+                  "weight": 240
+                }
+              ],
+              "forced": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "labels": [
+                [
+                  "City",
+                  [
+                    100,
+                    40,
+                    132,
+                    60
+                  ]
+                ],
+                [
+                  "Bank",
+                  [
+                    500,
+                    40,
+                    532,
+                    60
+                  ]
+                ]
+              ],
+              "matrix": [
+                [
+                  240,
+                  0
+                ],
+                [
+                  0,
+                  240
+                ]
+              ],
+              "scale": 2,
+              "values": [
+                [
+                  "Mivora",
+                  [
+                    100,
+                    76,
+                    148,
+                    96
+                  ]
+                ],
+                [
+                  "Faycredit",
+                  [
+                    500,
+                    76,
+                    572,
+                    96
+                  ]
+                ]
+              ],
+              "weight": 480,
+              "zeros": [
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    0,
+                    1
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                },
+                {
+                  "dx": 400,
+                  "dy": 16,
+                  "edge": [
+                    1,
+                    0
+                  ],
+                  "label_as_value": false,
+                  "reasons": [
+                    "dx"
+                  ],
+                  "valid": true
+                }
+              ]
+            }
+          }
+        ],
+        "outside": []
+      },
+      "name": "joined_unpermitted_merge_with_consistent_matrix",
+      "words": [
+        [
+          "City",
+          [
+            100,
+            40,
+            132,
+            60
+          ]
+        ],
+        [
+          "Bank",
+          [
+            500,
+            40,
+            532,
+            60
+          ]
+        ],
+        [
+          "Mivora",
+          [
+            100,
+            76,
+            148,
+            96
+          ]
+        ],
+        [
+          "Faycredit",
+          [
+            500,
+            76,
+            572,
+            96
+          ]
+        ]
+      ]
+    }
+  ],
+  "threshold_trace": {
+    "components": [
+      {
+        "detail": {
+          "chosen": [
+            [
+              0,
+              0
+            ]
+          ],
+          "removals": [
+            [
+              [
+                0,
+                0
+              ],
+              20,
+              [
+                [
+                  0,
+                  1
+                ]
+              ]
+            ]
+          ],
+          "scans": 6
+        },
+        "forced": [],
+        "left": [
+          0
+        ],
+        "right": [
+          0,
+          3
+        ],
+        "weight": 20
+      },
+      {
+        "detail": {
+          "chosen": [],
+          "removals": [],
+          "scans": 0
+        },
+        "forced": [],
+        "left": [],
+        "right": [
+          1
+        ],
+        "weight": 0
+      },
+      {
+        "detail": {
+          "chosen": [],
+          "removals": [],
+          "scans": 0
+        },
+        "forced": [],
+        "left": [],
+        "right": [
+          2
+        ],
+        "weight": 0
+      },
+      {
+        "detail": {
+          "chosen": [],
+          "removals": [],
+          "scans": 0
+        },
+        "forced": [],
+        "left": [],
+        "right": [
+          4
+        ],
+        "weight": 0
+      },
+      {
+        "detail": {
+          "chosen": [],
+          "removals": [],
+          "scans": 0
+        },
+        "forced": [],
+        "left": [],
+        "right": [
+          5
+        ],
+        "weight": 0
+      },
+      {
+        "detail": {
+          "chosen": [],
+          "removals": [],
+          "scans": 0
+        },
+        "forced": [],
+        "left": [],
+        "right": [
+          6
+        ],
+        "weight": 0
+      },
+      {
+        "detail": {
+          "chosen": [],
+          "removals": [],
+          "scans": 0
+        },
+        "forced": [],
+        "left": [],
+        "right": [
+          7
+        ],
+        "weight": 0
+      }
+    ],
+    "forced": [],
+    "labels": [
+      [
+        "City",
+        [
+          100,
+          40,
+          132,
+          60
+        ]
+      ]
+    ],
+    "matrix": [
+      [
+        20,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "scale": 2,
+    "values": [
+      [
+        "Mivora",
+        [
+          210,
+          62,
+          258,
+          82
+        ]
+      ],
+      [
+        "Mivora",
+        [
+          211,
+          62,
+          259,
+          82
+        ]
+      ],
+      [
+        "Mivora",
+        [
+          210,
+          61,
+          258,
+          81
+        ]
+      ],
+      [
+        "Mivora",
+        [
+          210,
+          160,
+          258,
+          180
+        ]
+      ],
+      [
+        "Mivora",
+        [
+          210,
+          161,
+          258,
+          181
+        ]
+      ],
+      [
+        "none",
+        [
+          100,
+          76,
+          148,
+          96
+        ]
+      ],
+      [
+        "Bank",
+        [
+          100,
+          76,
+          148,
+          96
+        ]
+      ],
+      [
+        "none",
+        [
+          211,
+          161,
+          259,
+          181
+        ]
+      ]
+    ],
+    "weight": 20,
+    "zeros": [
+      {
+        "dx": 111,
+        "dy": 2,
+        "edge": [
+          0,
+          1
+        ],
+        "label_as_value": false,
+        "reasons": [
+          "dx"
+        ],
+        "valid": true
+      },
+      {
+        "dx": 110,
+        "dy": 1,
+        "edge": [
+          0,
+          2
+        ],
+        "label_as_value": false,
+        "reasons": [
+          "dy"
+        ],
+        "valid": true
+      },
+      {
+        "dx": 110,
+        "dy": 101,
+        "edge": [
+          0,
+          4
+        ],
+        "label_as_value": false,
+        "reasons": [
+          "dy"
+        ],
+        "valid": true
+      },
+      {
+        "dx": 0,
+        "dy": 16,
+        "edge": [
+          0,
+          5
+        ],
+        "label_as_value": false,
+        "reasons": [
+          "invalid"
+        ],
+        "valid": false
+      },
+      {
+        "dx": 0,
+        "dy": 16,
+        "edge": [
+          0,
+          6
+        ],
+        "label_as_value": true,
+        "reasons": [
+          "label_as_value"
+        ],
+        "valid": true
+      },
+      {
+        "dx": 111,
+        "dy": 101,
+        "edge": [
+          0,
+          7
+        ],
+        "label_as_value": false,
+        "reasons": [
+          "dx",
+          "dy",
+          "invalid"
+        ],
+        "valid": false
+      }
+    ]
+  }
+}
