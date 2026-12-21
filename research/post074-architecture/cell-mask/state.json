@@ -1,0 +1,60 @@
+{
+  "branch": "codex/post074-architecture-lab",
+  "coordinator": {
+    "model": "gpt-6.2-sol",
+    "effort": "max"
+  },
+  "predecessor": "../component-matching/manifest.sha256",
+  "predecessor_sha256": "df5dadc0476a0095dc80bdb5cad1cf26c97a594e07c0af5d9713a01230e16cee",
+  "plan": "PLAN.md",
+  "plan_sha256": "0581bc056e3fe0290afe1c6ee3e47d5b49792b2e2f61e710a757b172aed139e3",
+  "status": "run",
+  "phase": "1.01–5.02, Luna max ready",
+  "workers": [],
+  "pending": [
+    {
+      "task": "Execute 1.01–5.02 from frozen plan with separate local synthetic cells/masks and tests",
+      "model": "gpt-6-luna",
+      "effort": "max"
+    },
+    {
+      "task": "Independent 5.03–5.04 verification",
+      "model": "gpt-6.2-sol",
+      "effort": "medium"
+    },
+    {
+      "task": "Coordinator 5.05–5.10 acceptance",
+      "model": "gpt-6.2-sol",
+      "effort": "max"
+    }
+  ],
+  "expected": {
+    "physical": 48,
+    "annotations": 78,
+    "gold_links": 314,
+    "transformed": 64,
+    "additional_boundary_controls": "specified separately"
+  },
+  "previous_verdict": "ACCEPT fix2 synthetic experiment",
+  "previous_automatic_admission": "rejected (5.06)",
+  "separate_stage": {
+    "status": "awaiting_owner",
+    "source": "docs/practicum-post074-bindings-luna-fix1-protocol-fix-astra.md",
+    "sha256": "8deb048ff833141e74f927e3a942d0a9f30a93ea7af39d2a6cbbbb22b85a459c",
+    "decisions": [
+      "visibility threshold",
+      "CPU budget"
+    ],
+    "executed": false
+  },
+  "open": [
+    "Scope",
+    "Score",
+    "real quality",
+    "real coverage"
+  ],
+  "limits": "Local synthetic row ownership only. No OCR, training, GPU, external actions, network, servers, sync, trade, devices, weapons or heavy work. mike-fleet plan only. Preserve submission and other changes.",
+  "fleet_revision_before": 630,
+  "fleet_key": "practicum-component-matching-accept-cell-mask-20261221",
+  "initial_fleet_revision": 631
+}

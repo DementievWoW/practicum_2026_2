@@ -1,0 +1,140 @@
+{
+  "fractional": true,
+  "header_nonlabel": true,
+  "probes": [
+    {
+      "groups": 2,
+      "isolated_empty_left": 0,
+      "name": "wide-8-varied-pitch",
+      "outside": [],
+      "zero_edges": 224
+    },
+    {
+      "groups": 1,
+      "isolated_empty_left": 0,
+      "name": "tie-left",
+      "outside": [],
+      "zero_edges": 2
+    },
+    {
+      "groups": 1,
+      "isolated_empty_left": 0,
+      "name": "tie-right",
+      "outside": [],
+      "zero_edges": 2
+    },
+    {
+      "groups": 1,
+      "isolated_empty_left": 0,
+      "name": "value",
+      "outside": [],
+      "zero_edges": 4
+    },
+    {
+      "groups": 1,
+      "isolated_empty_left": 0,
+      "name": "note",
+      "outside": [],
+      "zero_edges": 4
+    },
+    {
+      "groups": 3,
+      "isolated_empty_left": 3,
+      "name": "empty-rows",
+      "outside": [],
+      "zero_edges": 4
+    },
+    {
+      "groups": 1,
+      "isolated_empty_left": 0,
+      "name": "leading-unowned",
+      "outside": [
+        {
+          "box": [
+            100,
+            20,
+            148,
+            40
+          ],
+          "reason": "before_first_label",
+          "text": "Zevora"
+        }
+      ],
+      "zero_edges": 0
+    },
+    {
+      "groups": 0,
+      "isolated_empty_left": 0,
+      "name": "no-label",
+      "outside": [
+        {
+          "box": [
+            100,
+            40,
+            148,
+            60
+          ],
+          "reason": "no_label",
+          "text": "Zevora"
+        },
+        {
+          "box": [
+            500,
+            76,
+            556,
+            96
+          ],
+          "reason": "no_label",
+          "text": "Nexfund"
+        }
+      ],
+      "zero_edges": 0
+    },
+    {
+      "groups": 1,
+      "isolated_empty_left": 0,
+      "name": "merged-note",
+      "outside": [],
+      "zero_edges": 0
+    },
+    {
+      "groups": 1,
+      "isolated_empty_left": 0,
+      "name": "mixed-header",
+      "outside": [
+        {
+          "box": [
+            500,
+            40,
+            548,
+            60
+          ],
+          "reason": "nonlabel_on_header",
+          "text": "Remark"
+        }
+      ],
+      "zero_edges": 2
+    },
+    {
+      "groups": 1,
+      "isolated_empty_left": 0,
+      "name": "solo",
+      "outside": [],
+      "zero_edges": 0
+    },
+    {
+      "groups": 2,
+      "isolated_empty_left": 2,
+      "name": "solo-plus-empty",
+      "outside": [],
+      "zero_edges": 0
+    },
+    {
+      "groups": 2,
+      "isolated_empty_left": 3,
+      "name": "all-empty",
+      "outside": [],
+      "zero_edges": 0
+    }
+  ]
+}

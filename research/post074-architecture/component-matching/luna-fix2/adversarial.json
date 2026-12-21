@@ -1,0 +1,25 @@
+{
+  "additional_rejected": 6,
+  "rejected": 16,
+  "sol_attacks": [
+    "empty_same_count_duplicate",
+    "empty_count_increased",
+    "empty_graph_removed",
+    "empty_duplicate_label",
+    "nonempty_same_count_duplicate",
+    "nonempty_component_deleted",
+    "nonempty_bad_index",
+    "nonempty_forged_weight",
+    "nonempty_forged_forced",
+    "nonempty_forged_alternative",
+    "common_removed",
+    "zero_reason",
+    "zero_reason_duplicate",
+    "outside_duplicated",
+    "joined_duplicate_with_consistent_matrix",
+    "joined_unpermitted_merge_with_consistent_matrix"
+  ],
+  "sol_probes": 13,
+  "thresholds": true,
+  "valid_tie_alternative": true
+}

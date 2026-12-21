@@ -1,0 +1,27 @@
+{
+  "clean_rounds": [
+    {
+      "adversarial.json": "b03eb01ce5c798a69470ef45d04fe2df39cf8341d21c89a40e145a9a9720ad84",
+      "audit.json": "7fb81e186f33e1e811d98bc5c36336157252de9bee8596b3b37f72f08f8f3c9e",
+      "compare.json": "fe47c254715a3d92723f284180d50e385f33e88b92e55e9c274cb19325c552a6",
+      "coverage.json": "dbfa8ff7738b32bab7c6a18dfd2a8331a17a4e323289dc5bf740c140c60ae930",
+      "replay.json": "c036cb7430f737342dd647a1ffa601b8a75e352d14d497ebb1747d6fa7538af2",
+      "results.json": "eb5e46c6bebde53f5c33e8818cfd5d32a8cbfe645056fc8f0b3ef584b2d8c11e",
+      "sol-controls.json": "28d3118018701f4f39a69c556e162011a6571c28ae4cdd1674f4886c6c8d7437",
+      "summary.json": "cbc6329a7ab7c6f559b192095c0336bd116b8ce59970ab45d74fced04fede02e",
+      "tests.json": "e3b30f0bc6752e9b30404473baaaa1c3cba94de6c820ea4b7a499a7cf9c80e42"
+    },
+    {
+      "adversarial.json": "b03eb01ce5c798a69470ef45d04fe2df39cf8341d21c89a40e145a9a9720ad84",
+      "audit.json": "7fb81e186f33e1e811d98bc5c36336157252de9bee8596b3b37f72f08f8f3c9e",
+      "compare.json": "fe47c254715a3d92723f284180d50e385f33e88b92e55e9c274cb19325c552a6",
+      "coverage.json": "dbfa8ff7738b32bab7c6a18dfd2a8331a17a4e323289dc5bf740c140c60ae930",
+      "replay.json": "c036cb7430f737342dd647a1ffa601b8a75e352d14d497ebb1747d6fa7538af2",
+      "results.json": "eb5e46c6bebde53f5c33e8818cfd5d32a8cbfe645056fc8f0b3ef584b2d8c11e",
+      "sol-controls.json": "28d3118018701f4f39a69c556e162011a6571c28ae4cdd1674f4886c6c8d7437",
+      "summary.json": "cbc6329a7ab7c6f559b192095c0336bd116b8ce59970ab45d74fced04fede02e",
+      "tests.json": "e3b30f0bc6752e9b30404473baaaa1c3cba94de6c820ea4b7a499a7cf9c80e42"
+    }
+  ],
+  "identical": true
+}

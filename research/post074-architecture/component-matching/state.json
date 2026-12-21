@@ -8,8 +8,8 @@
   "predecessor_sha256": "b7dc34c871a40de3f9c18c62349ff142b6abc8bfb8f7331fbb25ae3fb6082f6f",
   "plan": "PLAN.md",
   "plan_sha256": "3b571cf04ce9537507370ed282e3f573a008c75169fdd1977d51924eefd43075",
-  "status": "run",
-  "phase": "REPAIR validator 2.04, 4.04, 2.08, 3.03",
+  "status": "done",
+  "phase": "5.10",
   "workers": [
     {
       "name": "luna_component_matching",
@@ -62,14 +62,26 @@
       "model": "gpt-6-luna",
       "effort": "max",
       "task": "fix2 independent coverage validator: exact multisets and merge policy, partition, optimum, forced, ban alternatives, common; 16 Sol attacks",
-      "status": "running"
+      "status": "completed",
+      "result": "luna-fix2/REPORT.md",
+      "report_sha256": "e2b7e46fe44334925b840858bd1913c110558d9d961bb36237558f87126b3c0d",
+      "manifest_sha256": "b4b9b077b4db5ad6c38daae78b6162638bfd904ffe4c85f826e48ff8298a9c94",
+      "dependencies_sha256": "65569fb098e3df1cefab133c228d80b152907939cdbeb114bf134bec0eae42c0"
+    },
+    {
+      "name": "sol_component_matching",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "task": "independent fix2 validator review, 16 prior attacks, exact partition and admissible alternatives",
+      "status": "completed",
+      "verdict": "ACCEPT",
+      "result": "sol-fix2/REPORT.md",
+      "report_sha256": "ffa3f9a9687768e6d907e70a4bb841c857d8766acf0a23698bb4f972f9b09028",
+      "manifest_sha256": "618198c8ddd9c17cb993d3caf523c5117f3022fa09dbc00d7d847ae0223256fd",
+      "repeats_sha256": "bbee0410b09a9084dfa624019520215af09c8de30659dddf9efe8abaeac42bcf"
     }
   ],
-  "pending": [
-    "Luna fix2 validator only",
-    "Sol medium fix2 review",
-    "Sol max acceptance"
-  ],
+  "pending": [],
   "separate_stage": {
     "status": "awaiting_owner",
     "source": "docs/practicum-post074-bindings-luna-fix1-protocol-fix-astra.md",
@@ -91,7 +103,41 @@
   "initial_fleet_revision": 625,
   "source_commit": "df467da0296918a85f215a286c532232be922cc5",
   "reference_sha256": "896f08ff7953189b3a73d0b1dc40ac09744b6576c1155159ee912905bbe45468",
-  "next_draft": "../cell-mask/PLAN.md",
-  "next_draft_sha256": "0581bc056e3fe0290afe1c6ee3e47d5b49792b2e2f61e710a757b172aed139e3",
-  "coordinator_summary_sha256": "0738d48a47170e02bfcf23f771dfb009cea281eda7f5b15a1dc50724959efe98"
+  "coordinator_summary_sha256": "0738d48a47170e02bfcf23f771dfb009cea281eda7f5b15a1dc50724959efe98",
+  "verdict": "ACCEPT fix2 synthetic experiment",
+  "automatic_admission": "rejected (5.06)",
+  "report": "REPORT.md",
+  "report_sha256": "23502a0843d71bf035b1ffa2c8b8849c64688f8f58979060920d0c949d2926c2",
+  "next_plan": "../cell-mask/PLAN.md",
+  "next_plan_sha256": "0581bc056e3fe0290afe1c6ee3e47d5b49792b2e2f61e710a757b172aed139e3",
+  "coordinator_trace_sha256": "9a6e47bb91e58724af608b0cbc4688c007581350535aac2ad7bb0a194008f123",
+  "final_metrics": {
+    "physical": 112,
+    "annotations": 152,
+    "gold": 1660,
+    "base": {
+      "tp": 164,
+      "fp": 8,
+      "fn": 1496
+    },
+    "hybrid": {
+      "tp": 1484,
+      "fp": 24,
+      "fn": 176,
+      "new_fp": 16,
+      "lost_tp": 0
+    },
+    "previous": {
+      "physical": 110,
+      "old_common_recovered": 38,
+      "old_common_total": 38,
+      "new_fp": 1
+    },
+    "note_control_new_fp": 1,
+    "graphs": 416,
+    "zero_edges": 17656,
+    "independent_matrix_count": 1418,
+    "diagnostic_empty_physical": 2,
+    "diagnostic_empty_both_modes": 4
+  }
 }
