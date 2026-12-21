@@ -65,3 +65,17 @@ cmp research/post074-architecture/calibration-results.json /tmp/calibration-repe
 cmp research/post074-architecture/hybrid-results.json /tmp/hybrid-repeat.json
 cmp research/post074-architecture/margin-results.json /tmp/margin-repeat.json
 ```
+
+## Независимые макеты и неоднозначный перенос
+
+Проверены 3 семейства (вертикальные, строчные, смешанные поля), 9 сценариев и 4 ориентации. Всего 108 вариантов. Угол передаётся как эталон, восстановление координат сверяется с преобразованием углов пикселей. Повороты одного макета не являются независимыми документами.
+
+Сравнивались 46a, локальный поиск соседнего значения и вариант со сшивкой строк. [Результаты по сценариям](layout-family-results.json). По всем ориентациям суммарно 46a получил 160 TP / 40 FP / 416 FN, локальный поиск 504 / 72 / 72, сшивка 504 / 72 / 72. Суммы учитывают повороты повторно.
+
+В сценариях wrap и orphan наблюдаемые слова и рамки совпадают, а принадлежность второй строки различается. Сшивка исправляет переносы и создаёт 72 ложные связи на orphan с учётом поворотов. Геометрия сама по себе не разрешает этот случай. Для решения нужны дополнительные признаки владельца строки либо отказ от автоматической сшивки. Результат ограничен синтетической грамматикой.
+
+```bash
+python -B research/post074-architecture/layout_families.py /tmp/layout-repeat.json
+cmp research/post074-architecture/layout-family-results.json /tmp/layout-repeat.json
+python -B research/post074-architecture/test_layout_families.py
+```
