@@ -1,0 +1,216 @@
+{
+  "073.11": {
+    "changes": [
+      {
+        "accepted": false,
+        "after": [
+          [
+            68.0,
+            80.0,
+            1318.0,
+            84.0
+          ],
+          [
+            60.0,
+            160.0,
+            1310.0,
+            164.0
+          ]
+        ],
+        "before": [
+          [
+            68.0,
+            80.0,
+            1318.0,
+            84.0
+          ],
+          [
+            68.0,
+            160.0,
+            1318.0,
+            164.0
+          ]
+        ],
+        "id": "073.11",
+        "measured_histogram": [
+          10000,
+          324
+        ]
+      }
+    ],
+    "identical_files": 91,
+    "recorded_residual": 348,
+    "results_sha256": "d9ffce169ee407b25eaac714d146809db1e41c731304e3e5fe52bef7ac6e1934"
+  },
+  "074.01": {
+    "changes": [
+      {
+        "after": [
+          971,
+          220,
+          975,
+          228
+        ],
+        "altered": 1,
+        "before": [
+          970,
+          220,
+          974,
+          228
+        ],
+        "id": "074.01",
+        "word_index": 119
+      }
+    ],
+    "identical_files": 91,
+    "results_sha256": "d9ffce169ee407b25eaac714d146809db1e41c731304e3e5fe52bef7ac6e1934"
+  },
+  "074.11": {
+    "changes": [
+      {
+        "after": [
+          0,
+          100,
+          104,
+          108
+        ],
+        "altered": 1,
+        "before": [
+          -2,
+          100,
+          104,
+          108
+        ],
+        "id": "074.11",
+        "word_index": 0
+      }
+    ],
+    "identical_files": 91,
+    "results_sha256": "d9ffce169ee407b25eaac714d146809db1e41c731304e3e5fe52bef7ac6e1934"
+  },
+  "074.26": {
+    "changes": [
+      {
+        "after": [
+          100,
+          100,
+          104,
+          108
+        ],
+        "altered": 120,
+        "altered_mask": {
+          "by_id": {
+            "1": 120
+          },
+          "combined": {
+            "intersection": 3840,
+            "iou": "1",
+            "union": 3840
+          },
+          "passes": true
+        },
+        "before": [
+          108,
+          100,
+          112,
+          108
+        ],
+        "id": "074.26",
+        "original_mask": {
+          "by_id": {
+            "0": 120
+          },
+          "combined": {
+            "intersection": 0,
+            "iou": "0",
+            "union": 7680
+          },
+          "passes": false
+        },
+        "word_index": 0
+      }
+    ],
+    "identical_files": 91,
+    "results_sha256": "d9ffce169ee407b25eaac714d146809db1e41c731304e3e5fe52bef7ac6e1934"
+  },
+  "baseline": {
+    "changes": [],
+    "identical_files": 91,
+    "long_calls": 75,
+    "results_sha256": "d9ffce169ee407b25eaac714d146809db1e41c731304e3e5fe52bef7ac6e1934",
+    "score_inputs": {
+      "074.01": [
+        "self"
+      ],
+      "074.01--2": [
+        "self"
+      ],
+      "074.02": [
+        "self"
+      ],
+      "074.02--2": [
+        "self"
+      ],
+      "074.03": [
+        "self"
+      ],
+      "074.03--2": [
+        "self"
+      ],
+      "074.04": [
+        "self"
+      ],
+      "074.04--2": [
+        "self"
+      ],
+      "074.05": [
+        "self"
+      ],
+      "074.05--2": [
+        "self"
+      ],
+      "074.26": [
+        "two_images",
+        "self"
+      ],
+      "074.26--8": [
+        "two_images",
+        "self"
+      ],
+      "074.27": [
+        "two_images",
+        "self"
+      ],
+      "074.27--8": [
+        "two_images",
+        "self"
+      ],
+      "074.28": [
+        "two_images",
+        "self"
+      ],
+      "074.28--8": [
+        "two_images",
+        "self"
+      ],
+      "074.29": [
+        "two_images",
+        "self"
+      ],
+      "074.29--8": [
+        "two_images",
+        "self"
+      ],
+      "074.30": [
+        "two_images",
+        "self"
+      ],
+      "074.30--8": [
+        "two_images",
+        "self"
+      ]
+    },
+    "short_calls": 4,
+    "stationary_xml_calls": 0
+  }
+}

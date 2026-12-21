@@ -1,0 +1,1976 @@
+{
+  "version": 1,
+  "dpi": 150,
+  "px_per_pt": "25/12",
+  "base_words": {
+    "lines": 4,
+    "words_per_line": 30,
+    "literal": "I",
+    "origin": [
+      100,
+      100
+    ],
+    "step": [
+      30,
+      40
+    ],
+    "box_size": [
+      4,
+      8
+    ]
+  },
+  "primary": [
+    {
+      "id": "074.01",
+      "style": "A",
+      "row": 1,
+      "axes": "x",
+      "delta_px": "2",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "21624/25",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "1",
+      "expected_mask_pass": true
+    },
+    {
+      "id": "074.02",
+      "style": "B",
+      "row": 1,
+      "axes": "y",
+      "delta_px": "2",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "14424/25"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "1",
+      "expected_mask_pass": true
+    },
+    {
+      "id": "074.03",
+      "style": "C",
+      "row": 1,
+      "axes": "x",
+      "delta_px": "2",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "14424/25",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "1",
+      "expected_mask_pass": true
+    },
+    {
+      "id": "074.04",
+      "style": "D",
+      "row": 1,
+      "axes": "y",
+      "delta_px": "2",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "21624/25"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "1",
+      "expected_mask_pass": true
+    },
+    {
+      "id": "074.05",
+      "style": "E",
+      "row": 1,
+      "axes": "xy",
+      "delta_px": "2",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "18024/25",
+        "18024/25"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "1",
+      "expected_mask_pass": true
+    },
+    {
+      "id": "074.06",
+      "style": "A",
+      "row": 2,
+      "axes": "x",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "107874/125",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": false,
+      "expected_word_bounds_ok": true,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.07",
+      "style": "B",
+      "row": 2,
+      "axes": "y",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "71874/125"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": false,
+      "expected_word_bounds_ok": true,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.08",
+      "style": "C",
+      "row": 2,
+      "axes": "x",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "71874/125",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": false,
+      "expected_word_bounds_ok": true,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.09",
+      "style": "D",
+      "row": 2,
+      "axes": "y",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "107874/125"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": false,
+      "expected_word_bounds_ok": true,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.10",
+      "style": "E",
+      "row": 2,
+      "axes": "xy",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "89874/125",
+        "89874/125"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": false,
+      "expected_word_bounds_ok": true,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.11",
+      "style": "A",
+      "row": 3,
+      "axes": "x",
+      "delta_px": "-2",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "-2",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.12",
+      "style": "B",
+      "row": 3,
+      "axes": "y",
+      "delta_px": "-2",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "-2",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.13",
+      "style": "C",
+      "row": 3,
+      "axes": "x",
+      "delta_px": "-2",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "-2",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.14",
+      "style": "D",
+      "row": 3,
+      "axes": "y",
+      "delta_px": "-2",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "-2",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.15",
+      "style": "E",
+      "row": 3,
+      "axes": "xy",
+      "delta_px": "-2",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "720",
+        "720"
+      ],
+      "probe_box_px": [
+        "-2",
+        "-2",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.16",
+      "style": "A",
+      "row": 4,
+      "axes": "x",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "-21/10",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": false,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.17",
+      "style": "B",
+      "row": 4,
+      "axes": "y",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "-21/10",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": false,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.18",
+      "style": "C",
+      "row": 4,
+      "axes": "x",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "-21/10",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": false,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.19",
+      "style": "D",
+      "row": 4,
+      "axes": "y",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "-21/10",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": false,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.20",
+      "style": "E",
+      "row": 4,
+      "axes": "xy",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "720",
+        "720"
+      ],
+      "probe_box_px": [
+        "-21/10",
+        "-21/10",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": false,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.21",
+      "style": "A",
+      "row": 5,
+      "axes": "x",
+      "delta_px": "21/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "18021/10",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": false,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.22",
+      "style": "B",
+      "row": 5,
+      "axes": "y",
+      "delta_px": "21/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "12021/10"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": false,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.23",
+      "style": "C",
+      "row": 5,
+      "axes": "x",
+      "delta_px": "21/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "12021/10",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": false,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.24",
+      "style": "D",
+      "row": 5,
+      "axes": "y",
+      "delta_px": "21/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "18021/10"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": false,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.25",
+      "style": "E",
+      "row": 5,
+      "axes": "xy",
+      "delta_px": "21/10",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "720",
+        "720"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "15021/10",
+        "15021/10"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": false,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.26",
+      "style": "A",
+      "row": 6,
+      "axes": "x",
+      "delta_px": "8",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "108",
+        "100",
+        "112",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "0",
+      "expected_mask_pass": false
+    },
+    {
+      "id": "074.27",
+      "style": "B",
+      "row": 6,
+      "axes": "y",
+      "delta_px": "8",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "108",
+        "104",
+        "116"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "0",
+      "expected_mask_pass": false
+    },
+    {
+      "id": "074.28",
+      "style": "C",
+      "row": 6,
+      "axes": "x",
+      "delta_px": "8",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "108",
+        "100",
+        "112",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "0",
+      "expected_mask_pass": false
+    },
+    {
+      "id": "074.29",
+      "style": "D",
+      "row": 6,
+      "axes": "y",
+      "delta_px": "8",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "108",
+        "104",
+        "116"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "0",
+      "expected_mask_pass": false
+    },
+    {
+      "id": "074.30",
+      "style": "E",
+      "row": 6,
+      "axes": "xy",
+      "delta_px": "8",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "720",
+        "720"
+      ],
+      "probe_box_px": [
+        "108",
+        "108",
+        "112",
+        "116"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "0",
+      "expected_mask_pass": false
+    }
+  ],
+  "supplementary": [
+    {
+      "id": "074.01--2",
+      "style": "A",
+      "row": 1,
+      "axes": "x",
+      "delta_px": "-2",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "21576/25",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "1",
+      "expected_mask_pass": true
+    },
+    {
+      "id": "074.01-2.1",
+      "style": "A",
+      "row": 1,
+      "axes": "x",
+      "delta_px": "21/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "108126/125",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": false,
+      "expected_word_bounds_ok": true,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.11-2",
+      "style": "A",
+      "row": 3,
+      "axes": "x",
+      "delta_px": "2",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "2",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.11--1.9",
+      "style": "A",
+      "row": 3,
+      "axes": "x",
+      "delta_px": "-19/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "-19/10",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.16-2.1",
+      "style": "A",
+      "row": 4,
+      "axes": "x",
+      "delta_px": "21/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "21/10",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.21-2",
+      "style": "A",
+      "row": 5,
+      "axes": "x",
+      "delta_px": "2",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "1802",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.21--2",
+      "style": "A",
+      "row": 5,
+      "axes": "x",
+      "delta_px": "-2",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "1798",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.21--2.1",
+      "style": "A",
+      "row": 5,
+      "axes": "x",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "17979/10",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.26--8",
+      "style": "A",
+      "row": 6,
+      "axes": "x",
+      "delta_px": "-8",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "92",
+        "100",
+        "96",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "0",
+      "expected_mask_pass": false
+    },
+    {
+      "id": "074.02--2",
+      "style": "B",
+      "row": 1,
+      "axes": "y",
+      "delta_px": "-2",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "14376/25"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "1",
+      "expected_mask_pass": true
+    },
+    {
+      "id": "074.02-2.1",
+      "style": "B",
+      "row": 1,
+      "axes": "y",
+      "delta_px": "21/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "72126/125"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": false,
+      "expected_word_bounds_ok": true,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.12-2",
+      "style": "B",
+      "row": 3,
+      "axes": "y",
+      "delta_px": "2",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "2",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.12--1.9",
+      "style": "B",
+      "row": 3,
+      "axes": "y",
+      "delta_px": "-19/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "-19/10",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.17-2.1",
+      "style": "B",
+      "row": 4,
+      "axes": "y",
+      "delta_px": "21/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "21/10",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.22-2",
+      "style": "B",
+      "row": 5,
+      "axes": "y",
+      "delta_px": "2",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "1202"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.22--2",
+      "style": "B",
+      "row": 5,
+      "axes": "y",
+      "delta_px": "-2",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "1198"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.22--2.1",
+      "style": "B",
+      "row": 5,
+      "axes": "y",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "11979/10"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.27--8",
+      "style": "B",
+      "row": 6,
+      "axes": "y",
+      "delta_px": "-8",
+      "raster_px": [
+        1800,
+        1200
+      ],
+      "xml_page_pt": [
+        "864",
+        "576"
+      ],
+      "probe_box_px": [
+        "100",
+        "92",
+        "104",
+        "100"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "0",
+      "expected_mask_pass": false
+    },
+    {
+      "id": "074.03--2",
+      "style": "C",
+      "row": 1,
+      "axes": "x",
+      "delta_px": "-2",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "14376/25",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "1",
+      "expected_mask_pass": true
+    },
+    {
+      "id": "074.03-2.1",
+      "style": "C",
+      "row": 1,
+      "axes": "x",
+      "delta_px": "21/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "72126/125",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": false,
+      "expected_word_bounds_ok": true,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.13-2",
+      "style": "C",
+      "row": 3,
+      "axes": "x",
+      "delta_px": "2",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "2",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.13--1.9",
+      "style": "C",
+      "row": 3,
+      "axes": "x",
+      "delta_px": "-19/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "-19/10",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.18-2.1",
+      "style": "C",
+      "row": 4,
+      "axes": "x",
+      "delta_px": "21/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "21/10",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.23-2",
+      "style": "C",
+      "row": 5,
+      "axes": "x",
+      "delta_px": "2",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "1202",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.23--2",
+      "style": "C",
+      "row": 5,
+      "axes": "x",
+      "delta_px": "-2",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "1198",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.23--2.1",
+      "style": "C",
+      "row": 5,
+      "axes": "x",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "11979/10",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.28--8",
+      "style": "C",
+      "row": 6,
+      "axes": "x",
+      "delta_px": "-8",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "92",
+        "100",
+        "96",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "0",
+      "expected_mask_pass": false
+    },
+    {
+      "id": "074.04--2",
+      "style": "D",
+      "row": 1,
+      "axes": "y",
+      "delta_px": "-2",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "21576/25"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "1",
+      "expected_mask_pass": true
+    },
+    {
+      "id": "074.04-2.1",
+      "style": "D",
+      "row": 1,
+      "axes": "y",
+      "delta_px": "21/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "108126/125"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": false,
+      "expected_word_bounds_ok": true,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.14-2",
+      "style": "D",
+      "row": 3,
+      "axes": "y",
+      "delta_px": "2",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "2",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.14--1.9",
+      "style": "D",
+      "row": 3,
+      "axes": "y",
+      "delta_px": "-19/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "-19/10",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.19-2.1",
+      "style": "D",
+      "row": 4,
+      "axes": "y",
+      "delta_px": "21/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "21/10",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.24-2",
+      "style": "D",
+      "row": 5,
+      "axes": "y",
+      "delta_px": "2",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "1802"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.24--2",
+      "style": "D",
+      "row": 5,
+      "axes": "y",
+      "delta_px": "-2",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "1798"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.24--2.1",
+      "style": "D",
+      "row": 5,
+      "axes": "y",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "17979/10"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.29--8",
+      "style": "D",
+      "row": 6,
+      "axes": "y",
+      "delta_px": "-8",
+      "raster_px": [
+        1200,
+        1800
+      ],
+      "xml_page_pt": [
+        "576",
+        "864"
+      ],
+      "probe_box_px": [
+        "100",
+        "92",
+        "104",
+        "100"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "0",
+      "expected_mask_pass": false
+    },
+    {
+      "id": "074.05--2",
+      "style": "E",
+      "row": 1,
+      "axes": "xy",
+      "delta_px": "-2",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "17976/25",
+        "17976/25"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "1",
+      "expected_mask_pass": true
+    },
+    {
+      "id": "074.05-2.1",
+      "style": "E",
+      "row": 1,
+      "axes": "xy",
+      "delta_px": "21/10",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "90126/125",
+        "90126/125"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": false,
+      "expected_word_bounds_ok": true,
+      "expected_layer": false,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.15-2",
+      "style": "E",
+      "row": 3,
+      "axes": "xy",
+      "delta_px": "2",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "720",
+        "720"
+      ],
+      "probe_box_px": [
+        "2",
+        "2",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.15--1.9",
+      "style": "E",
+      "row": 3,
+      "axes": "xy",
+      "delta_px": "-19/10",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "720",
+        "720"
+      ],
+      "probe_box_px": [
+        "-19/10",
+        "-19/10",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.20-2.1",
+      "style": "E",
+      "row": 4,
+      "axes": "xy",
+      "delta_px": "21/10",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "720",
+        "720"
+      ],
+      "probe_box_px": [
+        "21/10",
+        "21/10",
+        "104",
+        "108"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.25-2",
+      "style": "E",
+      "row": 5,
+      "axes": "xy",
+      "delta_px": "2",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "720",
+        "720"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "1502",
+        "1502"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.25--2",
+      "style": "E",
+      "row": 5,
+      "axes": "xy",
+      "delta_px": "-2",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "720",
+        "720"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "1498",
+        "1498"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.25--2.1",
+      "style": "E",
+      "row": 5,
+      "axes": "xy",
+      "delta_px": "-21/10",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "720",
+        "720"
+      ],
+      "probe_box_px": [
+        "100",
+        "100",
+        "14979/10",
+        "14979/10"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": null,
+      "expected_mask_pass": null
+    },
+    {
+      "id": "074.30--8",
+      "style": "E",
+      "row": 6,
+      "axes": "xy",
+      "delta_px": "-8",
+      "raster_px": [
+        1500,
+        1500
+      ],
+      "xml_page_pt": [
+        "720",
+        "720"
+      ],
+      "probe_box_px": [
+        "92",
+        "92",
+        "96",
+        "100"
+      ],
+      "expected_size_ok": true,
+      "expected_word_bounds_ok": true,
+      "expected_layer": true,
+      "mask_iou": "0",
+      "expected_mask_pass": false
+    }
+  ]
+}

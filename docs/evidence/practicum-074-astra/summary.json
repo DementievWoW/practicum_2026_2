@@ -1,0 +1,45 @@
+{
+  "decisions": {
+    "primary": {
+      "accepted": 15,
+      "page_size": 5,
+      "word_bounds": 10
+    },
+    "supplementary": {
+      "accepted": 40,
+      "page_size": 5
+    }
+  },
+  "fallback_long": 20,
+  "fallback_short": 3,
+  "inputs": {
+    "073": {
+      "files": 333,
+      "manifest": "f4d82b48b3acf426e8f49b691ce77bd7b1888e0a968743e4587449deaada9b72",
+      "sha256": "941f6d22f48a480a8308166b180ec0b847e546f33c1c390a10967c018bea4cb5"
+    },
+    "074": {
+      "files": 116,
+      "manifest": "3c0c2fe32111972f55dcb1c1df2cc9414cc1aa8bdc00fb2d77b05fae7197be49",
+      "sha256": "a3c080a3d55d9925985afb9c98e000b7cd31448a532d54b2cb3fdb273708bb84"
+    },
+    "plan": {
+      "files": 35,
+      "manifest": "7e5c203bd8cc1ca8367009cca538e55ca945ce9fe7bb956aaf48487008312417",
+      "sha256": "85b858dd97a6a64db87ac4c35cc557eaa9283ec67da07dbb26ff9b9c82df867a"
+    }
+  },
+  "negative": {
+    "clip": 10,
+    "double_scale": 55,
+    "mask_accept": 10,
+    "norm": 2,
+    "start_only": 5,
+    "truncate": 10
+  },
+  "projected_words": 6600,
+  "retained_outputs": 4,
+  "shift_pairs": 10,
+  "unique": 75,
+  "verdict": "REPAIR"
+}

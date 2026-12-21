@@ -1,0 +1,1297 @@
+{
+  "cases": [
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 10000,
+      "dark_outside": 0,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          58,
+          78,
+          1313,
+          87
+        ],
+        [
+          58,
+          158,
+          1313,
+          167
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.01",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "A",
+      "unclipped_union_area": 22590,
+      "union_area": 22590,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          84
+        ],
+        [
+          60,
+          160,
+          1310,
+          164
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 10000,
+      "dark_outside": 0,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          53,
+          73,
+          1318,
+          108
+        ],
+        [
+          53,
+          153,
+          1318,
+          188
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.02",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "B",
+      "unclipped_union_area": 88550,
+      "union_area": 88550,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          100
+        ],
+        [
+          60,
+          160,
+          1310,
+          180
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 10000,
+      "dark_outside": 0,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          0,
+          0,
+          1253,
+          7
+        ],
+        [
+          58,
+          158,
+          1313,
+          167
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.03",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "C",
+      "unclipped_union_area": 22590,
+      "union_area": 20066,
+      "words": [
+        [
+          0,
+          0,
+          1250,
+          4
+        ],
+        [
+          60,
+          160,
+          1310,
+          164
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 10000,
+      "dark_outside": 0,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          98,
+          73,
+          1363,
+          108
+        ],
+        [
+          144,
+          76,
+          1302,
+          105
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.04",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "D",
+      "unclipped_union_area": 44275,
+      "union_area": 44275,
+      "words": [
+        [
+          105,
+          80,
+          1355,
+          100
+        ],
+        [
+          150,
+          82,
+          1295,
+          98
+        ]
+      ]
+    },
+    {
+      "background_value": 150,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 10000,
+      "dark_outside": 0,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          53,
+          73,
+          1318,
+          108
+        ],
+        [
+          53,
+          153,
+          1318,
+          188
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.05",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "E",
+      "unclipped_union_area": 88550,
+      "union_area": 88550,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          100
+        ],
+        [
+          60,
+          160,
+          1310,
+          180
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9701,
+      "dark_outside": 299,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          58,
+          78,
+          1313,
+          87
+        ],
+        [
+          58,
+          158,
+          1313,
+          167
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.06",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "A",
+      "unclipped_union_area": 22590,
+      "union_area": 22590,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          84
+        ],
+        [
+          60,
+          160,
+          1310,
+          164
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9701,
+      "dark_outside": 299,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          53,
+          73,
+          1318,
+          108
+        ],
+        [
+          53,
+          153,
+          1318,
+          188
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.07",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "B",
+      "unclipped_union_area": 88550,
+      "union_area": 88550,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          100
+        ],
+        [
+          60,
+          160,
+          1310,
+          180
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9701,
+      "dark_outside": 299,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          0,
+          0,
+          1253,
+          7
+        ],
+        [
+          58,
+          158,
+          1313,
+          167
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.08",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "C",
+      "unclipped_union_area": 22590,
+      "union_area": 20066,
+      "words": [
+        [
+          0,
+          0,
+          1250,
+          4
+        ],
+        [
+          60,
+          160,
+          1310,
+          164
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9701,
+      "dark_outside": 299,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          98,
+          73,
+          1363,
+          108
+        ],
+        [
+          144,
+          76,
+          1302,
+          105
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.09",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "D",
+      "unclipped_union_area": 44275,
+      "union_area": 44275,
+      "words": [
+        [
+          105,
+          80,
+          1355,
+          100
+        ],
+        [
+          150,
+          82,
+          1295,
+          98
+        ]
+      ]
+    },
+    {
+      "background_value": 150,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9701,
+      "dark_outside": 299,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          53,
+          73,
+          1318,
+          108
+        ],
+        [
+          53,
+          153,
+          1318,
+          188
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.10",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "E",
+      "unclipped_union_area": 88550,
+      "union_area": 88550,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          100
+        ],
+        [
+          60,
+          160,
+          1310,
+          180
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9700,
+      "dark_outside": 300,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          58,
+          78,
+          1313,
+          87
+        ],
+        [
+          58,
+          158,
+          1313,
+          167
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.11",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "A",
+      "unclipped_union_area": 22590,
+      "union_area": 22590,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          84
+        ],
+        [
+          60,
+          160,
+          1310,
+          164
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9700,
+      "dark_outside": 300,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          53,
+          73,
+          1318,
+          108
+        ],
+        [
+          53,
+          153,
+          1318,
+          188
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.12",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "B",
+      "unclipped_union_area": 88550,
+      "union_area": 88550,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          100
+        ],
+        [
+          60,
+          160,
+          1310,
+          180
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9700,
+      "dark_outside": 300,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          0,
+          0,
+          1253,
+          7
+        ],
+        [
+          58,
+          158,
+          1313,
+          167
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.13",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "C",
+      "unclipped_union_area": 22590,
+      "union_area": 20066,
+      "words": [
+        [
+          0,
+          0,
+          1250,
+          4
+        ],
+        [
+          60,
+          160,
+          1310,
+          164
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9700,
+      "dark_outside": 300,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          98,
+          73,
+          1363,
+          108
+        ],
+        [
+          144,
+          76,
+          1302,
+          105
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.14",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "D",
+      "unclipped_union_area": 44275,
+      "union_area": 44275,
+      "words": [
+        [
+          105,
+          80,
+          1355,
+          100
+        ],
+        [
+          150,
+          82,
+          1295,
+          98
+        ]
+      ]
+    },
+    {
+      "background_value": 150,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9700,
+      "dark_outside": 300,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          53,
+          73,
+          1318,
+          108
+        ],
+        [
+          53,
+          153,
+          1318,
+          188
+        ]
+      ],
+      "expected_layer": true,
+      "id": "073.15",
+      "ink_value": 149,
+      "reason": "layer",
+      "style": "E",
+      "unclipped_union_area": 88550,
+      "union_area": 88550,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          100
+        ],
+        [
+          60,
+          160,
+          1310,
+          180
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9699,
+      "dark_outside": 301,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          58,
+          78,
+          1313,
+          87
+        ],
+        [
+          58,
+          158,
+          1313,
+          167
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.16",
+      "ink_value": 149,
+      "reason": "residual",
+      "style": "A",
+      "unclipped_union_area": 22590,
+      "union_area": 22590,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          84
+        ],
+        [
+          60,
+          160,
+          1310,
+          164
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9699,
+      "dark_outside": 301,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          53,
+          73,
+          1318,
+          108
+        ],
+        [
+          53,
+          153,
+          1318,
+          188
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.17",
+      "ink_value": 149,
+      "reason": "residual",
+      "style": "B",
+      "unclipped_union_area": 88550,
+      "union_area": 88550,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          100
+        ],
+        [
+          60,
+          160,
+          1310,
+          180
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9699,
+      "dark_outside": 301,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          0,
+          0,
+          1253,
+          7
+        ],
+        [
+          58,
+          158,
+          1313,
+          167
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.18",
+      "ink_value": 149,
+      "reason": "residual",
+      "style": "C",
+      "unclipped_union_area": 22590,
+      "union_area": 20066,
+      "words": [
+        [
+          0,
+          0,
+          1250,
+          4
+        ],
+        [
+          60,
+          160,
+          1310,
+          164
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9699,
+      "dark_outside": 301,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          98,
+          73,
+          1363,
+          108
+        ],
+        [
+          144,
+          76,
+          1302,
+          105
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.19",
+      "ink_value": 149,
+      "reason": "residual",
+      "style": "D",
+      "unclipped_union_area": 44275,
+      "union_area": 44275,
+      "words": [
+        [
+          105,
+          80,
+          1355,
+          100
+        ],
+        [
+          150,
+          82,
+          1295,
+          98
+        ]
+      ]
+    },
+    {
+      "background_value": 150,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 9699,
+      "dark_outside": 301,
+      "dark_total": 10000,
+      "expanded": [
+        [
+          53,
+          73,
+          1318,
+          108
+        ],
+        [
+          53,
+          153,
+          1318,
+          188
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.20",
+      "ink_value": 149,
+      "reason": "residual",
+      "style": "E",
+      "unclipped_union_area": 88550,
+      "union_area": 88550,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          100
+        ],
+        [
+          60,
+          160,
+          1310,
+          180
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 0,
+      "dark_outside": 0,
+      "dark_total": 0,
+      "expanded": [
+        [
+          58,
+          78,
+          1313,
+          87
+        ],
+        [
+          58,
+          158,
+          1313,
+          167
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.21",
+      "ink_value": 149,
+      "reason": "zero_ink",
+      "style": "A",
+      "unclipped_union_area": 22590,
+      "union_area": 22590,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          84
+        ],
+        [
+          60,
+          160,
+          1310,
+          164
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 0,
+      "dark_outside": 0,
+      "dark_total": 0,
+      "expanded": [
+        [
+          53,
+          73,
+          1318,
+          108
+        ],
+        [
+          53,
+          153,
+          1318,
+          188
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.22",
+      "ink_value": 149,
+      "reason": "zero_ink",
+      "style": "B",
+      "unclipped_union_area": 88550,
+      "union_area": 88550,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          100
+        ],
+        [
+          60,
+          160,
+          1310,
+          180
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 0,
+      "dark_outside": 0,
+      "dark_total": 0,
+      "expanded": [
+        [
+          0,
+          0,
+          1253,
+          7
+        ],
+        [
+          58,
+          158,
+          1313,
+          167
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.23",
+      "ink_value": 149,
+      "reason": "zero_ink",
+      "style": "C",
+      "unclipped_union_area": 22590,
+      "union_area": 20066,
+      "words": [
+        [
+          0,
+          0,
+          1250,
+          4
+        ],
+        [
+          60,
+          160,
+          1310,
+          164
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 0,
+      "dark_outside": 0,
+      "dark_total": 0,
+      "expanded": [
+        [
+          98,
+          73,
+          1363,
+          108
+        ],
+        [
+          144,
+          76,
+          1302,
+          105
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.24",
+      "ink_value": 149,
+      "reason": "zero_ink",
+      "style": "D",
+      "unclipped_union_area": 44275,
+      "union_area": 44275,
+      "words": [
+        [
+          105,
+          80,
+          1355,
+          100
+        ],
+        [
+          150,
+          82,
+          1295,
+          98
+        ]
+      ]
+    },
+    {
+      "background_value": 150,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 0,
+      "dark_outside": 0,
+      "dark_total": 0,
+      "expanded": [
+        [
+          53,
+          73,
+          1318,
+          108
+        ],
+        [
+          53,
+          153,
+          1318,
+          188
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.25",
+      "ink_value": 149,
+      "reason": "zero_ink",
+      "style": "E",
+      "unclipped_union_area": 88550,
+      "union_area": 88550,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          100
+        ],
+        [
+          60,
+          160,
+          1310,
+          180
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 4000,
+      "dark_outside": 0,
+      "dark_total": 4000,
+      "expanded": [
+        [
+          58,
+          78,
+          1313,
+          87
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.26",
+      "ink_value": 149,
+      "reason": "one_word",
+      "style": "A",
+      "unclipped_union_area": 11295,
+      "union_area": 11295,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          84
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 4000,
+      "dark_outside": 0,
+      "dark_total": 4000,
+      "expanded": [
+        [
+          53,
+          73,
+          1318,
+          108
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.27",
+      "ink_value": 149,
+      "reason": "one_word",
+      "style": "B",
+      "unclipped_union_area": 44275,
+      "union_area": 44275,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          100
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 4000,
+      "dark_outside": 0,
+      "dark_total": 4000,
+      "expanded": [
+        [
+          0,
+          0,
+          1253,
+          7
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.28",
+      "ink_value": 149,
+      "reason": "one_word",
+      "style": "C",
+      "unclipped_union_area": 11295,
+      "union_area": 8771,
+      "words": [
+        [
+          0,
+          0,
+          1250,
+          4
+        ]
+      ]
+    },
+    {
+      "background_value": 255,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 4000,
+      "dark_outside": 0,
+      "dark_total": 4000,
+      "expanded": [
+        [
+          98,
+          73,
+          1363,
+          108
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.29",
+      "ink_value": 149,
+      "reason": "one_word",
+      "style": "D",
+      "unclipped_union_area": 44275,
+      "union_area": 44275,
+      "words": [
+        [
+          105,
+          80,
+          1355,
+          100
+        ]
+      ]
+    },
+    {
+      "background_value": 150,
+      "canvas": [
+        1800,
+        600
+      ],
+      "dark_inside": 4000,
+      "dark_outside": 0,
+      "dark_total": 4000,
+      "expanded": [
+        [
+          53,
+          73,
+          1318,
+          108
+        ]
+      ],
+      "expected_layer": false,
+      "id": "073.30",
+      "ink_value": 149,
+      "reason": "one_word",
+      "style": "E",
+      "unclipped_union_area": 44275,
+      "union_area": 44275,
+      "words": [
+        [
+          60,
+          80,
+          1310,
+          100
+        ]
+      ]
+    }
+  ],
+  "coordinate_system": "half-open pixels at 150 DPI",
+  "seed": 73073,
+  "version": 1
+}

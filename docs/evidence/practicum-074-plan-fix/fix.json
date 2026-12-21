@@ -1,0 +1,38 @@
+{
+  "cards": 75,
+  "dense_union_iou": "29/31",
+  "mask_pairs": {
+    "base": 10,
+    "shift": 10
+  },
+  "rejected": [
+    "lost_shift",
+    "pitch",
+    "clip",
+    "lost_y"
+  ],
+  "short": {
+    "073.11": {
+      "dx": 8,
+      "dy": 0,
+      "original": 300,
+      "original_pass": true,
+      "shifted": 348,
+      "shifted_pass": false
+    },
+    "073.16": {
+      "dx": 8,
+      "dy": 0,
+      "original": 301,
+      "original_pass": false,
+      "shifted": 349,
+      "shifted_pass": false
+    }
+  },
+  "thresholds": [
+    "1/4",
+    "1/2",
+    "3/4"
+  ],
+  "unique": 75
+}

@@ -1,0 +1,43 @@
+{
+  "073.11": {
+    "actual_histogram": [
+      10000,
+      324
+    ],
+    "check": [
+      "ink_rectangles",
+      "073.11",
+      8
+    ],
+    "rejected": true
+  },
+  "074.01": {
+    "check": [
+      "parser_positions",
+      "074.01"
+    ],
+    "rejected": true
+  },
+  "074.11": {
+    "check": [
+      "parser_positions",
+      "074.11"
+    ],
+    "rejected": true
+  },
+  "074.26": {
+    "check": [
+      "parser_positions",
+      "074.26"
+    ],
+    "rejected": true
+  },
+  "074.26.mask": {
+    "check": [
+      "mask_iou",
+      "074.26",
+      "1"
+    ],
+    "rejected": true
+  }
+}

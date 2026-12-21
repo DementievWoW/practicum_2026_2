@@ -1,0 +1,18 @@
+{
+  "clip": {
+    "build_exit": 0,
+    "check_exit": 1
+  },
+  "lost_shift": {
+    "build_exit": 0,
+    "check_exit": 1
+  },
+  "lost_y": {
+    "build_exit": 0,
+    "check_exit": 1
+  },
+  "pitch": {
+    "build_exit": 0,
+    "check_exit": 1
+  }
+}

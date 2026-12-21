@@ -1,0 +1,379 @@
+{
+  "archives": {
+    "073-fix": "941f6d22f48a480a8308166b180ec0b847e546f33c1c390a10967c018bea4cb5",
+    "074": "a3c080a3d55d9925985afb9c98e000b7cd31448a532d54b2cb3fdb273708bb84",
+    "074-fix": "9663a2a593afb447724d95a2c94f702ce4fb2fb124e26a5973f8c5c69cbac39e",
+    "074-plan-fix": "77f0bd9410a6e6ee2b3af6dc1ff607fb2c74a103eb68927cef06994948f19057"
+  },
+  "controls_073": {
+    "identical_outputs": [
+      "controls.json",
+      "controls/073.11-shrink_one_bottom.png",
+      "controls/073.11-shrink_one_left.png",
+      "controls/073.11-shrink_one_right.png",
+      "controls/073.11-shrink_one_top.png",
+      "controls/073.12-omit_second_zone.png",
+      "controls/073.12-shrink_one_bottom.png",
+      "controls/073.12-shrink_one_left.png",
+      "controls/073.12-shrink_one_right.png",
+      "controls/073.12-shrink_one_top.png",
+      "controls/073.13-right-edge.png",
+      "controls/073.15-omit_second_zone.png",
+      "controls/omitted-300.png",
+      "controls/omitted-301.png",
+      "controls/stamp-300.png",
+      "controls/stamp-301.png",
+      "repair-tests.json"
+    ],
+    "inputs": 60
+  },
+  "differential": {
+    "073.11": {
+      "fix_rejected_at": [
+        "ink_residual",
+        "073.11",
+        8
+      ],
+      "mutation": {
+        "accepted": false,
+        "after": [
+          60,
+          160,
+          1310,
+          164
+        ],
+        "before": [
+          68.0,
+          160.0,
+          1318.0,
+          164.0
+        ],
+        "count": 1,
+        "first_word": 1,
+        "measured": [
+          10000,
+          324
+        ]
+      },
+      "original_identical_files": 91
+    },
+    "074.01": {
+      "fix_rejected_at": [
+        "parser_positions",
+        "074.01"
+      ],
+      "mutation": {
+        "after": [
+          971,
+          220,
+          975,
+          228
+        ],
+        "before": [
+          970,
+          220,
+          974,
+          228
+        ],
+        "count": 1,
+        "first_word": 119
+      },
+      "original_identical_files": 91
+    },
+    "074.11": {
+      "fix_rejected_at": [
+        "parser_positions",
+        "074.11"
+      ],
+      "mutation": {
+        "after": [
+          0,
+          100,
+          104,
+          108
+        ],
+        "before": [
+          -2,
+          100,
+          104,
+          108
+        ],
+        "count": 1,
+        "first_word": 0
+      },
+      "original_identical_files": 91
+    },
+    "074.26": {
+      "fix_rejected_at": [
+        "parser_positions",
+        "074.26"
+      ],
+      "mutation": {
+        "after": [
+          100,
+          100,
+          104,
+          108
+        ],
+        "before": [
+          108,
+          100,
+          112,
+          108
+        ],
+        "count": 120,
+        "first_word": 0,
+        "iou_after": {
+          "intersection": 3840,
+          "iou": "1",
+          "union": 3840
+        },
+        "iou_before": {
+          "intersection": 0,
+          "iou": "0",
+          "union": 7680
+        }
+      },
+      "original_identical_files": 91
+    }
+  },
+  "long": {
+    "decisions": {
+      "primary": {
+        "accepted": 15,
+        "bounds": 10,
+        "size": 5
+      },
+      "supplementary": {
+        "accepted": 40,
+        "bounds": 0,
+        "size": 5
+      }
+    },
+    "pairs": {
+      "074.26": {
+        "shift": [
+          8,
+          0
+        ],
+        "stationary": {
+          "intersection": 3840,
+          "iou": "1",
+          "union": 3840
+        },
+        "union": {
+          "intersection": 0,
+          "iou": "0",
+          "union": 7680
+        },
+        "word_iou": {
+          "0": 120
+        }
+      },
+      "074.26--8": {
+        "shift": [
+          -8,
+          0
+        ],
+        "stationary": {
+          "intersection": 3840,
+          "iou": "1",
+          "union": 3840
+        },
+        "union": {
+          "intersection": 0,
+          "iou": "0",
+          "union": 7680
+        },
+        "word_iou": {
+          "0": 120
+        }
+      },
+      "074.27": {
+        "shift": [
+          0,
+          8
+        ],
+        "stationary": {
+          "intersection": 3840,
+          "iou": "1",
+          "union": 3840
+        },
+        "union": {
+          "intersection": 0,
+          "iou": "0",
+          "union": 7680
+        },
+        "word_iou": {
+          "0": 120
+        }
+      },
+      "074.27--8": {
+        "shift": [
+          0,
+          -8
+        ],
+        "stationary": {
+          "intersection": 3840,
+          "iou": "1",
+          "union": 3840
+        },
+        "union": {
+          "intersection": 0,
+          "iou": "0",
+          "union": 7680
+        },
+        "word_iou": {
+          "0": 120
+        }
+      },
+      "074.28": {
+        "shift": [
+          8,
+          0
+        ],
+        "stationary": {
+          "intersection": 3840,
+          "iou": "1",
+          "union": 3840
+        },
+        "union": {
+          "intersection": 0,
+          "iou": "0",
+          "union": 7680
+        },
+        "word_iou": {
+          "0": 120
+        }
+      },
+      "074.28--8": {
+        "shift": [
+          -8,
+          0
+        ],
+        "stationary": {
+          "intersection": 3840,
+          "iou": "1",
+          "union": 3840
+        },
+        "union": {
+          "intersection": 0,
+          "iou": "0",
+          "union": 7680
+        },
+        "word_iou": {
+          "0": 120
+        }
+      },
+      "074.29": {
+        "shift": [
+          0,
+          8
+        ],
+        "stationary": {
+          "intersection": 3840,
+          "iou": "1",
+          "union": 3840
+        },
+        "union": {
+          "intersection": 0,
+          "iou": "0",
+          "union": 7680
+        },
+        "word_iou": {
+          "0": 120
+        }
+      },
+      "074.29--8": {
+        "shift": [
+          0,
+          -8
+        ],
+        "stationary": {
+          "intersection": 3840,
+          "iou": "1",
+          "union": 3840
+        },
+        "union": {
+          "intersection": 0,
+          "iou": "0",
+          "union": 7680
+        },
+        "word_iou": {
+          "0": 120
+        }
+      },
+      "074.30": {
+        "shift": [
+          8,
+          8
+        ],
+        "stationary": {
+          "intersection": 3840,
+          "iou": "1",
+          "union": 3840
+        },
+        "union": {
+          "intersection": 0,
+          "iou": "0",
+          "union": 7680
+        },
+        "word_iou": {
+          "0": 120
+        }
+      },
+      "074.30--8": {
+        "shift": [
+          -8,
+          -8
+        ],
+        "stationary": {
+          "intersection": 3840,
+          "iou": "1",
+          "union": 3840
+        },
+        "union": {
+          "intersection": 0,
+          "iou": "0",
+          "union": 7680
+        },
+        "word_iou": {
+          "0": 120
+        }
+      }
+    },
+    "projected_words": 6600,
+    "size_only_projected_iou_one": [
+      "074.01",
+      "074.02",
+      "074.03",
+      "074.04",
+      "074.05",
+      "074.01--2",
+      "074.02--2",
+      "074.03--2",
+      "074.04--2",
+      "074.05--2"
+    ],
+    "unique_inputs": 75,
+    "unique_stationary_xml": 3
+  },
+  "short": {
+    "073.11+0": {
+      "accepted": true,
+      "residual": 300
+    },
+    "073.11+8": {
+      "accepted": false,
+      "residual": 348
+    },
+    "073.16+0": {
+      "accepted": false,
+      "residual": 301
+    },
+    "073.16+8": {
+      "accepted": false,
+      "residual": 349
+    }
+  }
+}
