@@ -1,0 +1,62 @@
+{
+  "source_commit": "f8a8c2f6ca058e5d3e23427cf15dcd2a0bd2f454",
+  "branch": "codex/post074-architecture-lab",
+  "coordinator": {
+    "model": "gpt-6.2-sol",
+    "effort": "max"
+  },
+  "status": "done",
+  "verdict": "ACCEPT fix1 for experiment; reject automatic selection",
+  "prior_state_sha256": "99120032fdef96e586bf7aeb6db50402a980c7a225575eff1b01956a90d98a22",
+  "verified_manifest_sha256": "5912da07047a7e3962bb251f227ad8334478feffede8dc5c1f074d9ac44680e9",
+  "luna_manifest_sha256": "937b45d7960b4f0299a9bbbdcca9e9127f07313ba752e68b5ffe6f01b1a184f2",
+  "sol_manifest_sha256": "83e4580ff53476e097658017f31ebddf16f2845cebe06d0467a46f43e7b7375a",
+  "coordinator_report_sha256": "2a1d52e7e4467201712c16121797b88b32730c0b26c447cc052ce32dec8114a7",
+  "tests": {
+    "luna": 15,
+    "author_probes": 20,
+    "sol_previous": 12,
+    "sol_independent": 162,
+    "coordinator": 36,
+    "mutations": 9,
+    "annotations": 192,
+    "previous_annotations": 229
+  },
+  "outcome": {
+    "full": [
+      432,
+      0,
+      192
+    ],
+    "one": [
+      480,
+      48,
+      144
+    ],
+    "two": [
+      456,
+      24,
+      168
+    ],
+    "review_covered": 192
+  },
+  "next_plan": "research/post074-architecture/geometry-recheck/PLAN.md",
+  "next_plan_sha256": "48c466370730817921c38180c043ad1ac9f654379fbef161a083a3a412d0f1fd",
+  "separate_stage": {
+    "status": "awaiting_owner",
+    "source": "docs/practicum-post074-bindings-luna-fix1-protocol-fix-astra.md",
+    "sha256": "8deb048ff833141e74f927e3a942d0a9f30a93ea7af39d2a6cbbbb22b85a459c",
+    "decisions": [
+      "visibility threshold",
+      "CPU budget"
+    ],
+    "executed": false
+  },
+  "open": [
+    "Scope",
+    "Score",
+    "real quality",
+    "real coverage"
+  ],
+  "limits": "Local synthetic row ownership only. No OCR, training, GPU, external actions, network, servers, sync, trade, devices, weapons or heavy work. mike-fleet plan only. Preserve submission and other changes."
+}

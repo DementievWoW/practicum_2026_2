@@ -1,0 +1,46 @@
+{
+  "branch": "codex/post074-architecture-lab",
+  "source_commit": "f8a8c2f6ca058e5d3e23427cf15dcd2a0bd2f454",
+  "plan": "PLAN.md",
+  "plan_sha256": "48c466370730817921c38180c043ad1ac9f654379fbef161a083a3a412d0f1fd",
+  "baseline_sha256": "15533d441a47ea2700c1bcdbe481a4ca258d38aac91fc78d605cf8451cf9d238",
+  "predecessor": "../ownership-context/acceptance.sha256",
+  "predecessor_sha256": "54488684d6b76657e51f58c963b2fa33d0024ac8b1c58c6fc5c5a61e6d92f9f4",
+  "coordinator": {
+    "model": "gpt-6.2-sol",
+    "effort": "max"
+  },
+  "status": "run",
+  "phase": "1.01–4.10, 5.01–5.04",
+  "workers": [
+    {
+      "name": "luna_geometry_recheck",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "task": "Implement frozen geometry plan, 50 single and 15 paired perturbations, negative tests and reproduction",
+      "status": "pending"
+    }
+  ],
+  "pending": [
+    "5.05 Sol medium independent review",
+    "5.06–5.10 Sol max acceptance and next plan"
+  ],
+  "separate_stage": {
+    "status": "awaiting_owner",
+    "source": "docs/practicum-post074-bindings-luna-fix1-protocol-fix-astra.md",
+    "sha256": "8deb048ff833141e74f927e3a942d0a9f30a93ea7af39d2a6cbbbb22b85a459c",
+    "decisions": [
+      "visibility threshold",
+      "CPU budget"
+    ],
+    "executed": false
+  },
+  "open": [
+    "Scope",
+    "Score",
+    "real quality",
+    "real coverage"
+  ],
+  "limits": "Local synthetic row ownership only. No OCR, training, GPU, external actions, network, servers, sync, trade, devices, weapons or heavy work. mike-fleet plan only. Preserve submission and other changes.",
+  "fleet_revision_before": 620
+}
