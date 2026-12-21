@@ -1,0 +1,113 @@
+{
+  "dev": {
+    "dictionary": {
+      "n": 1584,
+      "correct": 1584,
+      "false_accept": 0,
+      "missed": 0,
+      "wrong_type": 0
+    },
+    "model": {
+      "n": 1584,
+      "correct": 1584,
+      "false_accept": 0,
+      "missed": 0,
+      "wrong_type": 0
+    },
+    "threshold_0.7": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0,
+      "missed": 300,
+      "wrong_type": 0
+    },
+    "threshold_0.9": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0,
+      "missed": 300,
+      "wrong_type": 0
+    },
+    "threshold_0.99": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0,
+      "missed": 300,
+      "wrong_type": 0
+    }
+  },
+  "test": {
+    "dictionary": {
+      "n": 1584,
+      "correct": 1584,
+      "false_accept": 0,
+      "missed": 0,
+      "wrong_type": 0
+    },
+    "model": {
+      "n": 1584,
+      "correct": 1584,
+      "false_accept": 0,
+      "missed": 0,
+      "wrong_type": 0
+    },
+    "threshold_0.7": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0,
+      "missed": 300,
+      "wrong_type": 0
+    },
+    "threshold_0.9": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0,
+      "missed": 300,
+      "wrong_type": 0
+    },
+    "threshold_0.99": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0,
+      "missed": 300,
+      "wrong_type": 0
+    }
+  },
+  "challenge": {
+    "dictionary": {
+      "n": 768,
+      "correct": 648,
+      "false_accept": 0,
+      "missed": 120,
+      "wrong_type": 0
+    },
+    "model": {
+      "n": 768,
+      "correct": 648,
+      "false_accept": 0,
+      "missed": 120,
+      "wrong_type": 0
+    },
+    "threshold_0.7": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0,
+      "missed": 144,
+      "wrong_type": 0
+    },
+    "threshold_0.9": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0,
+      "missed": 144,
+      "wrong_type": 0
+    },
+    "threshold_0.99": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0,
+      "missed": 144,
+      "wrong_type": 0
+    }
+  }
+}

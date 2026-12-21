@@ -1,0 +1,380 @@
+[
+  {
+    "mode": "raw",
+    "hidden": 0,
+    "seed": 47,
+    "features": 283,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "raw",
+    "hidden": 0,
+    "seed": 73,
+    "features": 283,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "raw",
+    "hidden": 32,
+    "seed": 47,
+    "features": 283,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "raw",
+    "hidden": 32,
+    "seed": 73,
+    "features": 283,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "raw",
+    "hidden": 96,
+    "seed": 47,
+    "features": 283,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "raw",
+    "hidden": 96,
+    "seed": 73,
+    "features": 283,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "aligned",
+    "hidden": 0,
+    "seed": 47,
+    "features": 19,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "aligned",
+    "hidden": 0,
+    "seed": 73,
+    "features": 19,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "aligned",
+    "hidden": 32,
+    "seed": 47,
+    "features": 19,
+    "dev": {
+      "n": 1584,
+      "correct": 1440,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1440,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 636,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "aligned",
+    "hidden": 32,
+    "seed": 73,
+    "features": 19,
+    "dev": {
+      "n": 1584,
+      "correct": 1584,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1584,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 648,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "aligned",
+    "hidden": 96,
+    "seed": 47,
+    "features": 19,
+    "dev": {
+      "n": 1584,
+      "correct": 1584,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1584,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 648,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "aligned",
+    "hidden": 96,
+    "seed": 73,
+    "features": 19,
+    "dev": {
+      "n": 1584,
+      "correct": 1584,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1584,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 648,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "aligned_full",
+    "hidden": 0,
+    "seed": 47,
+    "features": 291,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "aligned_full",
+    "hidden": 0,
+    "seed": 73,
+    "features": 291,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "aligned_full",
+    "hidden": 32,
+    "seed": 47,
+    "features": 291,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "aligned_full",
+    "hidden": 32,
+    "seed": 73,
+    "features": 291,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "aligned_full",
+    "hidden": 96,
+    "seed": 47,
+    "features": 291,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  },
+  {
+    "mode": "aligned_full",
+    "hidden": 96,
+    "seed": 73,
+    "features": 291,
+    "dev": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "test": {
+      "n": 1584,
+      "correct": 1284,
+      "false_accept": 0
+    },
+    "challenge": {
+      "n": 768,
+      "correct": 624,
+      "false_accept": 0
+    }
+  }
+]
