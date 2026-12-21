@@ -61,7 +61,7 @@ class Tests(unittest.TestCase):
             m.require_classes(Rows(toy_rows()[:-1]), Foundation.labels)
 
     def test_streaming_subset_hashes_and_overlap(self):
-        with tempfile.TemporaryDirectory(dir="/tmp/kilo") as directory:
+        with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "toy.jsonl"
             path.write_text("\n".join(json.dumps(r) for r in toy_rows()))
             a = m.Documents(path, Foundation.labels, Foundation.all_labels, 10, 51)
@@ -130,7 +130,7 @@ class Tests(unittest.TestCase):
         self.assertAlmostEqual(meter.report()["Q"], 1 / 51)
         self.assertEqual(meter.report()["exact_f1"], 1)
         engine.metadata = {"toy": True}
-        with tempfile.TemporaryDirectory(dir="/tmp/kilo") as directory, \
+        with tempfile.TemporaryDirectory() as directory, \
                 patch.object(m, "source_hashes", return_value={"toy": "fixed"}), \
                 patch.object(m, "Foundation", return_value=Foundation()):
             path = Path(directory) / "model.pt"
@@ -146,7 +146,7 @@ class Tests(unittest.TestCase):
                 m.load(path)
 
     def test_final_is_frozen_and_only_reads_holdout(self):
-        with tempfile.TemporaryDirectory(dir="/tmp/kilo") as directory:
+        with tempfile.TemporaryDirectory() as directory:
             out = Path(directory)
             engine = SimpleNamespace(foundation=Foundation(), fingerprint="frozen", thresholds={},
                                      metadata={"size": 80000, "inputs": {
@@ -196,7 +196,7 @@ class Tests(unittest.TestCase):
 
     def test_fit_cli_selects_exact_source_and_never_opens_final(self):
         for size in (80000, 1696):
-            with self.subTest(size=size), tempfile.TemporaryDirectory(dir="/tmp/kilo") as directory:
+            with self.subTest(size=size), tempfile.TemporaryDirectory() as directory:
                 inputs = []
 
                 def documents(path, *args, inputs=inputs, **kwargs):

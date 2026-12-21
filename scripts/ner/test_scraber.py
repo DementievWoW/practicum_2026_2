@@ -106,7 +106,7 @@ class ScraberTests(unittest.TestCase):
         self.assertEqual({k[:2] for k in scores["retype"]}, set(pool))
         self.assertGreater(len(scores["both"]), len(scores["retype"]))
         engine.thresholds = dict.fromkeys(s.MODES, 0.01)
-        with tempfile.TemporaryDirectory(dir="/tmp/kilo") as directory:
+        with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "model.json"
             with (
                 patch.object(s, "source_hashes", return_value={"test": "fixed"}),
@@ -161,7 +161,7 @@ class ScraberTests(unittest.TestCase):
         blind = [
             {"id": "blind", "family_id": "new-family", "text": "unseen", "entities": []}
         ]
-        with tempfile.TemporaryDirectory(dir="/tmp/kilo") as directory:  # noqa: SIM117
+        with tempfile.TemporaryDirectory() as directory:  # noqa: SIM117
             with (
                 patch.object(s, "load", return_value=engine) as load,
                 patch.object(s, "read_rows", return_value=blind) as read,

@@ -48,7 +48,7 @@ def fit_model(rows, texts, labels):
     classifier = CatBoostClassifier(**PARAMS)
     # Обучение и пакетный predict_proba используют матрицу только выбранных признаков.
     classifier.fit(matrix[:, columns].astype(np.float32), targets)
-    with tempfile.TemporaryDirectory(prefix="econ06-", dir="/tmp/kilo") as directory:
+    with tempfile.TemporaryDirectory(prefix="econ06-") as directory:
         path = Path(directory) / "model.json"
         classifier.save_model(str(path), format="json")
         artifact = json.loads(path.read_text(encoding="utf-8"))
@@ -72,7 +72,7 @@ def load_pipeline(model):
     vectorizer.vocabulary_ = model["vocabulary"]
     vectorizer.feature_names_ = model["feature_names"]
     classifier = CatBoostClassifier(thread_count=4)
-    with tempfile.TemporaryDirectory(prefix="econ06-", dir="/tmp/kilo") as directory:
+    with tempfile.TemporaryDirectory(prefix="econ06-") as directory:
         path = Path(directory) / "model.json"
         path.write_text(json.dumps(model["catboost_model"]), encoding="utf-8")
         classifier.load_model(str(path), format="json")
