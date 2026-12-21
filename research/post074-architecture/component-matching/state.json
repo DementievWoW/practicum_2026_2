@@ -1,0 +1,44 @@
+{
+  "branch": "codex/post074-architecture-lab",
+  "coordinator": {
+    "model": "gpt-6.2-sol",
+    "effort": "max"
+  },
+  "predecessor": "../geometry-recheck/manifest.sha256",
+  "predecessor_sha256": "b7dc34c871a40de3f9c18c62349ff142b6abc8bfb8f7331fbb25ae3fb6082f6f",
+  "plan": "PLAN.md",
+  "plan_sha256": "3b571cf04ce9537507370ed282e3f573a008c75169fdd1977d51924eefd43075",
+  "status": "run",
+  "phase": "1.01–4.10, 5.01–5.02",
+  "workers": [
+    {
+      "name": "luna_component_matching",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "task": "component graph assignment on frozen synthetic corpus",
+      "status": "pending"
+    }
+  ],
+  "pending": [
+    "5.03–5.04 independent Sol medium",
+    "5.05–5.10 Sol max acceptance and next plan"
+  ],
+  "separate_stage": {
+    "status": "awaiting_owner",
+    "source": "docs/practicum-post074-bindings-luna-fix1-protocol-fix-astra.md",
+    "sha256": "8deb048ff833141e74f927e3a942d0a9f30a93ea7af39d2a6cbbbb22b85a459c",
+    "decisions": [
+      "visibility threshold",
+      "CPU budget"
+    ],
+    "executed": false
+  },
+  "open": [
+    "Scope",
+    "Score",
+    "real quality",
+    "real coverage"
+  ],
+  "limits": "Local synthetic row ownership only. No OCR, training, GPU, external actions, network, servers, sync, trade, devices, weapons or heavy work. mike-fleet plan only. Preserve submission and other changes.",
+  "fleet_revision_before": 624
+}

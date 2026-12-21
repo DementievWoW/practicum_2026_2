@@ -1,0 +1,93 @@
+{
+  "combined": {
+    "fn": 8,
+    "fp": 1,
+    "note_assignments": [
+      [
+        [
+          "ГОРОД",
+          [
+            120,
+            40,
+            184,
+            60
+          ],
+          [
+            120,
+            76,
+            184,
+            172
+          ]
+        ],
+        1
+      ]
+    ],
+    "tp": 0
+  },
+  "copy": {
+    "fn": 8,
+    "fp": 1,
+    "note_assignments": [
+      [
+        [
+          "ГОРОД",
+          [
+            120,
+            40,
+            184,
+            60
+          ],
+          [
+            120,
+            152,
+            184,
+            172
+          ]
+        ],
+        1
+      ]
+    ],
+    "tp": 0
+  },
+  "correct": {
+    "fn": 7,
+    "fp": 0,
+    "note_assignments": [],
+    "tp": 1
+  },
+  "metric_mutations_rejected": [
+    "duplicate record",
+    "same-count FP substitution with consistent list edits"
+  ],
+  "partial": {
+    "fn": 8,
+    "fp": 1,
+    "note_assignments": [],
+    "tp": 0
+  },
+  "repeated": {
+    "fn": 8,
+    "fp": 2,
+    "note_assignments": [
+      [
+        [
+          "ГОРОД",
+          [
+            120,
+            40,
+            184,
+            60
+          ],
+          [
+            120,
+            152,
+            184,
+            172
+          ]
+        ],
+        2
+      ]
+    ],
+    "tp": 0
+  }
+}

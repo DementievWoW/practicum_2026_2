@@ -10,21 +10,52 @@
     "model": "gpt-6.2-sol",
     "effort": "max"
   },
-  "status": "run",
-  "phase": "1.01–4.10, 5.01–5.04",
+  "status": "done",
+  "phase": "5.10",
   "workers": [
     {
       "name": "luna_geometry_recheck",
       "model": "gpt-6-luna",
       "effort": "max",
       "task": "Implement frozen geometry plan, 50 single and 15 paired perturbations, negative tests and reproduction",
-      "status": "pending"
+      "status": "reviewed, repair requested",
+      "manifest_sha256": "f15d71ace87e7a31d08f4eec6f6a7681ae923a40e6a8673a133d3ccb2754e21e",
+      "report_sha256": "6bb5953c13be72d9d1560fc2fcaaa4314e451825887929150b69b4882a70365f",
+      "inputs_sha256": "e72f973da121bd78615fe0850a3649dd21ab152d384086ba8171182935fb2a6b",
+      "metrics_sha256": "5f8d571ece985e88b35667742e7a97ae12b29a11cb421cd6e1c9f8c8cb750b40"
+    },
+    {
+      "name": "sol_geometry_recheck",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "task": "5.05 independent geometry, metric, mutation audit and replay",
+      "status": "REPAIR 2.06/3.04, author tests 4.09",
+      "manifest_sha256": "f54b5b96f9a844c1ecd8281295a92fc80587e6cd64f80bc214b0765b61b38f61",
+      "report_sha256": "bc3e090fb86f9a25285f37722ce6b353aae3d268720dd1f80e54deced27e2170",
+      "results_sha256": "a307cb32a4dd3d27573f14fcc22d97f542602503404a4a0fed56b902917a091a"
+    },
+    {
+      "name": "luna_geometry_recheck",
+      "model": "gpt-6-luna",
+      "effort": "max",
+      "task": "fix1 notes by physical unowned frames and metric mutation validation",
+      "status": "completed, fix1 reviewed",
+      "manifest_sha256": "7b7c8ccd9f6eaeafaca7ed112a7e16963abca09d0face4743e0009d3e7de91bd",
+      "report_sha256": "5adf66473c6b834401a4bfcfd015b171db8d34971b444178376c050d4ab6b0f4",
+      "diagnostics_sha256": "ad15eea9ed77ac16769df8cba710df4edd2106012b18506365fb9f7c63ff4c6e"
+    },
+    {
+      "name": "sol_geometry_recheck",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "task": "5.05 independent fix1 confirmation",
+      "status": "ACCEPT fix1",
+      "manifest_sha256": "447c28037d1495347ac4827c85d551b0688fe5d96189a35480a45d2eba8aa3c7",
+      "report_sha256": "0b98f785dc30d96ca2717f45ec634f362afbb81847fd13b2bd9c6ccd2e127cc0",
+      "results_sha256": "ffbe5d3a8476c3225f1d710808108cba0b467b967c84036dfdf968addbc4e6ee"
     }
   ],
-  "pending": [
-    "5.05 Sol medium independent review",
-    "5.06–5.10 Sol max acceptance and next plan"
-  ],
+  "pending": [],
   "separate_stage": {
     "status": "awaiting_owner",
     "source": "docs/practicum-post074-bindings-luna-fix1-protocol-fix-astra.md",
@@ -42,5 +73,50 @@
     "real coverage"
   ],
   "limits": "Local synthetic row ownership only. No OCR, training, GPU, external actions, network, servers, sync, trade, devices, weapons or heavy work. mike-fleet plan only. Preserve submission and other changes.",
-  "fleet_revision_before": 620
+  "fleet_revision_before": 620,
+  "initial_fleet_revision": 621,
+  "next_plan": "../component-matching/PLAN.md",
+  "next_plan_sha256": "3b571cf04ce9537507370ed282e3f573a008c75169fdd1977d51924eefd43075",
+  "verdict": "ACCEPT fix1 for experiment; reject automatic promotion",
+  "fleet_revision_before_acceptance": 624,
+  "report_sha256": "e4ea4c73aa529210acbd5651279634a0626be1478d29cee83f477dfddfdc6998",
+  "coordinator_summary_sha256": "689da04faa4762b29f5f464f601bfcb9c47fccd13dfe4c7d18d16ffdc499f223",
+  "coverage": {
+    "single_physical": 50,
+    "single_normalized": 46,
+    "clean_records": 50,
+    "clean_unique": 3,
+    "pair_AB": 15,
+    "pair_states": 60,
+    "pair_physical": 22,
+    "pair_normalized": 16,
+    "stored_results": 1120
+  },
+  "confirmed": {
+    "single_46a": [
+      347,
+      17,
+      70
+    ],
+    "single_layout_join": [
+      368,
+      11,
+      49
+    ],
+    "AB_46a": [
+      84,
+      12,
+      31
+    ],
+    "AB_layout_join": [
+      105,
+      10,
+      10
+    ],
+    "new_false_AB_layout_join": 2,
+    "common_misses": 49,
+    "width_common_misses": 38,
+    "independent_mutations": 271,
+    "independent_diagnostic_controls": 474
+  }
 }

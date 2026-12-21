@@ -1,0 +1,57 @@
+{
+  "joint_AB": {
+    "46a": [
+      84,
+      12,
+      31
+    ],
+    "defer": [
+      101,
+      13,
+      14
+    ],
+    "graph": [
+      101,
+      14,
+      14
+    ],
+    "layout": [
+      101,
+      14,
+      14
+    ],
+    "layout_join": [
+      105,
+      10,
+      10
+    ],
+    "mono": [
+      96,
+      14,
+      19
+    ],
+    "wide": [
+      101,
+      14,
+      14
+    ]
+  },
+  "prior_mutations": 271,
+  "stats": {
+    "arbitrary_note_controls": 3,
+    "bottom_touch": 37,
+    "cover": 37,
+    "empty_label_controls": 15,
+    "exact": 37,
+    "extra_metric_mutations_rejected": 3,
+    "left_touch": 37,
+    "normal_registry_controls": 160,
+    "pages": 160,
+    "partial": 37,
+    "repeat": 37,
+    "right_touch": 37,
+    "rotated_unowned_boxes": 2,
+    "top_touch": 37,
+    "unowned_boxes": 37
+  }
+}
