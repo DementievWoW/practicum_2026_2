@@ -8,8 +8,8 @@
   "predecessor_sha256": "df5dadc0476a0095dc80bdb5cad1cf26c97a594e07c0af5d9713a01230e16cee",
   "plan": "PLAN.md",
   "plan_sha256": "0581bc056e3fe0290afe1c6ee3e47d5b49792b2e2f61e710a757b172aed139e3",
-  "status": "run",
-  "phase": "REPAIR 4.03,4.06,4.07,4.09",
+  "status": "done",
+  "phase": "5.10",
   "workers": [
     {
       "name": "luna_cell_mask",
@@ -39,14 +39,25 @@
       "model": "gpt-6-luna",
       "effort": "max",
       "task": "fix1: true pair.4.3 with empty field, initially closed gap suite, five saved evidence mutations, unchanged data and results",
-      "status": "running"
+      "status": "completed",
+      "result": "luna-fix1/REPORT.md",
+      "report_sha256": "78f3553dbbe83ad638ff3456ae945bb10e65a3b339f7162bf29d931031569567",
+      "manifest_sha256": "a3cca1e13b0fb352c27cbfc6ab3edfac897b725effea677fc7685ddb4d49c511",
+      "dependencies_sha256": "1ed63fcf3c4539e859cbb88edef48ec664b59364d82cc5868a34547183c46599"
+    },
+    {
+      "name": "sol_cell_mask",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "task": "review fix1: paired physical empty/overlap, 25 actual gaps, exact five prior attacks and all regressions",
+      "status": "completed",
+      "verdict": "ACCEPT fix1",
+      "result": "sol-fix1/REPORT.md",
+      "report_sha256": "8609c03cd91a72800c6a9f135c8bc6a9f54059ece56cb81314b6eb52163f3021",
+      "manifest_sha256": "bd2b6572748847f78b1a21941412b4a87e985f517b38989a1f47944cfefb6695"
     }
   ],
-  "pending": [
-    "Luna fix1 for 4.03,4.06,4.07,4.09",
-    "Sol medium fix1 review",
-    "Sol max acceptance"
-  ],
+  "pending": [],
   "expected": {
     "physical": 48,
     "annotations": 78,
@@ -81,5 +92,71 @@
   "reference_sha256": "6af879f7a03c8ae40f3aee9eccc1e7bcecf067c4000faa9a98eaaac7eeb757df",
   "coordinator_summary_sha256": "a93d9296049b9a1e328901dea5c8945f1ace4071ecef333f94ec0cd1b57a4bba",
   "next_draft": "../role-constraints/PLAN.md",
-  "next_draft_sha256": "c695c59eaa6b00f099b6d367e204c3401845fc39659b31c51681e0fc4e22d790"
+  "next_draft_sha256": "c695c59eaa6b00f099b6d367e204c3401845fc39659b31c51681e0fc4e22d790",
+  "next_reference_sha256": "db081cd678bcd2a99b899241ba50ab6d94acb2e927096fd2e21c4998111257ae",
+  "verdict": "ACCEPT fix1 synthetic experiment",
+  "automatic_admission": "rejected (5.06)",
+  "report": "REPORT.md",
+  "report_sha256": "e3992850557b030a9102cfbf11f073312efef108a6339710f4f5949e7be58699",
+  "coordinator_validation_sha256": "3ee6c31ca376f9e5bb4970d1766c01cda5de00cefe8b0c3d4a96ba2a99864ece",
+  "next_plan": "../role-constraints/PLAN.md",
+  "next_plan_sha256": "c695c59eaa6b00f099b6d367e204c3401845fc39659b31c51681e0fc4e22d790",
+  "final_metrics": {
+    "physical": 48,
+    "annotations": 78,
+    "gold": 314,
+    "neighbor_gold": 260,
+    "focus_gold": 54,
+    "components": 262,
+    "closed_rectangles": 202,
+    "irregular_regions": 12,
+    "exterior_regions": 48,
+    "ink_pixels": 112860,
+    "page_pixels": 5667840,
+    "transformed": 64,
+    "base": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 314
+    },
+    "previous_component": {
+      "tp": 244,
+      "fp": 30,
+      "fn": 70
+    },
+    "mask": {
+      "tp": 278,
+      "fp": 6,
+      "fn": 36,
+      "gained_tp_vs_component": 52,
+      "lost_tp_vs_component": 18,
+      "new_fp_vs_component": 0,
+      "removed_fp_vs_component": 24,
+      "new_fp_vs_base": 6
+    },
+    "mask_hybrid": {
+      "tp": 278,
+      "fp": 6,
+      "fn": 36
+    },
+    "common_hybrid": {
+      "tp": 226,
+      "fp": 6,
+      "fn": 88
+    },
+    "actual_4_03_controls": 4,
+    "actual_single_pixel_gaps": 25,
+    "gap_histogram": {
+      "1": 5,
+      "2": 14,
+      "3": 6
+    },
+    "author_negative": 25,
+    "author_positive": 2,
+    "independent_additional_direct_probes": 22,
+    "independent_direct_as_expected": 20,
+    "audit_boundaries": 2,
+    "coordinator_permutations": 512,
+    "diagnostic_inputs_checked": 112
+  }
 }

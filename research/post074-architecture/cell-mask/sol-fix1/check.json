@@ -1,0 +1,1068 @@
+{
+  "diagnostic_operations": {
+    "original": {
+      "comparisons": 604080,
+      "intervals": 51744,
+      "pixels": 5667840
+    },
+    "transformed": {
+      "comparisons": 655440,
+      "intervals": 121616,
+      "pixels": 8845840
+    }
+  },
+  "gaps": {
+    "hist": {
+      "1": 5,
+      "2": 14,
+      "3": 6
+    },
+    "types": {
+      "corner": 4,
+      "internal-divider": 5,
+      "junction": 2,
+      "outer-horizontal": 10,
+      "outer-vertical": 4
+    },
+    "unique": 25
+  },
+  "pair403": [
+    {
+      "area": 0,
+      "filled": false,
+      "overlap": false,
+      "triples": [
+        [
+          "ГОРОД",
+          [
+            120,
+            40,
+            184,
+            60
+          ],
+          [
+            120,
+            76,
+            184,
+            96
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            340,
+            40,
+            404,
+            60
+          ],
+          [
+            340,
+            76,
+            404,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "area": 80,
+      "filled": false,
+      "overlap": true,
+      "triples": [
+        [
+          "ГОРОД",
+          [
+            120,
+            40,
+            184,
+            60
+          ],
+          [
+            120,
+            76,
+            184,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "area": 0,
+      "filled": true,
+      "overlap": false,
+      "triples": [
+        [
+          "ГОРОД",
+          [
+            120,
+            40,
+            184,
+            60
+          ],
+          [
+            120,
+            76,
+            184,
+            96
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            340,
+            40,
+            404,
+            60
+          ],
+          [
+            340,
+            76,
+            404,
+            96
+          ]
+        ],
+        [
+          "СТРАНА",
+          [
+            780,
+            40,
+            844,
+            60
+          ],
+          [
+            780,
+            76,
+            844,
+            96
+          ]
+        ]
+      ]
+    },
+    {
+      "area": 80,
+      "filled": true,
+      "overlap": true,
+      "triples": [
+        [
+          "ГОРОД",
+          [
+            120,
+            40,
+            184,
+            60
+          ],
+          [
+            120,
+            76,
+            184,
+            96
+          ]
+        ],
+        [
+          "СТРАНА",
+          [
+            780,
+            40,
+            844,
+            60
+          ],
+          [
+            780,
+            76,
+            844,
+            96
+          ]
+        ]
+      ]
+    }
+  ],
+  "prior": {
+    "annotations": 78,
+    "changed": 226,
+    "count": {
+      "closed_rectangles": 202,
+      "components": 262,
+      "gold": 314,
+      "ink": 112860
+    },
+    "strata": {
+      "A.base": {
+        "base_gain": 0,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 20,
+        "component_new_fp": 0,
+        "fn": 20,
+        "fp": 0,
+        "tp": 0
+      },
+      "A.common_hybrid": {
+        "base_gain": 20,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tp": 20
+      },
+      "A.component": {
+        "base_gain": 20,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 6,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 6,
+        "tp": 20
+      },
+      "A.mask": {
+        "base_gain": 20,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tp": 20
+      },
+      "A.mask_hybrid": {
+        "base_gain": 20,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tp": 20
+      },
+      "B.base": {
+        "base_gain": 0,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 46,
+        "component_new_fp": 0,
+        "fn": 46,
+        "fp": 0,
+        "tp": 0
+      },
+      "B.common_hybrid": {
+        "base_gain": 46,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 6,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 6,
+        "tp": 46
+      },
+      "B.component": {
+        "base_gain": 46,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 6,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 6,
+        "tp": 46
+      },
+      "B.mask": {
+        "base_gain": 46,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 6,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 6,
+        "tp": 46
+      },
+      "B.mask_hybrid": {
+        "base_gain": 46,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 6,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 6,
+        "tp": 46
+      },
+      "C.base": {
+        "base_gain": 0,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 20,
+        "component_new_fp": 0,
+        "fn": 26,
+        "fp": 0,
+        "tp": 0
+      },
+      "C.common_hybrid": {
+        "base_gain": 20,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 6,
+        "fp": 0,
+        "tp": 20
+      },
+      "C.component": {
+        "base_gain": 20,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 6,
+        "fp": 0,
+        "tp": 20
+      },
+      "C.mask": {
+        "base_gain": 26,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 6,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tp": 26
+      },
+      "C.mask_hybrid": {
+        "base_gain": 26,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 6,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tp": 26
+      },
+      "D.base": {
+        "base_gain": 0,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 20,
+        "component_new_fp": 0,
+        "fn": 26,
+        "fp": 0,
+        "tp": 0
+      },
+      "D.common_hybrid": {
+        "base_gain": 20,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 6,
+        "fp": 0,
+        "tp": 20
+      },
+      "D.component": {
+        "base_gain": 20,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 6,
+        "fp": 0,
+        "tp": 20
+      },
+      "D.mask": {
+        "base_gain": 26,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 6,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tp": 26
+      },
+      "D.mask_hybrid": {
+        "base_gain": 26,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 6,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 0,
+        "tp": 26
+      },
+      "E.base": {
+        "base_gain": 0,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 46,
+        "component_new_fp": 0,
+        "fn": 46,
+        "fp": 0,
+        "tp": 0
+      },
+      "E.common_hybrid": {
+        "base_gain": 40,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 6,
+        "component_new_fp": 0,
+        "fn": 6,
+        "fp": 0,
+        "tp": 40
+      },
+      "E.component": {
+        "base_gain": 46,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 6,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 6,
+        "tp": 46
+      },
+      "E.mask": {
+        "base_gain": 40,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 6,
+        "component_new_fp": 0,
+        "fn": 6,
+        "fp": 0,
+        "tp": 40
+      },
+      "E.mask_hybrid": {
+        "base_gain": 40,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 6,
+        "component_new_fp": 0,
+        "fn": 6,
+        "fp": 0,
+        "tp": 40
+      },
+      "F.base": {
+        "base_gain": 0,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 40,
+        "component_new_fp": 0,
+        "fn": 52,
+        "fp": 0,
+        "tp": 0
+      },
+      "F.common_hybrid": {
+        "base_gain": 40,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 12,
+        "fp": 0,
+        "tp": 40
+      },
+      "F.component": {
+        "base_gain": 40,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 12,
+        "fp": 0,
+        "tp": 40
+      },
+      "F.mask": {
+        "base_gain": 40,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 12,
+        "fp": 0,
+        "tp": 40
+      },
+      "F.mask_hybrid": {
+        "base_gain": 40,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 12,
+        "fp": 0,
+        "tp": 40
+      },
+      "G.base": {
+        "base_gain": 0,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 46,
+        "component_new_fp": 0,
+        "fn": 46,
+        "fp": 0,
+        "tp": 0
+      },
+      "G.common_hybrid": {
+        "base_gain": 40,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 6,
+        "component_new_fp": 0,
+        "fn": 6,
+        "fp": 0,
+        "tp": 40
+      },
+      "G.component": {
+        "base_gain": 46,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 6,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 0,
+        "fp": 6,
+        "tp": 46
+      },
+      "G.mask": {
+        "base_gain": 40,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 6,
+        "component_new_fp": 0,
+        "fn": 6,
+        "fp": 0,
+        "tp": 40
+      },
+      "G.mask_hybrid": {
+        "base_gain": 40,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 6,
+        "component_new_fp": 0,
+        "fn": 6,
+        "fp": 0,
+        "tp": 40
+      },
+      "H.base": {
+        "base_gain": 0,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 6,
+        "component_new_fp": 0,
+        "fn": 52,
+        "fp": 0,
+        "tp": 0
+      },
+      "H.common_hybrid": {
+        "base_gain": 0,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 6,
+        "component_loss": 6,
+        "component_new_fp": 0,
+        "fn": 52,
+        "fp": 0,
+        "tp": 0
+      },
+      "H.component": {
+        "base_gain": 6,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 6,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 46,
+        "fp": 6,
+        "tp": 6
+      },
+      "H.mask": {
+        "base_gain": 40,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 40,
+        "component_gone_fp": 6,
+        "component_loss": 6,
+        "component_new_fp": 0,
+        "fn": 12,
+        "fp": 0,
+        "tp": 40
+      },
+      "H.mask_hybrid": {
+        "base_gain": 40,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 40,
+        "component_gone_fp": 6,
+        "component_loss": 6,
+        "component_new_fp": 0,
+        "fn": 12,
+        "fp": 0,
+        "tp": 40
+      }
+    },
+    "totals": {
+      "base": {
+        "base_gain": 0,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 0,
+        "component_gain": 0,
+        "component_gone_fp": 30,
+        "component_loss": 244,
+        "component_new_fp": 0,
+        "fn": 314,
+        "fp": 0,
+        "tp": 0
+      },
+      "common_hybrid": {
+        "base_gain": 226,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 6,
+        "component_gain": 0,
+        "component_gone_fp": 24,
+        "component_loss": 18,
+        "component_new_fp": 0,
+        "fn": 88,
+        "fp": 6,
+        "tp": 226
+      },
+      "component": {
+        "base_gain": 244,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 30,
+        "component_gain": 0,
+        "component_gone_fp": 0,
+        "component_loss": 0,
+        "component_new_fp": 0,
+        "fn": 70,
+        "fp": 30,
+        "tp": 244
+      },
+      "mask": {
+        "base_gain": 278,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 6,
+        "component_gain": 52,
+        "component_gone_fp": 24,
+        "component_loss": 18,
+        "component_new_fp": 0,
+        "fn": 36,
+        "fp": 6,
+        "tp": 278
+      },
+      "mask_hybrid": {
+        "base_gain": 278,
+        "base_gone_fp": 0,
+        "base_loss": 0,
+        "base_new_fp": 6,
+        "component_gain": 52,
+        "component_gone_fp": 24,
+        "component_loss": 18,
+        "component_new_fp": 0,
+        "fn": 36,
+        "fp": 6,
+        "tp": 278
+      }
+    },
+    "transforms": 64
+  },
+  "prior_independent_controls": {
+    "controls": {
+      "closed-empty-neighbor": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            132,
+            19,
+            156,
+            35
+          ],
+          [
+            132,
+            52,
+            174,
+            68
+          ]
+        ]
+      ],
+      "conflict": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ]
+      ],
+      "cross-cell-by-one-pixel": [
+        [
+          "БАНК",
+          [
+            132,
+            19,
+            156,
+            35
+          ],
+          [
+            132,
+            52,
+            174,
+            68
+          ]
+        ]
+      ],
+      "line-overlap": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ]
+      ],
+      "outer-gap": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ]
+      ],
+      "single-divider-gap": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ]
+      ],
+      "split-note": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ]
+      ],
+      "touch": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            132,
+            19,
+            156,
+            35
+          ],
+          [
+            132,
+            52,
+            200,
+            68
+          ]
+        ]
+      ],
+      "touch-cell-without-ink": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            10,
+            49,
+            52,
+            65
+          ]
+        ],
+        [
+          "БАНК",
+          [
+            132,
+            19,
+            156,
+            35
+          ],
+          [
+            132,
+            52,
+            174,
+            68
+          ]
+        ]
+      ],
+      "two-roles": [
+        [
+          "ГОРОД",
+          [
+            15,
+            14,
+            39,
+            30
+          ],
+          [
+            15,
+            49,
+            57,
+            65
+          ]
+        ]
+      ]
+    },
+    "words": [
+      [
+        "City",
+        [
+          15,
+          14,
+          39,
+          30
+        ]
+      ],
+      [
+        "Flanira",
+        [
+          15,
+          49,
+          57,
+          65
+        ]
+      ],
+      [
+        "Bank",
+        [
+          132,
+          19,
+          156,
+          35
+        ]
+      ],
+      [
+        "Vernivo",
+        [
+          132,
+          52,
+          174,
+          68
+        ]
+      ],
+      [
+        "Citizenship",
+        [
+          261,
+          15,
+          327,
+          31
+        ]
+      ]
+    ]
+  },
+  "thickness": [
+    [
+      1,
+      [
+        65,
+        78
+      ]
+    ],
+    [
+      2,
+      [
+        44,
+        44
+      ]
+    ],
+    [
+      3,
+      [
+        18,
+        27
+      ]
+    ]
+  ]
+}

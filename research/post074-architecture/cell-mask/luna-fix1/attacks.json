@@ -1,0 +1,110 @@
+{
+  "coupled_mask_hash": {
+    "accepted": false,
+    "expected": false
+  },
+  "coupled_word_and_gold": {
+    "accepted": false,
+    "expected": false
+  },
+  "duplicate_region": {
+    "accepted": false,
+    "expected": false
+  },
+  "duplicate_transform": {
+    "accepted": false,
+    "expected": false
+  },
+  "false_bad_trace": {
+    "accepted": false,
+    "expected": false
+  },
+  "false_conflicts_trace": {
+    "accepted": false,
+    "expected": false
+  },
+  "missing_annotation": {
+    "accepted": false,
+    "expected": false
+  },
+  "missing_region": {
+    "accepted": false,
+    "expected": false
+  },
+  "missing_replay": {
+    "accepted": false,
+    "expected": false
+  },
+  "missing_transform_method": {
+    "accepted": false,
+    "expected": false
+  },
+  "positive_original": {
+    "accepted": true,
+    "expected": true
+  },
+  "positive_rect_and_method_permutation": {
+    "accepted": true,
+    "expected": true
+  },
+  "same_area_disconnected_pixels": {
+    "accepted": false,
+    "expected": false
+  },
+  "unowned_removed": {
+    "accepted": false,
+    "expected": false
+  },
+  "wrong_fragment": {
+    "accepted": false,
+    "expected": false
+  },
+  "wrong_labels": {
+    "accepted": false,
+    "expected": false
+  },
+  "wrong_merge_conflict_count": {
+    "accepted": false,
+    "expected": false
+  },
+  "wrong_metric": {
+    "accepted": false,
+    "expected": false
+  },
+  "wrong_normalized_count": {
+    "accepted": false,
+    "expected": false
+  },
+  "wrong_physical_box": {
+    "accepted": false,
+    "expected": false
+  },
+  "wrong_reason": {
+    "accepted": false,
+    "expected": false
+  },
+  "wrong_region_bbox": {
+    "accepted": false,
+    "expected": false
+  },
+  "wrong_rle_count": {
+    "accepted": false,
+    "expected": false
+  },
+  "wrong_room_id": {
+    "accepted": false,
+    "expected": false
+  },
+  "wrong_selected": {
+    "accepted": false,
+    "expected": false
+  },
+  "wrong_word_owner": {
+    "accepted": false,
+    "expected": false
+  },
+  "wrong_words": {
+    "accepted": false,
+    "expected": false
+  }
+}

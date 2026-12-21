@@ -1,0 +1,134 @@
+{
+  "diagnostic_comparisons_mutated": {
+    "accepted": true,
+    "diagnostic": true,
+    "expected": false,
+    "mirror": false
+  },
+  "duplicate_physical_triple": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  },
+  "duplicated_word_membership": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  },
+  "missing_physical_free_region": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  },
+  "missing_physical_triple": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  },
+  "positive_metric_multiset_order": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": true,
+    "mirror": false
+  },
+  "positive_metric_order_mirror": {
+    "accepted": true,
+    "diagnostic": false,
+    "expected": true,
+    "mirror": true
+  },
+  "positive_original": {
+    "accepted": true,
+    "diagnostic": false,
+    "expected": true,
+    "mirror": false
+  },
+  "positive_room_renumbering": {
+    "accepted": true,
+    "diagnostic": false,
+    "expected": true,
+    "mirror": false
+  },
+  "positive_transform_and_rect_order": {
+    "accepted": true,
+    "diagnostic": false,
+    "expected": true,
+    "mirror": false
+  },
+  "prior_duplicate_transform": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  },
+  "prior_equal_area_pixels": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  },
+  "prior_false_bad": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  },
+  "prior_false_conflicts": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  },
+  "prior_missing_method": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  },
+  "wrong_metric_multiplicity_with_snapshot_mirror": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": true
+  },
+  "wrong_metric_with_snapshot_mirror": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": true
+  },
+  "wrong_normalized_regions": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  },
+  "wrong_owner_with_regions": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  },
+  "wrong_physical_size": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  },
+  "wrong_reverse_word_box": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  },
+  "wrong_room_id": {
+    "accepted": false,
+    "diagnostic": false,
+    "expected": false,
+    "mirror": false
+  }
+}

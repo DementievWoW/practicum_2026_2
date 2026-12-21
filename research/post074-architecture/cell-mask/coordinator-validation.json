@@ -1,0 +1,12 @@
+{
+  "negative_operations_rejected": true,
+  "pages_with_diagnostic_operations": 112,
+  "reordered_lists": 512,
+  "same_count_false_triple_rejected": true,
+  "semantically_equivalent_order_accepted": true,
+  "sum_operations": {
+    "comparisons": 1259520,
+    "intervals": 173360,
+    "pixels": 14513680
+  }
+}

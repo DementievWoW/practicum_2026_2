@@ -1,0 +1,56 @@
+{
+  "branch": "codex/post074-architecture-lab",
+  "coordinator": {
+    "model": "gpt-6.2-sol",
+    "effort": "max"
+  },
+  "predecessor": "../cell-mask/manifest.sha256",
+  "predecessor_sha256": "3e09986c2b2e86df976e9119771bb0a31e996c8090febf37a43681256caabf84",
+  "plan": "PLAN.md",
+  "plan_sha256": "c695c59eaa6b00f099b6d367e204c3401845fc39659b31c51681e0fc4e22d790",
+  "reference": "REFERENCE.md",
+  "reference_sha256": "db081cd678bcd2a99b899241ba50ab6d94acb2e927096fd2e21c4998111257ae",
+  "status": "run",
+  "phase": "1.01–5.02 Luna max ready",
+  "workers": [],
+  "pending": [
+    "Luna max 1.01–5.02",
+    "Sol medium 5.03–5.04 independent review",
+    "Sol max 5.05–5.10 decision"
+  ],
+  "expected": {
+    "physical": 48,
+    "annotations": 64,
+    "gold_links": 56,
+    "admissible_worlds": 60,
+    "transformed": 48,
+    "small_cases": 256,
+    "strict_prediction_analytic": {
+      "tp": 28,
+      "fp": 0,
+      "fn": 28
+    }
+  },
+  "previous_verdict": "ACCEPT fix1 synthetic experiment",
+  "previous_automatic_admission": "rejected (5.06)",
+  "separate_stage": {
+    "status": "awaiting_owner",
+    "source": "docs/practicum-post074-bindings-luna-fix1-protocol-fix-astra.md",
+    "sha256": "8deb048ff833141e74f927e3a942d0a9f30a93ea7af39d2a6cbbbb22b85a459c",
+    "decisions": [
+      "visibility threshold",
+      "CPU budget"
+    ],
+    "executed": false
+  },
+  "open": [
+    "Scope",
+    "Score",
+    "real quality",
+    "real coverage"
+  ],
+  "limits": "Local synthetic row ownership only. No OCR, training, GPU, external actions, network, servers, sync, trade, devices, weapons or heavy work. mike-fleet plan only. Preserve submission and other changes.",
+  "fleet_revision_before": 635,
+  "fleet_key": "practicum-cell-mask-accept-role-constraints-20261221",
+  "initial_fleet_revision": 636
+}

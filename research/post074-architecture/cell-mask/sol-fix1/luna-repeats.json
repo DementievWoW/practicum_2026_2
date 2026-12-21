@@ -1,0 +1,27 @@
+{
+  "clean_rounds": [
+    {
+      "attacks": "6eb381f9cf528610c436582f2e2055f896e7fc60497f39904ba68f6e111b1aa8",
+      "audit": "da5d7e82db0119f35e0d0fb2859360b67f32a33fd566ca2eb869dab5745e2728",
+      "controls": "034798f76fbe997eabab0b3a9c3544ce3340713225a604abb95c7f7ef7cbfcfe",
+      "frozen_results": "b119c4785a2a3f3bf44ffa27555d9d9996a6de452e5e3ac56a03abd8499182f6",
+      "ids": "a337b8f75e12ffd25e6392377474b09be7fef51c2d4dffbbd11e9dac2efd38ed",
+      "prior_compare_before": "633ed2f02813fa71def193b3707b07719fdd1ec84af36f7608d6cab89f58afd2",
+      "prior_details": "61db7f85f650967bacd807a3327b6c4f98f814662814fc83db613dd5667e2245",
+      "prior_id_evidence": "6ff29d24bc40aea7188f2b825af2f8d02402e51cacf5f0500035ce32397acd89",
+      "prior_regression": "ab33e5819f308cb138b69d4ef777ab39807d519c871b2fea6ad9033f3d9d141b"
+    },
+    {
+      "attacks": "6eb381f9cf528610c436582f2e2055f896e7fc60497f39904ba68f6e111b1aa8",
+      "audit": "da5d7e82db0119f35e0d0fb2859360b67f32a33fd566ca2eb869dab5745e2728",
+      "controls": "034798f76fbe997eabab0b3a9c3544ce3340713225a604abb95c7f7ef7cbfcfe",
+      "frozen_results": "b119c4785a2a3f3bf44ffa27555d9d9996a6de452e5e3ac56a03abd8499182f6",
+      "ids": "a337b8f75e12ffd25e6392377474b09be7fef51c2d4dffbbd11e9dac2efd38ed",
+      "prior_compare_before": "633ed2f02813fa71def193b3707b07719fdd1ec84af36f7608d6cab89f58afd2",
+      "prior_details": "61db7f85f650967bacd807a3327b6c4f98f814662814fc83db613dd5667e2245",
+      "prior_id_evidence": "6ff29d24bc40aea7188f2b825af2f8d02402e51cacf5f0500035ce32397acd89",
+      "prior_regression": "ab33e5819f308cb138b69d4ef777ab39807d519c871b2fea6ad9033f3d9d141b"
+    }
+  ],
+  "identical": true
+}
