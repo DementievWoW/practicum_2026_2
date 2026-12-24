@@ -21,18 +21,19 @@ LABELS = lexv2.LABELS
 EPOCHS = 3
 
 
-def load_sparse(path):
+def load_sparse(path, *, device="cpu"):
     state = torch.load(path, map_location="cpu", weights_only=True)
     if state["labels"] != LABELS:
         raise ValueError("Inventory mismatch")
     net = lexv2.build("sparse").eval()
     net.load_state_dict(state["weights"])
+    net.to(device)
 
     @torch.inference_mode()
     def predict(text):
         offsets, x, c = encode(text, 6)
         tags = (
-            lexv2.forward(net, torch.tensor([x]), torch.tensor([c]))[0]
+            lexv2.forward(net, torch.tensor([x], device=device), torch.tensor([c], device=device))[0]
             .argmax(-1)
             .tolist()
         )
@@ -43,9 +44,9 @@ def load_sparse(path):
     return predict
 
 
-def load_engine():
+def load_engine(*, device="cpu"):
     engine = rush_engine.Engine()
-    engine._sparse = load_sparse(OUT / "sparse.pt")
+    engine._sparse = load_sparse(OUT / "sparse.pt", device=device)
     return engine
 
 

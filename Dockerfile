@@ -1,3 +1,4 @@
+ARG TORCH_CHANNEL=cpu
 FROM python:3.11-slim-bookworm AS dependencies
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
@@ -12,8 +13,9 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
+ARG TORCH_CHANNEL
 RUN python -m pip install --no-cache-dir --timeout 90 --only-binary=:all: torch==2.9.1 \
-        --index-url https://download.pytorch.org/whl/cpu
+        --index-url https://download.pytorch.org/whl/${TORCH_CHANNEL}
 COPY requirements-docker.txt .
 RUN python -m pip install --no-cache-dir --timeout 90 --only-binary=:all: -r requirements-docker.txt \
     && python -m pip check
@@ -33,6 +35,8 @@ RUN printf '%s\n' \
 ARG DETECTOR=11b
 RUN case "$DETECTOR" in 47a|48b) echo "74b8cbe402bf6e5e65eaf131176143761ae200e0a961ee005db3a4874e2da8ec  experiments/ner/field47/mlp.npz" | sha256sum --strict -c - ;; esac
 ENV PRACTICUM_DETECTOR=${DETECTOR}
+ARG INFERENCE_DEVICE=cpu
+ENV PRACTICUM_DEVICE=${INFERENCE_DEVICE}
 COPY predict.py .
 RUN chmod -R a+rX /app
 

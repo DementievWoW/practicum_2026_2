@@ -197,11 +197,11 @@ class Detector47a(Detector46a):
     model_sha = "74b8cbe402bf6e5e65eaf131176143761ae200e0a961ee005db3a4874e2da8ec"
     threshold = 0.999
 
-    def __init__(self):
+    def __init__(self, *, device="cpu"):
         from .field_head import Head
 
         self.extra_head = Head(runtime.ARTIFACTS / "field47/mlp.npz", self.model_sha)
-        super().__init__()
+        super().__init__(device=device)
 
     def text(self, row):
         from .field_head import merge, proposals

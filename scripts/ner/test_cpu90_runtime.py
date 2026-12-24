@@ -57,6 +57,35 @@ def test_cli_order_across_empty_directories(tmp_path):
     assert list(runtime.tasks(tmp_path)) == [("text", {"id": "empty", "text": ""})]
 
 
+@pytest.mark.parametrize("device,available,workers,expected", [
+    ("auto", False, None, ({}, 4)),
+    ("auto", True, None, ({"device": "cuda"}, 1)),
+    ("cuda", True, 2, None),
+    ("cuda", False, None, None),
+])
+def test_cli_device_and_worker_policy(tmp_path, monkeypatch, device, available, workers, expected):
+    output = tmp_path / "out"
+    argv = ["predict.py", "--input", str(tmp_path), "--output", str(output), "--device", device]
+    if workers is not None:
+        argv.extend(["--workers", str(workers)])
+    monkeypatch.setattr(runtime.sys, "argv", argv)
+    monkeypatch.setattr(runtime.torch.cuda, "is_available", lambda: available)
+    monkeypatch.setattr(runtime.torch, "set_num_threads", lambda _: None)
+    monkeypatch.setattr(runtime.torch, "set_num_interop_threads", lambda _: None)
+    monkeypatch.setattr(runtime, "available_cpus", lambda: 4)
+    monkeypatch.setattr(runtime, "_detector", None)
+    selected = []
+    monkeypatch.setattr(runtime, "parallel", lambda tasks, n: selected.append(n) or ())
+    if expected is None:
+        with pytest.raises(SystemExit) as exc:
+            runtime.main(lambda **kwargs: pytest.fail("initialized an invalid detector"))
+        assert exc.value.code == 2
+        assert not output.exists()
+    else:
+        runtime.main(lambda **kwargs: selected.append(kwargs))
+        assert tuple(selected) == expected
+
+
 @pytest.mark.parametrize("layout", ["images", "imgs"])
 def test_image_tasks_for_contest_and_public_archive(tmp_path, monkeypatch, layout):
     folder = tmp_path / layout

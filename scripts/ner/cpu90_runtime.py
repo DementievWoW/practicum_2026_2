@@ -96,12 +96,12 @@ def publish(text, base):
 
 
 class Detector:
-    def __init__(self):
+    def __init__(self, *, device="cpu"):
         self.categories = categories()
         for path, digest in WEIGHTS.items():
             if scraber80.file_hash(path) != digest:
                 raise ValueError(f"Incorrect checkpoint: {path.name}")
-        self.engine = c200_train.load_engine()
+        self.engine = c200_train.load_engine(device=device)
         self.verifier = joblib.load(C200 / "verifier.joblib")
         # Populate the compact E8 lookup table once before forking workers.
         _ = self.engine._e8
@@ -273,14 +273,25 @@ def main(detector_factory=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--workers", type=int, default=available_cpus())
+    parser.add_argument("--workers", type=int)
+    parser.add_argument("--device", choices=("cpu", "cuda", "auto"),
+                        default=os.environ.get("PRACTICUM_DEVICE", "cpu"),
+                        help="LexTCN device; OCR and other stages stay on CPU")
     parser.add_argument("--check-coordinates", type=Path, metavar="LABEL_DIR",
                         help="After inference, compare outputs to labelled text and/or images")
     parser.add_argument("--coordinate-report", type=Path, metavar="JSON",
                         help="Write detailed overlap metrics outside the prediction directory")
     args = parser.parse_args()
+    if args.device not in ("cpu", "cuda", "auto"):
+        parser.error("PRACTICUM_DEVICE must be cpu, cuda or auto")
+    cuda_available = args.device != "cpu" and torch.cuda.is_available()
+    if args.device == "cuda" and not cuda_available:
+        parser.error("CUDA is unavailable; use CUDA PyTorch and expose a GPU with docker run --gpus all")
+    if cuda_available and args.workers not in (None, 1):
+        parser.error("CUDA requires --workers 1: the CPU worker pool uses fork")
+    workers = args.workers if args.workers is not None else (1 if cuda_available else available_cpus())
     root = args.input.resolve()
-    if not root.is_dir() or root == args.output.resolve() or args.workers < 1:
+    if not root.is_dir() or root == args.output.resolve() or workers < 1:
         parser.error("Provide an input directory, a distinct output directory and positive workers")
     if args.coordinate_report and not args.check_coordinates:
         parser.error("--coordinate-report requires --check-coordinates LABEL_DIR")
@@ -289,12 +300,15 @@ def main(detector_factory=None):
         parser.error("Choose a new report file outside the prediction directory")
     torch.set_num_threads(1)
     torch.set_num_interop_threads(1)
-    _detector = (detector_factory or Detector)()
+    factory = detector_factory or Detector
+    _detector = factory(device="cuda") if cuda_available else factory()
+    if args.device != "cpu":
+        print(f"LexTCN device: {'cuda' if cuda_available else 'cpu'}", file=sys.stderr)
     args.output.mkdir(parents=True, exist_ok=True)
     with (args.output / "text_pred.jsonl").open("w", encoding="utf-8") as text, \
          (args.output / "img_pred.jsonl").open("w", encoding="utf-8") as image:
         files = {"text": text, "img": image}
-        for kind, line in parallel(tasks(root), args.workers):
+        for kind, line in parallel(tasks(root), workers):
             files[kind].write(line + "\n")
     # Evaluate only after both output files are closed. Workers never receive labels.
     if args.check_coordinates:
