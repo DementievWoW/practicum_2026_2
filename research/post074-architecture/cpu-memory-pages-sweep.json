@@ -1,0 +1,107 @@
+[
+  {
+    "capacity": 16,
+    "streams": 30,
+    "pages_per_stream": 500,
+    "local_correct_mean": 247.93333333333334,
+    "memory_correct_mean": 257.3,
+    "improvement_mean": 9.366666666666667,
+    "improvement_sd": 4.567375563737876,
+    "seed_wins": 28,
+    "seed_ties": 2,
+    "seed_losses": 0,
+    "paired_stream_ci95": [
+      7.766666666666667,
+      11
+    ],
+    "ambiguous_matches_mean": 0.06666666666666667,
+    "degradations_mean": 1.1333333333333333,
+    "improvements_mean": 10.5,
+    "evictions_mean": 356.76666666666665,
+    "confidence": "synthetic paired streams; no OCR or official documents"
+  },
+  {
+    "capacity": 32,
+    "streams": 30,
+    "pages_per_stream": 500,
+    "local_correct_mean": 247.93333333333334,
+    "memory_correct_mean": 266.93333333333334,
+    "improvement_mean": 19,
+    "improvement_sd": 5.407529871424182,
+    "seed_wins": 30,
+    "seed_ties": 0,
+    "seed_losses": 0,
+    "paired_stream_ci95": [
+      17.033333333333335,
+      20.833333333333332
+    ],
+    "ambiguous_matches_mean": 0.1,
+    "degradations_mean": 2.1666666666666665,
+    "improvements_mean": 21.166666666666668,
+    "evictions_mean": 328.26666666666665,
+    "confidence": "synthetic paired streams; no OCR or official documents"
+  },
+  {
+    "capacity": 64,
+    "streams": 30,
+    "pages_per_stream": 500,
+    "local_correct_mean": 247.93333333333334,
+    "memory_correct_mean": 282.26666666666665,
+    "improvement_mean": 34.333333333333336,
+    "improvement_sd": 6.70734714675828,
+    "seed_wins": 30,
+    "seed_ties": 0,
+    "seed_losses": 0,
+    "paired_stream_ci95": [
+      31.933333333333334,
+      36.6
+    ],
+    "ambiguous_matches_mean": 0.6666666666666666,
+    "degradations_mean": 3.7666666666666666,
+    "improvements_mean": 38.1,
+    "evictions_mean": 272.76666666666665,
+    "confidence": "synthetic paired streams; no OCR or official documents"
+  },
+  {
+    "capacity": 128,
+    "streams": 30,
+    "pages_per_stream": 500,
+    "local_correct_mean": 247.93333333333334,
+    "memory_correct_mean": 307,
+    "improvement_mean": 59.06666666666667,
+    "improvement_sd": 8.665959299160864,
+    "seed_wins": 30,
+    "seed_ties": 0,
+    "seed_losses": 0,
+    "paired_stream_ci95": [
+      55.8,
+      62
+    ],
+    "ambiguous_matches_mean": 2.9,
+    "degradations_mean": 5.966666666666667,
+    "improvements_mean": 65.03333333333333,
+    "evictions_mean": 169.83333333333334,
+    "confidence": "synthetic paired streams; no OCR or official documents"
+  },
+  {
+    "capacity": 256,
+    "streams": 30,
+    "pages_per_stream": 500,
+    "local_correct_mean": 247.93333333333334,
+    "memory_correct_mean": 324.93333333333334,
+    "improvement_mean": 77,
+    "improvement_sd": 9.659727989316584,
+    "seed_wins": 30,
+    "seed_ties": 0,
+    "seed_losses": 0,
+    "paired_stream_ci95": [
+      73.56666666666666,
+      80.33333333333333
+    ],
+    "ambiguous_matches_mean": 6.866666666666666,
+    "degradations_mean": 7.733333333333333,
+    "improvements_mean": 84.73333333333333,
+    "evictions_mean": 13.133333333333333,
+    "confidence": "synthetic paired streams; no OCR or official documents"
+  }
+]

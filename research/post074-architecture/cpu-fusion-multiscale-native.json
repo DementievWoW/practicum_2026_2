@@ -1,0 +1,71 @@
+{
+  "scope": "learned checkpoints, fit tensor batches, equal Torch/native CPU thread count",
+  "edge_lengths": [
+    1,
+    2
+  ],
+  "checkpoints": [
+    "multiscale-42.pt",
+    "multiscale-137.pt"
+  ],
+  "results": {
+    "multiscale-42": {
+      "1": {
+        "workers": 1,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "tokens": 1570,
+        "torch_median_ms": 57.873534999089316,
+        "native_median_ms": 53.979987002094276,
+        "speedup_vs_torch": 1.0721294726663047
+      },
+      "3": {
+        "workers": 3,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "tokens": 1570,
+        "torch_median_ms": 36.45979100110708,
+        "native_median_ms": 20.714487000077497,
+        "speedup_vs_torch": 1.760110738005275
+      },
+      "6": {
+        "workers": 6,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "tokens": 1570,
+        "torch_median_ms": 33.063028000469785,
+        "native_median_ms": 14.336871001432883,
+        "speedup_vs_torch": 2.3061536926129373
+      }
+    },
+    "multiscale-137": {
+      "1": {
+        "workers": 1,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "tokens": 1570,
+        "torch_median_ms": 59.19061399981729,
+        "native_median_ms": 54.45309599963366,
+        "speedup_vs_torch": 1.0870018116181217
+      },
+      "3": {
+        "workers": 3,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "tokens": 1570,
+        "torch_median_ms": 40.58975400039344,
+        "native_median_ms": 27.977068999462062,
+        "speedup_vs_torch": 1.4508222430724924
+      },
+      "6": {
+        "workers": 6,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "tokens": 1570,
+        "torch_median_ms": 50.43369399936637,
+        "native_median_ms": 21.270288998493925,
+        "speedup_vs_torch": 2.371086448469854
+      }
+    }
+  }
+}

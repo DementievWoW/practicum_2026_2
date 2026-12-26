@@ -1,0 +1,28 @@
+{
+  "scope": "500 synthetic shuffled local events; not OCR; no external text/data",
+  "pages": 500,
+  "seed": 1907,
+  "cpu_workers": 6,
+  "capacity": 64,
+  "owner_section_switches": 477,
+  "repeated_scope_events": 245,
+  "local_control": {
+    "correct": 248,
+    "incorrect": 252
+  },
+  "memory": {
+    "correct": 281,
+    "incorrect": 219,
+    "reads": 142,
+    "writes": 394,
+    "ambiguous_matches": 0,
+    "evictions": 281,
+    "resident_entries": 64,
+    "capacity": 64
+  },
+  "improvements_vs_local": 36,
+  "degradations_vs_local": 3,
+  "prediction_changes": 39,
+  "raw_values_or_gold_stored": false,
+  "claim": "synthetic context selection and isolation only; not OCR evidence"
+}

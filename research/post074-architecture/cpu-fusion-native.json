@@ -1,0 +1,110 @@
+{
+  "documents": 2400,
+  "results": {
+    "early-42": [
+      {
+        "workers": 6,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "padding_mismatches": 0,
+        "tokens": 84926,
+        "median_ms": {
+          "torch": 674.9877869988268,
+          "native": 248.7658130012278
+        }
+      }
+    ],
+    "early-137": [
+      {
+        "workers": 6,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "padding_mismatches": 0,
+        "tokens": 84926,
+        "median_ms": {
+          "torch": 636.89566299945,
+          "native": 230.9827339995536
+        }
+      }
+    ],
+    "late-42": [
+      {
+        "workers": 6,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "padding_mismatches": 0,
+        "tokens": 84926,
+        "median_ms": {
+          "torch": 634.9378580016491,
+          "native": 241.5097289995174
+        }
+      }
+    ],
+    "late-137": [
+      {
+        "workers": 6,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "padding_mismatches": 0,
+        "tokens": 84926,
+        "median_ms": {
+          "torch": 750.0475460001326,
+          "native": 296.28863600009936
+        }
+      }
+    ],
+    "early+lr-42": [
+      {
+        "workers": 6,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "padding_mismatches": 0,
+        "tokens": 84926,
+        "median_ms": {
+          "torch": 711.9244810019154,
+          "native": 321.895132001373
+        }
+      }
+    ],
+    "early+lr-137": [
+      {
+        "workers": 6,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "padding_mismatches": 11,
+        "tokens": 84926,
+        "median_ms": {
+          "torch": 596.1595459993987,
+          "native": 244.85893599921837
+        }
+      }
+    ],
+    "late+lr-42": [
+      {
+        "workers": 6,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "padding_mismatches": 36,
+        "tokens": 84926,
+        "median_ms": {
+          "torch": 576.8636239990883,
+          "native": 218.59209000103874
+        }
+      }
+    ],
+    "late+lr-137": [
+      {
+        "workers": 6,
+        "max_logit_error": 3.814697265625e-06,
+        "bio_mismatches": 0,
+        "padding_mismatches": 0,
+        "tokens": 84926,
+        "median_ms": {
+          "torch": 548.2368900011352,
+          "native": 219.79323199775536
+        }
+      }
+    ]
+  },
+  "scope": "Fusion head forward only, training batches, five warm repetitions, CPU"
+}
